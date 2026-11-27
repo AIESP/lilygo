@@ -1,0 +1,55 @@
+{
+  "id": "lilygo-t-watch-s3",
+  "name": "LILYGO T-Watch S3 · SX1262",
+  "sku": "T-Watch-S3 SX1262",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "lilygo-t-watch-s3"
+  ],
+  "knowledgeUrl": "./knowledge/lilygo-t-watch-s3.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "lilygo-t-watch-s3",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "diagnostic",
+    "touch": true
+  },
+  "sources": [
+    {
+      "title": "LILYGO 官方产品文档",
+      "url": "https://wiki.lilygo.cc/products/t-watch-series/t-watch-s3/",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "title": "LILYGO 官方仓库说明",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGoLib/57f6414e682ae124817ae0936f7b8251ac17d6c3/README.MD",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "title": "LILYGO 官方固件说明",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGoLib/57f6414e682ae124817ae0936f7b8251ac17d6c3/firmware/README.md",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "title": "官方原理图",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO_TWatch_Library/t-watch-s3/schematic/T_WATCH_S3.pdf",
+      "checkedAt": "2026-10-28"
+    }
+  ],
+  "model": {
+    "type": "source-derived",
+    "url": "./assets/lilygo-t-watch-s3/model.json",
+    "status": "partial",
+    "basis": "photo-derived",
+    "mode": "photo-derived",
+    "notes": "官方多视图照片轮廓粗模；厚度、绝对尺度及实体屏幕位置未标定。"
+  },
+  "defaultFirmwareId": "lilygo-t-watch-s3-factory"
+}

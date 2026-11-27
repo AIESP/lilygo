@@ -1,0 +1,46 @@
+{
+  "id": "lilygo-t-tv",
+  "name": "LILYGO T-TV",
+  "sku": "T-TV",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "lilygo-t-tv"
+  ],
+  "knowledgeUrl": "./knowledge/lilygo-t-tv.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "lilygo-t-tv",
+    "flashMb": 4,
+    "psramMb": 0,
+    "status": "diagnostic",
+    "flashMbBasis": "simulation",
+    "psramMbBasis": "simulation",
+    "touch": false
+  },
+  "sources": [
+    {
+      "title": "LILYGO 官方设备文档",
+      "url": "https://lilygo.cc/products/t-tv",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "title": "LILYGO Spark 固定提交产品目录",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "checkedAt": "2026-10-28"
+    }
+  ],
+  "model": {
+    "type": "source-derived",
+    "url": "./assets/lilygo-t-tv/model.json",
+    "status": "partial",
+    "basis": "photo-derived",
+    "mode": "photo-derived",
+    "notes": "官方多视图照片轮廓粗模；厚度、绝对尺度及实体屏幕位置未标定。"
+  }
+}

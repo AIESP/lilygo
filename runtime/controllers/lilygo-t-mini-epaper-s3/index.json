@@ -1,0 +1,44 @@
+{
+  "id": "lilygo-t-mini-epaper-s3",
+  "name": "LILYGO T-Mini E paper S3",
+  "sku": "T-Mini E paper S3",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "lilygo-t-mini-epaper-s3"
+  ],
+  "knowledgeUrl": "./knowledge/lilygo-t-mini-epaper-s3.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "lilygo-mini-epaper-s3",
+    "flashMb": 4,
+    "psramMb": 2,
+    "status": "diagnostic",
+    "touch": false
+  },
+  "sources": [
+    {
+      "title": "LILYGO 官方设备文档",
+      "url": "https://wiki.lilygo.cc/products/other/t-mini-e-paper-s3/",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "title": "LILYGO Spark 固定提交产品目录",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "checkedAt": "2026-10-28"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/lilygo-t-mini-epaper-s3/model.json",
+    "status": "partial",
+    "basis": "manufacturer-cad",
+    "mode": "manufacturer-cad",
+    "notes": "官方 CAD 部分模型；版本、单位、未知内部和显示/键帽估计见来源说明。"
+  }
+}

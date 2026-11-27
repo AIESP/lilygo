@@ -1,0 +1,44 @@
+{
+  "id": "lilygo-t3-s3-meshtastic",
+  "name": "LILYGO T3 S3 Meshtastic",
+  "sku": "T3 S3 Meshtastic",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "lilygo-t3-s3-meshtastic"
+  ],
+  "knowledgeUrl": "./knowledge/lilygo-t3-s3-meshtastic.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "lilygo-t3-s3-meshtastic",
+    "flashMb": 4,
+    "psramMb": 2,
+    "status": "diagnostic",
+    "touch": false
+  },
+  "sources": [
+    {
+      "title": "LILYGO 官方设备文档",
+      "url": "https://lilygo.cc/products/t3-s3-meshtastic",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "title": "LILYGO Spark 固定提交产品目录",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "checkedAt": "2026-10-28"
+    }
+  ],
+  "model": {
+    "type": "source-derived",
+    "url": "./assets/lilygo-t3-s3-meshtastic/model.json",
+    "status": "partial",
+    "basis": "photo-derived",
+    "mode": "photo-derived",
+    "notes": "精确官方正反面照片投影粗模；独立128×64 OLED调试屏，PCB版本/厚度未知。"
+  }
+}

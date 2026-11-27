@@ -1,0 +1,28 @@
+{
+  "productId": "lilygo-t-deck-pro",
+  "modelSha256": "140d769f59312bdf74aebbc7e08fa46424d0f8b74a3873c88ef5300e7ef1e04a",
+  "geometrySha256": "15e59fbcc288232e9d056b06a7c1e8d9b64cf346c7a6b45c100ace17786a13ac",
+  "storedGeometrySha256": "66b6d14c92a11b7be1795f995f8857f306edce6d0a53c34957108142f829e03c",
+  "storedGeometryBytes": 1786666,
+  "expandedGeometryBytes": 6227424,
+  "binaryCompression": "gzip",
+  "mode": "manufacturer-cad",
+  "partCount": 40,
+  "triangleCount": 86492,
+  "maxFloat32ExportErrorMm": 1.9073486328125e-06,
+  "geometryBoundsMm": [
+    [
+      -33.264488220214844,
+      -60.074913024902344,
+      -6.50002384185791
+    ],
+    [
+      33.264488220214844,
+      60.074913024902344,
+      7.050000190734863
+    ]
+  ],
+  "exportPassed": true,
+  "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
+  "runtimeValidation": false
+}

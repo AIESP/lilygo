@@ -1,0 +1,52 @@
+{
+  "id": "lilygo-t-deck",
+  "name": "LILYGO T-Deck · SX1262",
+  "sku": "T-Deck original SX1262 868/915MHz",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "lilygo-t-deck"
+  ],
+  "knowledgeUrl": "./knowledge/lilygo-t-deck.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "tdeck",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": true
+  },
+  "sources": [
+    {
+      "title": "LILYGO 官方产品文档",
+      "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck/",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "title": "LILYGO 官方仓库说明",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/README.MD",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "title": "LILYGO 官方固件说明",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/firmware/README.MD",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "title": "官方原理图",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/schematic/schematic.pdf",
+      "checkedAt": "2026-10-28"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/lilygo-t-deck/model.json",
+    "status": "partial"
+  },
+  "defaultFirmwareId": "lilygo-t-deck-factory"
+}

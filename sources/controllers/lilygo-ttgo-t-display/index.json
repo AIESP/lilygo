@@ -1,0 +1,52 @@
+{
+  "id": "lilygo-ttgo-t-display",
+  "name": "LILYGO TTGO T-Display · 4MB",
+  "sku": "TTGO T-Display 4MB",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "lilygo-ttgo-t-display"
+  ],
+  "knowledgeUrl": "./knowledge/lilygo-ttgo-t-display.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "ttgo-tdisplay",
+    "flashMb": 4,
+    "psramMb": 0,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "title": "LILYGO 官方产品文档",
+      "url": "https://wiki.lilygo.cc/products/t-display-series/t-display/",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "title": "LILYGO 官方仓库说明",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/README.MD",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "title": "LILYGO 官方固件说明",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/firmware/README.MD",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "title": "官方原理图",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/schematic/ESP32-TFT%286-26%29.pdf",
+      "checkedAt": "2026-10-28"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/lilygo-ttgo-t-display/model.json",
+    "status": "partial"
+  },
+  "defaultFirmwareId": "lilygo-ttgo-t-display-factory"
+}

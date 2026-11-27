@@ -1,0 +1,45 @@
+{
+  "id": "lilygo-t-display-bar",
+  "name": "LILYGO T-Display Bar",
+  "sku": "T-Display Bar",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "lilygo-t-display-bar"
+  ],
+  "knowledgeUrl": "./knowledge/lilygo-t-display-bar.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "lilygo-t-display-bar",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "diagnostic",
+    "touch": true
+  },
+  "sources": [
+    {
+      "title": "LILYGO 官方设备文档",
+      "url": "https://wiki.lilygo.cc/products/t-display-series/t-display-bar/",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "title": "LILYGO Spark 固定提交产品目录",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "checkedAt": "2026-10-28"
+    }
+  ],
+  "model": {
+    "type": "source-derived",
+    "url": "./assets/lilygo-t-display-bar/model.json",
+    "status": "partial",
+    "basis": "photo-derived",
+    "mode": "photo-derived",
+    "notes": "官方尺寸图与正反斜视照片粗模：23×69×15 mm，实时长屏、未知主板占位。"
+  },
+  "defaultFirmwareId": "lilygo-t-display-bar-official-factory"
+}

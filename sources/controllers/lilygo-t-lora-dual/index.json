@@ -1,0 +1,43 @@
+{
+  "id": "lilygo-t-lora-dual",
+  "name": "LILYGO T-Lora Dual",
+  "sku": "T-Lora Dual",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "lilygo-t-lora-dual"
+  ],
+  "knowledgeUrl": "./knowledge/lilygo-t-lora-dual.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "lilygo-t-lora-dual",
+    "flashMb": 4,
+    "psramMb": 0,
+    "status": "diagnostic"
+  },
+  "sources": [
+    {
+      "title": "LILYGO 官方设备文档",
+      "url": "https://wiki.lilygo.cc/products/t-lora-series/t-lora-dual/",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "title": "LILYGO Spark 固定提交产品目录",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "checkedAt": "2026-10-28"
+    }
+  ],
+  "model": {
+    "type": "source-derived",
+    "url": "./assets/lilygo-t-lora-dual/model.json",
+    "status": "partial",
+    "basis": "photo-derived",
+    "mode": "photo-derived",
+    "notes": "官方多视图照片轮廓粗模；厚度、绝对尺度及实体屏幕位置未标定。"
+  }
+}

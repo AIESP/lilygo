@@ -1,0 +1,45 @@
+{
+  "id": "lilygo-t-twr",
+  "name": "LILYGO T-TWR/ SOLD OUT",
+  "sku": "T-TWR/ SOLD OUT",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "lilygo-t-twr"
+  ],
+  "knowledgeUrl": "./knowledge/lilygo-t-twr.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "lilygo-t-twr",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "diagnostic",
+    "touch": false,
+    "encoder": true
+  },
+  "sources": [
+    {
+      "title": "LILYGO 官方设备文档",
+      "url": "https://wiki.lilygo.cc/products/t-twr-series/t-twr/",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "title": "LILYGO Spark 固定提交产品目录",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "checkedAt": "2026-10-28"
+    }
+  ],
+  "model": {
+    "type": "source-derived",
+    "url": "./assets/lilygo-t-twr/model.json",
+    "status": "partial",
+    "basis": "photo-derived",
+    "mode": "photo-derived",
+    "notes": "官方多视图照片轮廓粗模；厚度、绝对尺度及实体屏幕位置未标定。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "lilygo-t3-s3-mvsr",
+  "name": "LILYGO T3-S3 MVSR",
+  "sku": "T3-S3 MVSR",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "lilygo-t3-s3-mvsr"
+  ],
+  "knowledgeUrl": "./knowledge/lilygo-t3-s3-mvsr.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "lilygo-t3-s3-mvsr",
+    "flashMb": 4,
+    "psramMb": 2,
+    "status": "diagnostic",
+    "touch": false
+  },
+  "sources": [
+    {
+      "title": "LILYGO 官方设备文档",
+      "url": "https://wiki.lilygo.cc/products/t3-series/t3-s3-mvsr/",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "title": "LILYGO Spark 固定提交产品目录",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "checkedAt": "2026-10-28"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/lilygo-t3-s3-mvsr/model.json",
+    "status": "partial",
+    "basis": "manufacturer-cad",
+    "mode": "manufacturer-cad",
+    "notes": "官方 CAD 局部预览：V1.1 assembly dated 2026-01-12；缺失部分和调试面板位置见模型来源。"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "lilygo-t-embed-cc1101",
+  "name": "LILYGO T-Embed CC1101 · V1.0",
+  "sku": "T-Embed CC1101 V1.0",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "lilygo-t-embed-cc1101"
+  ],
+  "knowledgeUrl": "./knowledge/lilygo-t-embed-cc1101.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "tembed-cc1101",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false,
+    "encoder": true
+  },
+  "sources": [
+    {
+      "title": "LILYGO 官方产品文档",
+      "url": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "title": "LILYGO 官方仓库说明",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/README.md",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "title": "LILYGO 官方固件说明",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/firmware/README.md",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "title": "官方原理图",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/hardware/T-Embed-CC1101%20V1.0%2024-07-29.pdf",
+      "checkedAt": "2026-10-28"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/lilygo-t-embed-cc1101/model.json",
+    "status": "partial"
+  },
+  "defaultFirmwareId": "lilygo-t-embed-cc1101-factory"
+}

@@ -1,0 +1,28 @@
+{
+  "productId": "lilygo-t-deck-plus-1",
+  "modelSha256": "1913f3332b1a72b52e28583b9be9281ea64b36598fb27dafaa5dbbd0166f4a6e",
+  "geometrySha256": "c20a1ddf380714bccde6eff20576960501e0d49caa69a5207d353b926ebbefc5",
+  "storedGeometrySha256": "fe87b9cf1d4ec41682b79e1952990a6bd87f11027a85eadb44ed19566ecf2b22",
+  "storedGeometryBytes": 888231,
+  "expandedGeometryBytes": 3843072,
+  "binaryCompression": "gzip",
+  "mode": "manufacturer-cad",
+  "partCount": 42,
+  "triangleCount": 53376,
+  "maxFloat32ExportErrorMm": 1.9072611792125826e-06,
+  "geometryBoundsMm": [
+    [
+      -36.563663482666016,
+      -57.674522399902344,
+      -10.280561447143555
+    ],
+    [
+      36.5764045715332,
+      57.30924606323242,
+      10.6899995803833
+    ]
+  ],
+  "exportPassed": true,
+  "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
+  "runtimeValidation": false
+}

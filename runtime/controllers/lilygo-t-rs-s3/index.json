@@ -1,0 +1,44 @@
+{
+  "id": "lilygo-t-rs-s3",
+  "name": "LILYGO T-RSS3",
+  "sku": "T-RSS3",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "lilygo-t-rs-s3"
+  ],
+  "knowledgeUrl": "./knowledge/lilygo-t-rs-s3.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "lilygo-t-rs-s3",
+    "flashMb": 8,
+    "psramMb": 0,
+    "status": "diagnostic"
+  },
+  "sources": [
+    {
+      "title": "LILYGO 官方设备文档",
+      "url": "https://lilygo.cc/products/t-rs-s3",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "title": "LILYGO Spark 固定提交产品目录",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "checkedAt": "2026-10-28"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/lilygo-t-rs-s3/model.json",
+    "status": "partial",
+    "basis": "manufacturer-cad",
+    "mode": "manufacturer-cad",
+    "notes": "官方 CAD 局部预览：T-RSS3 shell, not T-RSC3；缺失部分和调试面板位置见模型来源。"
+  },
+  "defaultFirmwareId": "lilygo-t-rs-s3-official-factory"
+}

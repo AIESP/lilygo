@@ -1,0 +1,2808 @@
+{
+  "id": "lilygo-t-deck-plus-1",
+  "dimensions": {
+    "width": 73.1796686193169,
+    "height": 115.42516810713771,
+    "depth": 20.86350383955147,
+    "basis": "retained manufacturer CAD envelope in millimetres"
+  },
+  "presentation": {
+    "bodySizeMm": [
+      73.1796686193169,
+      115.42516810713771,
+      20.86350383955147
+    ],
+    "screen": {
+      "sizeMm": [
+        58.769772,
+        44.077329
+      ],
+      "positionMm": [
+        0.282547,
+        18.952528,
+        10.132
+      ],
+      "basis": "front-photo-aligned",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "notes": "Live framebuffer at the photographed display window."
+    },
+    "buttons": [
+      {
+        "id": "key-q",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          -28.254698,
+          -21.660032,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          299,
+          651
+        ]
+      },
+      {
+        "id": "key-w",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          -21.897391,
+          -21.660032,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          344,
+          651
+        ]
+      },
+      {
+        "id": "key-e",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          -15.540084,
+          -21.660032,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          389,
+          651
+        ]
+      },
+      {
+        "id": "key-r",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          -9.182777,
+          -21.660032,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          434,
+          651
+        ]
+      },
+      {
+        "id": "key-t",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          -2.82547,
+          -21.660032,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          479,
+          651
+        ]
+      },
+      {
+        "id": "key-y",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          3.531837,
+          -21.660032,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          524,
+          651
+        ]
+      },
+      {
+        "id": "key-u",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          9.889144,
+          -21.660032,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          569,
+          651
+        ]
+      },
+      {
+        "id": "key-i",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          16.246452,
+          -21.660032,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          614,
+          651
+        ]
+      },
+      {
+        "id": "key-o",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          22.462485,
+          -21.660032,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          658,
+          651
+        ]
+      },
+      {
+        "id": "key-p",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          28.819792,
+          -21.660032,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          703,
+          651
+        ]
+      },
+      {
+        "id": "key-a",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          -28.254698,
+          -29.497543,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          299,
+          706
+        ]
+      },
+      {
+        "id": "key-s",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          -21.897391,
+          -29.497543,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          344,
+          706
+        ]
+      },
+      {
+        "id": "key-d",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          -15.540084,
+          -29.497543,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          389,
+          706
+        ]
+      },
+      {
+        "id": "key-f",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          -9.182777,
+          -29.497543,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          434,
+          706
+        ]
+      },
+      {
+        "id": "key-g",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          -2.82547,
+          -29.497543,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          479,
+          706
+        ]
+      },
+      {
+        "id": "key-h",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          3.531837,
+          -29.497543,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          524,
+          706
+        ]
+      },
+      {
+        "id": "key-j",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          9.889144,
+          -29.497543,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          569,
+          706
+        ]
+      },
+      {
+        "id": "key-k",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          16.246452,
+          -29.497543,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          614,
+          706
+        ]
+      },
+      {
+        "id": "key-l",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          22.462485,
+          -29.497543,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          658,
+          706
+        ]
+      },
+      {
+        "id": "key-backspace",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          28.819792,
+          -29.497543,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          703,
+          706
+        ]
+      },
+      {
+        "id": "key-alt",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          -28.254698,
+          -37.335054,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          299,
+          761
+        ]
+      },
+      {
+        "id": "key-z",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          -21.897391,
+          -37.335054,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          344,
+          761
+        ]
+      },
+      {
+        "id": "key-x",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          -15.540084,
+          -37.335054,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          389,
+          761
+        ]
+      },
+      {
+        "id": "key-c",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          -9.182777,
+          -37.335054,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          434,
+          761
+        ]
+      },
+      {
+        "id": "key-v",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          -2.82547,
+          -37.335054,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          479,
+          761
+        ]
+      },
+      {
+        "id": "key-b",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          3.531837,
+          -37.335054,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          524,
+          761
+        ]
+      },
+      {
+        "id": "key-n",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          9.889144,
+          -37.335054,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          569,
+          761
+        ]
+      },
+      {
+        "id": "key-m",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          16.246452,
+          -37.335054,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          614,
+          761
+        ]
+      },
+      {
+        "id": "key-dollar",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          22.462485,
+          -37.335054,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          658,
+          761
+        ]
+      },
+      {
+        "id": "key-enter",
+        "shape": "rectangle",
+        "sizeMm": [
+          4.662025,
+          5.842509
+        ],
+        "positionMm": [
+          28.819792,
+          -37.335054,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          703,
+          761
+        ]
+      },
+      {
+        "id": "key-shiftleft",
+        "shape": "rectangle",
+        "sizeMm": [
+          6.07476,
+          4.417506
+        ],
+        "positionMm": [
+          -21.332297,
+          -44.602565,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          348,
+          812
+        ]
+      },
+      {
+        "id": "key-microphone",
+        "shape": "rectangle",
+        "sizeMm": [
+          6.216034,
+          4.417506
+        ],
+        "positionMm": [
+          -13.562255,
+          -44.602565,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          403,
+          812
+        ]
+      },
+      {
+        "id": "key-space",
+        "shape": "rectangle",
+        "sizeMm": [
+          16.811545,
+          4.417506
+        ],
+        "positionMm": [
+          0.282547,
+          -44.602565,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          501,
+          812
+        ]
+      },
+      {
+        "id": "key-symbol",
+        "shape": "rectangle",
+        "sizeMm": [
+          6.07476,
+          4.417506
+        ],
+        "positionMm": [
+          14.127349,
+          -44.602565,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          599,
+          812
+        ]
+      },
+      {
+        "id": "key-shiftright",
+        "shape": "rectangle",
+        "sizeMm": [
+          6.216034,
+          4.417506
+        ],
+        "positionMm": [
+          21.897391,
+          -44.602565,
+          10.62
+        ],
+        "sourceId": "official-plus-plain-front",
+        "basis": "photo-aligned-input-region",
+        "photoCenterPx": [
+          654,
+          812
+        ]
+      },
+      {
+        "id": "trackball-center",
+        "shape": "circle",
+        "sizeMm": [
+          3.4,
+          3.4
+        ],
+        "positionMm": [
+          1.695282,
+          -11.400017,
+          10.76
+        ],
+        "basis": "photo-aligned-input-region",
+        "sourceId": "official-plus-plain-front"
+      },
+      {
+        "id": "trackball-up",
+        "shape": "circle",
+        "sizeMm": [
+          2.35,
+          2.35
+        ],
+        "positionMm": [
+          1.695282,
+          -8.350017,
+          10.76
+        ],
+        "basis": "photo-aligned-input-region",
+        "sourceId": "official-plus-plain-front"
+      },
+      {
+        "id": "trackball-right",
+        "shape": "circle",
+        "sizeMm": [
+          2.35,
+          2.35
+        ],
+        "positionMm": [
+          4.745282,
+          -11.400017,
+          10.76
+        ],
+        "basis": "photo-aligned-input-region",
+        "sourceId": "official-plus-plain-front"
+      },
+      {
+        "id": "trackball-down",
+        "shape": "circle",
+        "sizeMm": [
+          2.35,
+          2.35
+        ],
+        "positionMm": [
+          1.695282,
+          -14.450017,
+          10.76
+        ],
+        "basis": "photo-aligned-input-region",
+        "sourceId": "official-plus-plain-front"
+      },
+      {
+        "id": "trackball-left",
+        "shape": "circle",
+        "sizeMm": [
+          2.35,
+          2.35
+        ],
+        "positionMm": [
+          -1.354718,
+          -11.400017,
+          10.76
+        ],
+        "basis": "photo-aligned-input-region",
+        "sourceId": "official-plus-plain-front"
+      }
+    ],
+    "inspectionGroups": [
+      {
+        "id": "front-assembly",
+        "parts": [
+          "front-frame",
+          "display-fascia",
+          "keyboard-deck",
+          "trackball",
+          "live-display",
+          "cap:key-q",
+          "cap:key-w",
+          "cap:key-e",
+          "cap:key-r",
+          "cap:key-t",
+          "cap:key-y",
+          "cap:key-u",
+          "cap:key-i",
+          "cap:key-o",
+          "cap:key-p",
+          "cap:key-a",
+          "cap:key-s",
+          "cap:key-d",
+          "cap:key-f",
+          "cap:key-g",
+          "cap:key-h",
+          "cap:key-j",
+          "cap:key-k",
+          "cap:key-l",
+          "cap:key-backspace",
+          "cap:key-alt",
+          "cap:key-z",
+          "cap:key-x",
+          "cap:key-c",
+          "cap:key-v",
+          "cap:key-b",
+          "cap:key-n",
+          "cap:key-m",
+          "cap:key-dollar",
+          "cap:key-enter",
+          "cap:key-shiftleft",
+          "cap:key-microphone",
+          "cap:key-space",
+          "cap:key-symbol",
+          "cap:key-shiftright",
+          "cover-key:key-q",
+          "cover-key:key-w",
+          "cover-key:key-e",
+          "cover-key:key-r",
+          "cover-key:key-t",
+          "cover-key:key-y",
+          "cover-key:key-u",
+          "cover-key:key-i",
+          "cover-key:key-o",
+          "cover-key:key-p",
+          "cover-key:key-a",
+          "cover-key:key-s",
+          "cover-key:key-d",
+          "cover-key:key-f",
+          "cover-key:key-g",
+          "cover-key:key-h",
+          "cover-key:key-j",
+          "cover-key:key-k",
+          "cover-key:key-l",
+          "cover-key:key-backspace",
+          "cover-key:key-alt",
+          "cover-key:key-z",
+          "cover-key:key-x",
+          "cover-key:key-c",
+          "cover-key:key-v",
+          "cover-key:key-b",
+          "cover-key:key-n",
+          "cover-key:key-m",
+          "cover-key:key-dollar",
+          "cover-key:key-enter",
+          "cover-key:key-shiftleft",
+          "cover-key:key-microphone",
+          "cover-key:key-space",
+          "cover-key:key-symbol",
+          "cover-key:key-shiftright",
+          "cover-key:trackball-center",
+          "cover-key:trackball-up",
+          "cover-key:trackball-right",
+          "cover-key:trackball-down",
+          "cover-key:trackball-left"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          22
+        ],
+        "sourceIds": [
+          "lilygo-t-deck-plus-1-manufacturer-T-Deck-Plus-Shell-stp",
+          "official-plus-plain-front",
+          "original-trackball-step"
+        ],
+        "notes": "Front controls, printed surfaces and display window lift with their front assembly. The original rear shell and side inserts provide the stationary enclosure layer."
+      }
+    ]
+  },
+  "derivedParts": [],
+  "referencePhotos": [
+    {
+      "sourceId": "official-plus-plain-front",
+      "file": "t-deck-plus-front-reference.jpg",
+      "view": "front",
+      "notes": "Exact manufacturer front without mounted external antenna."
+    },
+    {
+      "sourceId": "lilygo-t-deck-plus-1-official-photo-0",
+      "file": "reference-0.jpg",
+      "view": "official gallery view 0",
+      "notes": "Original manufacturer image; no generated imagery."
+    },
+    {
+      "sourceId": "lilygo-t-deck-plus-1-official-photo-1",
+      "file": "reference-1.jpg",
+      "view": "official gallery view 1",
+      "notes": "Original manufacturer image; no generated imagery."
+    },
+    {
+      "sourceId": "lilygo-t-deck-plus-1-official-photo-2",
+      "file": "reference-2.jpg",
+      "view": "official gallery view 2",
+      "notes": "Original manufacturer image; no generated imagery."
+    }
+  ],
+  "provenance": {
+    "kind": "manufacturer-cad",
+    "sources": [
+      {
+        "id": "official-store-shopify-1",
+        "status": "fetched",
+        "url": "https://lilygo.cc/products.json?limit=250&page=1",
+        "resolvedUrl": "https://lilygo.cc/products.json?limit=250&page=1",
+        "fetchedAt": "2026-11-22T06:40:59Z",
+        "mediaType": "application/json",
+        "bytes": 2507924,
+        "sha256": "104c2d8fd1db5a4292c535622aba59f69185931038e6934e1a32df2e31799ba1",
+        "title": "official-store-shopify-1",
+        "kind": "official-documentation",
+        "archiveName": "official-store-shopify-1.source",
+        "archiveStorage": "Retained in ignored manufacturer audit cache; pinned URL and content hash permit re-fetch."
+      },
+      {
+        "id": "official-wiki-t-deck-plus",
+        "status": "fetched",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t-deck-series/t-deck-plus/index.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t-deck-series/t-deck-plus/index.md",
+        "fetchedAt": "2026-11-22T06:42:45.783376Z",
+        "mediaType": "text/plain",
+        "bytes": 13715,
+        "sha256": "e91e5b1e57fcaad5dbd80e4adfe6f4e60c13402f5373e2ff48493d6bee08a813",
+        "commit": "4cee08b29a7fd174915da3dfbed5caac17328b61",
+        "gitBlobSha": "14c2da7d51b037c5cfeb49397c4a03b2bc4da7b2",
+        "path": "en/products/t-deck-series/t-deck-plus/index.md"
+      },
+      {
+        "id": "lilygo-t-deck-plus-1-official-photo-0",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-DECK-PLUS_7.jpg?v=1748422600",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-DECK-PLUS_7.jpg?v=1748422600",
+        "fetchedAt": "2026-11-22T06:57:07.992664+00:00",
+        "bytes": 76252,
+        "sha256": "5ab6917dc5a6601d4f49cd12bb2980e3b4b877201f9f3653f65240c58d179991",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "file": "reference-0.jpg",
+        "kind": "manufacturer-photo"
+      },
+      {
+        "id": "lilygo-t-deck-plus-1-official-photo-1",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-DECK-PLUS_1.jpg?v=1748422600",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-DECK-PLUS_1.jpg?v=1748422600",
+        "fetchedAt": "2026-11-22T06:57:07.960474+00:00",
+        "bytes": 91022,
+        "sha256": "f35f4fbf047113b30a63cdac786f72b88c6b24d9f56a1bf0e14393b2b4a52b11",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "file": "reference-1.jpg",
+        "kind": "manufacturer-photo"
+      },
+      {
+        "id": "lilygo-t-deck-plus-1-official-photo-2",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-DECK-PLUS_6.jpg?v=1748422600",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-DECK-PLUS_6.jpg?v=1748422600",
+        "fetchedAt": "2026-11-22T06:57:07.991709+00:00",
+        "bytes": 89940,
+        "sha256": "13b4ad46ccb3fe42f1e2467736dfc3e6109a0076dac80ddf52df20086016ad64",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "file": "reference-2.jpg",
+        "kind": "manufacturer-photo"
+      },
+      {
+        "id": "lilygo-t-deck-plus-1-manufacturer-T-Deck-Plus-Shell-stp",
+        "productId": "lilygo-t-deck-plus-1",
+        "file": "manufacturer-T-Deck-Plus-Shell.stp.gz",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/shell/T-Deck-Plus-Shell.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/shell/T-Deck-Plus-Shell.stp",
+        "repository": "Xinyuan-LilyGO/T-Deck",
+        "repositoryPath": "shell/T-Deck-Plus-Shell.stp",
+        "blobSha": "04c0b083c4c465f3228fdc73720d07574b6d9754",
+        "fetchedAt": "2026-11-22T07:32:13.890803+00:00",
+        "bytes": 3006752,
+        "sha256": "2aa19eb37525fdb9852c0f0ede206a379145ce3d2a811609da3118b53c2eff18",
+        "mediaType": "text/plain",
+        "status": "fetched",
+        "revisionType": "pinned-git-revision",
+        "kind": "manufacturer-cad",
+        "sourceFormat": "STEP",
+        "sourceUnit": "mm",
+        "storedSha256": "df9c6acc0607a7b5fd601e2f9a8ba4863a6a72f4d0f968c915482f194f601933",
+        "archiveSha256": "df9c6acc0607a7b5fd601e2f9a8ba4863a6a72f4d0f968c915482f194f601933",
+        "compression": "gzip",
+        "revision": "9aac147a313975ad063594b3fe11e28a96d94936",
+        "hashScope": "sha256/bytes describe original fetched source; storedSha256 describes gzip artifact."
+      },
+      {
+        "id": "deck-readme",
+        "repository": "Xinyuan-LilyGO/T-Deck",
+        "path": "README.MD",
+        "revision": "9aac147a313975ad063594b3fe11e28a96d94936",
+        "gitBlobSha": "9cf029e9855f2282d4f6422c8af8626aa39ed6ed",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/README.MD",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/T-Deck/README.MD",
+        "kind": "official-documentation",
+        "fetchedAt": "2026-11-22T07:49:27Z",
+        "sha256": "f8dc7598ddbdfd6d673a55af3bb1032b49b715c3dd9033634bfec76f56fdabe2",
+        "bytes": 5421,
+        "mediaType": "text/plain; charset=utf-8",
+        "archiveName": "deck-readme.source",
+        "archiveStorage": "Ignored target/lilygo-additional-sources source cache; pinned public URL and SHA-256 permit re-fetch.",
+        "revisionKind": "git-commit",
+        "gitTreeSha": "89692c34b9ba935d6ad162c34fc5b47cb7214da5",
+        "gitRevisionEvidence": {
+          "status": "fetched",
+          "url": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck/git/commits/9aac147a313975ad063594b3fe11e28a96d94936",
+          "result": "Git commit endpoint confirms this revision and its tree; no public author identifiers retained."
+        }
+      },
+      {
+        "id": "deck-pins",
+        "repository": "Xinyuan-LilyGO/T-Deck",
+        "path": "examples/UnitTest/utilities.h",
+        "revision": "9aac147a313975ad063594b3fe11e28a96d94936",
+        "gitBlobSha": "c2e7ff5baae629939763271c15b94c98218e1111",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/examples/UnitTest/utilities.h",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/T-Deck/examples/UnitTest/utilities.h",
+        "kind": "official-source",
+        "fetchedAt": "2026-11-22T07:49:27Z",
+        "sha256": "b6b7f887136ec4962d8d9dbfb0b0d919c1f927d3eeb9fdb2c90956d02e8cd44e",
+        "bytes": 1811,
+        "mediaType": "text/plain; charset=utf-8",
+        "archiveName": "deck-pins.source",
+        "archiveStorage": "Ignored target/lilygo-additional-sources source cache; pinned public URL and SHA-256 permit re-fetch.",
+        "revisionKind": "git-commit",
+        "gitTreeSha": "89692c34b9ba935d6ad162c34fc5b47cb7214da5",
+        "gitRevisionEvidence": {
+          "status": "fetched",
+          "url": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck/git/commits/9aac147a313975ad063594b3fe11e28a96d94936",
+          "result": "Git commit endpoint confirms this revision and its tree; no public author identifiers retained."
+        }
+      },
+      {
+        "id": "deck-firmware",
+        "repository": "Xinyuan-LilyGO/T-Deck",
+        "path": "firmware/README.MD",
+        "revision": "9aac147a313975ad063594b3fe11e28a96d94936",
+        "gitBlobSha": "f6550e9a8e384e26172d232fe355c1b260fc5f27",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/firmware/README.MD",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/T-Deck/firmware/README.MD",
+        "kind": "official-documentation",
+        "fetchedAt": "2026-11-22T07:49:27Z",
+        "sha256": "f26b7b1c4ee4d6089c6d17ebd64ce1b371bea5660fdf6da5a3ae36a21d641337",
+        "bytes": 8390,
+        "mediaType": "text/plain; charset=utf-8",
+        "archiveName": "deck-firmware.source",
+        "archiveStorage": "Ignored target/lilygo-additional-sources source cache; pinned public URL and SHA-256 permit re-fetch.",
+        "revisionKind": "git-commit",
+        "gitTreeSha": "89692c34b9ba935d6ad162c34fc5b47cb7214da5",
+        "gitRevisionEvidence": {
+          "status": "fetched",
+          "url": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck/git/commits/9aac147a313975ad063594b3fe11e28a96d94936",
+          "result": "Git commit endpoint confirms this revision and its tree; no public author identifiers retained."
+        }
+      },
+      {
+        "id": "deck-keyboard",
+        "repository": "Xinyuan-LilyGO/T-Deck",
+        "path": "examples/Keyboard_ESP32C3/Keyboard_ESP32C3.ino",
+        "revision": "9aac147a313975ad063594b3fe11e28a96d94936",
+        "gitBlobSha": "9b9113a803f65ebddee1ac3ef255c4c7656799f1",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/examples/Keyboard_ESP32C3/Keyboard_ESP32C3.ino",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/T-Deck/examples/Keyboard_ESP32C3/Keyboard_ESP32C3.ino",
+        "kind": "official-source",
+        "fetchedAt": "2026-11-22T07:59:17Z",
+        "sha256": "81133f226e69b4d32cec8190e71737f5cfd7d158a555f7906e3f5a798357236d",
+        "bytes": 11588,
+        "mediaType": "text/plain; charset=utf-8",
+        "archiveName": "deck-keyboard.source",
+        "archiveStorage": "Ignored target/lilygo-additional-sources source cache; pinned public URL and SHA-256 permit re-fetch.",
+        "revisionKind": "git-commit",
+        "gitTreeSha": "89692c34b9ba935d6ad162c34fc5b47cb7214da5",
+        "gitRevisionEvidence": {
+          "status": "fetched",
+          "url": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck/git/commits/9aac147a313975ad063594b3fe11e28a96d94936",
+          "result": "Git commit endpoint confirms this revision and its tree; no public author identifiers retained."
+        }
+      },
+      {
+        "id": "lib-deck-hardware",
+        "repository": "Xinyuan-LilyGO/LilyGoLib",
+        "path": "docs/hardware/lilygo-t-deck.md",
+        "revision": "9116bf41ca551d75a42d16cab391fe254f21ab2c",
+        "gitBlobSha": "c443472ecba495e638eab5760e262b751ebc19ea",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGoLib/9116bf41ca551d75a42d16cab391fe254f21ab2c/docs/hardware/lilygo-t-deck.md",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/LilyGoLib/docs/hardware/lilygo-t-deck.md",
+        "kind": "official-documentation",
+        "fetchedAt": "2026-11-22T07:49:27Z",
+        "sha256": "d5abc55458cb7d0e7b4f86ceadbbc1534c79648fc5c892096d0db4cababd9bb0",
+        "bytes": 10210,
+        "mediaType": "text/plain; charset=utf-8",
+        "archiveName": "lib-deck-hardware.source",
+        "archiveStorage": "Ignored target/lilygo-additional-sources source cache; pinned public URL and SHA-256 permit re-fetch."
+      },
+      {
+        "id": "lib-deck-cpp",
+        "repository": "Xinyuan-LilyGO/LilyGoLib",
+        "path": "src/LilyGo_T_Deck.cpp",
+        "revision": "9116bf41ca551d75a42d16cab391fe254f21ab2c",
+        "gitBlobSha": "4bdb356dd3584558bcbbaac32d4b616c2d433129",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGoLib/9116bf41ca551d75a42d16cab391fe254f21ab2c/src/LilyGo_T_Deck.cpp",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/LilyGoLib/src/LilyGo_T_Deck.cpp",
+        "kind": "official-source",
+        "fetchedAt": "2026-11-22T07:49:27Z",
+        "sha256": "d9eb866c90ea84f4ffccd0c0de325a1f790d62b906be873972f1090e55b02eff",
+        "bytes": 24993,
+        "mediaType": "text/plain; charset=utf-8",
+        "archiveName": "lib-deck-cpp.source",
+        "archiveStorage": "Ignored target/lilygo-additional-sources source cache; pinned public URL and SHA-256 permit re-fetch."
+      },
+      {
+        "id": "lib-deck-display",
+        "repository": "Xinyuan-LilyGO/LilyGoLib",
+        "path": "src/display/TDeckDisplayConfig.h",
+        "revision": "9116bf41ca551d75a42d16cab391fe254f21ab2c",
+        "gitBlobSha": "9438818026ea22e828a13343db40b66ad151c745",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGoLib/9116bf41ca551d75a42d16cab391fe254f21ab2c/src/display/TDeckDisplayConfig.h",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/LilyGoLib/src/display/TDeckDisplayConfig.h",
+        "kind": "official-source",
+        "fetchedAt": "2026-11-22T07:49:27Z",
+        "sha256": "da2754954dab222260e7a1c76a08ea87ef124c0b12ac74fd8f6efb4ef420df21",
+        "bytes": 1782,
+        "mediaType": "text/plain; charset=utf-8",
+        "archiveName": "lib-deck-display.source",
+        "archiveStorage": "Ignored target/lilygo-additional-sources source cache; pinned public URL and SHA-256 permit re-fetch."
+      },
+      {
+        "id": "lib-deck-pins",
+        "repository": "Xinyuan-LilyGO/LilyGoLib",
+        "path": "variants/lilygo_tdeck/pins_arduino.h",
+        "revision": "9116bf41ca551d75a42d16cab391fe254f21ab2c",
+        "gitBlobSha": "5c449f99a1150de41a6a7b8ffc525716749ffe5e",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGoLib/9116bf41ca551d75a42d16cab391fe254f21ab2c/variants/lilygo_tdeck/pins_arduino.h",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/LilyGoLib/variants/lilygo_tdeck/pins_arduino.h",
+        "kind": "official-source",
+        "fetchedAt": "2026-11-22T07:49:27Z",
+        "sha256": "26c6a46d5418933bda7c32f232143d6a91b3e377c50f4322521c180c6e140962",
+        "bytes": 1638,
+        "mediaType": "text/plain; charset=utf-8",
+        "archiveName": "lib-deck-pins.source",
+        "archiveStorage": "Ignored target/lilygo-additional-sources source cache; pinned public URL and SHA-256 permit re-fetch."
+      },
+      {
+        "id": "official-plus-plain-front",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-DECK-PLUS_6.jpg?v=1748422600",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-DECK-PLUS_6.jpg?v=1748422600",
+        "fetchedAt": "2026-11-22T06:57:07.991709+00:00",
+        "bytes": 89940,
+        "sha256": "13b4ad46ccb3fe42f1e2467736dfc3e6109a0076dac80ddf52df20086016ad64",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "file": "t-deck-plus-front-reference.jpg",
+        "kind": "manufacturer-photo"
+      },
+      {
+        "id": "original-trackball-step",
+        "productId": "lilygo-t-deck-meshtastic",
+        "title": "Xinyuan-LilyGO/T-Deck shell/T-Deck-PCB-3D.stp",
+        "kind": "manufacturer-cad",
+        "status": "fetched",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/shell/T-Deck-PCB-3D.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/shell/T-Deck-PCB-3D.stp",
+        "repository": "Xinyuan-LilyGO/T-Deck",
+        "repositoryPath": "shell/T-Deck-PCB-3D.stp",
+        "revision": "9aac147a313975ad063594b3fe11e28a96d94936",
+        "revisionType": "pinned-git-revision",
+        "gitBlobSha": "93cacb345a8d45c77eaeb211e1984fc0c7183621",
+        "fetchedAt": "2026-11-22T08:32:10Z",
+        "bytes": 647702,
+        "sha256": "61108aa6f0ee1b3eab495d5d61402a87711988e41a69ba79eead6ba494053e2d",
+        "rawSha256": "61108aa6f0ee1b3eab495d5d61402a87711988e41a69ba79eead6ba494053e2d",
+        "file": "manufacturer-T-Deck-PCB-3D.stp.gz",
+        "archiveName": "manufacturer-T-Deck-PCB-3D.stp.gz",
+        "storedSha256": "1f1ac12e8c8534ff8ed4de304e89fdfcb6f2054cfa19d2111ef03951c4883ccd",
+        "archiveSha256": "1f1ac12e8c8534ff8ed4de304e89fdfcb6f2054cfa19d2111ef03951c4883ccd",
+        "compression": "gzip",
+        "sourceFormat": "STEP",
+        "sourceUnit": "mm",
+        "scope": "Manufacturer T-Deck PCB assembly reference, shared by the separately reviewed non-Plus Meshtastic SKU. Only supplied board/component geometry is present; no printed enclosure or software-dependent visual is invented.",
+        "hashScope": "sha256 and bytes refer to the exact fetched source; storedSha256 refers to the deterministic gzip artifact."
+      }
+    ],
+    "license": "No CAD license declaration found in inspected repository; manufacturer copyright retained, no MIT label asserted.",
+    "sourcePolicy": "Official CAD candidates are recorded independently in the model source audit; an uncalibrated model is not silently substituted for another SKU.",
+    "tessellation": "OpenCascade 7.8.1.1; 0.05 mm absolute deflection and 0.2 rad; native mm with rigid source transform."
+  },
+  "limitations": [
+    "The manufacturer STEP contains the case structure and side inserts. The screen and keyboard front are constrained by a straight official photo. The fascia and keycap depth are viewing estimates.",
+    "The matched original T-Deck trackball STEP is rigidly placed at the photographed Plus trackball center.",
+    "The visible enclosure preview covers a configuration with the external antenna removed. Exact keypad height, internal PCB layout, battery fit and antenna variants are unspecified."
+  ],
+  "reviewViews": {
+    "front": {
+      "span": 135,
+      "position": [
+        0,
+        0,
+        220
+      ]
+    },
+    "back": {
+      "span": 135,
+      "position": [
+        0,
+        0,
+        -220
+      ]
+    }
+  },
+  "debugPreview": {
+    "mode": "manufacturer-cad",
+    "isPhysicalReplica": false,
+    "physicalDimensionsVerified": false,
+    "displayPlacement": "physical-window",
+    "reason": "The native Plus shell defines the body. An orthographic official photo locates the screen and controls.",
+    "liveFramebuffer": true,
+    "physicalDisplay": true,
+    "controlPlacement": "photo-aligned physical keyboard and trackball"
+  },
+  "representationScope": "Official Plus shell and inserts, photo-aligned external fascia, display and keys, and a matched original T-Deck trackball. The front and rear enclosure layers separate for viewing.",
+  "manualPhotoCalibration": {
+    "sourceId": "official-plus-plain-front",
+    "sourcePixels": [
+      1000,
+      1000
+    ],
+    "outerCropXYXY": [
+      240,
+      94,
+      758,
+      904
+    ],
+    "textureCropXYXY": [
+      249,
+      106,
+      751,
+      899
+    ],
+    "activeDisplayXYXY": [
+      293,
+      210,
+      709,
+      522
+    ],
+    "trackballCenterPx": [
+      511,
+      579
+    ],
+    "photoToModelMmPerPixel": [
+      0.141273,
+      0.1425
+    ],
+    "originalTrackballSourceId": "original-trackball-step",
+    "frontFasciaDepthMm": 0.55,
+    "keycapDepthMm": 0.48,
+    "sourceImageMask": "The active source display, ball and raised key footprint are covered with neutral colours on the fascia. Separate keycap textures exclude source display content.",
+    "staticDisplayMaskXYXY": [
+      290,
+      206,
+      712,
+      526
+    ],
+    "trackballMaskXYXY": [
+      475,
+      542,
+      547,
+      615
+    ],
+    "maskColorsSrgb": {
+      "screen": [
+        16,
+        18,
+        21
+      ],
+      "trackball": [
+        26,
+        27,
+        29
+      ],
+      "keyDeck": [
+        35,
+        37,
+        39
+      ]
+    },
+    "keycapNeutralInsetPx": 2,
+    "keycapNeutralRadiusPx": 5
+  },
+  "sourceTransform": {
+    "matrixRows": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -136.66411984570172
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        -121.8110606209421
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        3.119446702531
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "scale": 1,
+    "sourceUnit": "mm",
+    "note": "Rigid transform only; supplied assembly placements and native millimetres retained.",
+    "additionalSources": [
+      {
+        "file": "manufacturer-T-Deck-PCB-3D.stp.gz",
+        "matrixRows": [
+          [
+            1,
+            0,
+            0,
+            -136.05036922643725
+          ],
+          [
+            0,
+            1,
+            0,
+            -122.11493162726391
+          ],
+          [
+            0,
+            0,
+            1,
+            2.889999809265136
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "sourceUnit": "mm"
+      }
+    ]
+  },
+  "schemaVersion": "1",
+  "unit": "mm",
+  "strideFloats": 6,
+  "binary": "geometry.bin.gz",
+  "parts": [
+    {
+      "name": "left-side-insert",
+      "role": "component",
+      "color": "#333638",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        0
+      ],
+      "sourceFile": "manufacturer-T-Deck-Plus-Shell.stp.gz",
+      "byteOffset": 0,
+      "vertexCount": 4128,
+      "boundsMm": [
+        [
+          -36.563663482666016,
+          -0.7298969626426697,
+          -0.6305533051490784
+        ],
+        [
+          -33.66366195678711,
+          15.470104217529297,
+          4.019446849822998
+        ]
+      ]
+    },
+    {
+      "name": "right-side-insert",
+      "role": "component",
+      "color": "#303335",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        1
+      ],
+      "sourceFile": "manufacturer-T-Deck-Plus-Shell.stp.gz",
+      "byteOffset": 99072,
+      "vertexCount": 49074,
+      "boundsMm": [
+        [
+          33.8929557800293,
+          -14.69827651977539,
+          -2.3805532455444336
+        ],
+        [
+          36.49295425415039,
+          -1.3162766695022583,
+          5.119446754455566
+        ]
+      ]
+    },
+    {
+      "name": "front-frame",
+      "role": "shell",
+      "color": "#24272a",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        2
+      ],
+      "sourceFile": "manufacturer-T-Deck-Plus-Shell.stp.gz",
+      "byteOffset": 1276848,
+      "vertexCount": 19314,
+      "boundsMm": [
+        [
+          -36.447113037109375,
+          -31.508941650390625,
+          0.11944670230150223
+        ],
+        [
+          36.5764045715332,
+          57.1226692199707,
+          10.119446754455566
+        ]
+      ]
+    },
+    {
+      "name": "rear-shell",
+      "role": "shell",
+      "color": "#393c3e",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        3
+      ],
+      "sourceFile": "manufacturer-T-Deck-Plus-Shell.stp.gz",
+      "byteOffset": 1740384,
+      "vertexCount": 67920,
+      "boundsMm": [
+        [
+          -35.91305923461914,
+          -57.674522399902344,
+          -10.280561447143555
+        ],
+        [
+          36.042362213134766,
+          57.30924606323242,
+          10.119447708129883
+        ]
+      ]
+    },
+    {
+      "name": "trackball",
+      "role": "control",
+      "color": "#babfc2",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.85,
+        "mode": "decal"
+      },
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        0
+      ],
+      "sourceFile": "manufacturer-T-Deck-PCB-3D.stp.gz",
+      "byteOffset": 3370464,
+      "vertexCount": 804,
+      "boundsMm": [
+        [
+          -2.8546230792999268,
+          -15.949921607971191,
+          4.089999675750732
+        ],
+        [
+          6.245186805725098,
+          -6.850111484527588,
+          10.6899995803833
+        ]
+      ]
+    },
+    {
+      "name": "display-fascia",
+      "role": "component",
+      "color": "#191b1e",
+      "texture": {
+        "file": "front-fascia.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "manufacturer-photo-profile",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3389760,
+      "vertexCount": 168,
+      "boundsMm": [
+        [
+          -34.894554138183594,
+          -5.5575079917907715,
+          9.550000190734863
+        ],
+        [
+          34.470733642578125,
+          55.86008071899414,
+          10.100000381469727
+        ]
+      ]
+    },
+    {
+      "name": "keyboard-deck",
+      "role": "component",
+      "color": "#191b1e",
+      "texture": {
+        "file": "front-fascia.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "manufacturer-photo-profile",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3393792,
+      "vertexCount": 240,
+      "boundsMm": [
+        [
+          -34.89455032348633,
+          -56.28758239746094,
+          9.550000190734863
+        ],
+        [
+          34.470733642578125,
+          -5.5575079917907715,
+          10.100000381469727
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-q",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3399552,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -30.938894271850586,
+          -24.937536239624023,
+          10.100000381469727
+        ],
+        [
+          -25.57050132751465,
+          -18.382526397705078,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-w",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3412224,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -24.581586837768555,
+          -24.937536239624023,
+          10.100000381469727
+        ],
+        [
+          -19.213193893432617,
+          -18.382526397705078,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-e",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3424896,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -18.224281311035156,
+          -24.937536239624023,
+          10.100000381469727
+        ],
+        [
+          -12.855887413024902,
+          -18.382526397705078,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-r",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3437568,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -11.866973876953125,
+          -24.937536239624023,
+          10.100000381469727
+        ],
+        [
+          -6.498580455780029,
+          -18.382526397705078,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-t",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3450240,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -5.509666442871094,
+          -24.937536239624023,
+          10.100000381469727
+        ],
+        [
+          -0.14127349853515625,
+          -18.382526397705078,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-y",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3462912,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          0.8476405143737793,
+          -24.937536239624023,
+          10.100000381469727
+        ],
+        [
+          6.216033458709717,
+          -18.382526397705078,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-u",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3475584,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          7.204947471618652,
+          -24.937536239624023,
+          10.100000381469727
+        ],
+        [
+          12.57334041595459,
+          -18.382526397705078,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-i",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3488256,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          13.562255859375,
+          -24.937536239624023,
+          10.100000381469727
+        ],
+        [
+          18.930648803710938,
+          -18.382526397705078,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-o",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3500928,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          19.778287887573242,
+          -24.937536239624023,
+          10.100000381469727
+        ],
+        [
+          25.14668083190918,
+          -18.382526397705078,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-p",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3513600,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          26.135595321655273,
+          -24.937536239624023,
+          10.100000381469727
+        ],
+        [
+          31.50398826599121,
+          -18.382526397705078,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-a",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3526272,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -30.938894271850586,
+          -32.775047302246094,
+          10.100000381469727
+        ],
+        [
+          -25.57050132751465,
+          -26.22003746032715,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-s",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3538944,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -24.581586837768555,
+          -32.775047302246094,
+          10.100000381469727
+        ],
+        [
+          -19.213193893432617,
+          -26.22003746032715,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-d",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3551616,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -18.224281311035156,
+          -32.775047302246094,
+          10.100000381469727
+        ],
+        [
+          -12.855887413024902,
+          -26.22003746032715,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-f",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3564288,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -11.866973876953125,
+          -32.775047302246094,
+          10.100000381469727
+        ],
+        [
+          -6.498580455780029,
+          -26.22003746032715,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-g",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3576960,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -5.509666442871094,
+          -32.775047302246094,
+          10.100000381469727
+        ],
+        [
+          -0.14127349853515625,
+          -26.22003746032715,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-h",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3589632,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          0.8476405143737793,
+          -32.775047302246094,
+          10.100000381469727
+        ],
+        [
+          6.216033458709717,
+          -26.22003746032715,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-j",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3602304,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          7.204947471618652,
+          -32.775047302246094,
+          10.100000381469727
+        ],
+        [
+          12.57334041595459,
+          -26.22003746032715,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-k",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3614976,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          13.562255859375,
+          -32.775047302246094,
+          10.100000381469727
+        ],
+        [
+          18.930648803710938,
+          -26.22003746032715,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-l",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3627648,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          19.778287887573242,
+          -32.775047302246094,
+          10.100000381469727
+        ],
+        [
+          25.14668083190918,
+          -26.22003746032715,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-backspace",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3640320,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          26.135595321655273,
+          -32.775047302246094,
+          10.100000381469727
+        ],
+        [
+          31.50398826599121,
+          -26.22003746032715,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-alt",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3652992,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -30.938894271850586,
+          -40.6125602722168,
+          10.100000381469727
+        ],
+        [
+          -25.57050132751465,
+          -34.05754852294922,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-z",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3665664,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -24.581586837768555,
+          -40.6125602722168,
+          10.100000381469727
+        ],
+        [
+          -19.213193893432617,
+          -34.05754852294922,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-x",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3678336,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -18.224281311035156,
+          -40.6125602722168,
+          10.100000381469727
+        ],
+        [
+          -12.855887413024902,
+          -34.05754852294922,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-c",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3691008,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -11.866973876953125,
+          -40.6125602722168,
+          10.100000381469727
+        ],
+        [
+          -6.498580455780029,
+          -34.05754852294922,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-v",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3703680,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -5.509666442871094,
+          -40.6125602722168,
+          10.100000381469727
+        ],
+        [
+          -0.14127349853515625,
+          -34.05754852294922,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-b",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3716352,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          0.8476405143737793,
+          -40.6125602722168,
+          10.100000381469727
+        ],
+        [
+          6.216033458709717,
+          -34.05754852294922,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-n",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3729024,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          7.204947471618652,
+          -40.6125602722168,
+          10.100000381469727
+        ],
+        [
+          12.57334041595459,
+          -34.05754852294922,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-m",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3741696,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          13.562255859375,
+          -40.6125602722168,
+          10.100000381469727
+        ],
+        [
+          18.930648803710938,
+          -34.05754852294922,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-dollar",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3754368,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          19.778287887573242,
+          -40.6125602722168,
+          10.100000381469727
+        ],
+        [
+          25.14668083190918,
+          -34.05754852294922,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-enter",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3767040,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          26.135595321655273,
+          -40.6125602722168,
+          10.100000381469727
+        ],
+        [
+          31.50398826599121,
+          -34.05754852294922,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-shiftleft",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3779712,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -24.72286033630371,
+          -47.16756820678711,
+          10.100000381469727
+        ],
+        [
+          -17.94173240661621,
+          -42.03756332397461,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-microphone",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3792384,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -17.023454666137695,
+          -47.16756820678711,
+          10.100000381469727
+        ],
+        [
+          -10.101054191589355,
+          -42.03756332397461,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-space",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3805056,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -8.476409912109375,
+          -47.16756820678711,
+          10.100000381469727
+        ],
+        [
+          9.04150390625,
+          -42.03756332397461,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-symbol",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3817728,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          10.736784934997559,
+          -47.16756820678711,
+          10.100000381469727
+        ],
+        [
+          17.517913818359375,
+          -42.03756332397461,
+          10.579999923706055
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-shiftright",
+      "role": "keyboard",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "front-photo-outline-with-estimated-relief",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3830400,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          18.436189651489258,
+          -47.16756820678711,
+          10.100000381469727
+        ],
+        [
+          25.358591079711914,
+          -42.03756332397461,
+          10.579999923706055
+        ]
+      ]
+    }
+  ],
+  "artifacts": {
+    "geometry.bin.gz": "fe87b9cf1d4ec41682b79e1952990a6bd87f11027a85eadb44ed19566ecf2b22",
+    "reference-0.jpg": "5ab6917dc5a6601d4f49cd12bb2980e3b4b877201f9f3653f65240c58d179991",
+    "reference-1.jpg": "f35f4fbf047113b30a63cdac786f72b88c6b24d9f56a1bf0e14393b2b4a52b11",
+    "reference-2.jpg": "13b4ad46ccb3fe42f1e2467736dfc3e6109a0076dac80ddf52df20086016ad64",
+    "manufacturer-T-Deck-Plus-Shell.stp.gz": "df9c6acc0607a7b5fd601e2f9a8ba4863a6a72f4d0f968c915482f194f601933",
+    "front-fascia.png": "38e351ddd976406c286ff086db447a743cb3c8a4b5ebd44893a55f6f3d6dff75",
+    "keyboard-caps.png": "51f766c45f893427759ec498a095ac190dc3ee96a32a625f1692c01c92fec0ae",
+    "t-deck-plus-front-reference.jpg": "13b4ad46ccb3fe42f1e2467736dfc3e6109a0076dac80ddf52df20086016ad64",
+    "manufacturer-T-Deck-PCB-3D.stp.gz": "1f1ac12e8c8534ff8ed4de304e89fdfcb6f2054cfa19d2111ef03951c4883ccd"
+  },
+  "binaryCompression": "gzip"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "lilygo-t-qt-pro",
+  "name": "LILYGO T-QT Pro",
+  "sku": "T-QT Pro",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "lilygo-t-qt-pro"
+  ],
+  "knowledgeUrl": "./knowledge/lilygo-t-qt-pro.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "lilygo-t-qt-pro",
+    "flashMb": 4,
+    "psramMb": 2,
+    "status": "diagnostic",
+    "touch": false
+  },
+  "sources": [
+    {
+      "title": "LILYGO 官方设备文档",
+      "url": "https://lilygo.cc/products/t-qt-pro",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "title": "LILYGO Spark 固定提交产品目录",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "checkedAt": "2026-10-28"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/lilygo-t-qt-pro/model.json",
+    "status": "partial",
+    "basis": "manufacturer-cad",
+    "mode": "manufacturer-cad",
+    "notes": "官方 CAD 局部预览：T-QT Pro assembly; not C6；缺失部分和调试面板位置见模型来源。"
+  },
+  "defaultFirmwareId": "lilygo-t-qt-pro-official-factory"
+}

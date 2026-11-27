@@ -1,0 +1,1030 @@
+{
+  "id": "lilygo-t4-s3",
+  "dimensions": {
+    "width": 46.92,
+    "height": 59.24,
+    "depth": 12.550009158844134,
+    "basis": "Retained T4-S3 Full STEP assembly bounds, including the optional shell; the bare-board figure has a different scope."
+  },
+  "presentation": {
+    "bodySizeMm": [
+      46.92,
+      79.24000000000001,
+      12.550009158844134
+    ],
+    "screen": {
+      "sizeMm": [
+        36.7284,
+        48.9712
+      ],
+      "positionMm": [
+        0.5,
+        0.5,
+        6.300004579422067
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "notes": "屏幕法线和玻璃平面来自 STEP，使用 2.41 英寸的规格和正面照片估算有效区。"
+    },
+    "inspectionGroups": [
+      {
+        "id": "front-housing",
+        "parts": [
+          "printed-front-housing",
+          "case-button-strip",
+          "case-switch"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          27
+        ],
+        "sourceIds": [
+          "lilygo-t4-s3-full-assembly"
+        ],
+        "notes": "The optional front housing carries its side-button strip and switch cap. The bare-board display, PCB and board-mounted parts form the centre assembly."
+      },
+      {
+        "id": "rear-housing",
+        "parts": [
+          "printed-rear-housing"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -25
+        ],
+        "sourceIds": [
+          "lilygo-t4-s3-full-assembly"
+        ],
+        "notes": "The separate rear printing moves away from the board and its expansion header along the enclosure thickness axis."
+      }
+    ]
+  },
+  "derivedParts": [
+    {
+      "id": "debug-control-label:boot",
+      "kind": "printed-marking",
+      "basis": "debug-layout",
+      "sourceIds": [
+        "amoled-src-lilygo_amoled-cpp",
+        "amoled-src-lilygo_amoled-h",
+        "amoled-src-initsequence-cpp",
+        "official-store-shopify-1",
+        "official-wiki-t4-s3"
+      ],
+      "lines": [
+        "BOOT"
+      ],
+      "color": "#dcf1e9",
+      "geometry": {
+        "sizeMm": [
+          10.120000000000001,
+          3.2
+        ],
+        "centerMm": [
+          0,
+          -37.62,
+          0.67
+        ]
+      }
+    },
+    {
+      "id": "debug-control-label:heading",
+      "kind": "printed-marking",
+      "basis": "debug-layout",
+      "sourceIds": [
+        "amoled-src-lilygo_amoled-cpp",
+        "amoled-src-lilygo_amoled-h",
+        "amoled-src-initsequence-cpp",
+        "official-store-shopify-1",
+        "official-wiki-t4-s3"
+      ],
+      "lines": [
+        "DEBUG INPUT"
+      ],
+      "color": "#49656d",
+      "geometry": {
+        "sizeMm": [
+          20,
+          3
+        ],
+        "centerMm": [
+          0,
+          -33.62,
+          0.67
+        ]
+      }
+    }
+  ],
+  "referencePhotos": [
+    {
+      "sourceId": "lilygo-t4-s3-official-photo-0",
+      "file": "reference-0.jpg",
+      "view": "official gallery view 0",
+      "notes": "Original manufacturer image; no generated imagery."
+    },
+    {
+      "sourceId": "lilygo-t4-s3-official-photo-1",
+      "file": "reference-1.jpg",
+      "view": "official gallery view 1",
+      "notes": "Original manufacturer image; no generated imagery."
+    },
+    {
+      "sourceId": "lilygo-t4-s3-official-photo-2",
+      "file": "reference-2.jpg",
+      "view": "official gallery view 2",
+      "notes": "Original manufacturer image; no generated imagery."
+    }
+  ],
+  "provenance": {
+    "kind": "manufacturer-cad",
+    "sources": [
+      {
+        "id": "official-store-shopify-1",
+        "status": "fetched",
+        "url": "https://lilygo.cc/products.json?limit=250&page=1",
+        "resolvedUrl": "https://lilygo.cc/products.json?limit=250&page=1",
+        "fetchedAt": "2026-11-22T06:40:59Z",
+        "mediaType": "application/json",
+        "bytes": 2507924,
+        "sha256": "104c2d8fd1db5a4292c535622aba59f69185931038e6934e1a32df2e31799ba1",
+        "title": "official-store-shopify-1",
+        "kind": "official-documentation",
+        "archiveName": "official-store-shopify-1.source",
+        "archiveStorage": "Retained in ignored manufacturer audit cache; pinned URL and content hash permit re-fetch."
+      },
+      {
+        "id": "official-wiki-t4-s3",
+        "status": "fetched",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t4-series/t4-s3/index.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t4-series/t4-s3/index.md",
+        "fetchedAt": "2026-11-22T06:43:58.497291Z",
+        "mediaType": "text/plain",
+        "bytes": 5194,
+        "sha256": "9fe35ee5d987df493c83847e102b76268661226c4ae6d5841b80e2fab2e5115b",
+        "commit": "4cee08b29a7fd174915da3dfbed5caac17328b61",
+        "gitBlobSha": "d695bf4b52b48465ef3698d65b8c0ff4cb834c68",
+        "path": "en/products/t4-series/t4-s3/index.md"
+      },
+      {
+        "id": "amoled-src-lilygo_amoled-cpp",
+        "repository": "Xinyuan-LilyGO/LilyGo-AMOLED-Series",
+        "path": "src/LilyGo_AMOLED.cpp",
+        "revision": "1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4",
+        "gitBlobSha": "0df650ff7e9a395b546ddeec54d43794e3fd0880",
+        "url": "https://github.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/blob/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/src/LilyGo_AMOLED.cpp",
+        "checkedAt": "2026-11-22",
+        "type": "manufacturer-source",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/LilyGo-AMOLED-Series/src/LilyGo_AMOLED.cpp",
+        "kind": "official-source",
+        "fetchedAt": "2026-11-22T06:56:00Z",
+        "archiveName": "amoled-src-lilygo_amoled-cpp-LilyGo_AMOLED.cpp",
+        "sha256": "55e10b027e598ec164b891a6ec1e8b8a712e80a3e44a723fb3bcf29d095dfa1d",
+        "bytes": 38462,
+        "mediaType": "text/plain; charset=utf-8"
+      },
+      {
+        "id": "amoled-src-lilygo_amoled-h",
+        "repository": "Xinyuan-LilyGO/LilyGo-AMOLED-Series",
+        "path": "src/LilyGo_AMOLED.h",
+        "revision": "1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4",
+        "gitBlobSha": "663aec6dba9ed6e2dbef78839d3984646213721b",
+        "url": "https://github.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/blob/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/src/LilyGo_AMOLED.h",
+        "checkedAt": "2026-11-22",
+        "type": "manufacturer-source",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/LilyGo-AMOLED-Series/src/LilyGo_AMOLED.h",
+        "kind": "official-source",
+        "fetchedAt": "2026-11-22T06:56:00Z",
+        "archiveName": "amoled-src-lilygo_amoled-h-LilyGo_AMOLED.h",
+        "sha256": "9af677f658a8c928cb1ddd49c7e0d7467db9c3cc4d5523f557b5878da214d13f",
+        "bytes": 13122,
+        "mediaType": "text/plain; charset=utf-8"
+      },
+      {
+        "id": "amoled-src-initsequence-cpp",
+        "repository": "Xinyuan-LilyGO/LilyGo-AMOLED-Series",
+        "path": "src/initSequence.cpp",
+        "revision": "1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4",
+        "gitBlobSha": "d668a97a97fb852f05bed08f3b78c7a3a135d1f5",
+        "url": "https://github.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/blob/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/src/initSequence.cpp",
+        "checkedAt": "2026-11-22",
+        "type": "manufacturer-source",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/LilyGo-AMOLED-Series/src/initSequence.cpp",
+        "kind": "official-source",
+        "fetchedAt": "2026-11-22T06:56:00Z",
+        "archiveName": "amoled-src-initsequence-cpp-initSequence.cpp",
+        "sha256": "daa3ca59343d81b37e843f8bd85e8f042776b4db716652fb83c5f96b4ea2bdef",
+        "bytes": 21517,
+        "mediaType": "text/plain; charset=utf-8"
+      },
+      {
+        "id": "lilygo-t4-s3-official-photo-0",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T4-S3_4.jpg?v=1712915500",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T4-S3_4.jpg?v=1712915500",
+        "fetchedAt": "2026-11-22T06:58:21.093953+00:00",
+        "bytes": 65754,
+        "sha256": "5bc50af9e2e63344a03fefa7d086ad6d6f0de9b001c0b8a61517370305d5ecf7",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "file": "reference-0.jpg",
+        "kind": "manufacturer-photo"
+      },
+      {
+        "id": "lilygo-t4-s3-official-photo-1",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T4-S3_7.jpg?v=1712915500",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T4-S3_7.jpg?v=1712915500",
+        "fetchedAt": "2026-11-22T06:58:21.300159+00:00",
+        "bytes": 70909,
+        "sha256": "812e061861b7c91a255e29e5efee0383e765293668eeb3095de6f1debe03f941",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "file": "reference-1.jpg",
+        "kind": "manufacturer-photo"
+      },
+      {
+        "id": "lilygo-t4-s3-official-photo-2",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T4-S3_5.jpg?v=1712915500",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T4-S3_5.jpg?v=1712915500",
+        "fetchedAt": "2026-11-22T06:58:21.320254+00:00",
+        "bytes": 74859,
+        "sha256": "4aa708b09b80c23e556efa0142b4d423e12e78ab72397719e6915144d7d4a528",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "file": "reference-2.jpg",
+        "kind": "manufacturer-photo"
+      },
+      {
+        "id": "lilygo-t4-s3-reviewed-cad-1",
+        "productId": "lilygo-t4-s3",
+        "title": "Xinyuan-LilyGO/LilyGo-AMOLED-Series shell/T4-S3 Bottom Housing Reference/T4-S3-backshell.stp",
+        "kind": "manufacturer-cad",
+        "status": "fetched",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/shell/T4-S3%20Bottom%20Housing%20Reference/T4-S3-backshell.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/shell/T4-S3%20Bottom%20Housing%20Reference/T4-S3-backshell.stp",
+        "repository": "Xinyuan-LilyGO/LilyGo-AMOLED-Series",
+        "repositoryPath": "shell/T4-S3 Bottom Housing Reference/T4-S3-backshell.stp",
+        "revision": "1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4",
+        "revisionType": "pinned-git-revision",
+        "gitBlobSha": "80f8928ab96eb4c063e0158f570315a2d3275528",
+        "fetchedAt": "2026-11-22T08:31:57Z",
+        "bytes": 179000,
+        "sha256": "8bf0295dc521adfbc951fe952c5574333988619e59827bf81e6da61f0846b966",
+        "rawSha256": "8bf0295dc521adfbc951fe952c5574333988619e59827bf81e6da61f0846b966",
+        "file": "manufacturer-T4-S3-backshell.stp.gz",
+        "archiveName": "manufacturer-T4-S3-backshell.stp.gz",
+        "storedSha256": "37b0b8956c4ee5ca6eb5ab380ed0eb0b575e48cf9d1b8ccb4ed557ef896ca8ab",
+        "archiveSha256": "37b0b8956c4ee5ca6eb5ab380ed0eb0b575e48cf9d1b8ccb4ed557ef896ca8ab",
+        "compression": "gzip",
+        "sourceFormat": "STEP",
+        "sourceUnit": "mm",
+        "scope": "Official T4-S3 bottom-housing reference only. This is an enclosure component, not the full PCB/display assembly or a measurement of the shipped bare board.",
+        "hashScope": "sha256 and bytes refer to the exact fetched source; storedSha256 refers to the deterministic gzip artifact."
+      },
+      {
+        "id": "lilygo-t4-s3-reviewed-cad-license",
+        "title": "Manufacturer repository LICENSE",
+        "kind": "license",
+        "status": "fetched",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/LICENSE",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/LICENSE",
+        "fetchedAt": "2026-11-22T08:37:46Z",
+        "sha256": "7b74af8f3c3b7c5020d6294e3fdc74e151a702452af29bae488cff75cac24359",
+        "bytes": 1061,
+        "file": "manufacturer-LICENSE.txt",
+        "archiveName": "manufacturer-LICENSE.txt",
+        "revision": "1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4"
+      },
+      {
+        "id": "lilygo-t4-s3-full-assembly",
+        "title": "LILYGO T4-S3 完整装配 STEP（7z）",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/dimensions/T4-S3-AMOLED-Full.7z",
+        "kind": "manufacturer-cad",
+        "status": "fetched",
+        "fetchedAt": "2026-11-23T07:03:41Z",
+        "mediaType": "application/x-7z-compressed",
+        "bytes": 1190863,
+        "sha256": "49f84522b71060f67181ee20232ca7ff6beb56b0597af2d9a9725062b881ed3e",
+        "commit": "1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4",
+        "path": "dimensions/T4-S3-AMOLED-Full.7z",
+        "archiveEntry": "T4-S3-AMOLED-Full.stp",
+        "extractedSha256": "0c510317e9ef626fab48dc15fc84d458bc3dfcb0277fb179d19c4dbb659f7934",
+        "extractedBytes": 11075876,
+        "file": "manufacturer-T4-S3-AMOLED-Full.stp.gz",
+        "storedSha256": "793f3e6033d746209601d09008e9b177953e5f4a144f2ddaeea103bc285d3963",
+        "sourceUnit": "mm",
+        "gitBlobSha": "682afb0910d73c21197545f558316a8ec4578d8e"
+      },
+      {
+        "id": "lilygo-t4-s3-shell-archive",
+        "title": "LILYGO T4-S3 外壳参考（ZIP）",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/shell/T4-S3-AMOLED.zip",
+        "kind": "manufacturer-cad",
+        "status": "fetched",
+        "fetchedAt": "2026-11-23T07:03:41Z",
+        "mediaType": "application/zip",
+        "bytes": 257971,
+        "sha256": "0571f8a2901016a1f22acece471a095959fe4e227cba7794a4d4708685c3abe4",
+        "commit": "1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4",
+        "path": "shell/T4-S3-AMOLED.zip",
+        "archiveEntry": "0-all_asm_asm_asm.stp"
+      }
+    ],
+    "license": "Retained manufacturer CAD and photographs retain their original rights; repository LICENSE is archived when present. Generated debug controls follow this repository license; source CAD is not relicensed.",
+    "sourcePolicy": "Official CAD candidates are recorded independently in the model source audit; an uncalibrated model is not silently substituted for another SKU."
+  },
+  "limitations": [
+    "此视图展示厂商 Full STEP 内的装壳配置。官方商品照片中的裸板可与分开查看时的板卡对照。",
+    "保留原装配坐标与毫米尺度。已排除重叠的板卡包络与备用 TF 几何。",
+    "屏幕有效区使用厂商对角尺寸和实物正面像素比例估算。显示画面来自实时帧缓冲。",
+    "外壳与零件颜色是展示近似。STEP 未逐一表示商品照片中可见的元件、接口与丝印。",
+    "BOOT 仍由 DEBUG INPUT 提供独立点击区域。"
+  ],
+  "reviewViews": {
+    "front": {
+      "position": [
+        0,
+        0,
+        220
+      ],
+      "span": 88.86
+    },
+    "back": {
+      "position": [
+        0,
+        0,
+        -220
+      ],
+      "span": 88.86
+    },
+    "side": {
+      "position": [
+        220,
+        0,
+        0
+      ],
+      "span": 88.86
+    }
+  },
+  "debugPreview": {
+    "mode": "manufacturer-cad",
+    "isPhysicalReplica": false,
+    "physicalDimensionsVerified": false,
+    "reason": "厂商装配文件提供零件相对位置。屏幕有效区由规格和正面照片校准，PCB 内部细节和真实材质仍为参考。",
+    "displayPlacement": "calibrated-assembly-front",
+    "liveFramebuffer": true,
+    "physicalDisplay": true,
+    "controlPlacement": "Separate labeled debugging controls where physical locations are uncalibrated; official physical matches are preserved."
+  },
+  "dimensionChecks": [],
+  "representationScope": "T4-S3 厂商 Full STEP 的装壳参考。屏幕、PCB 与外壳共用原始装配坐标。",
+  "manualPhotoCalibration": {
+    "sourceId": "lilygo-t4-s3-official-photo-0",
+    "imageSizePx": [
+      1000,
+      1000
+    ],
+    "bezelBoundsPx": [
+      50,
+      239,
+      486,
+      795
+    ],
+    "activeBoundsPx": [
+      85,
+      275,
+      450,
+      759
+    ],
+    "referenceScale": "Use the CAD bezel width/height and the vendor 2.41-inch diagonal. Rounded and measured photo edges are approximate.",
+    "cadReferencePart": "display-glass"
+  },
+  "omittedComponents": [
+    {
+      "sourceComponents": [
+        18
+      ],
+      "reason": "The same 2_4_1 solid occurs in the shell-only archive. Its board-envelope volume overlaps the actual board assembly in Full and is omitted."
+    },
+    {
+      "sourceComponents": [
+        21,
+        22
+      ],
+      "reason": "The alternate daughterboard and TF socket occupy the region of the primary PCB and its card slot. Keep the PCB assembly as placed in the main subassembly."
+    }
+  ],
+  "sourceTransform": {
+    "matrixRows": [
+      [
+        -1.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.5
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        4.644995222645934
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "scale": 1,
+    "sourceUnit": "mm",
+    "note": "Rigid transform only; supplied assembly placements and native millimetres retained."
+  },
+  "schemaVersion": "1",
+  "unit": "mm",
+  "strideFloats": 6,
+  "binary": "geometry.bin.gz",
+  "parts": [
+    {
+      "name": "display-glass",
+      "role": "component",
+      "color": "#18191b",
+      "sourceName": "0-ALL_19_12",
+      "material": {
+        "roughness": 0.24
+      },
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        0
+      ],
+      "sourceFile": "manufacturer-T4-S3-AMOLED-Full.stp.gz",
+      "byteOffset": 0,
+      "vertexCount": 17094,
+      "boundsMm": [
+        [
+          -21.459999084472656,
+          -27.6200008392334,
+          3.2449951171875
+        ],
+        [
+          22.459999084472656,
+          28.6200008392334,
+          6.2750043869018555
+        ]
+      ]
+    },
+    {
+      "name": "printed-front-housing",
+      "role": "shell",
+      "color": "#364b55",
+      "sourceName": "0-HOLDER_56_13",
+      "sourceColor": "#387b96",
+      "material": {
+        "roughness": 0.67
+      },
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        1
+      ],
+      "sourceFile": "manufacturer-T4-S3-AMOLED-Full.stp.gz",
+      "byteOffset": 410256,
+      "vertexCount": 38460,
+      "boundsMm": [
+        [
+          -22.459999084472656,
+          -29.6200008392334,
+          -4.175004959106445
+        ],
+        [
+          23.459999084472656,
+          29.6200008392334,
+          5.924995422363281
+        ]
+      ]
+    },
+    {
+      "name": "case-button-strip",
+      "role": "component",
+      "color": "#282b2d",
+      "sourceName": "0-00_5_4",
+      "sourceColor": "#958b28",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        2
+      ],
+      "sourceFile": "manufacturer-T4-S3-AMOLED-Full.stp.gz",
+      "byteOffset": 1333296,
+      "vertexCount": 3456,
+      "boundsMm": [
+        [
+          -22.959999084472656,
+          -12.351421356201172,
+          -0.9750047922134399
+        ],
+        [
+          -20.110000610351562,
+          0.848578691482544,
+          3.2249951362609863
+        ]
+      ]
+    },
+    {
+      "name": "case-switch",
+      "role": "component",
+      "color": "#262b2e",
+      "sourceName": "0-00_10_14",
+      "sourceColor": "#8c3d19",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        3
+      ],
+      "sourceFile": "manufacturer-T4-S3-AMOLED-Full.stp.gz",
+      "byteOffset": 1416240,
+      "vertexCount": 4740,
+      "boundsMm": [
+        [
+          -23.459999084472656,
+          -21.719999313354492,
+          -0.9750047922134399
+        ],
+        [
+          -18.959999084472656,
+          -13.220000267028809,
+          3.2449951171875
+        ]
+      ]
+    },
+    {
+      "name": "main-pcb",
+      "role": "pcb",
+      "color": "#282c2e",
+      "sourceName": "0-PCB_31_2",
+      "sourceColor": "#279237",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        4
+      ],
+      "sourceFile": "manufacturer-T4-S3-AMOLED-Full.stp.gz",
+      "byteOffset": 1530000,
+      "vertexCount": 10776,
+      "boundsMm": [
+        [
+          -18.860000610351562,
+          -25.020000457763672,
+          -4.775004863739014
+        ],
+        [
+          19.860000610351562,
+          26.540000915527344,
+          2.2249951362609863
+        ]
+      ]
+    },
+    {
+      "name": "expansion-header",
+      "role": "component",
+      "color": "#b18a4e",
+      "sourceName": "SOLID-236_1_1",
+      "sourceColor": "#804000",
+      "material": {
+        "metalness": 0.55,
+        "roughness": 0.43
+      },
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        5
+      ],
+      "sourceFile": "manufacturer-T4-S3-AMOLED-Full.stp.gz",
+      "byteOffset": 1788624,
+      "vertexCount": 18876,
+      "boundsMm": [
+        [
+          -9.65999984741211,
+          16.829999923706055,
+          -6.2750043869018555
+        ],
+        [
+          10.659998893737793,
+          22.1299991607666,
+          -0.7750048041343689
+        ]
+      ]
+    },
+    {
+      "name": "board-part-06",
+      "role": "component",
+      "color": "#646971",
+      "sourceName": "T_DISPLAY_S3_1_1",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        6
+      ],
+      "sourceFile": "manufacturer-T4-S3-AMOLED-Full.stp.gz",
+      "byteOffset": 2241648,
+      "vertexCount": 372,
+      "boundsMm": [
+        [
+          -21.459999084472656,
+          17.418169021606445,
+          -4.075004577636719
+        ],
+        [
+          -15.805400848388672,
+          23.739999771118164,
+          -1.2750047445297241
+        ]
+      ]
+    },
+    {
+      "name": "board-part-07",
+      "role": "component",
+      "color": "#646971",
+      "sourceName": "PRT0001_1_1",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        7
+      ],
+      "sourceFile": "manufacturer-T4-S3-AMOLED-Full.stp.gz",
+      "byteOffset": 2250576,
+      "vertexCount": 372,
+      "boundsMm": [
+        [
+          -21.459999084472656,
+          1.0963380336761475,
+          -4.075004577636719
+        ],
+        [
+          -15.805400848388672,
+          7.418169021606445,
+          -1.2750047445297241
+        ]
+      ]
+    },
+    {
+      "name": "board-part-08",
+      "role": "component",
+      "color": "#ffffff",
+      "sourceName": "COMPOUND-20993_1_MIR_1_1-106840",
+      "sourceColor": "#ffffff",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        8
+      ],
+      "sourceFile": "manufacturer-T4-S3-AMOLED-Full.stp.gz",
+      "byteOffset": 2259504,
+      "vertexCount": 5436,
+      "boundsMm": [
+        [
+          -20.059999465942383,
+          -4.880710601806641,
+          0.2249952256679535
+        ],
+        [
+          -18.059999465942383,
+          -0.33071067929267883,
+          2.0249953269958496
+        ]
+      ]
+    },
+    {
+      "name": "board-part-09",
+      "role": "component",
+      "color": "#ffffff",
+      "sourceName": "COMPOUND-20993_2_MIR_1_1-121710",
+      "sourceColor": "#ffffff",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        9
+      ],
+      "sourceFile": "manufacturer-T4-S3-AMOLED-Full.stp.gz",
+      "byteOffset": 2389968,
+      "vertexCount": 11124,
+      "boundsMm": [
+        [
+          -18.730710983276367,
+          -4.7514214515686035,
+          0.1279081255197525
+        ],
+        [
+          -16.459999084472656,
+          -0.46000000834465027,
+          2.0459952354431152
+        ]
+      ]
+    },
+    {
+      "name": "board-part-10",
+      "role": "component",
+      "color": "#ffffff",
+      "sourceName": "COMPOUND-20993_1_MIR_1_1-124087",
+      "sourceColor": "#ffffff",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        10
+      ],
+      "sourceFile": "manufacturer-T4-S3-AMOLED-Full.stp.gz",
+      "byteOffset": 2656944,
+      "vertexCount": 5436,
+      "boundsMm": [
+        [
+          -20.059999465942383,
+          -11.172131538391113,
+          0.2249952256679535
+        ],
+        [
+          -18.059999465942383,
+          -6.622131824493408,
+          2.0249953269958496
+        ]
+      ]
+    },
+    {
+      "name": "board-part-11",
+      "role": "component",
+      "color": "#ffffff",
+      "sourceName": "COMPOUND-20993_2_MIR_1_1-138957",
+      "sourceColor": "#ffffff",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        11
+      ],
+      "sourceFile": "manufacturer-T4-S3-AMOLED-Full.stp.gz",
+      "byteOffset": 2787408,
+      "vertexCount": 11124,
+      "boundsMm": [
+        [
+          -18.730710983276367,
+          -11.042842864990234,
+          0.1279081255197525
+        ],
+        [
+          -16.459999084472656,
+          -6.7514214515686035,
+          2.0459952354431152
+        ]
+      ]
+    },
+    {
+      "name": "board-part-12",
+      "role": "component",
+      "color": "#c4c4c4",
+      "sourceName": "COMPOUND004_1_1_1",
+      "sourceColor": "#c4c4c4",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        12
+      ],
+      "sourceFile": "manufacturer-T4-S3-AMOLED-Full.stp.gz",
+      "byteOffset": 3054384,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -16.15999984741211,
+          -20.170000076293945,
+          0.2249952256679535
+        ],
+        [
+          -15.15999984741211,
+          -19.770000457763672,
+          0.37499523162841797
+        ]
+      ]
+    },
+    {
+      "name": "board-part-13",
+      "role": "component",
+      "color": "#c4c4c4",
+      "sourceName": "COMPOUND005_1_1_1",
+      "sourceColor": "#c4c4c4",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        13
+      ],
+      "sourceFile": "manufacturer-T4-S3-AMOLED-Full.stp.gz",
+      "byteOffset": 3055248,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -16.15999984741211,
+          -18.670000076293945,
+          0.2249952256679535
+        ],
+        [
+          -15.15999984741211,
+          -18.270000457763672,
+          0.37499523162841797
+        ]
+      ]
+    },
+    {
+      "name": "board-part-14",
+      "role": "component",
+      "color": "#c4c4c4",
+      "sourceName": "COMPOUND006_1_1_1",
+      "sourceColor": "#c4c4c4",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        14
+      ],
+      "sourceFile": "manufacturer-T4-S3-AMOLED-Full.stp.gz",
+      "byteOffset": 3056112,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -16.15999984741211,
+          -15.670000076293945,
+          0.2249952256679535
+        ],
+        [
+          -15.15999984741211,
+          -15.270000457763672,
+          0.37499523162841797
+        ]
+      ]
+    },
+    {
+      "name": "board-part-15",
+      "role": "component",
+      "color": "#ffffff",
+      "sourceName": "COMPOUND007_1_2_1",
+      "sourceColor": "#ffffff",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        15
+      ],
+      "sourceFile": "manufacturer-T4-S3-AMOLED-Full.stp.gz",
+      "byteOffset": 3056976,
+      "vertexCount": 25584,
+      "boundsMm": [
+        [
+          -20.360000610351562,
+          -21.020000457763672,
+          -0.2750047743320465
+        ],
+        [
+          -16.15999984741211,
+          -14.420000076293945,
+          1.7249951362609863
+        ]
+      ]
+    },
+    {
+      "name": "board-part-16",
+      "role": "component",
+      "color": "#ffffff",
+      "sourceName": "COMPOUND008_1_1_1",
+      "sourceColor": "#ffffff",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        16
+      ],
+      "sourceFile": "manufacturer-T4-S3-AMOLED-Full.stp.gz",
+      "byteOffset": 3670992,
+      "vertexCount": 10884,
+      "boundsMm": [
+        [
+          -18.860000610351562,
+          -21.6200008392334,
+          0.2249952256679535
+        ],
+        [
+          -16.15999984741211,
+          -13.820000648498535,
+          1.7349951267242432
+        ]
+      ]
+    },
+    {
+      "name": "board-part-17",
+      "role": "component",
+      "color": "#ffffff",
+      "sourceName": "COMPOUND001_1_1",
+      "sourceColor": "#ffffff",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        17
+      ],
+      "sourceFile": "manufacturer-T4-S3-AMOLED-Full.stp.gz",
+      "byteOffset": 3932208,
+      "vertexCount": 1398,
+      "boundsMm": [
+        [
+          -6.5,
+          -26.56999969482422,
+          0.17499522864818573
+        ],
+        [
+          7.349999904632568,
+          -10.619999885559082,
+          1.7349952459335327
+        ]
+      ]
+    },
+    {
+      "name": "board-metal-part",
+      "role": "component",
+      "color": "#c0b8a4",
+      "sourceName": "TEPC",
+      "material": {
+        "metalness": 0.42,
+        "roughness": 0.54
+      },
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        19
+      ],
+      "sourceFile": "manufacturer-T4-S3-AMOLED-Full.stp.gz",
+      "byteOffset": 3965760,
+      "vertexCount": 7884,
+      "boundsMm": [
+        [
+          -20.459999084472656,
+          6.574999809265137,
+          -1.875004768371582
+        ],
+        [
+          -12.204999923706055,
+          17.975000381469727,
+          1.3249952793121338
+        ]
+      ]
+    },
+    {
+      "name": "printed-rear-housing",
+      "role": "shell",
+      "color": "#364b55",
+      "sourceName": "0-底壳",
+      "material": {
+        "roughness": 0.67
+      },
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        20
+      ],
+      "sourceFile": "manufacturer-T4-S3-AMOLED-Full.stp.gz",
+      "byteOffset": 4154976,
+      "vertexCount": 79104,
+      "boundsMm": [
+        [
+          -21.202335357666016,
+          -27.362337112426758,
+          -4.175004959106445
+        ],
+        [
+          22.202335357666016,
+          28.362337112426758,
+          -1.2750047445297241
+        ]
+      ]
+    },
+    {
+      "name": "debug-control:boot",
+      "role": "component",
+      "color": "#24434c",
+      "controlId": "boot",
+      "basis": "separate debug control; not a physical part",
+      "sourceIds": [
+        "amoled-src-lilygo_amoled-cpp",
+        "amoled-src-lilygo_amoled-h",
+        "amoled-src-initsequence-cpp",
+        "official-store-shopify-1",
+        "official-wiki-t4-s3"
+      ],
+      "byteOffset": 6053472,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -5.5,
+          -39.619998931884766,
+          -0.6499999761581421
+        ],
+        [
+          5.5,
+          -35.619998931884766,
+          0.6499999761581421
+        ]
+      ]
+    }
+  ],
+  "artifacts": {
+    "geometry.bin.gz": "4d6e76ac647f9c5f390be04347c57c2522518fb389e66c36c6cf6ab6ce1e7af2",
+    "reference-0.jpg": "5bc50af9e2e63344a03fefa7d086ad6d6f0de9b001c0b8a61517370305d5ecf7",
+    "reference-1.jpg": "812e061861b7c91a255e29e5efee0383e765293668eeb3095de6f1debe03f941",
+    "reference-2.jpg": "4aa708b09b80c23e556efa0142b4d423e12e78ab72397719e6915144d7d4a528",
+    "manufacturer-T4-S3-backshell.stp.gz": "37b0b8956c4ee5ca6eb5ab380ed0eb0b575e48cf9d1b8ccb4ed557ef896ca8ab",
+    "manufacturer-LICENSE.txt": "7b74af8f3c3b7c5020d6294e3fdc74e151a702452af29bae488cff75cac24359",
+    "manufacturer-T4-S3-AMOLED-Full.stp.gz": "793f3e6033d746209601d09008e9b177953e5f4a144f2ddaeea103bc285d3963"
+  },
+  "binaryCompression": "gzip"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "lilygo-t-encoder-pro",
+  "name": "LILYGO T-Encoder Pro",
+  "sku": "T-Encoder Pro",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "lilygo-t-encoder-pro"
+  ],
+  "knowledgeUrl": "./knowledge/lilygo-t-encoder-pro.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "lilygo-t-encoder-pro",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "diagnostic",
+    "touch": true,
+    "encoder": true
+  },
+  "sources": [
+    {
+      "title": "LILYGO 官方设备文档",
+      "url": "https://wiki.lilygo.cc/products/t-encoder-series/t-encoder-pro/",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "title": "LILYGO Spark 固定提交产品目录",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "checkedAt": "2026-10-28"
+    }
+  ],
+  "model": {
+    "type": "source-derived",
+    "url": "./assets/lilygo-t-encoder-pro/model.json",
+    "status": "partial",
+    "basis": "manufacturer-cad",
+    "mode": "manufacturer-cad",
+    "notes": "采用已审查的官方 CAD 部件；具体版次、遗漏部分及未标定项见模型资料。"
+  },
+  "defaultFirmwareId": "lilygo-t-encoder-pro-official-factory"
+}

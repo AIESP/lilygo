@@ -1,0 +1,2789 @@
+{
+  "schemaVersion": 1,
+  "id": "lilygo-sources",
+  "files": [
+    {
+      "path": "web/platform/assets/lilygo-a-t-pcie/manufacturer-source.step.gz",
+      "sha256": "9aecd3cd55b1baad46e3fe26555f2a41d7020fb0cb2b65ecb717d6859e893e57",
+      "bytes": 158123,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/9a/9aecd3cd55b1baad46e3fe26555f2a41d7020fb0cb2b65ecb717d6859e893e57.step.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-a-t-pcie/model-plan.json",
+      "sha256": "73840cb304fff1cfd210252199516f8401f66128b80a241df1a8f11c8b38fd0e",
+      "bytes": 12172,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-a-t-pcie/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-esp32-oled-v3-0/model-plan.json",
+      "sha256": "d1bdff20d93c94bda219fb4dd52adca2f060f4673977248b03a7080c1d095152",
+      "bytes": 14126,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-esp32-oled-v3-0/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-esp32-s2-woor/model-plan.json",
+      "sha256": "68c43c6001b41bde78d20c1571cd45a0a77470ee4e26c4b672b3ceddca41cc16",
+      "bytes": 30259,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-esp32-s2-woor/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-esp32-s2/model-plan.json",
+      "sha256": "54fcfe56335418503e989c46f916d2d4e50f72ce5bbc7318480f995ff2dcf170",
+      "bytes": 30209,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-esp32-s2/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-helium-t-beam/model-plan.json",
+      "sha256": "3b1f0dca6452fd868151813340dcc41c912557f10a572fdf0042ce1c8ecdf1d3",
+      "bytes": 18097,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-helium-t-beam/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-lora-v1-0-kit/model-plan.json",
+      "sha256": "a54849dc6f40a933ecf0dff954983c90a8dbf10b191168edd780cc8e42ee9287",
+      "bytes": 12342,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-lora-v1-0-kit/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-lora-v1-3/model-plan.json",
+      "sha256": "ac0bca097c8ccb57abd6440a26685fb0e0e1cfb7746a65b857c23e8995065a76",
+      "bytes": 12914,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-lora-v1-3/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-lora3/model-plan.json",
+      "sha256": "a224f93eec5f14d42221088ef644a18bcdf9cf8632f68f9c510652b9189a9d11",
+      "bytes": 14170,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-lora3/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-mini-e-paper-core/manufacturer-box_shell.stl.gz",
+      "sha256": "34d5cc74c3d60a43025e61fbf0a2fe57a611fc7a18d076781ed47d44170de7b1",
+      "bytes": 38478,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/34/34d5cc74c3d60a43025e61fbf0a2fe57a611fc7a18d076781ed47d44170de7b1.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-mini-e-paper-core/model-plan.json",
+      "sha256": "1673d64787e636a029f5974e3de8fc8d6b7306f09996482650f1c803c9ffdde6",
+      "bytes": 23905,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-mini-e-paper-core/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-01c3/model-plan.json",
+      "sha256": "0ff27006a3d6d217f9fe28bb149fdf64c65584f6df43ac2d2d8b26d027462fc0",
+      "bytes": 13777,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-01c3/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-2can/manufacturer-source.step.gz",
+      "sha256": "0743421f44a85fdd61b0899160b4b0e44a4c80a35f8c4e0d595a1dcb15144cc1",
+      "bytes": 2978839,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/07/0743421f44a85fdd61b0899160b4b0e44a4c80a35f8c4e0d595a1dcb15144cc1.step.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-2can/model-plan.json",
+      "sha256": "9464336d5fab2d1053456ce04d094a4292d52c201c5d3f043cecbe0b501f08fc",
+      "bytes": 16218,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-2can/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-a7608e-h/model-plan.json",
+      "sha256": "a8daf5cde3e34a7385547b6c8eae63bbe934def7cbe8925c99d1dcf5cfb06c6f",
+      "bytes": 13839,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-a7608e-h/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-bao/model-plan.json",
+      "sha256": "61938a00e390ded9c34d8b881a011a40aafe1ee6cb8e570b876ea7e745731ebd",
+      "bytes": 16718,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-bao/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-beam-1w/model-plan.json",
+      "sha256": "798d31180b0de98e73a046047999020a7badc7ef0cf4c70d597265e5c9b251e9",
+      "bytes": 21814,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-beam-1w/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-beam-bpf/model-plan.json",
+      "sha256": "ed7133499711c6db8e7e85986aeee285476f74a16b9d0bf464c848d56530afd7",
+      "bytes": 25351,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-beam-bpf/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-beam-meshtastic/model-plan.json",
+      "sha256": "9460532b7710395cd500c430fc6d8cc7a02cf738448aa8a291bc438513cd9deb",
+      "bytes": 15510,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-beam-meshtastic/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-beam-softrf/model-plan.json",
+      "sha256": "ec417fd900bb0c4d58078b67b958266d6c073efcc4f1a322eba99fb2315046a5",
+      "bytes": 15372,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-beam-softrf/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-beam-supreme-meshtastic/model-plan.json",
+      "sha256": "b25a116067a6f647f04d30a50b6450e6d62e79707c0f2df7674ed6182054f45d",
+      "bytes": 21057,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-beam-supreme-meshtastic/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-beam-supreme/model-plan.json",
+      "sha256": "ad40c81e143cb5228498eaa4b9b27aaad28929ee7d9fd112ad2cf263ee14f1c2",
+      "bytes": 23030,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-beam-supreme/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-beam-v1-2/model-plan.json",
+      "sha256": "acee3b58091341e651b9625bdda34a84973d3a26f3fcd4b41524916eb2210ce8",
+      "bytes": 7281,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-beam-v1-2/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-call-v1-4/model-plan.json",
+      "sha256": "945ea58a7c774fc97618d31fd15d32a7bc0f77d93a2b1846f6d58ba2c9b60b2c",
+      "bytes": 13012,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-call-v1-4/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-camera-plus-s3/manufacturer-source.step.gz",
+      "sha256": "5e692c6fa18a42d8072d5f7287befb49d5f7706f3158e999540f9c15ad4f78c4",
+      "bytes": 10845523,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/5e/5e692c6fa18a42d8072d5f7287befb49d5f7706f3158e999540f9c15ad4f78c4.step.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-camera-plus-s3/model-plan.json",
+      "sha256": "f1cb0b5fd4c9f51d0bfdd7616841b253e58be8ba570ec521cb06c2d4673292d9",
+      "bytes": 41718,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-camera-plus-s3/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-camera-s3/model-plan.json",
+      "sha256": "9dca6b5cf168373c086dbd38fe5e4c1266df3642de08a73a0d6aa3caa8eca3f3",
+      "bytes": 27956,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-camera-s3/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-can485/model-plan.json",
+      "sha256": "1985df6087aa8c743b66c4e09a6bfd61a5921f355e8210872a36f9dfad67d5ad",
+      "bytes": 14583,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-can485/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-circle-s3/model-plan.json",
+      "sha256": "e750e8b3b2d4dfc8ce07dde09c0dd052d5168064e47214efaebe5d7b02937127",
+      "bytes": 23284,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-circle-s3/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-connect-pro/manufacturer-00.stl.gz",
+      "sha256": "22b7c81c939f37b0a3429cf381ba3fa1b13d2f1663917a7c868227fb53dec6e5",
+      "bytes": 10825,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/22/22b7c81c939f37b0a3429cf381ba3fa1b13d2f1663917a7c868227fb53dec6e5.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-connect-pro/manufacturer-0002.stl.gz",
+      "sha256": "69242e26a272d1b536d647aff614fedac059227717c9b7b5aa78d4a091dd4db8",
+      "bytes": 4947,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/69/69242e26a272d1b536d647aff614fedac059227717c9b7b5aa78d4a091dd4db8.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-connect-pro/manufacturer-0003.stl.gz",
+      "sha256": "2cd50649e3cd65b7ead011a029008f84d80c14bb4d387a945ea1079974c4554d",
+      "bytes": 7371,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/2c/2cd50649e3cd65b7ead011a029008f84d80c14bb4d387a945ea1079974c4554d.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-connect-pro/manufacturer-0100.stl.gz",
+      "sha256": "e875d4078a45609808b9ea3969b7274e0eddc095cb4047782e394e576eb4c650",
+      "bytes": 15831,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/e8/e875d4078a45609808b9ea3969b7274e0eddc095cb4047782e394e576eb4c650.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-connect-pro/manufacturer-h76100.stl.gz",
+      "sha256": "8ddb0dbc4aa998bcbdc5c0fb75234bb34f75d51d1478694f53f4a23cdde39d12",
+      "bytes": 62832,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/8d/8ddb0dbc4aa998bcbdc5c0fb75234bb34f75d51d1478694f53f4a23cdde39d12.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-connect-pro/model-plan.json",
+      "sha256": "d3b84655f066c39fdc4f0cc4421f4a233e3cefec8d22ba75ad839cc659983440",
+      "bytes": 30737,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-connect-pro/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-connect/manufacturer-source.step.gz",
+      "sha256": "7dcbafe67560b437b7bb41323c7083b294c5c4443633c7d945f3174d7097b813",
+      "bytes": 2615461,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/7d/7dcbafe67560b437b7bb41323c7083b294c5c4443633c7d945f3174d7097b813.step.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-connect/model-plan.json",
+      "sha256": "2c9a37b54363d512fd3b0fd73265c8a7fc3b385052298eaadc487790d9d95f73",
+      "bytes": 21751,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-connect/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck-meshtastic/manufacturer-T-Deck-PCB-3D.stp.gz",
+      "sha256": "1f1ac12e8c8534ff8ed4de304e89fdfcb6f2054cfa19d2111ef03951c4883ccd",
+      "bytes": 126207,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/1f/1f1ac12e8c8534ff8ed4de304e89fdfcb6f2054cfa19d2111ef03951c4883ccd.stp.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck-meshtastic/model-plan.json",
+      "sha256": "33a236c6c0f32bd6d31208c734cea1726d77e722d906f8275759a56e9fbbffaa",
+      "bytes": 40269,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-deck-meshtastic/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck-plus-1/manufacturer-T-Deck-PCB-3D.stp.gz",
+      "sha256": "1f1ac12e8c8534ff8ed4de304e89fdfcb6f2054cfa19d2111ef03951c4883ccd",
+      "bytes": 126207,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/1f/1f1ac12e8c8534ff8ed4de304e89fdfcb6f2054cfa19d2111ef03951c4883ccd.stp.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck-plus-1/manufacturer-T-Deck-Plus-Shell.stp.gz",
+      "sha256": "df9c6acc0607a7b5fd601e2f9a8ba4863a6a72f4d0f968c915482f194f601933",
+      "bytes": 637298,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/df/df9c6acc0607a7b5fd601e2f9a8ba4863a6a72f4d0f968c915482f194f601933.stp.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck-plus-1/model-plan.json",
+      "sha256": "bbad157e869d205043e6c686764d0f6b6f0fd3268279f67debe9698f694da0c6",
+      "bytes": 70266,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-deck-plus-1/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck-plus-meshtastic/manufacturer-T-Deck-PCB-3D.stp.gz",
+      "sha256": "1f1ac12e8c8534ff8ed4de304e89fdfcb6f2054cfa19d2111ef03951c4883ccd",
+      "bytes": 126207,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/1f/1f1ac12e8c8534ff8ed4de304e89fdfcb6f2054cfa19d2111ef03951c4883ccd.stp.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck-plus-meshtastic/manufacturer-T-Deck-Plus-Shell.stp.gz",
+      "sha256": "df9c6acc0607a7b5fd601e2f9a8ba4863a6a72f4d0f968c915482f194f601933",
+      "bytes": 637298,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/df/df9c6acc0607a7b5fd601e2f9a8ba4863a6a72f4d0f968c915482f194f601933.stp.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck-plus-meshtastic/model-plan.json",
+      "sha256": "aafa7900c5f2ebfb678c3a75709a9578d4fd74bbef50822689c6d02e35adab69",
+      "bytes": 69531,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-deck-plus-meshtastic/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck-pro-meshtastic/manufacturer-key.stl.gz",
+      "sha256": "b8484ad92a2ac93a47c6a5ee1f00c865ad5c7f556390bf2968aba953e4e42c4f",
+      "bytes": 19283,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/b8/b8484ad92a2ac93a47c6a5ee1f00c865ad5c7f556390bf2968aba953e4e42c4f.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck-pro-meshtastic/manufacturer-middle-bezel.stl.gz",
+      "sha256": "07ec38a2e0cf2284fe114c37936a6796e6d69cd63acaa25a9ae8627767a7677a",
+      "bytes": 948064,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/07/07ec38a2e0cf2284fe114c37936a6796e6d69cd63acaa25a9ae8627767a7677a.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck-pro-meshtastic/manufacturer-rear-cover.stl.gz",
+      "sha256": "696fdebc7e1c7d4d78a14023410646980238a7e84b277a5698c1795158f05866",
+      "bytes": 536964,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/69/696fdebc7e1c7d4d78a14023410646980238a7e84b277a5698c1795158f05866.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck-pro-meshtastic/manufacturer-surface-covre.stl.gz",
+      "sha256": "f0c1deff17503fb88cdf9a0dbdf11098f84c334b2d9205ea0a2d418ff5f1f661",
+      "bytes": 119846,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/f0/f0c1deff17503fb88cdf9a0dbdf11098f84c334b2d9205ea0a2d418ff5f1f661.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck-pro-meshtastic/model-plan.json",
+      "sha256": "a198a4380fef15628e36def2a7442809f9b547ee7c5057c27f6d1e366113194c",
+      "bytes": 81611,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-deck-pro-meshtastic/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck-pro/manufacturer-key.stl.gz",
+      "sha256": "b8484ad92a2ac93a47c6a5ee1f00c865ad5c7f556390bf2968aba953e4e42c4f",
+      "bytes": 19283,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/b8/b8484ad92a2ac93a47c6a5ee1f00c865ad5c7f556390bf2968aba953e4e42c4f.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck-pro/manufacturer-middle-bezel.stl.gz",
+      "sha256": "07ec38a2e0cf2284fe114c37936a6796e6d69cd63acaa25a9ae8627767a7677a",
+      "bytes": 948064,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/07/07ec38a2e0cf2284fe114c37936a6796e6d69cd63acaa25a9ae8627767a7677a.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck-pro/manufacturer-rear-cover.stl.gz",
+      "sha256": "696fdebc7e1c7d4d78a14023410646980238a7e84b277a5698c1795158f05866",
+      "bytes": 536964,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/69/696fdebc7e1c7d4d78a14023410646980238a7e84b277a5698c1795158f05866.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck-pro/manufacturer-surface-covre.stl.gz",
+      "sha256": "f0c1deff17503fb88cdf9a0dbdf11098f84c334b2d9205ea0a2d418ff5f1f661",
+      "bytes": 119846,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/f0/f0c1deff17503fb88cdf9a0dbdf11098f84c334b2d9205ea0a2d418ff5f1f661.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck-pro/model-plan.json",
+      "sha256": "29624b332be28e4ffd6ab690dffff37a08a4380899b0cca65b309eeb2d9efb10",
+      "bytes": 79431,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-deck-pro/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck/T-Deck-PCB-3D.stp",
+      "sha256": "61108aa6f0ee1b3eab495d5d61402a87711988e41a69ba79eead6ba494053e2d",
+      "bytes": 647702,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/61/61108aa6f0ee1b3eab495d5d61402a87711988e41a69ba79eead6ba494053e2d.stp"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck/model-plan.json",
+      "sha256": "1732fc60da966a81a42dca3c8488d08d4ef9c430b31def15db02ea3af4d30000",
+      "bytes": 24200,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-deck/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-amoled-lite/model-plan.json",
+      "sha256": "aed5662b4efa1920e4e18bab03a015f7c61d59f9e1d1b7a9c83db22b9cec678f",
+      "bytes": 18256,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-display-amoled-lite/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-bar/model-plan.json",
+      "sha256": "02e47d532c940a80005b24c79f8b58c17e7c00a7e767ac41403256263cbc97fa",
+      "bytes": 22854,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-display-bar/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-keyboard/model-plan.json",
+      "sha256": "c7098c0c36e6ecdb8d74e6a5e93a534549b5cf5199bb7b2c3e5c3e5f3ce55c2a",
+      "bytes": 18077,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-display-keyboard/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-p4/manufacturer-source.step.gz",
+      "sha256": "c77c487f1c764d134cd0c82e5be4e84d25bb306689ab80da5147ab7ebb8f4033",
+      "bytes": 1223056,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/c7/c77c487f1c764d134cd0c82e5be4e84d25bb306689ab80da5147ab7ebb8f4033.step.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-p4/model-plan.json",
+      "sha256": "3528b93e93d153a380f253d5e6ed931eeeb746639ac18ba6adbf23f078e0ea69",
+      "bytes": 30311,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-display-p4/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-s3-amoled-1-64/manufacturer-3D_File.stp.gz",
+      "sha256": "06ca547f497270008651d77d1450e32de3b84394b7e4dc7b3340bde612c1a41c",
+      "bytes": 190490,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/06/06ca547f497270008651d77d1450e32de3b84394b7e4dc7b3340bde612c1a41c.stp.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-s3-amoled-1-64/model-plan.json",
+      "sha256": "586ca52b2e027c4627c9a42afa70e6315a3b677f9675ab04384c8d060503aea9",
+      "bytes": 19579,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-display-s3-amoled-1-64/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-s3-amoled-plus/model-plan.json",
+      "sha256": "1168470d36c1d8360c040c36cb06cdbe2123105270e10831a7a6587f3b1c0661",
+      "bytes": 19138,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-display-s3-amoled-plus/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-s3-amoled/manufacturer-t-display-s3-amoled.stp.gz",
+      "sha256": "856b886adc51d5cfda92c573af603d0615ac526e0f24fac151a8c95c7d05613e",
+      "bytes": 106723,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/85/856b886adc51d5cfda92c573af603d0615ac526e0f24fac151a8c95c7d05613e.stp.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-s3-amoled/model-plan.json",
+      "sha256": "e52a14d90edf7aa3e478d2606ba1ea7f7e8953fe4ca2c737cf2a548e37e64cf0",
+      "bytes": 17078,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-display-s3-amoled/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-s3-long/model-plan.json",
+      "sha256": "395878e970d9841b63ee58983b91ca4f081badff984316d32dc8fc4b1be99667",
+      "bytes": 22931,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-display-s3-long/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-s3-pro-external/model-plan.json",
+      "sha256": "11890ee3b5c2881240b52a391f7251f7bf2e556a7172e07f705d574c89a8fc54",
+      "bytes": 22092,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-display-s3-pro-external/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-s3-pro-lr1121/model-plan.json",
+      "sha256": "9501b5995fb8a7debee8d432e77b7efe08960f4676a2ac3893c1e8e4630bb4ce",
+      "bytes": 24031,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-display-s3-pro-lr1121/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-s3-pro/model-plan.json",
+      "sha256": "a8eb00f0f80e00fd1be8a83b83055f7ab3c6fccd09ad041c6eb05772c5266303",
+      "bytes": 22905,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-display-s3-pro/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-s3/model-plan.json",
+      "sha256": "222d1de8985ed4d314f0af7c1f7be53c87acbc1f4bab25af9f2f89b2ac50f245",
+      "bytes": 6460,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-display-s3/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-s3/t-display-s3-full.stp",
+      "sha256": "d33dc105aa1e25a1408f3effda5a59319ef69044984d57ccb6d482bb78a589a5",
+      "bytes": 1226917,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/d3/d33dc105aa1e25a1408f3effda5a59319ef69044984d57ccb6d482bb78a589a5.stp"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-dongle-c5/model-plan.json",
+      "sha256": "b82b20aab8151eff12f58e5c3ab8428ecdf9f35ebaf0e6c6725bebad639f908a",
+      "bytes": 10656,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-dongle-c5/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-dongle-esp32-s2-1-14-inch-lcd-board/model-plan.json",
+      "sha256": "012b0727700f722a0e91f5b066809c5df15ddbaf6d30cd894c7fd9e008122d9c",
+      "bytes": 43224,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-dongle-esp32-s2-1-14-inch-lcd-board/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-dongle-s3/model-plan.json",
+      "sha256": "e89d9aabd6ab151a2a4d5694576f31b9b4d3e92e0bc96397a30a5e3607eb85dc",
+      "bytes": 23263,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-dongle-s3/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-embed-cc1101-plus/model-plan.json",
+      "sha256": "5fa3d8da380da5c1d39f63511d22e68f229fe332973cfdb440854aa174e9c31d",
+      "bytes": 33839,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-embed-cc1101-plus/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-embed-cc1101/0-bmq_asm.stp",
+      "sha256": "efb04256c2c3b12f33c0035f654b94336bc09c2018e37e602af24445afae420c",
+      "bytes": 520747,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/ef/efb04256c2c3b12f33c0035f654b94336bc09c2018e37e602af24445afae420c.stp"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-embed-cc1101/K268-01-key01.stp",
+      "sha256": "9dc96eed3795635c9c0a23f33aa3063c9d280cc7e0cdca0e0af0ceb2628be026",
+      "bytes": 190977,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/9d/9dc96eed3795635c9c0a23f33aa3063c9d280cc7e0cdca0e0af0ceb2628be026.stp"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-embed-cc1101/K268-01-key02.stp",
+      "sha256": "7cc5d3ee5c31584ae7427806ae5e20cd0e4b66a4bdcff3dee09c0c17e6aa52f7",
+      "bytes": 210530,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/7c/7cc5d3ee5c31584ae7427806ae5e20cd0e4b66a4bdcff3dee09c0c17e6aa52f7.stp"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-embed-cc1101/T-Embed-CC1101.stp",
+      "sha256": "37b9297c617ab621dadcf69be8875f606dde0858d4dbecdc416d871cd9878c27",
+      "bytes": 2129391,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/37/37b9297c617ab621dadcf69be8875f606dde0858d4dbecdc416d871cd9878c27.stp"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-embed-cc1101/model-plan.json",
+      "sha256": "e961e0e5c4c7b8db66d90cefe96828eab3ff81801955eee30110dc14897d649c",
+      "bytes": 12197,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-embed-cc1101/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-embed-si4732/model-plan.json",
+      "sha256": "d58ddcbe58c322b8cbbd9a3c5da82efef0b0960daf9c5f4ce41cde252b36d4f9",
+      "bytes": 38199,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-embed-si4732/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-embed/manufacturer-source.step.gz",
+      "sha256": "d29d8014b5b61c9895cd7ab51eea694a3ea6a28e3da380e7e66ac132a0c766b9",
+      "bytes": 533360,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/d2/d29d8014b5b61c9895cd7ab51eea694a3ea6a28e3da380e7e66ac132a0c766b9.step.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-embed/model-plan.json",
+      "sha256": "3470aaf637edc34293ca8576b34b538993c754a03c0561ee20870cbf83c5bee0",
+      "bytes": 36004,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-embed/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-encoder-esp32/manufacturer-c.stl.gz",
+      "sha256": "085561c675269275c2640654fbfc69d556f6a715f730f545859d54e6dd719947",
+      "bytes": 83787,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/08/085561c675269275c2640654fbfc69d556f6a715f730f545859d54e6dd719947.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-encoder-esp32/manufacturer-d.stl.gz",
+      "sha256": "390d62b2f9c288c5306212260ff6311e611c980ab74c34cce79ba10b6ca0f1b4",
+      "bytes": 41659,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/39/390d62b2f9c288c5306212260ff6311e611c980ab74c34cce79ba10b6ca0f1b4.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-encoder-esp32/manufacturer-e.stl.gz",
+      "sha256": "e34b7cc588fd80e664b3f7573b7cc1d98ac1f021cd98fc58c8434960b11b9807",
+      "bytes": 24970,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/e3/e34b7cc588fd80e664b3f7573b7cc1d98ac1f021cd98fc58c8434960b11b9807.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-encoder-esp32/model-plan.json",
+      "sha256": "f51f45fb6ea6a53a226fbc43151dcde109b4501d6b73d50af9bce0e96f4c0d8c",
+      "bytes": 20982,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-encoder-esp32/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-encoder-pro/manufacturer-0-001_10.stl.gz",
+      "sha256": "02ac2195cf93c7ff2d0d35d8bee9477978083c1b3bf27ee0e158a90d7a38a3e0",
+      "bytes": 34411,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/02/02ac2195cf93c7ff2d0d35d8bee9477978083c1b3bf27ee0e158a90d7a38a3e0.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-encoder-pro/manufacturer-0-00_10_5_12.stl.gz",
+      "sha256": "fb802a84154fd3566a0efc55fb66e709173dc1ebf77a17345ab431215cda2973",
+      "bytes": 29010,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/fb/fb802a84154fd3566a0efc55fb66e709173dc1ebf77a17345ab431215cda2973.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-encoder-pro/manufacturer-0-00_15.stl.gz",
+      "sha256": "22381ace0a859864ce1bcbb9c58219a6f0dfc789bcc5efce6fb53d5b41190412",
+      "bytes": 6949,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/22/22381ace0a859864ce1bcbb9c58219a6f0dfc789bcc5efce6fb53d5b41190412.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-encoder-pro/manufacturer-0-00_22_30_1.stl.gz",
+      "sha256": "d179bff31644447f5becb0d45f6183d792ee50a419c740fb7055f6581ab32c69",
+      "bytes": 43078,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/d1/d179bff31644447f5becb0d45f6183d792ee50a419c740fb7055f6581ab32c69.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-encoder-pro/manufacturer-0-00_26_4_23_7_30.stl.gz",
+      "sha256": "fb74a5037c4be6f7ad73d03ec6dc844131f43e1d68acd792036c1d7a7d4bf9d8",
+      "bytes": 16678,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/fb/fb74a5037c4be6f7ad73d03ec6dc844131f43e1d68acd792036c1d7a7d4bf9d8.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-encoder-pro/manufacturer-0-00_27_3_20_15_33.stl.gz",
+      "sha256": "6aa4e9dc840f55b4d6460f87511bc6ecdf1194b3c570891de566c5671afc3f20",
+      "bytes": 17942,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/6a/6aa4e9dc840f55b4d6460f87511bc6ecdf1194b3c570891de566c5671afc3f20.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-encoder-pro/manufacturer-0-00_38_1.stl.gz",
+      "sha256": "77fdded874c3d0b26e51a3db6cd668958d7ebd58ca4967564f184007cc9308eb",
+      "bytes": 120515,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/77/77fdded874c3d0b26e51a3db6cd668958d7ebd58ca4967564f184007cc9308eb.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-encoder-pro/manufacturer-0-00_44_4_15_33_10.stl.gz",
+      "sha256": "a9d96e830792161bee5945812720611f362e40fd0ffd99a6d5f00e953ec72366",
+      "bytes": 21202,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/a9/a9d96e830792161bee5945812720611f362e40fd0ffd99a6d5f00e953ec72366.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-encoder-pro/model-plan.json",
+      "sha256": "032fe4b720efa7ff366547f925c4abbc834fbf632eec767d8098ca03d2f9ecfc",
+      "bytes": 43040,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-encoder-pro/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-energy-s3/model-plan.json",
+      "sha256": "34e90b18c07dfa634a0d20114f4347fba2c528f2409c0a3738a2c97b1e56b8cc",
+      "bytes": 18005,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-energy-s3/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-eth-elite-1/model-plan.json",
+      "sha256": "9d4a49e29e5f67821e303a2b5f031be38150085943f3dd3b764bb485902f7fcf",
+      "bytes": 23103,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-eth-elite-1/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-eth-lite/model-plan.json",
+      "sha256": "f081d6e4018d34db83862eecda0a91ccad9e97399b2c205de118255a5c349a86",
+      "bytes": 22103,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-eth-lite/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-fpga/model-plan.json",
+      "sha256": "4f6824720d4825e655e02ece92b68b1e7eaa1cb6907a176067e58ba8531593ff",
+      "bytes": 18285,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-fpga/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-glass/manufacturer-full.stl.gz",
+      "sha256": "ad5e12e539ab3f7a1cbd76934f1f25f153c977ebb62ac18a203caae25e4e7c6f",
+      "bytes": 144099,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/ad/ad5e12e539ab3f7a1cbd76934f1f25f153c977ebb62ac18a203caae25e4e7c6f.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-glass/model-plan.json",
+      "sha256": "4a7396022ebf8e6a4ac9d355e68d5bc1aec3c73e5764eea657f92f7ec1cf5a23",
+      "bytes": 22335,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-glass/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-higrow/model-plan.json",
+      "sha256": "85c6fb4d0bec7236c7bad3e96d168376d259d4cba62148317944cc831b100746",
+      "bytes": 15648,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-higrow/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-hmi/model-plan.json",
+      "sha256": "f3333943ad9e2b5e14fff9c4ca1eb7532ec9b51ac9e02c202ec3f136423f088e",
+      "bytes": 18788,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-hmi/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-internet-com/manufacturer-source.step.gz",
+      "sha256": "e78cb094428a9debf3855fbce075fbc41ee88b50ab8f81c23b911ccb5dd94c3e",
+      "bytes": 1319523,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/e7/e78cb094428a9debf3855fbce075fbc41ee88b50ab8f81c23b911ccb5dd94c3e.step.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-internet-com/model-plan.json",
+      "sha256": "011a4bf3513030880d699efbb5462a43899b994bda6571d0b3590c639c3f9594",
+      "bytes": 13561,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-internet-com/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-journal/model-plan.json",
+      "sha256": "62fda9b0de58d74b3547bf89bc2e3b45fb64e4dfc731e76bcf7b4633457c24e8",
+      "bytes": 16017,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-journal/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-keyboard-s3-pro/model-plan.json",
+      "sha256": "651c67d12d96ca6adff3c8aaea50bf089948e91c015a015e1026294da68214a0",
+      "bytes": 85969,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-keyboard-s3-pro/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-knob/manufacturer-source.step.gz",
+      "sha256": "56903b0ae59ae688a2fb24eb3241b48c862cbd018f249a84da6ce698ffd5672e",
+      "bytes": 260123,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/56/56903b0ae59ae688a2fb24eb3241b48c862cbd018f249a84da6ce698ffd5672e.step.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-knob/model-plan.json",
+      "sha256": "b195c6e215e988556c0e94d505eacb67d35bd47fa7865be07529252895ab9dd1",
+      "bytes": 21714,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-knob/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lion/model-plan.json",
+      "sha256": "4600553a5e8ebd7db62cb80537f5b6e18e24bc6ef89d1e40141449ae58cf67d6",
+      "bytes": 19435,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-lion/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lite-w5500/model-plan.json",
+      "sha256": "07dea012bec9f2143d639ffc2e040ad3c62aaa0ec8a2ca0eb96946523e2a7e80",
+      "bytes": 16985,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-lite-w5500/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-c6/model-plan.json",
+      "sha256": "505ddd216f0d56981b3bdabc99c23a24bbc6e84bdc4b34bc384d29b9a4c1fbe3",
+      "bytes": 19695,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-lora-c6/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-dual/model-plan.json",
+      "sha256": "f31b65ffe9bca6f7876dfeaffc84ef45dbe73fa206bc1937417e4b4809baeea5",
+      "bytes": 14419,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-lora-dual/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-pager-meshtastic/manufacturer-01.stl.gz",
+      "sha256": "5398a869575c11c8452f79b86e72f7f5fff042dbc1b06c15b3e2799df09e26d5",
+      "bytes": 79614,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/53/5398a869575c11c8452f79b86e72f7f5fff042dbc1b06c15b3e2799df09e26d5.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-pager-meshtastic/manufacturer-02.stl.gz",
+      "sha256": "8244bf3b04753516e7d27ff66629ec73c3d925f092ff10a4f5033bf38813eb97",
+      "bytes": 229354,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/82/8244bf3b04753516e7d27ff66629ec73c3d925f092ff10a4f5033bf38813eb97.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-pager-meshtastic/manufacturer-03.stl.gz",
+      "sha256": "d68248b0b1a82a73c8c04bc4fa8a6c54ff2c79ef0a55cffc091b0dc1493e7a3b",
+      "bytes": 15515,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/d6/d68248b0b1a82a73c8c04bc4fa8a6c54ff2c79ef0a55cffc091b0dc1493e7a3b.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-pager-meshtastic/manufacturer-04.stl.gz",
+      "sha256": "7d214d07042c37545f80c8cf76288223904f1736e91fed1ee4b185fb946617ce",
+      "bytes": 4307,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/7d/7d214d07042c37545f80c8cf76288223904f1736e91fed1ee4b185fb946617ce.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-pager-meshtastic/manufacturer-05.stl.gz",
+      "sha256": "b890e95b962b324b08cab52414e6ab13e99651ce715d5236339be230b4184b43",
+      "bytes": 17471,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/b8/b890e95b962b324b08cab52414e6ab13e99651ce715d5236339be230b4184b43.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-pager-meshtastic/manufacturer-06.stl.gz",
+      "sha256": "a5043f9f9cd99ee43e89ad990e1d010f57e66b942830017f6d275360dca19004",
+      "bytes": 7795,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/a5/a5043f9f9cd99ee43e89ad990e1d010f57e66b942830017f6d275360dca19004.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-pager-meshtastic/manufacturer-07.stl.gz",
+      "sha256": "d49a5bf342b954268654bc303d641afdaeb3fbd88341a651fae0a0715120ce87",
+      "bytes": 8737,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/d4/d49a5bf342b954268654bc303d641afdaeb3fbd88341a651fae0a0715120ce87.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-pager-meshtastic/model-plan.json",
+      "sha256": "4eaf3456545b1c827ca0e0d079830060d913034b406925921851ebc4fa40c018",
+      "bytes": 79159,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-lora-pager-meshtastic/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-pager/manufacturer-01.stl.gz",
+      "sha256": "5398a869575c11c8452f79b86e72f7f5fff042dbc1b06c15b3e2799df09e26d5",
+      "bytes": 79614,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/53/5398a869575c11c8452f79b86e72f7f5fff042dbc1b06c15b3e2799df09e26d5.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-pager/manufacturer-02.stl.gz",
+      "sha256": "8244bf3b04753516e7d27ff66629ec73c3d925f092ff10a4f5033bf38813eb97",
+      "bytes": 229354,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/82/8244bf3b04753516e7d27ff66629ec73c3d925f092ff10a4f5033bf38813eb97.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-pager/manufacturer-03.stl.gz",
+      "sha256": "d68248b0b1a82a73c8c04bc4fa8a6c54ff2c79ef0a55cffc091b0dc1493e7a3b",
+      "bytes": 15515,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/d6/d68248b0b1a82a73c8c04bc4fa8a6c54ff2c79ef0a55cffc091b0dc1493e7a3b.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-pager/manufacturer-04.stl.gz",
+      "sha256": "7d214d07042c37545f80c8cf76288223904f1736e91fed1ee4b185fb946617ce",
+      "bytes": 4307,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/7d/7d214d07042c37545f80c8cf76288223904f1736e91fed1ee4b185fb946617ce.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-pager/manufacturer-05.stl.gz",
+      "sha256": "b890e95b962b324b08cab52414e6ab13e99651ce715d5236339be230b4184b43",
+      "bytes": 17471,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/b8/b890e95b962b324b08cab52414e6ab13e99651ce715d5236339be230b4184b43.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-pager/manufacturer-06.stl.gz",
+      "sha256": "a5043f9f9cd99ee43e89ad990e1d010f57e66b942830017f6d275360dca19004",
+      "bytes": 7795,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/a5/a5043f9f9cd99ee43e89ad990e1d010f57e66b942830017f6d275360dca19004.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-pager/manufacturer-07.stl.gz",
+      "sha256": "d49a5bf342b954268654bc303d641afdaeb3fbd88341a651fae0a0715120ce87",
+      "bytes": 8737,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/d4/d49a5bf342b954268654bc303d641afdaeb3fbd88341a651fae0a0715120ce87.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-pager/model-plan.json",
+      "sha256": "866fb3b085b91f9d9f6c7c5a280e59d621fd05e3c9ed257a58e8eb3e9a6905e5",
+      "bytes": 78849,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-lora-pager/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-micro32-s3/model-plan.json",
+      "sha256": "a2e3cd394a0a33ccbf6a1437c8545c3cc2ec7f1d39a23e4238a16c940b65a995",
+      "bytes": 13460,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-micro32-s3/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-mini-epaper-s3/manufacturer-box_shell.stl.gz",
+      "sha256": "34d5cc74c3d60a43025e61fbf0a2fe57a611fc7a18d076781ed47d44170de7b1",
+      "bytes": 38478,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/34/34d5cc74c3d60a43025e61fbf0a2fe57a611fc7a18d076781ed47d44170de7b1.stl.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-mini-epaper-s3/model-plan.json",
+      "sha256": "fa243a8a028f80028e562b2c77d4bd38018d6e00f7fc596eb819bf8e523a218f",
+      "bytes": 32632,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-mini-epaper-s3/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-panel-s3/manufacturer-source.step.gz",
+      "sha256": "61de9939c3f8f5af6596e6624a6dc76a54c04d26d24e9a3b0635a006a0685ab2",
+      "bytes": 562267,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/61/61de9939c3f8f5af6596e6624a6dc76a54c04d26d24e9a3b0635a006a0685ab2.step.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-panel-s3/model-plan.json",
+      "sha256": "0e959be3bc996fc81ab862b7809f171bb5559c5d118a88a337b125c385f6ea87",
+      "bytes": 30189,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-panel-s3/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-pico/model-plan.json",
+      "sha256": "4e2038505922d2e95028c35173547487d74d24a73910415b68813f523e556156",
+      "bytes": 22098,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-pico/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-poe-pro/model-plan.json",
+      "sha256": "785b658788623416a99c7fe65e3026bb0feaa353c30cfd42f1031b9b83cdf16d",
+      "bytes": 14583,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-poe-pro/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-qt-c6/model-plan.json",
+      "sha256": "eb71b5ee470fa6a57e847e932062366922d71fe645e82bef24ab6e31dd38f71d",
+      "bytes": 44257,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-qt-c6/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-qt-pro/manufacturer-source.step.gz",
+      "sha256": "f7f7255019984a4617587b2d66c97223ba1a5943058959167ed5a0c41dcfccb3",
+      "bytes": 205739,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/f7/f7f7255019984a4617587b2d66c97223ba1a5943058959167ed5a0c41dcfccb3.step.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-qt-pro/model-plan.json",
+      "sha256": "1d8893519b050b311302dfd30e21bbc0424f463be89c95103f9f9623154256e8",
+      "bytes": 21326,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-qt-pro/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-radar/model-plan.json",
+      "sha256": "c85df05caf6dc11ecc1063d19f41863fe13864f756eb4e2fff4781d7a7622d0a",
+      "bytes": 11545,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-radar/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-relay-5v-8-channel-relay/model-plan.json",
+      "sha256": "28abd8b28d5140b158e87ffda40e4019ac357d8ab7e14ab34a4f928c364e0283",
+      "bytes": 12836,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-relay-5v-8-channel-relay/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-relay-s3/model-plan.json",
+      "sha256": "12e8231ca5f1f3465d446945da9f41bc1c1e0ad0706617428e729b375f12d26e",
+      "bytes": 24843,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-relay-s3/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-relay/model-plan.json",
+      "sha256": "e02b037e0e568b02658691318cb2d44044b2ce6ec1c826a1a5d9995d27176ce7",
+      "bytes": 13137,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-relay/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-rgb/model-plan.json",
+      "sha256": "dfd48945d6b4aacdd162dddfc27435cf592d92c69aed95ba9054d2e23e47fb6f",
+      "bytes": 26339,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-rgb/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-rs-s3/manufacturer-source.step.gz",
+      "sha256": "b2f7c2001ce4a78a385ae59c1962ce6e154f97cbfad63d3e8df5017cea03e99a",
+      "bytes": 524448,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/b2/b2f7c2001ce4a78a385ae59c1962ce6e154f97cbfad63d3e8df5017cea03e99a.step.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-rs-s3/model-plan.json",
+      "sha256": "ec3f24cb000bba155cbb1b248442615315accde23a6be5a7446d085bf45b3e3c",
+      "bytes": 19430,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-rs-s3/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-sim-7670g-s3/manufacturer-T-SIM7670G-V1.1.stp.gz",
+      "sha256": "14fdf8781d61770e244a16a9ee9045b27771c02a64b6e5d818721c50c6ffe229",
+      "bytes": 227851,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/14/14fdf8781d61770e244a16a9ee9045b27771c02a64b6e5d818721c50c6ffe229.stp.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-sim-7670g-s3/model-plan.json",
+      "sha256": "e33dfb5d91aba46aa8f4332269761bbae1284f6cd7dd560a8ce20ce2d56c1bf9",
+      "bytes": 22272,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-sim-7670g-s3/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-sim-a7670e/manufacturer-T-A7670X-Board-3D.stp.gz",
+      "sha256": "c20deb8a8df102caeda8ceca7a1c62e15cbd2c7176e02b3000946f3e5aafba39",
+      "bytes": 122190,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/c2/c20deb8a8df102caeda8ceca7a1c62e15cbd2c7176e02b3000946f3e5aafba39.stp.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-sim-a7670e/model-plan.json",
+      "sha256": "b513bc68db8b25669e2f71303304e42c6bb328a1378d0e3ad2123aae91c4d783",
+      "bytes": 15028,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-sim-a7670e/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-sim7000g/manufacturer-source.step.gz",
+      "sha256": "669b62025e9d99e8fcd5059a677673cd5d37d2bde22cc06f300dca17d8103bb7",
+      "bytes": 217472,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/66/669b62025e9d99e8fcd5059a677673cd5d37d2bde22cc06f300dca17d8103bb7.step.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-sim7000g/model-plan.json",
+      "sha256": "37efaf7437ffe799c663f842458169cb1eba78e40829845f39cbf0193b70d02e",
+      "bytes": 11121,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-sim7000g/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-sim7070g/model-plan.json",
+      "sha256": "012e3ae0f5fd1b893907b21541d00c7eb0fd716d46cc421d51217adbf7e6e81a",
+      "bytes": 11923,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-sim7070g/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-sim7080-s3/model-plan.json",
+      "sha256": "a594a77d201263a6df77332d09e854e2ba82f3dd7d68789353f716a450a8b47d",
+      "bytes": 24604,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-sim7080-s3/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-sim7600/manufacturer-T-SIM7600-Board-3D.stp.gz",
+      "sha256": "84e370a4f03486208edb58dc0d5321cddb754ff0ef5787c2fbba92afe709e495",
+      "bytes": 226794,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/84/84e370a4f03486208edb58dc0d5321cddb754ff0ef5787c2fbba92afe709e495.stp.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-sim7600/model-plan.json",
+      "sha256": "9af153c27ad9f501bababdf9f1c2e1032898be52755dd757a853af3d95a25b67",
+      "bytes": 13109,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-sim7600/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-sim7600e-l1/manufacturer-T-SIM7600-Board-3D.stp.gz",
+      "sha256": "84e370a4f03486208edb58dc0d5321cddb754ff0ef5787c2fbba92afe709e495",
+      "bytes": 226794,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/84/84e370a4f03486208edb58dc0d5321cddb754ff0ef5787c2fbba92afe709e495.stp.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-sim7600e-l1/model-plan.json",
+      "sha256": "f08ad59428373c8bb5945d51a4db22e932ffc90e76d979e421991b2347830a65",
+      "bytes": 12298,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-sim7600e-l1/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-sim7600e/model-plan.json",
+      "sha256": "3eba11bdd03e47925b62dafb4793f816da954656db404c6bdd9f9ba508871d27",
+      "bytes": 11297,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-sim7600e/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-simcam/model-plan.json",
+      "sha256": "215f93428454dacf1e2d048be53e65a59aee66da8c46c1bfef31c24dc2b9795c",
+      "bytes": 23989,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-simcam/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-touch-bar/manufacturer-shell.stp.gz",
+      "sha256": "62f03a6491037c39d43b9c8849d69cf922c6bf185fd052d32e3021f3d1761af2",
+      "bytes": 226715,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/62/62f03a6491037c39d43b9c8849d69cf922c6bf185fd052d32e3021f3d1761af2.stp.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-touch-bar/model-plan.json",
+      "sha256": "7531af5a9194f430072b5ac6f820bf100d456236f7a6ed16d98f5f52b630d341",
+      "bytes": 19593,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-touch-bar/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-track/model-plan.json",
+      "sha256": "6a861e38f5b5ae24b0e1c428859c2bc1616e55acfb1fdb0bd31a0b0fd3c9fbce",
+      "bytes": 30375,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-track/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-tv/model-plan.json",
+      "sha256": "08ad6edd5bae180adbfbbb8eb6a6af5eb1229f200d2895d333ee5db97f45b254",
+      "bytes": 15960,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-tv/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-twr-plus/manufacturer-TWR-Plus-Display-shell.stp.gz",
+      "sha256": "627148b286612e84fa541649afe6a12936c0edd3d04b79f3624d8c1f72e77fc5",
+      "bytes": 48628,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/62/627148b286612e84fa541649afe6a12936c0edd3d04b79f3624d8c1f72e77fc5.stp.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-twr-plus/model-plan.json",
+      "sha256": "47b1c520be6740e5b311026eab68f5f69f5382296059bfa2c8cb7b7ef9258be0",
+      "bytes": 23160,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-twr-plus/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-twr-rev2-1/manufacturer-TWR-Plus-Rev2.1-Display-shell.stp.gz",
+      "sha256": "5c60d120f02041bcf95f1c8b2e4be2f97b393d6b7c4be8cdcec41daacf2e22cd",
+      "bytes": 115413,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/5c/5c60d120f02041bcf95f1c8b2e4be2f97b393d6b7c4be8cdcec41daacf2e22cd.stp.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-twr-rev2-1/model-plan.json",
+      "sha256": "c4c4a2d05d2ad853f1a5c1c03ddd5ef4ebd573a2d80c0a6f5e5b9cda6ea6c69d",
+      "bytes": 22468,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-twr-rev2-1/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-twr/model-plan.json",
+      "sha256": "db572eb22acc422131a7d93fb50c6b2782ebccb3b2eee1998b7b526f6b6bcff9",
+      "bytes": 23008,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-twr/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-vending/model-plan.json",
+      "sha256": "8fbf85bc420264d5e5e835c53ecd2947f67eb36324b677386f8e24c12ecc7203",
+      "bytes": 20562,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-vending/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-watch-2021/manufacturer-source.step.gz",
+      "sha256": "267232d21b2284fe224e62b0e96ce39536d07a2b8c00ae43ae867f5ef398ce91",
+      "bytes": 314818,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/26/267232d21b2284fe224e62b0e96ce39536d07a2b8c00ae43ae867f5ef398ce91.step.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-watch-2021/model-plan.json",
+      "sha256": "83b58dfd43afeb8cc1b12931378bf514b03d22412b850c5b58faeb49c3e79604",
+      "bytes": 25667,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-watch-2021/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-watch-s3-plus/model-plan.json",
+      "sha256": "fa296e9a4313db9a9c60ffb848e8f16b6618f7c7cedd6878b2063f46c750015a",
+      "bytes": 31939,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-watch-s3-plus/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-watch-s3/model-plan.json",
+      "sha256": "3e1bf96b6bc464724ff969b92586cef08490702491a91d88d3d59019a221b33b",
+      "bytes": 27110,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-watch-s3/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-watch-ultra/model-plan.json",
+      "sha256": "532adc0dc65404c51519bf09ba6d0f450e306f733b35a0233001205d59c4dec1",
+      "bytes": 30750,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-watch-ultra/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-weigh/model-plan.json",
+      "sha256": "3e8b28f5173e3acd7314a3f33f3003bb81b3f0f47ec0548dbe04fa64b976a0c4",
+      "bytes": 14046,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-weigh/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-wrist-e-paper-1-54-inch-display/manufacturer-0-a_asm.stp.gz",
+      "sha256": "40b724eec7a30e41005f6b86594c8a333c1910cc998d9c6f8f5d7bc38a4b1e19",
+      "bytes": 161243,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/40/40b724eec7a30e41005f6b86594c8a333c1910cc998d9c6f8f5d7bc38a4b1e19.stp.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-wrist-e-paper-1-54-inch-display/model-plan.json",
+      "sha256": "ad28c032542e6503b911c5d894e5c968b56ca74101b379a1610067cbc6854013",
+      "bytes": 18562,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-wrist-e-paper-1-54-inch-display/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-zigbee-esp32-c3-tlsr8258/model-plan.json",
+      "sha256": "ac4675417eef7ca6349206e3c35a9da57d6002ef8c6441a5be2c8716a60e38d1",
+      "bytes": 18011,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t-zigbee-esp32-c3-tlsr8258/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t3-s3-lr1121/model-plan.json",
+      "sha256": "c01d72e48c0b874ff1fbee64b4a81a067f3e24809890478a600d7cff6833c7b7",
+      "bytes": 19753,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t3-s3-lr1121/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t3-s3-meshtastic/model-plan.json",
+      "sha256": "48911ca77fcb3e35d2b4e38e07a1f908a91699ef445f5075bac8368c726187d9",
+      "bytes": 27514,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t3-s3-meshtastic/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t3-s3-mvsr/manufacturer-source.step.gz",
+      "sha256": "4c19396e971857465b77612e31d410e472b34ff425361c43a5e45b3faaa94043",
+      "bytes": 5154371,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/4c/4c19396e971857465b77612e31d410e472b34ff425361c43a5e45b3faaa94043.step.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t3-s3-mvsr/model-plan.json",
+      "sha256": "7b5ef4c8321dee131520b083c22ddf8de8c4dc1136c23a3d77feed24460c87d5",
+      "bytes": 18621,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t3-s3-mvsr/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t3-s3-v1-3/model-plan.json",
+      "sha256": "afdd617c883bbe476f68be88d03b05b4fd3963454b4a86eabe005b20a621e727",
+      "bytes": 20348,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t3-s3-v1-3/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t3-tcxo/model-plan.json",
+      "sha256": "1fed413e30917e2a1566df8efc467d7e4e8c0122faacf5a1eb24f24e0e8c63f3",
+      "bytes": 16873,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t3-tcxo/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t3s3-v1-0/model-plan.json",
+      "sha256": "fc43ea23734b690f3373b0c5ae0b74c7a15f2889471aec18c936ed0c8b2a7b5a",
+      "bytes": 19679,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t3s3-v1-0/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t4-s3/manufacturer-T4-S3-AMOLED-Full.stp.gz",
+      "sha256": "793f3e6033d746209601d09008e9b177953e5f4a144f2ddaeea103bc285d3963",
+      "bytes": 1929331,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/79/793f3e6033d746209601d09008e9b177953e5f4a144f2ddaeea103bc285d3963.stp.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t4-s3/manufacturer-T4-S3-backshell.stp.gz",
+      "sha256": "37b0b8956c4ee5ca6eb5ab380ed0eb0b575e48cf9d1b8ccb4ed557ef896ca8ab",
+      "bytes": 33875,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/37/37b0b8956c4ee5ca6eb5ab380ed0eb0b575e48cf9d1b8ccb4ed557ef896ca8ab.stp.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t4-s3/model-plan.json",
+      "sha256": "7a58f155ca7a510084df52149fb9b74bdaf91956504cf11a5d60ee39ec8ec69c",
+      "bytes": 23573,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t4-s3/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t5-2-13inch-e-paper/model-plan.json",
+      "sha256": "aaf4b6782f8cce019fc487c585d569a405e81a9f37cdbcf3eb5b17d42de4ff28",
+      "bytes": 23685,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t5-2-13inch-e-paper/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t5-4-7-inch-e-paper-v2-3/model-plan.json",
+      "sha256": "c6ec1aaf41e856992d4fb4e63ef9378fe7479d6a00c3d0cfe2970f0485554169",
+      "bytes": 20145,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t5-4-7-inch-e-paper-v2-3/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t5-e-paper-s3-pro/manufacturer-source.step.gz",
+      "sha256": "f09ac13eb985c7dc73880d7b3d419d81626fde5e64f1f71681d97f4177e15302",
+      "bytes": 989610,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/f0/f09ac13eb985c7dc73880d7b3d419d81626fde5e64f1f71681d97f4177e15302.step.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t5-e-paper-s3-pro/model-plan.json",
+      "sha256": "6df6f0deaab071c79ec01152b9b0d2b356a773362b0e63efa6d8c0ddc70f902b",
+      "bytes": 29508,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t5-e-paper-s3-pro/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t5-v2-3-1/manufacturer-t5-2.13.step.gz",
+      "sha256": "7c1c380dbeb91f6f16d0dd07bac78a569cfaffae749d90785179f9a4a3820af2",
+      "bytes": 1112198,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/7c/7c1c380dbeb91f6f16d0dd07bac78a569cfaffae749d90785179f9a4a3820af2.step.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t5-v2-3-1/model-plan.json",
+      "sha256": "aa3fca0e01a6a2de50c85601db33e67385738eb7f4aa7db8ee7c17d7e9f402e7",
+      "bytes": 29682,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t5-v2-3-1/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t5s-2-7inch-e-paper/model-plan.json",
+      "sha256": "1d1b0b44306b9f91559b5b997cdc11b9b10bd6b4692aa748ed67030b7a6f7b9d",
+      "bytes": 26282,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t5s-2-7inch-e-paper/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t7-c5/manufacturer-source.step.gz",
+      "sha256": "570a16e2626444dd0ef935886a1493cf1fa2b54cf145913e1a485d5b4fff9170",
+      "bytes": 338121,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/57/570a16e2626444dd0ef935886a1493cf1fa2b54cf145913e1a485d5b4fff9170.step.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t7-c5/model-plan.json",
+      "sha256": "205accb9c6a0c037b3cb657a00ce0e56559ff5b7e503d6f6ccac6b102d09c58f",
+      "bytes": 12867,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t7-c5/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t7-c6/manufacturer-source.step.gz",
+      "sha256": "d8b49a03378da07a4ac9ecde0dc5ee8702bdbd002641f3b025edb77b3822cf9e",
+      "bytes": 350323,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/d8/d8b49a03378da07a4ac9ecde0dc5ee8702bdbd002641f3b025edb77b3822cf9e.step.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t7-c6/model-plan.json",
+      "sha256": "39dd298097beeb10a946901253da5369d56244e85930cfc578b7e04ce30b12d1",
+      "bytes": 22473,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t7-c6/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t7-s3/manufacturer-source.step.gz",
+      "sha256": "3f662f3a26405532efc53aab087f865a2d7e1d278002a939ffa4e5649825ce6d",
+      "bytes": 40352,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/3f/3f662f3a26405532efc53aab087f865a2d7e1d278002a939ffa4e5649825ce6d.step.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t7-s3/model-plan.json",
+      "sha256": "09fb4bba7b02903fd1833d1bf912225282a4f2a640e8b369ee7bebca3beb7842",
+      "bytes": 18932,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t7-s3/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t7-v1-3-mini-32-esp32/model-plan.json",
+      "sha256": "b10f057195b0aa1f53a5d35e2e00429675884e9b67f006fb59cc146b3fd967f1",
+      "bytes": 16608,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t7-v1-3-mini-32-esp32/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t8-c3/manufacturer-source.step.gz",
+      "sha256": "33307a264e8f192d523504bc461d0a40a041f440128a66f1360aa1e5fa49b5b9",
+      "bytes": 169489,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/33/33307a264e8f192d523504bc461d0a40a041f440128a66f1360aa1e5fa49b5b9.step.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t8-c3/model-plan.json",
+      "sha256": "8ec0b2e87769abdb0c7cd803d5b1d532a1b1c335e50609932a76eb8bd1fcc96a",
+      "bytes": 17400,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-t8-c3/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-ts-s3-epaper/model-plan.json",
+      "sha256": "35d080ecd187b704a6fa7dadc41a22b18804c603b8c7b94f80005b2fbbd5cbc9",
+      "bytes": 28488,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-ts-s3-epaper/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-ttgo-t-display/T-Display.step",
+      "sha256": "b9bd7ee06d32b3eeb841754cf1a1af987f69bad53bff365851a17e6381242264",
+      "bytes": 13287160,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/b9/b9bd7ee06d32b3eeb841754cf1a1af987f69bad53bff365851a17e6381242264.step"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-ttgo-t-display/model-plan.json",
+      "sha256": "8b8aa8d0d1c6e17494c82f6862b62cfdea08f881052802484bf13a84cb5dbffd",
+      "bytes": 12799,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-ttgo-t-display/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-watch-keyboard-c3-v1-0/model-plan.json",
+      "sha256": "e931c24d450dbfad81a6e57747efd76606f3f266413965c7d4d13e46eeb0d0a2",
+      "bytes": 14462,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "models/lilygo-watch-keyboard-c3-v1-0/model-plan.json"
+      }
+    }
+  ],
+  "dependencies": [],
+  "metadataFiles": [
+    {
+      "path": "README.md",
+      "sha256": "fd3c8a78b28fbce9d1c54ee1fb78cd29fa5ac9f6ba24f30835eb9b030c7db696",
+      "bytes": 684
+    },
+    {
+      "path": "accessories/README.md",
+      "sha256": "1b940905b5fd6673d7f4993f180d05f661f0ff4c9a2c3a4454e9010964952c45",
+      "bytes": 189
+    },
+    {
+      "path": "accessories/lilygo-t-radar/index.json",
+      "sha256": "052d83003702a46f7fb514bfafa7f9309801ba866a948c4f78874825772e048a",
+      "bytes": 1493
+    },
+    {
+      "path": "accessories/lilygo-watch-keyboard-c3-v1-0/index.json",
+      "sha256": "1c2bf9d6e3836ff51ee527f373891235447fba6282c6c59b7a4047342701aadb",
+      "bytes": 1765
+    },
+    {
+      "path": "controllers/README.md",
+      "sha256": "74fb13730594a7623b3cc1aa00dfe1fcc159f11c2f7ecd32597e7a385b6008c8",
+      "bytes": 191
+    },
+    {
+      "path": "controllers/lilygo-a-t-pcie/index.json",
+      "sha256": "e2f8f378b33e3c5b8e3d8afeb0a82cd8f17ff3a17e85dcd8c627cc2cab3b8a3a",
+      "bytes": 1247
+    },
+    {
+      "path": "controllers/lilygo-esp32-oled-v3-0/index.json",
+      "sha256": "6766b29deb06694eaecd903ff730ce94e726ed9a60b6b00a10f21c70e13c8598",
+      "bytes": 1250
+    },
+    {
+      "path": "controllers/lilygo-esp32-s2/index.json",
+      "sha256": "7f477681d9a1e0361e335abc6d9fd4e5479f41105abb783f089e86fe644497cd",
+      "bytes": 1242
+    },
+    {
+      "path": "controllers/lilygo-esp32-s2-woor/index.json",
+      "sha256": "9c06b9af3ac71ed863c5b9580f9baf7bcfa7bf8cc3d4bb39290701ef4fd50d0a",
+      "bytes": 1282
+    },
+    {
+      "path": "controllers/lilygo-helium-t-beam/index.json",
+      "sha256": "21bf23148f4f833acf41c7c39e39b38a5116c53f3d49e96d43b891aa8fee0999",
+      "bytes": 1268
+    },
+    {
+      "path": "controllers/lilygo-lora-v1-0-kit/index.json",
+      "sha256": "4d724c115914c793088fec4dee50fd48feeacc02592fb30f1a2906af47c9bf79",
+      "bytes": 1292
+    },
+    {
+      "path": "controllers/lilygo-lora-v1-3/index.json",
+      "sha256": "7e028861775d51562b4ac9263bec61207d3870e64b1b9f7e963ff91898fb1345",
+      "bytes": 1202
+    },
+    {
+      "path": "controllers/lilygo-lora3/index.json",
+      "sha256": "8f97d1cfd0349f374f9bfa3862fba97112861f16ec468fc5b1ad1edac96b7b8d",
+      "bytes": 1192
+    },
+    {
+      "path": "controllers/lilygo-mini-e-paper-core/index.json",
+      "sha256": "14240086379ebac46d1c9af150de958a944ff51ca8692f1524ba8c63ce2c2d64",
+      "bytes": 1270
+    },
+    {
+      "path": "controllers/lilygo-t-01c3/index.json",
+      "sha256": "903dd0bfa2698d866c61d8e087ceb69600d0f304a903480032daee038b346839",
+      "bytes": 1160
+    },
+    {
+      "path": "controllers/lilygo-t-2can/index.json",
+      "sha256": "88adcd9ba5a28068e2d2615fbaa827f645c377335aab43cd1b15e0ce1b01c937",
+      "bytes": 1268
+    },
+    {
+      "path": "controllers/lilygo-t-a7608e-h/index.json",
+      "sha256": "de689670fd6df2d62cf6142d17cb4d7fffdf796add207bb027877455c8ac4458",
+      "bytes": 1218
+    },
+    {
+      "path": "controllers/lilygo-t-bao/index.json",
+      "sha256": "adaa6d926a5a78887d1e49d59ed2a8824edd352e600fb98539d2790afeadce96",
+      "bytes": 1273
+    },
+    {
+      "path": "controllers/lilygo-t-beam-1w/index.json",
+      "sha256": "6e8ed1bd7f97fe1a8e492a303be145bc3847c8ff3dc08286a9e592b85c02b1a0",
+      "bytes": 1283
+    },
+    {
+      "path": "controllers/lilygo-t-beam-bpf/index.json",
+      "sha256": "b31723788fd73ed56416828f347e47bce9d45488c9886207127c20719e6255ed",
+      "bytes": 1292
+    },
+    {
+      "path": "controllers/lilygo-t-beam-meshtastic/index.json",
+      "sha256": "9c2ee4fd2dfd813594d2e08807573994a000fcd961be97f003aad05099545de5",
+      "bytes": 1300
+    },
+    {
+      "path": "controllers/lilygo-t-beam-softrf/index.json",
+      "sha256": "69a9682e8e3da725ada052863d42a51ecd8ba2a79918a5cd6d51ed37652b1e77",
+      "bytes": 1268
+    },
+    {
+      "path": "controllers/lilygo-t-beam-supreme/index.json",
+      "sha256": "b396a6ccc40dc5b4ff475a4eeb2062d2029be33a111624640f70bbb335a50202",
+      "bytes": 1327
+    },
+    {
+      "path": "controllers/lilygo-t-beam-supreme-meshtastic/index.json",
+      "sha256": "cfc1aa88e49021d0398df222ce7b325f3eabf7d63f331b359f8ee4ba9a416f9e",
+      "bytes": 1330
+    },
+    {
+      "path": "controllers/lilygo-t-beam-v1-2/index.json",
+      "sha256": "287a6ecba2d2a2ec5eaafcab7c24d07e49523335bdb0d7417d89d3d3ba256d9f",
+      "bytes": 1694
+    },
+    {
+      "path": "controllers/lilygo-t-call-v1-4/index.json",
+      "sha256": "061256804f1306e2a76838aca7c18764a038cef4c5a86539348a004f1dd3eaa9",
+      "bytes": 1222
+    },
+    {
+      "path": "controllers/lilygo-t-camera-plus-s3/index.json",
+      "sha256": "dc6128e435c210e59f1788d446d532e27a3f4092fbcfaf68ee27e5ecf6ad9254",
+      "bytes": 1388
+    },
+    {
+      "path": "controllers/lilygo-t-camera-s3/index.json",
+      "sha256": "d0edbc79fc9d388028d8d126a8e144e10b20d9bdf2c459310f3f278c74e5fbb9",
+      "bytes": 1303
+    },
+    {
+      "path": "controllers/lilygo-t-can485/index.json",
+      "sha256": "2347483add9d4a9d402b53f3373f818c25778740781239b1ba5608b3df1b6834",
+      "bytes": 1233
+    },
+    {
+      "path": "controllers/lilygo-t-circle-s3/index.json",
+      "sha256": "a1020e1f838e8d9e52aea15c5dfdc928cc54cf4f914d4d2cda40e981eaa29114",
+      "bytes": 1286
+    },
+    {
+      "path": "controllers/lilygo-t-connect/index.json",
+      "sha256": "cd352c34c376a0cc61ffb0dbbe540a518901da1541dc9d65586a56a8f73f9312",
+      "bytes": 1294
+    },
+    {
+      "path": "controllers/lilygo-t-connect-pro/index.json",
+      "sha256": "222cdb69b0b81bfe9f4d908b8b67f3b49dbfa25c3075f0511bacd7e128449dfb",
+      "bytes": 1271
+    },
+    {
+      "path": "controllers/lilygo-t-deck/index.json",
+      "sha256": "7be1fa857a4002c0be26a33574b8c53446d49c1c9cfe78a60f2a43e70febf7bd",
+      "bytes": 1511
+    },
+    {
+      "path": "controllers/lilygo-t-deck-meshtastic/index.json",
+      "sha256": "4cd7f515f286589e3e816764083861ac686c51e7e5fc7b9ddcc42757473f0bd6",
+      "bytes": 1280
+    },
+    {
+      "path": "controllers/lilygo-t-deck-plus-1/index.json",
+      "sha256": "995d5e167acde553ccf17dec26513ab67756fd201ab5061a9f26c8d2cb352733",
+      "bytes": 1326
+    },
+    {
+      "path": "controllers/lilygo-t-deck-plus-meshtastic/index.json",
+      "sha256": "deda7ecd911d838215b00c9ac343e02662b2122189bfac9f6774000b9b1da949",
+      "bytes": 1320
+    },
+    {
+      "path": "controllers/lilygo-t-deck-pro/index.json",
+      "sha256": "2ae91a937acbfd7ff7a4cfc1fafc7b3b9475135409f70e33a6e38b8093011f0c",
+      "bytes": 1305
+    },
+    {
+      "path": "controllers/lilygo-t-deck-pro-meshtastic/index.json",
+      "sha256": "7ae48857dd1e535b91953ad0157fb1a97772cea42d4c7ea37aa3214ca74256e5",
+      "bytes": 1312
+    },
+    {
+      "path": "controllers/lilygo-t-display-amoled-lite/index.json",
+      "sha256": "f6671672f30bdb2a306e6bec2ef5cb1fa624764d2a5ae467ccdb3d812bf310ed",
+      "bytes": 1394
+    },
+    {
+      "path": "controllers/lilygo-t-display-bar/index.json",
+      "sha256": "69b486f4ac4bc3a07584cc12bcd45805a62f1b2cc685b9feac5eb8f1d037dc4f",
+      "bytes": 1328
+    },
+    {
+      "path": "controllers/lilygo-t-display-keyboard/index.json",
+      "sha256": "5550d62ee046f873da90033fce6efb995174c15cdcd206db64d0dddc4f15e3f5",
+      "bytes": 1297
+    },
+    {
+      "path": "controllers/lilygo-t-display-p4/index.json",
+      "sha256": "738d387066a32d7f58aa74f84a0ecaeac032c09968e587886e44132e5dbdef4a",
+      "bytes": 1373
+    },
+    {
+      "path": "controllers/lilygo-t-display-s3/index.json",
+      "sha256": "d1cf958a28da1351cbfefb435b6f8275fa31a95a5696c766ed41e41b13713020",
+      "bytes": 1581
+    },
+    {
+      "path": "controllers/lilygo-t-display-s3-amoled/index.json",
+      "sha256": "dd844795b2776c1b1772bed6b10b821bc4e2304c1b338f71d7d5dfff0573920b",
+      "bytes": 1389
+    },
+    {
+      "path": "controllers/lilygo-t-display-s3-amoled-1-64/index.json",
+      "sha256": "ab6a36984d100007da08aa8b3b3110e1c44de8554e266597170ad3a5d2c3f8cb",
+      "bytes": 1435
+    },
+    {
+      "path": "controllers/lilygo-t-display-s3-amoled-plus/index.json",
+      "sha256": "b7c8abfe028a87d6ec1f5d909359ebd9bb3f289c849fee66344d96884fda4f59",
+      "bytes": 1420
+    },
+    {
+      "path": "controllers/lilygo-t-display-s3-long/index.json",
+      "sha256": "ea85d114adca1fc26a495d9668a4cd4298acf8d3c2a78468ac4364de19495f21",
+      "bytes": 1357
+    },
+    {
+      "path": "controllers/lilygo-t-display-s3-pro/index.json",
+      "sha256": "ec8cb01dc234c450e70436660837e1dc181512376648976fed31a5cd9d13668c",
+      "bytes": 1348
+    },
+    {
+      "path": "controllers/lilygo-t-display-s3-pro-external/index.json",
+      "sha256": "e13a12601714b5c8b5a04a7c3bc06445c62c6af958c2f765b6926444ec499a2f",
+      "bytes": 1330
+    },
+    {
+      "path": "controllers/lilygo-t-display-s3-pro-lr1121/index.json",
+      "sha256": "9a0f5d6de34051dc239d847d2487adec4877924f695dc860e2ac13a403332dd3",
+      "bytes": 1337
+    },
+    {
+      "path": "controllers/lilygo-t-dongle-c5/index.json",
+      "sha256": "a871605659beda36d0150137ddeb86f9bda009d49102450057166a1d34498589",
+      "bytes": 1345
+    },
+    {
+      "path": "controllers/lilygo-t-dongle-esp32-s2-1-14-inch-lcd-board/index.json",
+      "sha256": "70cf51099f65158a456071fdf0f2490f068d644873a21afce28a43cfbc4c62b9",
+      "bytes": 1517
+    },
+    {
+      "path": "controllers/lilygo-t-dongle-s3/index.json",
+      "sha256": "b0be096eddfa79cfcf8c5fc810150ccc138c71a36eee1d80ba74422e77de4211",
+      "bytes": 1303
+    },
+    {
+      "path": "controllers/lilygo-t-embed/index.json",
+      "sha256": "a93070dfeeefa1d6d84de48e2cd0a4a12f39b725c20d80f597f844e214d9824e",
+      "bytes": 1335
+    },
+    {
+      "path": "controllers/lilygo-t-embed-cc1101/index.json",
+      "sha256": "a42fc887e534b59f24c1a7693e39865265485f813e5f70d1464a0f23def716cc",
+      "bytes": 1628
+    },
+    {
+      "path": "controllers/lilygo-t-embed-cc1101-plus/index.json",
+      "sha256": "76c1197f006ca06614a79b2abe0c4ea44ce6a1b07eb5fd97e0a5aa474c2c7dd2",
+      "bytes": 1374
+    },
+    {
+      "path": "controllers/lilygo-t-embed-si4732/index.json",
+      "sha256": "3b29d9726cd0641045f10b68a5500431d1158c234c38e152bc080ab9637f65ae",
+      "bytes": 1350
+    },
+    {
+      "path": "controllers/lilygo-t-encoder-esp32/index.json",
+      "sha256": "55629122f7906d736dce97b4141ac45112d8aa27c1dd0905f9be8ce6eca9388c",
+      "bytes": 1304
+    },
+    {
+      "path": "controllers/lilygo-t-encoder-pro/index.json",
+      "sha256": "6c8a8ccbb49cc2d8459e53f379e37946bdda4643da98201971881bbda01bee5b",
+      "bytes": 1356
+    },
+    {
+      "path": "controllers/lilygo-t-energy-s3/index.json",
+      "sha256": "1a79f3af433ce5a4db4c4d2e9bf661b5080ac43506436793bed9c124e7534581",
+      "bytes": 1261
+    },
+    {
+      "path": "controllers/lilygo-t-eth-elite-1/index.json",
+      "sha256": "ff64f1dc83388f55a702a83f18d2dfc733c9d6e82150874a3d8e7f68b2346fac",
+      "bytes": 1226
+    },
+    {
+      "path": "controllers/lilygo-t-eth-lite/index.json",
+      "sha256": "9d43d401dbffdf426a4e5a4d0e024a8d831893356ea8352c253ec8600d763e6f",
+      "bytes": 1213
+    },
+    {
+      "path": "controllers/lilygo-t-fpga/index.json",
+      "sha256": "56ed885a3b141964f468dcf3ddba970e512a01e7e3af2e396a92117bd93e763f",
+      "bytes": 1159
+    },
+    {
+      "path": "controllers/lilygo-t-glass/index.json",
+      "sha256": "191e7c7202c1ffe05174f4c6c9f65895562f609c11af8446c69013c0f8ccdfec",
+      "bytes": 1270
+    },
+    {
+      "path": "controllers/lilygo-t-higrow/index.json",
+      "sha256": "3726a8716b4e5fee542290247972a642087bb5fd0999b7fe29c79c6f304151af",
+      "bytes": 1208
+    },
+    {
+      "path": "controllers/lilygo-t-hmi/index.json",
+      "sha256": "17675b97e8f289464819833ffe1676b7ff89fe31e972065159cc357089613e6e",
+      "bytes": 1227
+    },
+    {
+      "path": "controllers/lilygo-t-internet-com/index.json",
+      "sha256": "75c717c42eea9820bdf78ec4f04b80183cf481a7658307eae331c55bfef39c22",
+      "bytes": 1273
+    },
+    {
+      "path": "controllers/lilygo-t-journal/index.json",
+      "sha256": "9349929c8bea3ca8e08b7b1e46ef4ed664f7da9b60ec5e83c0eb668d286591ca",
+      "bytes": 1236
+    },
+    {
+      "path": "controllers/lilygo-t-keyboard-s3-pro/index.json",
+      "sha256": "643a7cf2f3675a445640ffbe656c4c845aa23916c59af381b691783e36f63d40",
+      "bytes": 1368
+    },
+    {
+      "path": "controllers/lilygo-t-knob/index.json",
+      "sha256": "c343d0e19f76e8a53d1505ae5898c0cb7261c1abd2eea74e2acc78945ac443f8",
+      "bytes": 1255
+    },
+    {
+      "path": "controllers/lilygo-t-lion/index.json",
+      "sha256": "f5deeb6c83eb5a486489ca1829f0d42a6e35910f5cc61106bcf49802b4c32741",
+      "bytes": 1212
+    },
+    {
+      "path": "controllers/lilygo-t-lite-w5500/index.json",
+      "sha256": "9758b6e0c6a55ac19e9ce8ab2c0285a32f6427429097149a8418546c2ae342c1",
+      "bytes": 1260
+    },
+    {
+      "path": "controllers/lilygo-t-lora-c6/index.json",
+      "sha256": "173768ceb91b4ac4a0e7588c2a5bb28b40c6e20812878db9f8b1b35a603b4659",
+      "bytes": 1202
+    },
+    {
+      "path": "controllers/lilygo-t-lora-dual/index.json",
+      "sha256": "774828b0e1edcb93dd986b91999349079979f9746508cfbd13d1dea25a12bf67",
+      "bytes": 1218
+    },
+    {
+      "path": "controllers/lilygo-t-lora-pager/index.json",
+      "sha256": "abfed86064d8faea4f6831e41a2019c05ef9a4529adad745d3a259fc3e727bb8",
+      "bytes": 1345
+    },
+    {
+      "path": "controllers/lilygo-t-lora-pager-meshtastic/index.json",
+      "sha256": "1087a9c430410a5336a9a090420d8a265f7d1764d4a88eeb3fd2b2987b1ea423",
+      "bytes": 1350
+    },
+    {
+      "path": "controllers/lilygo-t-micro32-s3/index.json",
+      "sha256": "9fdad14e8d434adb1f4b71c21bf84834a1c14a627a5aeaf145170bc6c89a029a",
+      "bytes": 1206
+    },
+    {
+      "path": "controllers/lilygo-t-mini-epaper-s3/index.json",
+      "sha256": "54b81ede25bce855f77bfcc6cf5980b5b4f51ce1bc0878c9ffbb7d789c8cadf2",
+      "bytes": 1285
+    },
+    {
+      "path": "controllers/lilygo-t-panel-s3/index.json",
+      "sha256": "9e97203a4d002875a8b79abfad063caa9827b4ab682bf9b58a3ee1520165ba89",
+      "bytes": 1345
+    },
+    {
+      "path": "controllers/lilygo-t-pico/index.json",
+      "sha256": "8f548f626d759a1226e757b2d1af434ad26a97b34e9cfbd76faf01cd2c4ad9f2",
+      "bytes": 1255
+    },
+    {
+      "path": "controllers/lilygo-t-poe-pro/index.json",
+      "sha256": "7a746d03b52a6e4eb26aecd86d529731dfd77bda4accbd94bb776ec4fcc12db3",
+      "bytes": 1217
+    },
+    {
+      "path": "controllers/lilygo-t-qt-c6/index.json",
+      "sha256": "6edd11fb8809a4405ed24aa4115e6daf17ec5ae3544ddf69c20bd715fba1ef6e",
+      "bytes": 1197
+    },
+    {
+      "path": "controllers/lilygo-t-qt-pro/index.json",
+      "sha256": "395eb89e34a084a6b7548d67c8fa7fbe1f2975ced8f80a3faf07a341fb0e18db",
+      "bytes": 1276
+    },
+    {
+      "path": "controllers/lilygo-t-relay/index.json",
+      "sha256": "b951031891203c33135b5bce4c4171b2899c61c13bf83cddb92af48335f52906",
+      "bytes": 1221
+    },
+    {
+      "path": "controllers/lilygo-t-relay-5v-8-channel-relay/index.json",
+      "sha256": "3b777f31ad161b77b898b1703fe886b71d562910d7ca3d7456c85aab73322071",
+      "bytes": 1352
+    },
+    {
+      "path": "controllers/lilygo-t-relay-s3/index.json",
+      "sha256": "cc67fb9e62ed973ab510049b9e825b110f1d620e3be151999d7b4a1980f777d8",
+      "bytes": 1273
+    },
+    {
+      "path": "controllers/lilygo-t-rgb/index.json",
+      "sha256": "7e76730a189d69edef2b27b402b4999ca4083d39c5a4682bcdb8796b732472e3",
+      "bytes": 1226
+    },
+    {
+      "path": "controllers/lilygo-t-rs-s3/index.json",
+      "sha256": "a517da38ea25027caa735635e1c22d3c98c1482b7af8db7fdc33157f806e7fa8",
+      "bytes": 1244
+    },
+    {
+      "path": "controllers/lilygo-t-sim-7670g-s3/index.json",
+      "sha256": "8bf434b7d3ee9b2c3d0c170371fe08442121cfe56639ce3f59360dc5388a0bff",
+      "bytes": 1252
+    },
+    {
+      "path": "controllers/lilygo-t-sim-a7670e/index.json",
+      "sha256": "42b01b901634f392cd950967e4b76d23252d1348a95722ade3deadc7d2f75c4d",
+      "bytes": 1276
+    },
+    {
+      "path": "controllers/lilygo-t-sim7000g/index.json",
+      "sha256": "f3d8f6f86cb85a86c8f40e11b592db8e0da2c6af9a6d80488299195d139babd8",
+      "bytes": 1272
+    },
+    {
+      "path": "controllers/lilygo-t-sim7070g/index.json",
+      "sha256": "0adcccabd210aa908194bced8365b27c298e2e428505de12463f56594bfc8599",
+      "bytes": 1224
+    },
+    {
+      "path": "controllers/lilygo-t-sim7080-s3/index.json",
+      "sha256": "bbf5b679b1a649f22799ce36d69eac93523f924707a92af7a6e60680b57a3e6a",
+      "bytes": 1229
+    },
+    {
+      "path": "controllers/lilygo-t-sim7600/index.json",
+      "sha256": "07e3129fea032d77645023deb0d9ff954cd240d5bb8b642006b822877266f5f9",
+      "bytes": 1266
+    },
+    {
+      "path": "controllers/lilygo-t-sim7600e/index.json",
+      "sha256": "4c7c981785f1f8ed180e9f942f6e3d8aa1770a37193f972a6b60a36d360502d2",
+      "bytes": 1241
+    },
+    {
+      "path": "controllers/lilygo-t-sim7600e-l1/index.json",
+      "sha256": "5f93eb5fd0b0c4061842839ac5a71140c422cc0b23c7ac6997070cb168de8f9a",
+      "bytes": 1262
+    },
+    {
+      "path": "controllers/lilygo-t-simcam/index.json",
+      "sha256": "a202085d810c1b9e4005c8350f5ad91013c4516141f4cab5bfd47deea6571a8c",
+      "bytes": 1194
+    },
+    {
+      "path": "controllers/lilygo-t-touch-bar/index.json",
+      "sha256": "3e33e5a7fa26300530313699a76e12b60c7a6480a39703ae450ff7c34347e35f",
+      "bytes": 1232
+    },
+    {
+      "path": "controllers/lilygo-t-track/index.json",
+      "sha256": "abe23a934c244f73fabe4c256720999e9a27df5f23cf41478b72996f90c16153",
+      "bytes": 1187
+    },
+    {
+      "path": "controllers/lilygo-t-tv/index.json",
+      "sha256": "d709a63f3b51ae6849b74da7a738b36a554c3d56e7a61efc88bfbaa4d15624c4",
+      "bytes": 1230
+    },
+    {
+      "path": "controllers/lilygo-t-twr/index.json",
+      "sha256": "52360e3403a53e5b5d8af8113771d2987877b4393677bdfe617af959cd123f2b",
+      "bytes": 1231
+    },
+    {
+      "path": "controllers/lilygo-t-twr-plus/index.json",
+      "sha256": "81056d2436c0ce326332ac2908cc839e189562cfb627ce4dfd1d989111efe5b3",
+      "bytes": 1326
+    },
+    {
+      "path": "controllers/lilygo-t-twr-rev2-1/index.json",
+      "sha256": "b43ed32ec2b7e314c0be28d85e90dbdc7ae2b81ab463339c9b30b4e836948d59",
+      "bytes": 1325
+    },
+    {
+      "path": "controllers/lilygo-t-vending/index.json",
+      "sha256": "7fd61b8999e3a086c9e43412a8dcf3d12a8bbdd2a8debe8f2c088c49ffc1cbcc",
+      "bytes": 1217
+    },
+    {
+      "path": "controllers/lilygo-t-watch-2021/index.json",
+      "sha256": "848432ac4e49bf761719aa3584cef93a5c4a30a029c1b2176adae240e9557075",
+      "bytes": 1348
+    },
+    {
+      "path": "controllers/lilygo-t-watch-s3/index.json",
+      "sha256": "be8f2384b1965ba8ad24dcdd78c044442d91bbfc9507fe4f29cdfd0aa9f24f7e",
+      "bytes": 1693
+    },
+    {
+      "path": "controllers/lilygo-t-watch-s3-plus/index.json",
+      "sha256": "8e3f9d46dbe487d954f48d392c6ace0b03d42b2e80b2c5ccc361280440cd2fea",
+      "bytes": 1337
+    },
+    {
+      "path": "controllers/lilygo-t-watch-ultra/index.json",
+      "sha256": "a60bddfed26045e31528d4ec464848cbd219207bc81ccbf9d6303b4a25896944",
+      "bytes": 1343
+    },
+    {
+      "path": "controllers/lilygo-t-weigh/index.json",
+      "sha256": "340f2ab79f1e0c387730d78c8f3b43425af2baa67ac71a83d03604aa39bb1a28",
+      "bytes": 1256
+    },
+    {
+      "path": "controllers/lilygo-t-wrist-e-paper-1-54-inch-display/index.json",
+      "sha256": "22b7e5211695197fe2282fd471656dd87ecf4402bbf46bf1a5a3c4565b577473",
+      "bytes": 1442
+    },
+    {
+      "path": "controllers/lilygo-t-zigbee-esp32-c3-tlsr8258/index.json",
+      "sha256": "1af32143b8f7185507dca4d16adb605bd61c14884207f053ac83f495fdc53919",
+      "bytes": 1264
+    },
+    {
+      "path": "controllers/lilygo-t3-s3-lr1121/index.json",
+      "sha256": "098a4c898ade40f5a942c4ecb3f8562eb0ddddbb92d12be2423ee153df6ae28f",
+      "bytes": 1305
+    },
+    {
+      "path": "controllers/lilygo-t3-s3-meshtastic/index.json",
+      "sha256": "c6d677e46e509b8d6ac641b0940172052ecb4ff007352cdd7c993a0cdf7062e4",
+      "bytes": 1265
+    },
+    {
+      "path": "controllers/lilygo-t3-s3-mvsr/index.json",
+      "sha256": "2c84c4b1b2fd04c7aab50029b8d54597cd461e93740fa3525f23a71a168b18a8",
+      "bytes": 1254
+    },
+    {
+      "path": "controllers/lilygo-t3-s3-v1-3/index.json",
+      "sha256": "e4745d7dc8ae56e18b3f7c1e96aa45e264addbd8be2fd6c4f01351839cb06b52",
+      "bytes": 1287
+    },
+    {
+      "path": "controllers/lilygo-t3-tcxo/index.json",
+      "sha256": "4a6c8794c1eeaf59a0f21a58ff4757c32ef879bc07ebfbf208f62d145d5bb662",
+      "bytes": 1236
+    },
+    {
+      "path": "controllers/lilygo-t3s3-v1-0/index.json",
+      "sha256": "ea09062f485013048081e76179c0c0780bb2b2725f05c11fc925822e25a3fd88",
+      "bytes": 1266
+    },
+    {
+      "path": "controllers/lilygo-t4-s3/index.json",
+      "sha256": "2aa002f8adff22a7bd1e9ef93146202c96985ea3aa8b7fdda36038a8cf44fd98",
+      "bytes": 1268
+    },
+    {
+      "path": "controllers/lilygo-t5-2-13inch-e-paper/index.json",
+      "sha256": "fba37e3ba86614baebf04b30ffa14e6df1270d06f76ec81e470c4f94f8e5090a",
+      "bytes": 1331
+    },
+    {
+      "path": "controllers/lilygo-t5-4-7-inch-e-paper-v2-3/index.json",
+      "sha256": "1249fdf9103984dbda1e3e6a1bfa03336664a08c9a1c91a08e01659b295af271",
+      "bytes": 1297
+    },
+    {
+      "path": "controllers/lilygo-t5-e-paper-s3-pro/index.json",
+      "sha256": "c83e374f51826566987c81932065fdb0d071e64de2141d44e153adc99be7ae8b",
+      "bytes": 1377
+    },
+    {
+      "path": "controllers/lilygo-t5-v2-3-1/index.json",
+      "sha256": "94419c8c65cb99f9585515e43c77e0d4fd2408aa8e558528f5037650654b2f4c",
+      "bytes": 1521
+    },
+    {
+      "path": "controllers/lilygo-t5s-2-7inch-e-paper/index.json",
+      "sha256": "9ae5cf2a83127aa69e8f23d0eeb20bb05a96132b59360a7915cfc1116b625d03",
+      "bytes": 1332
+    },
+    {
+      "path": "controllers/lilygo-t7-c5/index.json",
+      "sha256": "fd400f883604c911d87cdf4a895bfdac42e0db906043d4033a84e9175459b1f2",
+      "bytes": 1235
+    },
+    {
+      "path": "controllers/lilygo-t7-c6/index.json",
+      "sha256": "5625888bf1a4a3eb46f2ff5a5252a47a37ea2be295f68e5dea20238ace936add",
+      "bytes": 1239
+    },
+    {
+      "path": "controllers/lilygo-t7-s3/index.json",
+      "sha256": "db1ae3e1905ff23e2aa41648e2e58066bfe610720b0654f653b7b8032e4d97eb",
+      "bytes": 1173
+    },
+    {
+      "path": "controllers/lilygo-t7-v1-3-mini-32-esp32/index.json",
+      "sha256": "f416d95f71e14ae656aa8553151e6253e7a34dcb3229d5019a19ea9d7bbe31b1",
+      "bytes": 1275
+    },
+    {
+      "path": "controllers/lilygo-t8-c3/index.json",
+      "sha256": "899e77856f87cd3c98750e7fb6f03f45050906df1706e3207806732cf2f6c95f",
+      "bytes": 1310
+    },
+    {
+      "path": "controllers/lilygo-ts-s3-epaper/index.json",
+      "sha256": "dab08be476585f9d8186ef9db9bf51342822ecce6c531189f68fad3a1eea853b",
+      "bytes": 1245
+    },
+    {
+      "path": "controllers/lilygo-ttgo-t-display/index.json",
+      "sha256": "6df24ed52ad08531971900e419f31d96d0871849540a183790435a031454e729",
+      "bytes": 1589
+    },
+    {
+      "path": "controllers/lilygo-watch-keyboard-c3-v1-0/index.json",
+      "sha256": "1c2bf9d6e3836ff51ee527f373891235447fba6282c6c59b7a4047342701aadb",
+      "bytes": 1765
+    },
+    {
+      "path": "shared/model-owners.json",
+      "sha256": "d47ab8f46afdfa3d16453739aa6049f89fc0f0de2ce0636c899683118d7c5564",
+      "bytes": 17004
+    }
+  ]
+}

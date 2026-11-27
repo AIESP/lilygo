@@ -1,0 +1,45 @@
+{
+  "id": "lilygo-t-display-s3-amoled",
+  "name": "LILYGO T-Display S3 AMOLED",
+  "sku": "T-Display S3 AMOLED",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "lilygo-t-display-s3-amoled"
+  ],
+  "knowledgeUrl": "./knowledge/lilygo-t-display-s3-amoled.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "lilygo-t-display-s3-amoled",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "diagnostic",
+    "touch": true
+  },
+  "sources": [
+    {
+      "title": "LILYGO 官方设备文档",
+      "url": "https://wiki.lilygo.cc/products/t-display-series/t-display-s3-amoled/",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "title": "LILYGO Spark 固定提交产品目录",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "checkedAt": "2026-10-28"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/lilygo-t-display-s3-amoled/model.json",
+    "status": "partial",
+    "basis": "manufacturer-cad",
+    "mode": "manufacturer-cad",
+    "notes": "官方 CAD 部分模型；版本、单位、未知内部和显示/键帽估计见来源说明。"
+  },
+  "defaultFirmwareId": "lilygo-t-display-s3-amoled-official-factory"
+}

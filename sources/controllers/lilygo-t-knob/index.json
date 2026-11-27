@@ -1,0 +1,44 @@
+{
+  "id": "lilygo-t-knob",
+  "name": "LILYGO T-Knob",
+  "sku": "T-Knob",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "lilygo-t-knob"
+  ],
+  "knowledgeUrl": "./knowledge/lilygo-t-knob.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "lilygo-t-knob",
+    "flashMb": 4,
+    "psramMb": 0,
+    "status": "diagnostic"
+  },
+  "sources": [
+    {
+      "title": "LILYGO 官方设备文档",
+      "url": "https://wiki.lilygo.cc/products/other/t-knob/",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "title": "LILYGO Spark 固定提交产品目录",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "checkedAt": "2026-10-28"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/lilygo-t-knob/model.json",
+    "status": "partial",
+    "basis": "manufacturer-cad",
+    "mode": "manufacturer-cad",
+    "notes": "官方 CAD 局部预览：H718 assembly dated 2024-08-09；缺失部分和调试面板位置见模型来源。"
+  },
+  "defaultFirmwareId": "lilygo-t-knob-official-sources"
+}

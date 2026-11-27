@@ -1,0 +1,54 @@
+{
+  "id": "lilygo-watch-keyboard-c3-v1-0",
+  "name": "LILYGO Watch-Keyboard-C3 V1.0",
+  "sku": "Watch-Keyboard-C3 V1.0",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "lilygo-watch-keyboard-c3-v1-0"
+  ],
+  "knowledgeUrl": "./knowledge/lilygo-watch-keyboard-c3-v1-0.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers",
+    "accessories"
+  ],
+  "roleBasis": {
+    "roles": [
+      "controllers",
+      "accessories"
+    ],
+    "basis": "现有硬件版次记录明确为带 ESP32-C3 的 Watch 键盘配件；保留其独立 MCU 调试入口，同时增加素材层的配件索引，不新增运行时配件定义或键盘行为。",
+    "references": [
+      "web/platform/knowledge/lilygo-watch-keyboard-c3-v1-0.json"
+    ],
+    "sourceUrl": "https://lilygo.cc/products/watch-keyboard-c3-v1-0"
+  },
+  "runtime": {
+    "board": "lilygo-watch-keyboard-c3-v1-0",
+    "flashMb": 4,
+    "psramMb": 0,
+    "status": "diagnostic",
+    "flashMbBasis": "simulation",
+    "psramMbBasis": "simulation"
+  },
+  "sources": [
+    {
+      "title": "LILYGO 官方设备文档",
+      "url": "https://lilygo.cc/products/watch-keyboard-c3-v1-0",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "title": "LILYGO Spark 固定提交产品目录",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "checkedAt": "2026-10-28"
+    }
+  ],
+  "model": {
+    "type": "source-derived",
+    "url": "./assets/lilygo-watch-keyboard-c3-v1-0/model.json",
+    "status": "partial",
+    "basis": "photo-derived",
+    "mode": "photo-derived",
+    "notes": "官方多视图照片轮廓粗模；厚度、绝对尺度及实体屏幕位置未标定。"
+  }
+}

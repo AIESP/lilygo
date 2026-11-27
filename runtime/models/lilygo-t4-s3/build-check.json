@@ -1,0 +1,28 @@
+{
+  "productId": "lilygo-t4-s3",
+  "modelSha256": "4fb23be0e5d0a9a096fc9c910c71af11b202d752f82dbf5d553f637d348a05fb",
+  "geometrySha256": "1ba0f70cbb4384b36ff07ab3e333d02b2ff16acc32d02cbbe96210c51c970592",
+  "storedGeometrySha256": "4d6e76ac647f9c5f390be04347c57c2522518fb389e66c36c6cf6ab6ce1e7af2",
+  "storedGeometryBytes": 1291998,
+  "expandedGeometryBytes": 6066144,
+  "binaryCompression": "gzip",
+  "mode": "manufacturer-cad",
+  "partCount": 21,
+  "triangleCount": 84252,
+  "maxFloat32ExportErrorMm": 1.787523189022977e-06,
+  "geometryBoundsMm": [
+    [
+      -23.459999084472656,
+      -39.619998931884766,
+      -6.2750043869018555
+    ],
+    [
+      23.459999084472656,
+      29.6200008392334,
+      6.2750043869018555
+    ]
+  ],
+  "exportPassed": true,
+  "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
+  "runtimeValidation": false
+}

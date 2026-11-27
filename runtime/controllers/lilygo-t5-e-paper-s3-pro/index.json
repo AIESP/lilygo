@@ -1,0 +1,45 @@
+{
+  "id": "lilygo-t5-e-paper-s3-pro",
+  "name": "LILYGO T5 E-Paper S3 Pro",
+  "sku": "T5 E-Paper S3 Pro",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "lilygo-t5-e-paper-s3-pro"
+  ],
+  "knowledgeUrl": "./knowledge/lilygo-t5-e-paper-s3-pro.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "lilygo-t5-e-paper-s3-pro",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "diagnostic",
+    "touch": false
+  },
+  "sources": [
+    {
+      "title": "LILYGO 官方设备文档",
+      "url": "https://wiki.lilygo.cc/products/t5-series/t5-e-paper-s3-pro/",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "title": "LILYGO Spark 固定提交产品目录",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "checkedAt": "2026-10-28"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/lilygo-t5-e-paper-s3-pro/model.json",
+    "status": "partial",
+    "basis": "manufacturer-cad",
+    "mode": "manufacturer-cad",
+    "notes": "厂商 H752 STEP 装配，实时屏幕按 ED047TC1 尺寸和正面照片定位。可分开查看并复位。"
+  },
+  "defaultFirmwareId": "lilygo-t5-e-paper-s3-pro-official-factory"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "lilygo-t4-s3",
+  "name": "LILYGO T4 S3",
+  "sku": "T4 S3",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "lilygo-t4-s3"
+  ],
+  "knowledgeUrl": "./knowledge/lilygo-t4-s3.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "lilygo-t4-s3",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "diagnostic",
+    "touch": true
+  },
+  "sources": [
+    {
+      "title": "LILYGO 官方设备文档",
+      "url": "https://wiki.lilygo.cc/products/t4-series/t4-s3/",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "title": "LILYGO Spark 固定提交产品目录",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "checkedAt": "2026-10-28"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/lilygo-t4-s3/model.json",
+    "status": "partial",
+    "basis": "manufacturer-cad",
+    "mode": "manufacturer-cad",
+    "notes": "厂商带外壳的装配参考，屏幕、板卡与外壳按 STEP 原位显示。可分开查看并复位。"
+  },
+  "defaultFirmwareId": "lilygo-t4-s3-official-factory"
+}

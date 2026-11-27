@@ -1,0 +1,45 @@
+{
+  "id": "lilygo-t-watch-ultra",
+  "name": "LILYGO T-Watch Ultra",
+  "sku": "T-Watch Ultra",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "lilygo-t-watch-ultra"
+  ],
+  "knowledgeUrl": "./knowledge/lilygo-t-watch-ultra.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "lilygo-t-watch-ultra",
+    "flashMb": 16,
+    "psramMb": 8,
+    "status": "diagnostic",
+    "touch": false
+  },
+  "sources": [
+    {
+      "title": "LILYGO 官方设备文档",
+      "url": "https://wiki.lilygo.cc/products/t-watch-series/t-watch-ultra/",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "title": "LILYGO Spark 固定提交产品目录",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "checkedAt": "2026-10-28"
+    }
+  ],
+  "model": {
+    "type": "source-derived",
+    "url": "./assets/lilygo-t-watch-ultra/model.json",
+    "status": "partial",
+    "basis": "photo-derived",
+    "mode": "photo-derived",
+    "notes": "官方尺寸图与多角度照片重建的表壳粗模；实时显示窗口、内部 UNKNOWN；表带未建模。"
+  },
+  "defaultFirmwareId": "lilygo-t-watch-ultra-official-factory"
+}

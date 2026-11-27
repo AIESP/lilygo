@@ -1,0 +1,28 @@
+{
+  "productId": "lilygo-t-lora-pager-meshtastic",
+  "modelSha256": "67c36a7f828d444f9527daf822b9d7b4bd4fb0aa067184eda8228ef03f0de6bf",
+  "geometrySha256": "2d8cfbf62934f11276537a93cfe392492f40e808b240cdc1230d6ed4d957c0b0",
+  "storedGeometrySha256": "598c4d7a455a5d32d0bf51541f1e9c16f248c8c29b14c2afc1f6af3129f50c79",
+  "storedGeometryBytes": 476242,
+  "expandedGeometryBytes": 2114640,
+  "binaryCompression": "gzip",
+  "mode": "manufacturer-cad",
+  "partCount": 40,
+  "triangleCount": 29370,
+  "maxFloat32ExportErrorMm": 3.0059814548621944e-06,
+  "geometryBoundsMm": [
+    [
+      -44.70000076293945,
+      -32.35121154785156,
+      -20.136295318603516
+    ],
+    [
+      44.70000076293945,
+      73.76325225830078,
+      3.0212347507476807
+    ]
+  ],
+  "exportPassed": true,
+  "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
+  "runtimeValidation": false
+}

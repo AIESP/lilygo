@@ -1,0 +1,54 @@
+{
+  "id": "lilygo-t-beam-v1-2",
+  "name": "LILYGO T-Beam V1.2 · SX1276",
+  "sku": "T-Beam V1.2 SX1276 868/915MHz",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "lilygo-t-beam-v1-2"
+  ],
+  "knowledgeUrl": "./knowledge/lilygo-t-beam-v1-2.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "lilygo-t-beam-v1-2",
+    "flashMb": 4,
+    "psramMb": 8,
+    "status": "partial",
+    "touch": false
+  },
+  "sources": [
+    {
+      "title": "LILYGO 官方产品文档",
+      "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "title": "LILYGO 官方仓库说明",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/README.MD",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "title": "LILYGO 官方固件说明",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/firmware/README.MD",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "title": "官方原理图",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/schematic/LilyGo_TBeam_V1.2.pdf",
+      "checkedAt": "2026-10-28"
+    }
+  ],
+  "model": {
+    "type": "source-derived",
+    "url": "./assets/lilygo-t-beam-v1-2/model.json",
+    "status": "partial",
+    "basis": "photo-proxy",
+    "notes": "有限照片预览，UNKNOWN PCB；不是V1.2厂家CAD。"
+  },
+  "defaultFirmwareId": "lilygo-t-beam-v1-2-factory"
+}

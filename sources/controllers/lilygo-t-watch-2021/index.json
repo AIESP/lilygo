@@ -1,0 +1,46 @@
+{
+  "id": "lilygo-t-watch-2021",
+  "name": "LILYGO T-Watch 2021",
+  "sku": "T-Watch 2021",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "lilygo-t-watch-2021"
+  ],
+  "knowledgeUrl": "./knowledge/lilygo-t-watch-2021.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "lilygo-t-watch-2021",
+    "flashMb": 4,
+    "psramMb": 0,
+    "status": "diagnostic",
+    "flashMbBasis": "simulation",
+    "psramMbBasis": "simulation",
+    "touch": false
+  },
+  "sources": [
+    {
+      "title": "LILYGO 官方设备文档",
+      "url": "https://wiki.lilygo.cc/products/t-watch-series/t-watch-2021/",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "title": "LILYGO Spark 固定提交产品目录",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "checkedAt": "2026-10-28"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/lilygo-t-watch-2021/model.json",
+    "status": "partial",
+    "basis": "manufacturer-cad",
+    "mode": "manufacturer-cad",
+    "notes": "官方 CAD 局部预览：T-WATCH-2021 assembly; not S3/Ultra；缺失部分和调试面板位置见模型来源。"
+  }
+}

@@ -1,0 +1,896 @@
+{
+  "lilygo-a-t-pcie": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-a-t-pcie"
+    }
+  ],
+  "lilygo-esp32-oled-v3-0": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-esp32-oled-v3-0"
+    }
+  ],
+  "lilygo-esp32-s2": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-esp32-s2"
+    }
+  ],
+  "lilygo-esp32-s2-woor": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-esp32-s2-woor"
+    }
+  ],
+  "lilygo-helium-t-beam": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-helium-t-beam"
+    }
+  ],
+  "lilygo-lora-v1-0-kit": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-lora-v1-0-kit"
+    }
+  ],
+  "lilygo-lora-v1-3": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-lora-v1-3"
+    }
+  ],
+  "lilygo-lora3": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-lora3"
+    }
+  ],
+  "lilygo-mini-e-paper-core": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-mini-e-paper-core"
+    }
+  ],
+  "lilygo-t-01c3": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-01c3"
+    }
+  ],
+  "lilygo-t-2can": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-2can"
+    }
+  ],
+  "lilygo-t-a7608e-h": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-a7608e-h"
+    }
+  ],
+  "lilygo-t-bao": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-bao"
+    }
+  ],
+  "lilygo-t-beam-1w": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-beam-1w"
+    }
+  ],
+  "lilygo-t-beam-bpf": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-beam-bpf"
+    }
+  ],
+  "lilygo-t-beam-meshtastic": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-beam-meshtastic"
+    }
+  ],
+  "lilygo-t-beam-softrf": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-beam-softrf"
+    }
+  ],
+  "lilygo-t-beam-supreme": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-beam-supreme"
+    }
+  ],
+  "lilygo-t-beam-supreme-meshtastic": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-beam-supreme-meshtastic"
+    }
+  ],
+  "lilygo-t-beam-v1-2": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-beam-v1-2"
+    }
+  ],
+  "lilygo-t-call-v1-4": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-call-v1-4"
+    }
+  ],
+  "lilygo-t-camera-plus-s3": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-camera-plus-s3"
+    }
+  ],
+  "lilygo-t-camera-s3": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-camera-s3"
+    }
+  ],
+  "lilygo-t-can485": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-can485"
+    }
+  ],
+  "lilygo-t-circle-s3": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-circle-s3"
+    }
+  ],
+  "lilygo-t-connect": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-connect"
+    }
+  ],
+  "lilygo-t-connect-pro": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-connect-pro"
+    }
+  ],
+  "lilygo-t-deck": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-deck"
+    }
+  ],
+  "lilygo-t-deck-meshtastic": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-deck-meshtastic"
+    }
+  ],
+  "lilygo-t-deck-plus-1": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-deck-plus-1"
+    }
+  ],
+  "lilygo-t-deck-plus-meshtastic": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-deck-plus-meshtastic"
+    }
+  ],
+  "lilygo-t-deck-pro": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-deck-pro"
+    }
+  ],
+  "lilygo-t-deck-pro-meshtastic": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-deck-pro-meshtastic"
+    }
+  ],
+  "lilygo-t-display-amoled-lite": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-display-amoled-lite"
+    }
+  ],
+  "lilygo-t-display-bar": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-display-bar"
+    }
+  ],
+  "lilygo-t-display-keyboard": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-display-keyboard"
+    }
+  ],
+  "lilygo-t-display-p4": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-display-p4"
+    }
+  ],
+  "lilygo-t-display-s3": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-display-s3"
+    }
+  ],
+  "lilygo-t-display-s3-amoled": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-display-s3-amoled"
+    }
+  ],
+  "lilygo-t-display-s3-amoled-1-64": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-display-s3-amoled-1-64"
+    }
+  ],
+  "lilygo-t-display-s3-amoled-plus": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-display-s3-amoled-plus"
+    }
+  ],
+  "lilygo-t-display-s3-long": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-display-s3-long"
+    }
+  ],
+  "lilygo-t-display-s3-pro": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-display-s3-pro"
+    }
+  ],
+  "lilygo-t-display-s3-pro-external": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-display-s3-pro-external"
+    }
+  ],
+  "lilygo-t-display-s3-pro-lr1121": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-display-s3-pro-lr1121"
+    }
+  ],
+  "lilygo-t-dongle-c5": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-dongle-c5"
+    }
+  ],
+  "lilygo-t-dongle-esp32-s2-1-14-inch-lcd-board": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-dongle-esp32-s2-1-14-inch-lcd-board"
+    }
+  ],
+  "lilygo-t-dongle-s3": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-dongle-s3"
+    }
+  ],
+  "lilygo-t-embed": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-embed"
+    }
+  ],
+  "lilygo-t-embed-cc1101": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-embed-cc1101"
+    }
+  ],
+  "lilygo-t-embed-cc1101-plus": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-embed-cc1101-plus"
+    }
+  ],
+  "lilygo-t-embed-si4732": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-embed-si4732"
+    }
+  ],
+  "lilygo-t-encoder-esp32": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-encoder-esp32"
+    }
+  ],
+  "lilygo-t-encoder-pro": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-encoder-pro"
+    }
+  ],
+  "lilygo-t-energy-s3": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-energy-s3"
+    }
+  ],
+  "lilygo-t-eth-elite-1": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-eth-elite-1"
+    }
+  ],
+  "lilygo-t-eth-lite": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-eth-lite"
+    }
+  ],
+  "lilygo-t-fpga": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-fpga"
+    }
+  ],
+  "lilygo-t-glass": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-glass"
+    }
+  ],
+  "lilygo-t-higrow": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-higrow"
+    }
+  ],
+  "lilygo-t-hmi": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-hmi"
+    }
+  ],
+  "lilygo-t-internet-com": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-internet-com"
+    }
+  ],
+  "lilygo-t-journal": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-journal"
+    }
+  ],
+  "lilygo-t-keyboard-s3-pro": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-keyboard-s3-pro"
+    }
+  ],
+  "lilygo-t-knob": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-knob"
+    }
+  ],
+  "lilygo-t-lion": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-lion"
+    }
+  ],
+  "lilygo-t-lite-w5500": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-lite-w5500"
+    }
+  ],
+  "lilygo-t-lora-c6": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-lora-c6"
+    }
+  ],
+  "lilygo-t-lora-dual": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-lora-dual"
+    }
+  ],
+  "lilygo-t-lora-pager": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-lora-pager"
+    }
+  ],
+  "lilygo-t-lora-pager-meshtastic": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-lora-pager-meshtastic"
+    }
+  ],
+  "lilygo-t-micro32-s3": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-micro32-s3"
+    }
+  ],
+  "lilygo-t-mini-epaper-s3": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-mini-epaper-s3"
+    }
+  ],
+  "lilygo-t-panel-s3": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-panel-s3"
+    }
+  ],
+  "lilygo-t-pico": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-pico"
+    }
+  ],
+  "lilygo-t-poe-pro": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-poe-pro"
+    }
+  ],
+  "lilygo-t-qt-c6": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-qt-c6"
+    }
+  ],
+  "lilygo-t-qt-pro": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-qt-pro"
+    }
+  ],
+  "lilygo-t-radar": [
+    {
+      "brand": "lilygo",
+      "role": "accessories",
+      "id": "lilygo-t-radar"
+    }
+  ],
+  "lilygo-t-relay": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-relay"
+    }
+  ],
+  "lilygo-t-relay-5v-8-channel-relay": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-relay-5v-8-channel-relay"
+    }
+  ],
+  "lilygo-t-relay-s3": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-relay-s3"
+    }
+  ],
+  "lilygo-t-rgb": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-rgb"
+    }
+  ],
+  "lilygo-t-rs-s3": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-rs-s3"
+    }
+  ],
+  "lilygo-t-sim-7670g-s3": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-sim-7670g-s3"
+    }
+  ],
+  "lilygo-t-sim-a7670e": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-sim-a7670e"
+    }
+  ],
+  "lilygo-t-sim7000g": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-sim7000g"
+    }
+  ],
+  "lilygo-t-sim7070g": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-sim7070g"
+    }
+  ],
+  "lilygo-t-sim7080-s3": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-sim7080-s3"
+    }
+  ],
+  "lilygo-t-sim7600": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-sim7600"
+    }
+  ],
+  "lilygo-t-sim7600e": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-sim7600e"
+    }
+  ],
+  "lilygo-t-sim7600e-l1": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-sim7600e-l1"
+    }
+  ],
+  "lilygo-t-simcam": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-simcam"
+    }
+  ],
+  "lilygo-t-touch-bar": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-touch-bar"
+    }
+  ],
+  "lilygo-t-track": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-track"
+    }
+  ],
+  "lilygo-t-tv": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-tv"
+    }
+  ],
+  "lilygo-t-twr": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-twr"
+    }
+  ],
+  "lilygo-t-twr-plus": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-twr-plus"
+    }
+  ],
+  "lilygo-t-twr-rev2-1": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-twr-rev2-1"
+    }
+  ],
+  "lilygo-t-vending": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-vending"
+    }
+  ],
+  "lilygo-t-watch-2021": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-watch-2021"
+    }
+  ],
+  "lilygo-t-watch-s3": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-watch-s3"
+    }
+  ],
+  "lilygo-t-watch-s3-plus": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-watch-s3-plus"
+    }
+  ],
+  "lilygo-t-watch-ultra": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-watch-ultra"
+    }
+  ],
+  "lilygo-t-weigh": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-weigh"
+    }
+  ],
+  "lilygo-t-wrist-e-paper-1-54-inch-display": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-wrist-e-paper-1-54-inch-display"
+    }
+  ],
+  "lilygo-t-zigbee-esp32-c3-tlsr8258": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t-zigbee-esp32-c3-tlsr8258"
+    }
+  ],
+  "lilygo-t3-s3-lr1121": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t3-s3-lr1121"
+    }
+  ],
+  "lilygo-t3-s3-meshtastic": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t3-s3-meshtastic"
+    }
+  ],
+  "lilygo-t3-s3-mvsr": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t3-s3-mvsr"
+    }
+  ],
+  "lilygo-t3-s3-v1-3": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t3-s3-v1-3"
+    }
+  ],
+  "lilygo-t3-tcxo": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t3-tcxo"
+    }
+  ],
+  "lilygo-t3s3-v1-0": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t3s3-v1-0"
+    }
+  ],
+  "lilygo-t4-s3": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t4-s3"
+    }
+  ],
+  "lilygo-t5-2-13inch-e-paper": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t5-2-13inch-e-paper"
+    }
+  ],
+  "lilygo-t5-4-7-inch-e-paper-v2-3": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t5-4-7-inch-e-paper-v2-3"
+    }
+  ],
+  "lilygo-t5-e-paper-s3-pro": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t5-e-paper-s3-pro"
+    }
+  ],
+  "lilygo-t5-v2-3-1": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t5-v2-3-1"
+    }
+  ],
+  "lilygo-t5s-2-7inch-e-paper": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t5s-2-7inch-e-paper"
+    }
+  ],
+  "lilygo-t7-c5": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t7-c5"
+    }
+  ],
+  "lilygo-t7-c6": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t7-c6"
+    }
+  ],
+  "lilygo-t7-s3": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t7-s3"
+    }
+  ],
+  "lilygo-t7-v1-3-mini-32-esp32": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t7-v1-3-mini-32-esp32"
+    }
+  ],
+  "lilygo-t8-c3": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-t8-c3"
+    }
+  ],
+  "lilygo-ts-s3-epaper": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-ts-s3-epaper"
+    }
+  ],
+  "lilygo-ttgo-t-display": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-ttgo-t-display"
+    }
+  ],
+  "lilygo-watch-keyboard-c3-v1-0": [
+    {
+      "brand": "lilygo",
+      "role": "controllers",
+      "id": "lilygo-watch-keyboard-c3-v1-0"
+    },
+    {
+      "brand": "lilygo",
+      "role": "accessories",
+      "id": "lilygo-watch-keyboard-c3-v1-0"
+    }
+  ]
+}

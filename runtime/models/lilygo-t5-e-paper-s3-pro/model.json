@@ -1,0 +1,1424 @@
+{
+  "id": "lilygo-t5-e-paper-s3-pro",
+  "dimensions": {
+    "width": 69.4,
+    "height": 129.1500011798,
+    "depth": 10.600000000404,
+    "basis": "Native CAD placed assembly mesh bounds (portrait viewing orientation)."
+  },
+  "presentation": {
+    "bodySizeMm": [
+      69.4,
+      149.1500011798,
+      10.600000000404
+    ],
+    "screen": {
+      "sizeMm": [
+        103.68,
+        58.32
+      ],
+      "positionMm": [
+        0,
+        1.95,
+        5.325000000202
+      ],
+      "rotation": [
+        0,
+        0,
+        -1.5707963267948966
+      ],
+      "notes": "ED047TC1 有效区为 58.32 × 103.68 mm。按正面照片定位偏移，原生 960×540 帧保持像素比例并旋转到竖持姿态。"
+    },
+    "inspectionGroups": [
+      {
+        "id": "front-display",
+        "parts": [
+          "display-cover",
+          "display-support",
+          "live-display"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          27
+        ],
+        "sourceIds": [
+          "lilygo-t5-e-paper-s3-pro-manufacturer-cad",
+          "t5-s3-pro-ed047tc1-dimensions"
+        ],
+        "notes": "The front cover, display support and live image separate together along the thickness axis."
+      },
+      {
+        "id": "enclosure",
+        "parts": [
+          "enclosure",
+          "charging-magnet",
+          "rear-label",
+          "cad-part-05",
+          "cad-part-06",
+          "cad-part-07",
+          "cad-part-08",
+          "cad-part-09",
+          "cad-part-10",
+          "side-panel-left",
+          "side-panel-right",
+          "cad-part-11",
+          "cad-part-12"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -29
+        ],
+        "sourceIds": [
+          "lilygo-t5-e-paper-s3-pro-manufacturer-cad"
+        ],
+        "notes": "The enclosure carries its side panels, fasteners, magnet and rear label. USB-C and the board socket stay with the stationary PCB assembly."
+      }
+    ]
+  },
+  "derivedParts": [
+    {
+      "id": "debug-control-label:boot",
+      "kind": "printed-marking",
+      "basis": "debug-layout",
+      "sourceIds": [
+        "s3add-t5pro-readme",
+        "s3add-t5pro-pinmap",
+        "s3add-t5pro-board",
+        "s3add-t5pro-lcd",
+        "s3add-t5pro-render",
+        "s3add-t5pro-tps",
+        "s3add-t5pro-raw-panel",
+        "official-store-shopify-1",
+        "official-wiki-t5-e-paper-s3-pro"
+      ],
+      "lines": [
+        "BOOT"
+      ],
+      "color": "#dcf1e9",
+      "geometry": {
+        "sizeMm": [
+          10.120000000000001,
+          3.2
+        ],
+        "centerMm": [
+          -6.5,
+          -72.575,
+          0.67
+        ]
+      }
+    },
+    {
+      "id": "debug-control-label:function",
+      "kind": "printed-marking",
+      "basis": "debug-layout",
+      "sourceIds": [
+        "s3add-t5pro-readme",
+        "s3add-t5pro-pinmap",
+        "s3add-t5pro-board",
+        "s3add-t5pro-lcd",
+        "s3add-t5pro-render",
+        "s3add-t5pro-tps",
+        "s3add-t5pro-raw-panel",
+        "official-store-shopify-1",
+        "official-wiki-t5-e-paper-s3-pro"
+      ],
+      "lines": [
+        "Function but"
+      ],
+      "color": "#dcf1e9",
+      "geometry": {
+        "sizeMm": [
+          10.120000000000001,
+          3.2
+        ],
+        "centerMm": [
+          6.5,
+          -72.575,
+          0.67
+        ]
+      }
+    },
+    {
+      "id": "debug-control-label:heading",
+      "kind": "printed-marking",
+      "basis": "debug-layout",
+      "sourceIds": [
+        "s3add-t5pro-readme",
+        "s3add-t5pro-pinmap",
+        "s3add-t5pro-board",
+        "s3add-t5pro-lcd",
+        "s3add-t5pro-render",
+        "s3add-t5pro-tps",
+        "s3add-t5pro-raw-panel",
+        "official-store-shopify-1",
+        "official-wiki-t5-e-paper-s3-pro"
+      ],
+      "lines": [
+        "DEBUG INPUT"
+      ],
+      "color": "#49656d",
+      "geometry": {
+        "sizeMm": [
+          26,
+          3
+        ],
+        "centerMm": [
+          0,
+          -68.575,
+          0.67
+        ]
+      }
+    }
+  ],
+  "referencePhotos": [
+    {
+      "sourceId": "lilygo-t5-e-paper-s3-pro-official-photo-0",
+      "file": "reference-0.jpg",
+      "view": "official gallery view 0",
+      "notes": "Original manufacturer image; no generated imagery."
+    },
+    {
+      "sourceId": "lilygo-t5-e-paper-s3-pro-official-photo-1",
+      "file": "reference-1.jpg",
+      "view": "official gallery view 1",
+      "notes": "Original manufacturer image; no generated imagery."
+    },
+    {
+      "sourceId": "lilygo-t5-e-paper-s3-pro-official-photo-2",
+      "file": "reference-2.jpg",
+      "view": "official gallery view 2",
+      "notes": "Original manufacturer image; no generated imagery."
+    }
+  ],
+  "provenance": {
+    "kind": "manufacturer-cad",
+    "sources": [
+      {
+        "id": "official-store-shopify-1",
+        "status": "fetched",
+        "url": "https://lilygo.cc/products.json?limit=250&page=1",
+        "resolvedUrl": "https://lilygo.cc/products.json?limit=250&page=1",
+        "fetchedAt": "2026-11-22T06:40:59Z",
+        "mediaType": "application/json",
+        "bytes": 2507924,
+        "sha256": "104c2d8fd1db5a4292c535622aba59f69185931038e6934e1a32df2e31799ba1",
+        "title": "official-store-shopify-1",
+        "kind": "official-documentation",
+        "archiveName": "official-store-shopify-1.source",
+        "archiveStorage": "Retained in ignored manufacturer audit cache; pinned URL and content hash permit re-fetch."
+      },
+      {
+        "id": "official-wiki-t5-e-paper-s3-pro",
+        "status": "fetched",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t5-series/t5-e-paper-s3-pro/index.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t5-series/t5-e-paper-s3-pro/index.md",
+        "fetchedAt": "2026-11-22T06:44:03Z",
+        "mediaType": "text/plain",
+        "bytes": 7405,
+        "sha256": "dd1c93eb05e15c7f9ecdce9de499921648e44b791d8541dcd9def97de72f0ac8",
+        "commit": "4cee08b29a7fd174915da3dfbed5caac17328b61",
+        "gitBlobSha": "4d9460e916884396c1e8bdcdbcb57281712fbb7c",
+        "path": "en/products/t5-series/t5-e-paper-s3-pro/index.md",
+        "title": "official-wiki-t5-e-paper-s3-pro",
+        "kind": "official-documentation",
+        "revision": "4cee08b29a7fd174915da3dfbed5caac17328b61",
+        "revisionKind": "git-commit",
+        "gitTreeSha": "87ffff2a3c69d63edd2188d683692bc6b6395e52",
+        "gitRevisionEvidence": {
+          "url": "https://api.github.com/repos/Xinyuan-LilyGO/documentation/git/commits/4cee08b29a7fd174915da3dfbed5caac17328b61",
+          "resolvedUrl": "https://api.github.com/repos/Xinyuan-LilyGO/documentation/git/commits/4cee08b29a7fd174915da3dfbed5caac17328b61",
+          "status": "fetched",
+          "fetchedAt": "2026-11-22T07:38:51Z",
+          "mediaType": "application/json",
+          "bytes": 1156,
+          "sha256": "3a7599230d379c76ee1d0565cdd6bbe91130854a7e9da6e9672bd7dc53bf5615",
+          "transport": "GitHub connector GET git/commits; exact returned UTF-8 snapshot",
+          "archiveName": "target/lilygo-audit/git-object-verification/Xinyuan-LilyGO__documentation.raw"
+        }
+      },
+      {
+        "id": "lilygo-t5-e-paper-s3-pro-official-photo-0",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T5-4_7.jpg?v=1731576423",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T5-4_7.jpg?v=1731576423",
+        "fetchedAt": "2026-11-22T06:57:14.808070+00:00",
+        "bytes": 55236,
+        "sha256": "682ef33b7e66df43c68a7deb9aef266e9bd7f9cf76843336ba5dd5fe5927f5ff",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "file": "reference-0.jpg",
+        "kind": "manufacturer-photo"
+      },
+      {
+        "id": "lilygo-t5-e-paper-s3-pro-official-photo-1",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T5-4_6.jpg?v=1731576423",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T5-4_6.jpg?v=1731576423",
+        "fetchedAt": "2026-11-22T06:57:14.808645+00:00",
+        "bytes": 54013,
+        "sha256": "bd4d2eed256223b4352451daeec8489f3e990aa5629a881070154b73474219e1",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "file": "reference-1.jpg",
+        "kind": "manufacturer-photo"
+      },
+      {
+        "id": "lilygo-t5-e-paper-s3-pro-official-photo-2",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T5-4_5.jpg?v=1731576423",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T5-4_5.jpg?v=1731576423",
+        "fetchedAt": "2026-11-22T06:57:14.871193+00:00",
+        "bytes": 32354,
+        "sha256": "844fe6513d9df963ec87631c6f4cd4e367f506ec71a8cc14dd2406e047ddcf7f",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "file": "reference-2.jpg",
+        "kind": "manufacturer-photo"
+      },
+      {
+        "id": "lilygo-t5-e-paper-s3-pro-manufacturer-cad",
+        "productId": "lilygo-t5-e-paper-s3-pro",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO/87436b5c9d0d4fc09f44ef43a4fb5d41a757494a/DXF/H752.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO/87436b5c9d0d4fc09f44ef43a4fb5d41a757494a/DXF/H752.stp",
+        "repository": "Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO",
+        "repositoryPath": "DXF/H752.stp",
+        "scope": "H752 enclosure assembly",
+        "fetchedAt": "2026-11-22T07:04:09.013469+00:00",
+        "bytes": 5483438,
+        "sha256": "36f610f18504f9fdd108506d77d53165fda9454e9b36339a26ad53e087c539b4",
+        "mediaType": "text/plain",
+        "status": "fetched",
+        "file": "manufacturer-source.step.gz",
+        "rawSha256": "36f610f18504f9fdd108506d77d53165fda9454e9b36339a26ad53e087c539b4",
+        "archiveSha256": "f09ac13eb985c7dc73880d7b3d419d81626fde5e64f1f71681d97f4177e15302",
+        "sourceFormat": "STEP",
+        "sourceUnit": "mm",
+        "compression": "gzip",
+        "kind": "manufacturer-cad",
+        "storedSha256": "f09ac13eb985c7dc73880d7b3d419d81626fde5e64f1f71681d97f4177e15302",
+        "hashScope": "sha256/bytes describe original fetched STEP; storedSha256 describes gzip artifact.",
+        "blobSha": "c9bdf945d8aa9b2744ba13b8a92d4dacbf985530",
+        "revisionType": "pinned-git-revision",
+        "revision": "87436b5c9d0d4fc09f44ef43a4fb5d41a757494a"
+      },
+      {
+        "id": "s3add-t5pro-readme",
+        "repository": "Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO",
+        "revision": "87436b5c9d0d4fc09f44ef43a4fb5d41a757494a",
+        "path": "README.md",
+        "gitBlobSha": "b29b2fc03c7032c87375fac3f5aa2b0994600c85",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO/87436b5c9d0d4fc09f44ef43a4fb5d41a757494a/README.md",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO/README.md",
+        "kind": "official-documentation",
+        "fetchedAt": "2026-11-22T08:30:41Z",
+        "sha256": "bdb9247e416ad0f65faf82b27d6bede3c809234f51d2f35e3def64f717f45273",
+        "bytes": 10801,
+        "mediaType": "text/plain; charset=utf-8",
+        "archiveName": "s3add-t5pro-readme.source",
+        "archiveStorage": "Ignored source cache; pinned public URL and content hash permit re-fetch."
+      },
+      {
+        "id": "s3add-t5pro-pinmap",
+        "repository": "Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO",
+        "revision": "87436b5c9d0d4fc09f44ef43a4fb5d41a757494a",
+        "path": "docs/pinmap.md",
+        "gitBlobSha": "673fdc5fe621ce4a4f2c661c2c18078d330c32aa",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO/87436b5c9d0d4fc09f44ef43a4fb5d41a757494a/docs/pinmap.md",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO/docs/pinmap.md",
+        "kind": "official-documentation",
+        "fetchedAt": "2026-11-22T08:30:41Z",
+        "sha256": "9b2bd05c0e8174e36192635878b3bbf613e1cd166225fce15e00f815035beab6",
+        "bytes": 9546,
+        "mediaType": "text/plain; charset=utf-8",
+        "archiveName": "s3add-t5pro-pinmap.source",
+        "archiveStorage": "Ignored source cache; pinned public URL and content hash permit re-fetch."
+      },
+      {
+        "id": "s3add-t5pro-board",
+        "repository": "Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO",
+        "revision": "87436b5c9d0d4fc09f44ef43a4fb5d41a757494a",
+        "path": "lib/epdiy/src/board/epd_board_v7.c",
+        "gitBlobSha": "d599337b766830113a48a2ac6e8aa156649e4355",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO/87436b5c9d0d4fc09f44ef43a4fb5d41a757494a/lib/epdiy/src/board/epd_board_v7.c",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO/lib/epdiy/src/board/epd_board_v7.c",
+        "kind": "official-source",
+        "fetchedAt": "2026-11-22T08:51:31Z",
+        "sha256": "f00be6f2f1aff88157d7239a1b477341f4ef13fbdb4b5f56a33decebc1b8139c",
+        "bytes": 7972,
+        "mediaType": "text/plain; charset=utf-8",
+        "archiveName": "s3add-t5pro-board.source",
+        "archiveStorage": "Ignored source cache; pinned public URL and content hash permit re-fetch."
+      },
+      {
+        "id": "s3add-t5pro-lcd",
+        "repository": "Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO",
+        "revision": "87436b5c9d0d4fc09f44ef43a4fb5d41a757494a",
+        "path": "lib/epdiy/src/output_lcd/lcd_driver.c",
+        "gitBlobSha": "91524b628980bd7540a39b7032a4d6e0ee6669f7",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO/87436b5c9d0d4fc09f44ef43a4fb5d41a757494a/lib/epdiy/src/output_lcd/lcd_driver.c",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO/lib/epdiy/src/output_lcd/lcd_driver.c",
+        "kind": "official-source",
+        "fetchedAt": "2026-11-22T08:51:31Z",
+        "sha256": "d98c7f685769b2aa9442868cbf24f415fbb65d66b6c7b7e984a8ac89c2791a56",
+        "bytes": 23462,
+        "mediaType": "text/plain; charset=utf-8",
+        "archiveName": "s3add-t5pro-lcd.source",
+        "archiveStorage": "Ignored source cache; pinned public URL and content hash permit re-fetch."
+      },
+      {
+        "id": "s3add-t5pro-render",
+        "repository": "Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO",
+        "revision": "87436b5c9d0d4fc09f44ef43a4fb5d41a757494a",
+        "path": "lib/epdiy/src/output_lcd/render_lcd.c",
+        "gitBlobSha": "611c9178c9369f147e3d83d619fdcf165bd08d85",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO/87436b5c9d0d4fc09f44ef43a4fb5d41a757494a/lib/epdiy/src/output_lcd/render_lcd.c",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO/lib/epdiy/src/output_lcd/render_lcd.c",
+        "kind": "official-source",
+        "fetchedAt": "2026-11-22T08:51:31Z",
+        "sha256": "92ce9455c5a4482de12827ef07ee26813bd006eac7467bd13f97f1eb2c360976",
+        "bytes": 6283,
+        "mediaType": "text/plain; charset=utf-8",
+        "archiveName": "s3add-t5pro-render.source",
+        "archiveStorage": "Ignored source cache; pinned public URL and content hash permit re-fetch."
+      },
+      {
+        "id": "s3add-t5pro-tps",
+        "repository": "Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO",
+        "revision": "87436b5c9d0d4fc09f44ef43a4fb5d41a757494a",
+        "path": "lib/epdiy/src/board/tps65185.c",
+        "gitBlobSha": "eb5f829c71d8d6f4a4949a448ee712ece5cdb8af",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO/87436b5c9d0d4fc09f44ef43a4fb5d41a757494a/lib/epdiy/src/board/tps65185.c",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO/lib/epdiy/src/board/tps65185.c",
+        "kind": "official-source",
+        "fetchedAt": "2026-11-22T08:51:36Z",
+        "sha256": "f4f8df437a46311ea1201b1e43da827f46ebf52e56333811bc207c013f56f595",
+        "bytes": 2611,
+        "mediaType": "text/plain; charset=utf-8",
+        "archiveName": "s3add-t5pro-tps.source",
+        "archiveStorage": "Ignored source cache; pinned public URL and content hash permit re-fetch."
+      },
+      {
+        "id": "s3add-t5pro-raw-panel",
+        "repository": "Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO",
+        "revision": "87436b5c9d0d4fc09f44ef43a4fb5d41a757494a",
+        "path": "hardware/ED047TC1.pdf",
+        "gitBlobSha": "02ff545160bb5bb43a316cad5e14610076a31af2",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO/87436b5c9d0d4fc09f44ef43a4fb5d41a757494a/hardware/ED047TC1.pdf",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO/hardware/ED047TC1.pdf",
+        "kind": "official-schematic",
+        "fetchedAt": "2026-11-22T08:51:36Z",
+        "sha256": "c8c3d8be57e8ff3d798739f38458b07a386286293d465f95ede462c1069b5c37",
+        "bytes": 1182427,
+        "mediaType": "application/pdf",
+        "archiveName": "s3add-t5pro-raw-panel.pdf",
+        "archiveStorage": "Ignored source cache; pinned public URL and content hash permit re-fetch."
+      },
+      {
+        "id": "t5-s3-pro-ed047tc1-dimensions",
+        "title": "ED047TC1 显示区尺寸",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T5S3-4.7-e-paper-PRO/87436b5c9d0d4fc09f44ef43a4fb5d41a757494a/hardware/ED047TC1.pdf",
+        "kind": "manufacturer-datasheet",
+        "status": "fetched",
+        "fetchedAt": "2026-11-23T07:03:41Z",
+        "mediaType": "application/pdf",
+        "bytes": 1182427,
+        "sha256": "c8c3d8be57e8ff3d798739f38458b07a386286293d465f95ede462c1069b5c37",
+        "commit": "87436b5c9d0d4fc09f44ef43a4fb5d41a757494a",
+        "path": "hardware/ED047TC1.pdf"
+      }
+    ],
+    "license": "No license declaration found in this upstream repository snapshot. Manufacturer CAD copyright is retained; no MIT license is asserted.",
+    "sourcePolicy": "Official CAD candidates are recorded independently in the model source audit; an uncalibrated model is not silently substituted for another SKU.",
+    "tessellation": "OpenCascade 7.8.1.1; 0.05 mm absolute deflection, 0.2 rad angular deflection; native millimetres and retained rigid source transform."
+  },
+  "limitations": [
+    "此视图保留官方 H752 STEP 内的装配位置和毫米尺度。",
+    "屏幕有效区依据 ED047TC1 数据表，偏移通过正面照片估算。盖板与外壳表面颜色参照商品照片，未测量材料反射。",
+    "原厂文件未包括完整板上元件、背标细节与全部电气连接。",
+    "BOOT 和 Function 仍由 DEBUG INPUT 提供独立点击区域。"
+  ],
+  "reviewViews": {
+    "front": {
+      "position": [
+        0,
+        0,
+        220
+      ],
+      "span": 174.35250159273002
+    },
+    "back": {
+      "position": [
+        0,
+        0,
+        -220
+      ],
+      "span": 174.35250159273002
+    },
+    "side": {
+      "position": [
+        220,
+        0,
+        0
+      ],
+      "span": 174.35250159273002
+    }
+  },
+  "debugPreview": {
+    "mode": "manufacturer-cad",
+    "isPhysicalReplica": false,
+    "physicalDimensionsVerified": false,
+    "displayPlacement": "calibrated-assembly-front",
+    "reason": "保留厂家装配位置，同时依正面照片和 ED047TC1 尺寸放置实时屏幕。CAD 零件功能与外观位置经当前范围核对。",
+    "liveFramebuffer": true,
+    "physicalDisplay": true,
+    "controlPlacement": "Separate labeled debugging controls where physical locations are uncalibrated; official physical matches are preserved."
+  },
+  "representationScope": "H752-01 厂商仓库的 H752 STEP 装配。保留盖板、外壳、机械 PCB、磁环与电池的相对位置。",
+  "manualPhotoCalibration": {
+    "sourceId": "lilygo-t5-e-paper-s3-pro-official-photo-0",
+    "imageSizePx": [
+      1000,
+      1000
+    ],
+    "deviceBoundsPx": [
+      119,
+      186,
+      455,
+      815
+    ],
+    "activeBoundsPx": [
+      145,
+      239,
+      430,
+      743
+    ],
+    "activeSizeMm": [
+      58.32,
+      103.68
+    ],
+    "activeSizeSourceId": "t5-s3-pro-ed047tc1-dimensions",
+    "activeCenterOffsetMm": [
+      0,
+      1.95
+    ],
+    "cadReferencePart": "display-cover"
+  },
+  "sourceTransform": {
+    "matrixRows": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -0.0
+      ],
+      [
+        -1.0,
+        0.0,
+        0.0,
+        5.898999972941965e-07
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.20000000020200037
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "scale": 1,
+    "sourceUnit": "mm",
+    "note": "Rigid transform only; supplied assembly placements and native millimetres retained."
+  },
+  "schemaVersion": "1",
+  "unit": "mm",
+  "strideFloats": 6,
+  "binary": "geometry.bin.gz",
+  "parts": [
+    {
+      "name": "display-cover",
+      "role": "component",
+      "color": "#b9c8cf",
+      "sourceName": "000",
+      "sourceColor": "#a3a3a3",
+      "material": {
+        "roughness": 0.36
+      },
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        0
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 0,
+      "vertexCount": 49242,
+      "boundsMm": [
+        [
+          -33.25393295288086,
+          -63.479366302490234,
+          2.7750000953674316
+        ],
+        [
+          33.25393295288086,
+          63.479469299316406,
+          5.300000190734863
+        ]
+      ]
+    },
+    {
+      "name": "display-support",
+      "role": "component",
+      "color": "#82919a",
+      "sourceName": "000",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        1
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 1181808,
+      "vertexCount": 1176,
+      "boundsMm": [
+        [
+          -32.150001525878906,
+          -62.27499771118164,
+          3.5999999046325684
+        ],
+        [
+          32.150001525878906,
+          62.025001525878906,
+          4.599999904632568
+        ]
+      ]
+    },
+    {
+      "name": "side-panel-right",
+      "role": "component",
+      "color": "#60656b",
+      "sourceName": "00",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        2
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 1210032,
+      "vertexCount": 11784,
+      "boundsMm": [
+        [
+          31.200000762939453,
+          -34.02501678466797,
+          -2.75
+        ],
+        [
+          34.70000076293945,
+          2.375016927719116,
+          2.439525604248047
+        ]
+      ]
+    },
+    {
+      "name": "enclosure",
+      "role": "shell",
+      "color": "#565a61",
+      "sourceName": "00",
+      "sourceColor": "#cd6b32",
+      "material": {
+        "roughness": 0.67
+      },
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        3
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 1492848,
+      "vertexCount": 50136,
+      "boundsMm": [
+        [
+          -34.349998474121094,
+          -64.57499694824219,
+          -5.300000190734863
+        ],
+        [
+          34.349998474121094,
+          64.57499694824219,
+          5.300000190734863
+        ]
+      ]
+    },
+    {
+      "name": "side-panel-left",
+      "role": "component",
+      "color": "#60656b",
+      "sourceName": "00",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        4
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 2696112,
+      "vertexCount": 11784,
+      "boundsMm": [
+        [
+          -34.70000076293945,
+          -34.02501678466797,
+          -2.75
+        ],
+        [
+          -31.200000762939453,
+          2.375016927719116,
+          2.439525604248047
+        ]
+      ]
+    },
+    {
+      "name": "cad-part-05",
+      "role": "component",
+      "color": "#646971",
+      "sourceName": "2-3-32",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        5
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 2978928,
+      "vertexCount": 1536,
+      "boundsMm": [
+        [
+          25.399999618530273,
+          53.6690673828125,
+          -5.300000190734863
+        ],
+        [
+          28.600000381469727,
+          56.86906814575195,
+          -2.299999952316284
+        ]
+      ]
+    },
+    {
+      "name": "cad-part-06",
+      "role": "component",
+      "color": "#646971",
+      "sourceName": "2-3-32",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        6
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 3015792,
+      "vertexCount": 1536,
+      "boundsMm": [
+        [
+          -28.600000381469727,
+          53.6690673828125,
+          -5.300000190734863
+        ],
+        [
+          -25.399999618530273,
+          56.86906814575195,
+          -2.299999952316284
+        ]
+      ]
+    },
+    {
+      "name": "cad-part-07",
+      "role": "component",
+      "color": "#646971",
+      "sourceName": "2-3-32",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        7
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 3052656,
+      "vertexCount": 1536,
+      "boundsMm": [
+        [
+          21.799999237060547,
+          5.40000057220459,
+          -5.300000190734863
+        ],
+        [
+          25.0,
+          8.600000381469727,
+          -2.299999952316284
+        ]
+      ]
+    },
+    {
+      "name": "cad-part-08",
+      "role": "component",
+      "color": "#646971",
+      "sourceName": "2-3-32",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        8
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 3089520,
+      "vertexCount": 1536,
+      "boundsMm": [
+        [
+          -29.600000381469727,
+          6.01283073425293,
+          -5.300000190734863
+        ],
+        [
+          -26.399999618530273,
+          9.212830543518066,
+          -2.299999952316284
+        ]
+      ]
+    },
+    {
+      "name": "cad-part-09",
+      "role": "component",
+      "color": "#646971",
+      "sourceName": "2-3-32",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        9
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 3126384,
+      "vertexCount": 1536,
+      "boundsMm": [
+        [
+          18.75,
+          -59.19961929321289,
+          -5.300000190734863
+        ],
+        [
+          21.950000762939453,
+          -55.9996223449707,
+          -2.299999952316284
+        ]
+      ]
+    },
+    {
+      "name": "cad-part-10",
+      "role": "component",
+      "color": "#646971",
+      "sourceName": "2-3-32",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        10
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 3163248,
+      "vertexCount": 1536,
+      "boundsMm": [
+        [
+          -21.950000762939453,
+          -59.19961929321289,
+          -5.300000190734863
+        ],
+        [
+          -18.75,
+          -55.9996223449707,
+          -2.299999952316284
+        ]
+      ]
+    },
+    {
+      "name": "cad-part-11",
+      "role": "component",
+      "color": "#646971",
+      "sourceName": "4-5-6",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        11
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 3200112,
+      "vertexCount": 1536,
+      "boundsMm": [
+        [
+          16.5,
+          59.29999923706055,
+          -3.200000047683716
+        ],
+        [
+          22.5,
+          64.30000305175781,
+          2.799999952316284
+        ]
+      ]
+    },
+    {
+      "name": "cad-part-12",
+      "role": "component",
+      "color": "#646971",
+      "sourceName": "4-5-6",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        12
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 3236976,
+      "vertexCount": 1536,
+      "boundsMm": [
+        [
+          -22.5,
+          59.29999923706055,
+          -3.200000047683716
+        ],
+        [
+          -16.5,
+          64.30000305175781,
+          2.799999952316284
+        ]
+      ]
+    },
+    {
+      "name": "battery",
+      "role": "battery",
+      "color": "#747f8b",
+      "sourceName": "电池505060",
+      "sourceColor": "#aaaaaa",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        13
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 3273840,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -29.862754821777344,
+          5.500000476837158,
+          -2.299999952316284
+        ],
+        [
+          25.137245178222656,
+          55.5,
+          2.700000047683716
+        ]
+      ]
+    },
+    {
+      "name": "main-pcb",
+      "role": "pcb",
+      "color": "#1c5d3c",
+      "sourceName": "PCB",
+      "sourceColor": "#009400",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        14
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 3274704,
+      "vertexCount": 11388,
+      "boundsMm": [
+        [
+          -31.0,
+          -62.474998474121094,
+          -2.8499999046325684
+        ],
+        [
+          31.0,
+          4.52500057220459,
+          2.3499999046325684
+        ]
+      ]
+    },
+    {
+      "name": "usb-c",
+      "role": "component",
+      "color": "#b9b9b9",
+      "sourceName": "TYPE-C-CHA",
+      "material": {
+        "roughness": 0.31,
+        "metalness": 0.52
+      },
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        15
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 3548016,
+      "vertexCount": 40656,
+      "boundsMm": [
+        [
+          6.64998722076416,
+          -63.474998474121094,
+          -2.811129570007324
+        ],
+        [
+          15.600000381469727,
+          -55.524986267089844,
+          1.3900015354156494
+        ]
+      ]
+    },
+    {
+      "name": "cad-part-16",
+      "role": "component",
+      "color": "#ffffff",
+      "sourceName": "PRT0001",
+      "sourceColor": "#ffffff",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        16
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 4523760,
+      "vertexCount": 32742,
+      "boundsMm": [
+        [
+          -31.600000381469727,
+          -12.149999618530273,
+          -1.5499999523162842
+        ],
+        [
+          -27.299999237060547,
+          -7.499999523162842,
+          0.75
+        ]
+      ]
+    },
+    {
+      "name": "cad-part-17",
+      "role": "component",
+      "color": "#ffffff",
+      "sourceName": "PRT0001",
+      "sourceColor": "#ffffff",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        17
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 5309568,
+      "vertexCount": 32742,
+      "boundsMm": [
+        [
+          27.299999237060547,
+          -12.149999618530273,
+          -1.5499999523162842
+        ],
+        [
+          31.600000381469727,
+          -7.499999523162842,
+          0.75
+        ]
+      ]
+    },
+    {
+      "name": "cad-part-18",
+      "role": "component",
+      "color": "#ffffff",
+      "sourceName": "PRT0001",
+      "sourceColor": "#ffffff",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        18
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 6095376,
+      "vertexCount": 32742,
+      "boundsMm": [
+        [
+          27.299999237060547,
+          -24.149999618530273,
+          -1.5499999523162842
+        ],
+        [
+          31.600000381469727,
+          -19.5,
+          0.75
+        ]
+      ]
+    },
+    {
+      "name": "cad-part-19",
+      "role": "component",
+      "color": "#ffffff",
+      "sourceName": "PRT0001",
+      "sourceColor": "#ffffff",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        19
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 6881184,
+      "vertexCount": 32742,
+      "boundsMm": [
+        [
+          -31.600000381469727,
+          -24.149999618530273,
+          -1.5499999523162842
+        ],
+        [
+          -27.299999237060547,
+          -19.5,
+          0.75
+        ]
+      ]
+    },
+    {
+      "name": "board-socket",
+      "role": "component",
+      "color": "#e6ddd4",
+      "sourceName": "COMPOUND-171696_1",
+      "sourceColor": "#ffffff",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        20
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 7666992,
+      "vertexCount": 8640,
+      "boundsMm": [
+        [
+          -16.0,
+          -62.974998474121094,
+          -2.8499999046325684
+        ],
+        [
+          -9.65000057220459,
+          -57.974998474121094,
+          0.3499999940395355
+        ]
+      ]
+    },
+    {
+      "name": "daughterboard",
+      "role": "pcb",
+      "color": "#254554",
+      "sourceName": "PCB2",
+      "sourceColor": "#003d69",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        21
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 7874352,
+      "vertexCount": 900,
+      "boundsMm": [
+        [
+          -17.5000057220459,
+          -48.49996566772461,
+          -4.25
+        ],
+        [
+          17.5000057220459,
+          -33.49996566772461,
+          -1.9500000476837158
+        ]
+      ]
+    },
+    {
+      "name": "cad-part-22",
+      "role": "component",
+      "color": "#804000",
+      "sourceName": "COMPOUND-232_1",
+      "sourceColor": "#804000",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        22
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 7895952,
+      "vertexCount": 1632,
+      "boundsMm": [
+        [
+          22.1200008392334,
+          -40.4739990234375,
+          1.3300000429153442
+        ],
+        [
+          22.270000457763672,
+          -39.57500076293945,
+          2.299999952316284
+        ]
+      ]
+    },
+    {
+      "name": "cad-part-23",
+      "role": "component",
+      "color": "#804000",
+      "sourceName": "COMPOUND-232_2",
+      "sourceColor": "#804000",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        23
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 7935120,
+      "vertexCount": 17514,
+      "boundsMm": [
+        [
+          17.489999771118164,
+          -40.474998474121094,
+          1.3300000429153442
+        ],
+        [
+          22.5,
+          -37.224998474121094,
+          2.3499999046325684
+        ]
+      ]
+    },
+    {
+      "name": "cad-part-24",
+      "role": "component",
+      "color": "#804000",
+      "sourceName": "COMPOUND-232_3",
+      "sourceColor": "#804000",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        24
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 8355456,
+      "vertexCount": 108,
+      "boundsMm": [
+        [
+          18.049999237060547,
+          -38.92499923706055,
+          1.7000000476837158
+        ],
+        [
+          21.950000762939453,
+          -36.974998474121094,
+          2.3499999046325684
+        ]
+      ]
+    },
+    {
+      "name": "cad-part-25",
+      "role": "component",
+      "color": "#804000",
+      "sourceName": "COMPOUND-232_4",
+      "sourceColor": "#804000",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        25
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 8358048,
+      "vertexCount": 1632,
+      "boundsMm": [
+        [
+          17.729999542236328,
+          -40.4739990234375,
+          1.3300000429153442
+        ],
+        [
+          17.8799991607666,
+          -39.57500076293945,
+          2.299999952316284
+        ]
+      ]
+    },
+    {
+      "name": "charging-magnet",
+      "role": "component",
+      "color": "#565b65",
+      "sourceName": "磁铁54-46",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        26
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 8397216,
+      "vertexCount": 1704,
+      "boundsMm": [
+        [
+          -26.975671768188477,
+          -1.2999993562698364,
+          -4.699999809265137
+        ],
+        [
+          26.975671768188477,
+          52.70000076293945,
+          -3.4000000953674316
+        ]
+      ]
+    },
+    {
+      "name": "spring",
+      "role": "component",
+      "color": "#a4a3a3",
+      "sourceName": "弹簧55",
+      "material": {
+        "roughness": 0.4,
+        "metalness": 0.34
+      },
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        27
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 8438112,
+      "vertexCount": 356448,
+      "boundsMm": [
+        [
+          25.887245178222656,
+          5.251221656799316,
+          -2.5499942302703857
+        ],
+        [
+          31.38724136352539,
+          33.748779296875,
+          2.949847936630249
+        ]
+      ]
+    },
+    {
+      "name": "rear-label",
+      "role": "component",
+      "color": "#3d434a",
+      "sourceName": "贴纸",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        28
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 16992864,
+      "vertexCount": 3204,
+      "boundsMm": [
+        [
+          -17.399999618530273,
+          -48.39999771118164,
+          -4.849999904632568
+        ],
+        [
+          17.399999618530273,
+          -33.599998474121094,
+          -4.25
+        ]
+      ]
+    },
+    {
+      "name": "silicone",
+      "role": "component",
+      "color": "#262c32",
+      "sourceName": "硅胶片",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        29
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 17069760,
+      "vertexCount": 456,
+      "boundsMm": [
+        [
+          -30.401531219482422,
+          -60.67499923706055,
+          2.375
+        ],
+        [
+          30.598468780517578,
+          -54.67533874511719,
+          2.875
+        ]
+      ]
+    },
+    {
+      "name": "insulator",
+      "role": "component",
+      "color": "#b9a97d",
+      "sourceName": "青稞纸",
+      "basis": "manufacturer-cad",
+      "sourceComponents": [
+        30
+      ],
+      "sourceFile": "manufacturer-source.step.gz",
+      "byteOffset": 17080704,
+      "vertexCount": 804,
+      "boundsMm": [
+        [
+          -31.0,
+          4.178379058837891,
+          -2.299999952316284
+        ],
+        [
+          31.0,
+          57.17837905883789,
+          -2.0999999046325684
+        ]
+      ]
+    },
+    {
+      "name": "debug-control:boot",
+      "role": "component",
+      "color": "#24434c",
+      "controlId": "boot",
+      "basis": "separate debug control; not a physical part",
+      "sourceIds": [
+        "s3add-t5pro-readme",
+        "s3add-t5pro-pinmap",
+        "s3add-t5pro-board",
+        "s3add-t5pro-lcd",
+        "s3add-t5pro-render",
+        "s3add-t5pro-tps",
+        "s3add-t5pro-raw-panel",
+        "official-store-shopify-1",
+        "official-wiki-t5-e-paper-s3-pro"
+      ],
+      "byteOffset": 17100000,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -12.0,
+          -74.57499694824219,
+          -0.6499999761581421
+        ],
+        [
+          -1.0,
+          -70.57499694824219,
+          0.6499999761581421
+        ]
+      ]
+    },
+    {
+      "name": "debug-control:function",
+      "role": "component",
+      "color": "#24434c",
+      "controlId": "function",
+      "basis": "separate debug control; not a physical part",
+      "sourceIds": [
+        "s3add-t5pro-readme",
+        "s3add-t5pro-pinmap",
+        "s3add-t5pro-board",
+        "s3add-t5pro-lcd",
+        "s3add-t5pro-render",
+        "s3add-t5pro-tps",
+        "s3add-t5pro-raw-panel",
+        "official-store-shopify-1",
+        "official-wiki-t5-e-paper-s3-pro"
+      ],
+      "byteOffset": 17112672,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          1.0,
+          -74.57499694824219,
+          -0.6499999761581421
+        ],
+        [
+          12.0,
+          -70.57499694824219,
+          0.6499999761581421
+        ]
+      ]
+    }
+  ],
+  "artifacts": {
+    "geometry.bin.gz": "5d32aee48e008c31ac6e95aad76da8d74e88feaae275f4f0fd8375016b8a0525",
+    "reference-0.jpg": "682ef33b7e66df43c68a7deb9aef266e9bd7f9cf76843336ba5dd5fe5927f5ff",
+    "reference-1.jpg": "bd4d2eed256223b4352451daeec8489f3e990aa5629a881070154b73474219e1",
+    "reference-2.jpg": "844fe6513d9df963ec87631c6f4cd4e367f506ec71a8cc14dd2406e047ddcf7f",
+    "manufacturer-source.step.gz": "f09ac13eb985c7dc73880d7b3d419d81626fde5e64f1f71681d97f4177e15302"
+  },
+  "binaryCompression": "gzip"
+}

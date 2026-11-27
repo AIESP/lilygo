@@ -1,0 +1,50 @@
+{
+  "id": "lilygo-t5-v2-3-1",
+  "name": "LILYGO T5 V2.3.1",
+  "sku": "T5 V2.3.1",
+  "catalog": "web/platform/catalog/products.json",
+  "assetFolders": [
+    "lilygo-t5-v2-3-1"
+  ],
+  "knowledgeUrl": "./knowledge/lilygo-t5-v2-3-1.json",
+  "catalogRoles": null,
+  "materialRoles": [
+    "controllers"
+  ],
+  "roleBasis": {
+    "basis": "Existing catalog membership"
+  },
+  "runtime": {
+    "board": "lilygo-t5-v2-3-1",
+    "flashMb": 4,
+    "psramMb": 0,
+    "status": "diagnostic",
+    "touch": false
+  },
+  "sources": [
+    {
+      "title": "LILYGO 官方设备文档",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-T5-Epaper-Series/0390f9f7a7383cd34693c8d9d7cdeb8ca5c7f16a/README.MD",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "title": "LILYGO 官方设备文档",
+      "url": "https://lilygo.cc/products/t5-v2-3-1",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "title": "LILYGO Spark 固定提交产品目录",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "checkedAt": "2026-10-28"
+    }
+  ],
+  "model": {
+    "type": "manufacturer-cad",
+    "url": "./assets/lilygo-t5-v2-3-1/model.json",
+    "status": "partial",
+    "basis": "manufacturer-cad",
+    "mode": "manufacturer-cad",
+    "notes": "官方托管的T5 2.13参考CAD（版本未标明）＋精确V2.3.1照片；DEPG0213BN可见122×250调试屏。"
+  },
+  "defaultFirmwareId": "lilygo-t5-v2-3-1-official-factory"
+}
