@@ -2,122 +2,523 @@
   "id": "lilygo-t-encoder-pro",
   "dimensions": {
     "width": 41.358036041259766,
-    "height": 39.837345123291016,
-    "depth": 29.999999523162842,
-    "basis": "Retained CAD component envelope after a rigid viewing transform; not a certified full-device measurement. STL units, where used, are interpreted as mm and remain uncalibrated."
+    "height": 40.099998474121094,
+    "depth": 28.549999237060547,
+    "basis": "Native case and source-backed cover/port draft; DXF enclosure dimension26.7001 differs from selected assembly, revision/range unresolved; no scaling"
   },
   "presentation": {
     "bodySizeMm": [
-      113.35803604125977,
-      65.0,
-      29.999999523162842
+      41.36,
+      41.36,
+      28.5
     ],
     "screen": {
+      "shape": "circle",
       "sizeMm": [
-        45.0,
-        45.0
+        30.42,
+        30.42
       ],
       "positionMm": [
-        51.17901802062988,
-        1,
-        0.72
+        0,
+        0,
+        15.41
       ],
       "rotation": [
         0,
         0,
         0
       ],
-      "notes": "Separate native-orientation debug panel, not an uncalibrated physical window."
-    }
+      "basis": "Legacy DXQ120 mechanicalAA30.42; currentCO5300 panel exact mechanics unprovided, family/photo estimate",
+      "sourceIds": [
+        "t-encoder-pro-display-spec-pdf",
+        "t-encoder-pro-shell-dxf",
+        "lilygo-t-encoder-pro-official-photo-0"
+      ],
+      "notes": "Photo-estimated coverR19.4±0.5mm, bottom seats on nativeZ15 rim across cardinal directions; native rim includes two diagonal slot sectors, not continuous360 contact. Cover front15.40/live15.41;0.4mm thickness and0.376mm radial overhang above top-bevel radius19.024 are photo estimates. Unlabeled DXF concentric circles are not claimed as glass/ink-window identities. Exact new-panel mechanics unconfirmed."
+    },
+    "inspectionGroups": [
+      {
+        "id": "front",
+        "parts": [
+          "cad-source-3",
+          "cad-source-6",
+          "cad-source-7",
+          "cad-source-8",
+          "rotor-smooth-skin",
+          "display-glass",
+          "live-display"
+        ],
+        "offsetMm": [
+          0,
+          24,
+          24
+        ],
+        "sourceIds": [
+          "t-encoder-pro-shell-dxf",
+          "lilygo-t-encoder-pro-official-photo-0"
+        ],
+        "notes": "Front enclosure/supports/cover move as one viewing assembly; mechanical press/rotation axes and disassembly are not kinematic certification."
+      },
+      {
+        "id": "main-board",
+        "parts": [
+          "pcb-main",
+          "rear-4p-left-housing",
+          "rear-4p-bottom-housing",
+          "usb-c-native",
+          "usb-c-tongue",
+          "usb-c-rear",
+          "rear-boot-body",
+          "rear-boot-cap"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -2
+        ],
+        "sourceIds": [
+          "t-encoder-pro-pcb-dxf",
+          "lilygo-t-encoder-pro-official-photo-0"
+        ],
+        "notes": "UNKNOWN32mm PCB and ports/BOOT remain one rigid carrier group. Actual PCB package layout and vertical USB mount geometry unverified."
+      },
+      {
+        "id": "rear",
+        "parts": [
+          "cad-source-1",
+          "cad-source-2",
+          "cad-source-5",
+          "threaded-insert-1",
+          "threaded-insert-2",
+          "threaded-insert-3",
+          "rear-fastener-head-1",
+          "rear-fastener-head-2"
+        ],
+        "offsetMm": [
+          0,
+          -24,
+          -20
+        ],
+        "sourceIds": [
+          "t-encoder-pro-shell-dxf",
+          "lilygo-t-encoder-pro-official-photo-0"
+        ],
+        "notes": "Rear enclosure and visible fastener hardware separate for viewing; source brace component4 placement remains unresolved and is omitted."
+      }
+    ]
   },
   "derivedParts": [
     {
-      "id": "debug-panel-label",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
+      "id": "pcb-main",
+      "kind": "pcb-placeholder",
+      "color": "#26342e",
+      "basis": "Factory PCB.dxf circle32mm; hidden circuitry/holes unknown; thickness/stack estimate from rear source posts",
       "sourceIds": [
-        "s3add-encoder-pro-readme",
-        "s3add-encoder-pro-pins",
-        "s3add-encoder-pro-factory",
-        "s3add-encoder-pro-display",
-        "s3add-encoder-pro-display-h",
-        "s3add-circle-touch",
-        "s3add-circle-touch-h",
-        "bar-lib-sensorlib-src-touch-touchclasscst816-cpp"
+        "t-encoder-pro-pcb-dxf",
+        "lilygo-t-encoder-pro-reviewed-cad-2"
       ],
-      "lines": [
-        "LIVE DEBUG"
-      ],
-      "color": "#bde5d8",
       "geometry": {
+        "shape": "polygon",
+        "outlineMm": [
+          [
+            16.0,
+            0.0
+          ],
+          [
+            15.965742771817656,
+            1.046450067682289
+          ],
+          [
+            15.863117781980966,
+            2.088419075520825
+          ],
+          [
+            15.692564486451687,
+            3.121445152258052
+          ],
+          [
+            15.454813220625093,
+            4.141104721640332
+          ],
+          [
+            15.150882071921691,
+            5.1430314448505845
+          ],
+          [
+            14.782072520180588,
+            6.1229349178414365
+          ],
+          [
+            14.349963864523014,
+            7.07661904350402
+          ],
+          [
+            13.85640646055102,
+            7.999999999999999
+          ],
+          [
+            13.303513796840724,
+            8.889123728313635
+          ],
+          [
+            12.693653444659764,
+            9.740182864139529
+          ],
+          [
+            12.02943691966364,
+            10.549533041601102
+          ],
+          [
+            11.313708498984761,
+            11.31370849898476
+          ],
+          [
+            10.549533041601103,
+            12.029436919663638
+          ],
+          [
+            9.74018286413953,
+            12.693653444659763
+          ],
+          [
+            8.889123728313638,
+            13.303513796840722
+          ],
+          [
+            8.000000000000002,
+            13.856406460551018
+          ],
+          [
+            7.0766190435040235,
+            14.349963864523012
+          ],
+          [
+            6.122934917841437,
+            14.782072520180588
+          ],
+          [
+            5.143031444850587,
+            15.15088207192169
+          ],
+          [
+            4.141104721640335,
+            15.454813220625091
+          ],
+          [
+            3.1214451522580533,
+            15.692564486451687
+          ],
+          [
+            2.0884190755208274,
+            15.863117781980966
+          ],
+          [
+            1.0464500676822923,
+            15.965742771817656
+          ],
+          [
+            9.797174393178826e-16,
+            16.0
+          ],
+          [
+            -1.0464500676822868,
+            15.965742771817656
+          ],
+          [
+            -2.088419075520822,
+            15.863117781980968
+          ],
+          [
+            -3.1214451522580475,
+            15.692564486451689
+          ],
+          [
+            -4.14110472164033,
+            15.454813220625093
+          ],
+          [
+            -5.143031444850582,
+            15.150882071921691
+          ],
+          [
+            -6.122934917841432,
+            14.78207252018059
+          ],
+          [
+            -7.076619043504018,
+            14.349963864523014
+          ],
+          [
+            -7.999999999999997,
+            13.85640646055102
+          ],
+          [
+            -8.889123728313631,
+            13.303513796840726
+          ],
+          [
+            -9.740182864139525,
+            12.693653444659766
+          ],
+          [
+            -10.549533041601096,
+            12.029436919663643
+          ],
+          [
+            -11.31370849898476,
+            11.313708498984761
+          ],
+          [
+            -12.029436919663636,
+            10.549533041601103
+          ],
+          [
+            -12.69365344465976,
+            9.740182864139534
+          ],
+          [
+            -13.30351379684072,
+            8.88912372831364
+          ],
+          [
+            -13.856406460551016,
+            8.000000000000005
+          ],
+          [
+            -14.34996386452301,
+            7.076619043504027
+          ],
+          [
+            -14.782072520180588,
+            6.122934917841438
+          ],
+          [
+            -15.15088207192169,
+            5.143031444850588
+          ],
+          [
+            -15.454813220625091,
+            4.141104721640336
+          ],
+          [
+            -15.692564486451687,
+            3.1214451522580577
+          ],
+          [
+            -15.863117781980966,
+            2.088419075520832
+          ],
+          [
+            -15.965742771817656,
+            1.046450067682297
+          ],
+          [
+            -16.0,
+            1.959434878635765e-15
+          ],
+          [
+            -15.965742771817656,
+            -1.0464500676822859
+          ],
+          [
+            -15.863117781980968,
+            -2.088419075520821
+          ],
+          [
+            -15.692564486451689,
+            -3.1214451522580466
+          ],
+          [
+            -15.454813220625095,
+            -4.141104721640326
+          ],
+          [
+            -15.150882071921693,
+            -5.143031444850577
+          ],
+          [
+            -14.782072520180591,
+            -6.122934917841428
+          ],
+          [
+            -14.349963864523014,
+            -7.076619043504017
+          ],
+          [
+            -13.856406460551021,
+            -7.9999999999999964
+          ],
+          [
+            -13.303513796840727,
+            -8.889123728313631
+          ],
+          [
+            -12.693653444659766,
+            -9.740182864139525
+          ],
+          [
+            -12.029436919663643,
+            -10.549533041601096
+          ],
+          [
+            -11.313708498984766,
+            -11.313708498984754
+          ],
+          [
+            -10.549533041601105,
+            -12.029436919663636
+          ],
+          [
+            -9.740182864139534,
+            -12.693653444659759
+          ],
+          [
+            -8.889123728313647,
+            -13.303513796840717
+          ],
+          [
+            -8.000000000000007,
+            -13.856406460551014
+          ],
+          [
+            -7.076619043504022,
+            -14.349963864523012
+          ],
+          [
+            -6.122934917841445,
+            -14.782072520180584
+          ],
+          [
+            -5.143031444850589,
+            -15.15088207192169
+          ],
+          [
+            -4.141104721640344,
+            -15.45481322062509
+          ],
+          [
+            -3.1214451522580586,
+            -15.692564486451685
+          ],
+          [
+            -2.08841907552084,
+            -15.863117781980964
+          ],
+          [
+            -1.0464500676822979,
+            -15.965742771817656
+          ],
+          [
+            -2.9391523179536475e-15,
+            -16.0
+          ],
+          [
+            1.0464500676822779,
+            -15.965742771817657
+          ],
+          [
+            2.0884190755208203,
+            -15.863117781980968
+          ],
+          [
+            3.1214451522580386,
+            -15.69256448645169
+          ],
+          [
+            4.141104721640325,
+            -15.454813220625095
+          ],
+          [
+            5.143031444850584,
+            -15.150882071921691
+          ],
+          [
+            6.122934917841427,
+            -14.782072520180591
+          ],
+          [
+            7.076619043504016,
+            -14.349963864523016
+          ],
+          [
+            7.999999999999989,
+            -13.856406460551025
+          ],
+          [
+            8.88912372831363,
+            -13.303513796840727
+          ],
+          [
+            9.740182864139518,
+            -12.693653444659772
+          ],
+          [
+            10.549533041601094,
+            -12.029436919663645
+          ],
+          [
+            11.313708498984758,
+            -11.313708498984763
+          ],
+          [
+            12.029436919663631,
+            -10.54953304160111
+          ],
+          [
+            12.693653444659759,
+            -9.740182864139534
+          ],
+          [
+            13.303513796840717,
+            -8.889123728313647
+          ],
+          [
+            13.856406460551014,
+            -8.000000000000007
+          ],
+          [
+            14.349963864523005,
+            -7.076619043504036
+          ],
+          [
+            14.782072520180584,
+            -6.122934917841446
+          ],
+          [
+            15.15088207192169,
+            -5.14303144485059
+          ],
+          [
+            15.45481322062509,
+            -4.141104721640345
+          ],
+          [
+            15.692564486451685,
+            -3.1214451522580595
+          ],
+          [
+            15.863117781980964,
+            -2.088419075520841
+          ],
+          [
+            15.965742771817656,
+            -1.0464500676822988
+          ]
+        ],
         "sizeMm": [
-          45.0,
-          3.2
+          32,
+          32,
+          1.0
         ],
         "centerMm": [
-          51.17901802062988,
-          -24.5,
-          0.72
-        ]
-      }
-    },
-    {
-      "id": "debug-control-label:encoder-press",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "s3add-encoder-pro-readme",
-        "s3add-encoder-pro-pins",
-        "s3add-encoder-pro-factory",
-        "s3add-encoder-pro-display",
-        "s3add-encoder-pro-display-h",
-        "s3add-circle-touch",
-        "s3add-circle-touch-h",
-        "bar-lib-sensorlib-src-touch-touchclasscst816-cpp"
-      ],
-      "lines": [
-        "Encoder pres"
-      ],
-      "color": "#dcf1e9",
-      "geometry": {
-        "sizeMm": [
-          10.120000000000001,
-          3.2
+          0,
+          0,
+          -6.6
         ],
-        "centerMm": [
-          51.17901802062988,
-          -30.5,
-          0.67
-        ]
-      }
-    },
-    {
-      "id": "debug-control-label:heading",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "s3add-encoder-pro-readme",
-        "s3add-encoder-pro-pins",
-        "s3add-encoder-pro-factory",
-        "s3add-encoder-pro-display",
-        "s3add-encoder-pro-display-h",
-        "s3add-circle-touch",
-        "s3add-circle-touch-h",
-        "bar-lib-sensorlib-src-touch-touchclasscst816-cpp"
-      ],
-      "lines": [
-        "DEBUG INPUT"
-      ],
-      "color": "#49656d",
-      "geometry": {
-        "sizeMm": [
-          20,
-          3
-        ],
-        "centerMm": [
-          51.17901802062988,
-          -26.5,
-          0.67
+        "labelSide": "both",
+        "labelSizeMm": [
+          25,
+          7
         ]
       }
     }
@@ -574,46 +975,175 @@
         "sha256": "86f48a816759842c15c2816a5e7a69fb24d7522aafb6aa074a4db7e30cd235f4",
         "bytes": 8355,
         "mediaType": "text/plain; charset=utf-8"
+      },
+      {
+        "id": "t-encoder-pro-readme-md",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/README.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/README.md",
+        "mediaType": "text/plain; charset=utf-8",
+        "bytes": 11846,
+        "sha256": "463349a7d413c28cb4a34461be4f1492dbbd3212c107e2bb39b3c7ed48dcddb9",
+        "fetchedAt": "2026-12-01T11:53:01.675166+00:00",
+        "revision": "eb878b19ce493c9cc4da7769daa384b7227d88d7",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage05/sources/t-encoder-pro-readme.md"
+      },
+      {
+        "id": "t-encoder-pro-13-jpg",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/image/13.jpg",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/image/13.jpg",
+        "mediaType": "image/jpeg",
+        "bytes": 89869,
+        "sha256": "30769ff3432888e99be2dc938feb78d729b454df2223bc6393f25d75ae688ccf",
+        "fetchedAt": "2026-12-01T11:53:02.416426+00:00",
+        "revision": "eb878b19ce493c9cc4da7769daa384b7227d88d7",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage05/sources/t-encoder-pro-13.jpg"
+      },
+      {
+        "id": "t-encoder-pro-14-jpg",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/image/14.jpg",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/image/14.jpg",
+        "mediaType": "image/jpeg",
+        "bytes": 103575,
+        "sha256": "3a207bc2eb48c0d08c67c42156d3a1a393272db14e8560131cf9daa10212aed2",
+        "fetchedAt": "2026-12-01T11:53:03.016102+00:00",
+        "revision": "eb878b19ce493c9cc4da7769daa384b7227d88d7",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage05/sources/t-encoder-pro-14.jpg"
+      },
+      {
+        "id": "t-encoder-pro-15-jpg",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/image/15.jpg",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/image/15.jpg",
+        "mediaType": "image/jpeg",
+        "bytes": 94655,
+        "sha256": "d72bfcb65773f6d143cd099289d13e57906650838ebba8558b27f53dac21aad7",
+        "fetchedAt": "2026-12-01T11:53:03.541969+00:00",
+        "revision": "eb878b19ce493c9cc4da7769daa384b7227d88d7",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage05/sources/t-encoder-pro-15.jpg"
+      },
+      {
+        "id": "t-encoder-pro-boot-jpg",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/image/12.jpg",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/image/12.jpg",
+        "mediaType": "image/jpeg",
+        "bytes": 53858,
+        "sha256": "6293df5027ae7ff0a4eefadf48a25bbef82fbb13c37bd073e38ed0c5b1dce30c",
+        "fetchedAt": "2026-12-01T11:53:04.075897+00:00",
+        "revision": "eb878b19ce493c9cc4da7769daa384b7227d88d7",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage05/sources/t-encoder-pro-boot.jpg"
+      },
+      {
+        "id": "t-encoder-pro-display-spec-pdf",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/information/DXQ120MYB2416A.pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/information/DXQ120MYB2416A.pdf",
+        "mediaType": "application/octet-stream",
+        "bytes": 5407561,
+        "sha256": "1d804c4ea892daf588319a4e004faba92caa38645efe4b0d9a25598f445faad1",
+        "fetchedAt": "2026-12-01T11:53:05.116081+00:00",
+        "revision": "eb878b19ce493c9cc4da7769daa384b7227d88d7",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage05/sources/t-encoder-pro-display-spec.pdf"
+      },
+      {
+        "id": "t-encoder-pro-schematic-pdf",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/project/[SCH][T-Encoder-Pro_V1.0].pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/project/[SCH][T-Encoder-Pro_V1.0].pdf",
+        "mediaType": "application/octet-stream",
+        "bytes": 396851,
+        "sha256": "03c4806d56674cfd792cb9e25a2484f21e09e19b4b9942efe13c76751f84a82f",
+        "fetchedAt": "2026-12-01T11:53:05.750498+00:00",
+        "revision": "eb878b19ce493c9cc4da7769daa384b7227d88d7",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage05/sources/t-encoder-pro-schematic.pdf"
+      },
+      {
+        "id": "t-encoder-pro-pcb-dxf",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/structure/PCB.dxf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/structure/PCB.dxf",
+        "fetchedAt": "2026-12-01T11:54:32.710161+00:00",
+        "bytes": 651713,
+        "sha256": "f4006a6c1ef5afc75ce5987a48524c593af3f2232416e9cd41fddea306819e1e",
+        "mediaType": "text/plain; charset=utf-8",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage05/sources/t-encoder-pro-pcb.dxf"
+      },
+      {
+        "id": "t-encoder-pro-shell-dxf",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/structure/Shell.dxf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/structure/Shell.dxf",
+        "fetchedAt": "2026-12-01T11:54:33.732430+00:00",
+        "bytes": 584550,
+        "sha256": "401b81c8f326added4ca4f7d271b6dcd4c6c092d1c06033279857f0278606610",
+        "mediaType": "text/plain; charset=utf-8",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage05/sources/t-encoder-pro-shell.dxf"
+      },
+      {
+        "id": "t-encoder-pro-structure-md",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/structure/README.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/structure/README.md",
+        "fetchedAt": "2026-12-01T11:54:34.193160+00:00",
+        "bytes": 1,
+        "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "mediaType": "text/plain; charset=utf-8",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage05/sources/t-encoder-pro-structure.md"
+      },
+      {
+        "id": "t-encoder-pro-encoder-spec-jpg",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/information/DET402-G-1.jpg",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/information/DET402-G-1.jpg",
+        "fetchedAt": "2026-12-01T11:54:34.624311+00:00",
+        "bytes": 84151,
+        "sha256": "8dfc7b9c36763b9f100d87d10e1a877e38d21ec204557e3930411d59db25cf2b",
+        "mediaType": "image/jpeg",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage05/sources/t-encoder-pro-encoder-spec.jpg"
+      },
+      {
+        "id": "t-encoder-pro-repo-tree",
+        "url": "https://api.github.com/repos/Xinyuan-LilyGO/T-Encoder-Pro/git/trees/eb878b19ce493c9cc4da7769daa384b7227d88d7?recursive=1",
+        "fetchedAt": "2026-12-01T11:54:34.625002+00:00",
+        "bytes": 1737310,
+        "sha256": "4979b1c9362ec636a4e3d28f179e840477bb462daa3873af2eaf9d8ebee8f338",
+        "mediaType": "application/json",
+        "contentObjectUrl": "https://api.github.com/repos/Xinyuan-LilyGO/T-Encoder-Pro/git/trees/eb878b19ce493c9cc4da7769daa384b7227d88d7",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage05/sources/t-encoder-pro-repo-tree.json"
+      },
+      {
+        "id": "lilygo-t-qt-pro-manufacturer-cad",
+        "productId": "lilygo-t-qt-pro",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/3D_file/T_QT_Pro.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/3D_file/T_QT_Pro.stp",
+        "repository": "Xinyuan-LilyGO/T-QT",
+        "repositoryPath": "3D_file/T_QT_Pro.stp",
+        "scope": "T-QT Pro assembly; not C6",
+        "fetchedAt": "2026-11-22T07:04:13.650959+00:00",
+        "bytes": 1202391,
+        "sha256": "628a593d4c508e09a1c0fc001afae97277dea1010c2c8539f63e15475ed6b37f",
+        "mediaType": "text/plain",
+        "status": "fetched",
+        "rawSha256": "628a593d4c508e09a1c0fc001afae97277dea1010c2c8539f63e15475ed6b37f",
+        "archiveSha256": "f7f7255019984a4617587b2d66c97223ba1a5943058959167ed5a0c41dcfccb3",
+        "sourceFormat": "STEP",
+        "sourceUnit": "mm",
+        "compression": "gzip",
+        "kind": "manufacturer-cad",
+        "storedSha256": "f7f7255019984a4617587b2d66c97223ba1a5943058959167ed5a0c41dcfccb3",
+        "hashScope": "sha256/bytes describe original fetched STEP; storedSha256 describes gzip artifact.",
+        "blobSha": "d66959337fbd1f42f2f3568368d21ef62e61a0b2",
+        "revisionType": "pinned-git-revision",
+        "revision": "230f0c0ea7677fdde29ca7a49a419dbf597e6b3e"
       }
     ],
     "license": "Retained manufacturer CAD and photographs retain their original rights; repository LICENSE is archived when present. Generated debug controls follow this repository license; source CAD is not relicensed.",
     "sourcePolicy": "Official CAD candidates are recorded independently in the model source audit; an uncalibrated model is not silently substituted for another SKU."
   },
   "limitations": [
-    "采用固定版本官方 CAD；仅做刚体旋转和平移，不拉伸源几何。",
-    "Official H670 T-Encoder-Pro enclosure components, retaining source positions. The optional stand is excluded. Display glass, PCB and assembled mechanical tolerances are not inferred.",
-    "STL 不携带单位；按 mm 解读仅为预览约定，未完成实物测量或装配公差验证。",
-    "中性色材质用于调试，不表示已核实的实际材质和颜色。",
-    "实体屏幕窗口和按键位置未逐一校准；实时屏幕和语义按键由单独标记的调试面板提供。",
-    "官方照片仅作外观来源，不把照片中的演示内容作为实时固件画面。",
-    "标记 DEBUG INPUT 的按键是独立调试控件，不表示已核实的实物按键位置。"
+    "厂家STL细节按原三角面保留，毫米解释由DXF INSUNITS=4及39.04785mm环径独立支持，没有缩放。",
+    "缺失盖板与32mm主PCB已补入；PCB电路/孔位未知以双面UNKNOWN表示，厚度/堆叠由支柱空间估算，未认证内部干涉或制造公差。",
+    "原STL为带筋打印件，照片为光滑注塑外观；新增0.13mm估算外皮覆盖打印筋，不冒充厂家CAD外壳零件。",
+    "小支架source4的装配位置未明且超出照片后盖，保留源文件但本装配省略，不用错误外突物充数。",
+    "显示图纸DXQ120给AA30.42mm与1.20in，但README/表格误填2.04；当前目录CO5300新版面板无机械图，使用家族/照片估算，不宣称新面板精确装配。",
+    "DXF同心圆未标玻璃身份，已撤回把18.24995mm直接当盖板外径的初判。按实物照重建19.4±0.5mm盖板覆盖整前沿；原环两处斜向开槽不作360度支撑声称。厚0.4mm、较原Z15面外高0.4mm、较顶部倒角径向外伸0.376mm均为照片估算，须实物核对。",
+    "DXF整机高度26.7001与本选件/盖板组合约28.5mm范围/版次差异未解，不通过缩放消除。",
+    "两只四针座口沿位置来自原生开口，照片/原理图证实I2C与UART两个功能，但尚无来源确定左右/底部的对应、节距、针1和极性；只用稳定几何ID，不猜映射。",
+    "USB可见4mm内腔披露取自T-QT机械参考，仅保留口沿到内后壁这4mm；未知后部固定结构裁去，避免与UNKNOWN板相穿。Encoder-Pro具体料号/内部立式安装/电气/实物插合均未认证。",
+    "后部BOOT按厂家KEY/GPIO0绑定已有encoder-press；实际旋钮按压/旋转与触摸/电气/固件行为不由3D预览证明。"
   ],
-  "reviewViews": {
-    "front": {
-      "position": [
-        0,
-        0,
-        200
-      ],
-      "span": 136.0296432495117
-    },
-    "back": {
-      "position": [
-        0,
-        0,
-        -200
-      ],
-      "span": 136.0296432495117
-    },
-    "side": {
-      "position": [
-        200,
-        0,
-        0
-      ],
-      "span": 136.0296432495117
-    }
-  },
   "debugPreview": {
     "mode": "manufacturer-cad",
     "isPhysicalReplica": false,
@@ -629,22 +1159,22 @@
   "sourceTransform": {
     "matrixRows": [
       [
-        1.0,
+        -0.49999999999999983,
         0.0,
+        -0.8660254037844387,
+        0.0
+      ],
+      [
+        -0.8660254037844387,
         0.0,
-        -0.0
+        0.49999999999999983,
+        0.0
       ],
       [
         0.0,
-        0.0,
         1.0,
-        -0.0
-      ],
-      [
         0.0,
-        -1.0,
-        0.0,
-        -10.399999856948853
+        10.399999856948853
       ],
       [
         0.0,
@@ -654,29 +1184,29 @@
       ]
     ],
     "scale": 1,
-    "sourceUnit": "unencoded STL units; interpreted as millimetres, not physically calibrated",
+    "sourceUnit": "STL has no embedded units; numerical radii corroborated against factory millimetre DXF, scale1",
     "note": "STL does not encode units; see sourceUnit and dimensionChecks for the stated interpretation and independent checks. No rescaling.",
     "additionalSources": [
       {
         "file": "manufacturer-0-001_10.stl.gz",
         "matrixRows": [
           [
-            1.0,
+            -0.49999999999999983,
             0.0,
+            -0.8660254037844387,
+            0.0
+          ],
+          [
+            -0.8660254037844387,
             0.0,
-            -0.0
+            0.49999999999999983,
+            0.0
           ],
           [
             0.0,
-            0.0,
             1.0,
-            -0.0
-          ],
-          [
             0.0,
-            -1.0,
-            0.0,
-            -10.399999856948853
+            10.399999856948853
           ],
           [
             0.0,
@@ -685,28 +1215,28 @@
             1.0
           ]
         ],
-        "sourceUnit": "unencoded STL units; interpreted as millimetres, not physically calibrated"
+        "sourceUnit": "STL has no embedded units; numerical radii corroborated against factory millimetre DXF, scale1"
       },
       {
         "file": "manufacturer-0-00_10_5_12.stl.gz",
         "matrixRows": [
           [
-            1.0,
+            -0.49999999999999983,
             0.0,
+            -0.8660254037844387,
+            0.0
+          ],
+          [
+            -0.8660254037844387,
             0.0,
-            -0.0
+            0.49999999999999983,
+            0.0
           ],
           [
             0.0,
-            0.0,
             1.0,
-            -0.0
-          ],
-          [
             0.0,
-            -1.0,
-            0.0,
-            -10.399999856948853
+            10.399999856948853
           ],
           [
             0.0,
@@ -715,28 +1245,28 @@
             1.0
           ]
         ],
-        "sourceUnit": "unencoded STL units; interpreted as millimetres, not physically calibrated"
+        "sourceUnit": "STL has no embedded units; numerical radii corroborated against factory millimetre DXF, scale1"
       },
       {
         "file": "manufacturer-0-00_15.stl.gz",
         "matrixRows": [
           [
-            1.0,
+            -0.49999999999999983,
             0.0,
+            -0.8660254037844387,
+            0.0
+          ],
+          [
+            -0.8660254037844387,
             0.0,
-            -0.0
+            0.49999999999999983,
+            0.0
           ],
           [
             0.0,
-            0.0,
             1.0,
-            -0.0
-          ],
-          [
             0.0,
-            -1.0,
-            0.0,
-            -10.399999856948853
+            10.399999856948853
           ],
           [
             0.0,
@@ -745,28 +1275,28 @@
             1.0
           ]
         ],
-        "sourceUnit": "unencoded STL units; interpreted as millimetres, not physically calibrated"
+        "sourceUnit": "STL has no embedded units; numerical radii corroborated against factory millimetre DXF, scale1"
       },
       {
         "file": "manufacturer-0-00_22_30_1.stl.gz",
         "matrixRows": [
           [
-            1.0,
+            -0.49999999999999983,
             0.0,
+            -0.8660254037844387,
+            0.0
+          ],
+          [
+            -0.8660254037844387,
             0.0,
-            -0.0
+            0.49999999999999983,
+            0.0
           ],
           [
             0.0,
-            0.0,
             1.0,
-            -0.0
-          ],
-          [
             0.0,
-            -1.0,
-            0.0,
-            -10.399999856948853
+            10.399999856948853
           ],
           [
             0.0,
@@ -775,28 +1305,28 @@
             1.0
           ]
         ],
-        "sourceUnit": "unencoded STL units; interpreted as millimetres, not physically calibrated"
+        "sourceUnit": "STL has no embedded units; numerical radii corroborated against factory millimetre DXF, scale1"
       },
       {
         "file": "manufacturer-0-00_26_4_23_7_30.stl.gz",
         "matrixRows": [
           [
-            1.0,
+            -0.49999999999999983,
             0.0,
+            -0.8660254037844387,
+            0.0
+          ],
+          [
+            -0.8660254037844387,
             0.0,
-            -0.0
+            0.49999999999999983,
+            0.0
           ],
           [
             0.0,
-            0.0,
             1.0,
-            -0.0
-          ],
-          [
             0.0,
-            -1.0,
-            0.0,
-            -10.399999856948853
+            10.399999856948853
           ],
           [
             0.0,
@@ -805,28 +1335,28 @@
             1.0
           ]
         ],
-        "sourceUnit": "unencoded STL units; interpreted as millimetres, not physically calibrated"
+        "sourceUnit": "STL has no embedded units; numerical radii corroborated against factory millimetre DXF, scale1"
       },
       {
         "file": "manufacturer-0-00_27_3_20_15_33.stl.gz",
         "matrixRows": [
           [
-            1.0,
+            -0.49999999999999983,
             0.0,
+            -0.8660254037844387,
+            0.0
+          ],
+          [
+            -0.8660254037844387,
             0.0,
-            -0.0
+            0.49999999999999983,
+            0.0
           ],
           [
             0.0,
-            0.0,
             1.0,
-            -0.0
-          ],
-          [
             0.0,
-            -1.0,
-            0.0,
-            -10.399999856948853
+            10.399999856948853
           ],
           [
             0.0,
@@ -835,28 +1365,28 @@
             1.0
           ]
         ],
-        "sourceUnit": "unencoded STL units; interpreted as millimetres, not physically calibrated"
+        "sourceUnit": "STL has no embedded units; numerical radii corroborated against factory millimetre DXF, scale1"
       },
       {
         "file": "manufacturer-0-00_44_4_15_33_10.stl.gz",
         "matrixRows": [
           [
-            1.0,
+            -0.49999999999999983,
             0.0,
+            -0.8660254037844387,
+            0.0
+          ],
+          [
+            -0.8660254037844387,
             0.0,
-            -0.0
+            0.49999999999999983,
+            0.0
           ],
           [
             0.0,
-            0.0,
             1.0,
-            -0.0
-          ],
-          [
             0.0,
-            -1.0,
-            0.0,
-            -10.399999856948853
+            10.399999856948853
           ],
           [
             0.0,
@@ -865,261 +1395,638 @@
             1.0
           ]
         ],
-        "sourceUnit": "unencoded STL units; interpreted as millimetres, not physically calibrated"
+        "sourceUnit": "STL has no embedded units; numerical radii corroborated against factory millimetre DXF, scale1"
       }
     ]
   },
   "schemaVersion": "1",
   "unit": "mm",
   "strideFloats": 6,
-  "binary": "geometry.bin.gz",
+  "binary": "geometry.bin",
   "parts": [
     {
       "name": "cad-source-1",
-      "role": "component",
-      "color": "#283f4c",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        0
+      "role": "shell",
+      "color": "#1a201e",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "basis": "Native manufacturer STL, common rigid X180/Z−120 only; original facets retained",
+      "sourceIds": [
+        "lilygo-t-encoder-pro-reviewed-cad-1"
       ],
-      "sourceFile": "manufacturer-0-00_38_1.stl.gz",
       "byteOffset": 0,
       "vertexCount": 15726,
       "boundsMm": [
         [
           -20.679018020629883,
           -19.40115737915039,
-          0.4999997615814209
+          -11.5
         ],
         [
           20.679018020629883,
           19.40115737915039,
-          11.5
+          -0.4999997615814209
         ]
+      ],
+      "sourceFile": "manufacturer-0-00_38_1.stl.gz",
+      "sourceComponents": [
+        0
       ]
     },
     {
       "name": "cad-source-2",
-      "role": "component",
-      "color": "#405969",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        0
+      "role": "shell",
+      "color": "#1a201e",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "basis": "Native manufacturer STL, common rigid X180/Z−120 only; original facets retained",
+      "sourceIds": [
+        "lilygo-t-encoder-pro-reviewed-cad-2"
       ],
-      "sourceFile": "manufacturer-0-001_10.stl.gz",
       "byteOffset": 377424,
       "vertexCount": 7062,
       "boundsMm": [
         [
-          -17.100000381469727,
-          -16.953554153442383,
-          7.100000381469727
+          -17.0251407623291,
+          -17.079912185668945,
+          -12.899999618530273
         ],
         [
-          17.100000381469727,
-          16.953554153442383,
-          12.899999618530273
+          17.0251407623291,
+          17.079912185668945,
+          -7.100000381469727
         ]
+      ],
+      "sourceFile": "manufacturer-0-001_10.stl.gz",
+      "sourceComponents": [
+        0
       ]
     },
     {
       "name": "cad-source-3",
       "role": "component",
-      "color": "#a1a7a4",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        0
+      "color": "#303934",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "basis": "Native manufacturer STL, common rigid X180/Z−120 only; original facets retained",
+      "sourceIds": [
+        "lilygo-t-encoder-pro-reviewed-cad-3"
       ],
-      "sourceFile": "manufacturer-0-00_10_5_12.stl.gz",
       "byteOffset": 546912,
       "vertexCount": 5880,
       "boundsMm": [
         [
           -19.918672561645508,
           -19.918672561645508,
-          -14.0
+          5.09999942779541
         ],
         [
           19.918672561645508,
           19.918672561645508,
-          -5.09999942779541
+          14.0
         ]
-      ]
-    },
-    {
-      "name": "cad-source-4",
-      "role": "component",
-      "color": "#d6b564",
-      "basis": "manufacturer-cad",
+      ],
+      "sourceFile": "manufacturer-0-00_10_5_12.stl.gz",
       "sourceComponents": [
         0
       ],
-      "sourceFile": "manufacturer-0-00_15.stl.gz",
-      "byteOffset": 688032,
-      "vertexCount": 1488,
-      "boundsMm": [
-        [
-          -13.441492080688477,
-          -13.801176071166992,
-          10.700000762939453
-        ],
-        [
-          2.1916189193725586,
-          -1.533389925956726,
-          15.0
-        ]
-      ]
+      "encoderId": "encoder",
+      "controlId": "encoder-press"
     },
     {
       "name": "cad-source-5",
       "role": "component",
-      "color": "#283f4c",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        0
+      "color": "#303934",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "basis": "Native manufacturer STL, common rigid X180/Z−120 only; original facets retained",
+      "sourceIds": [
+        "lilygo-t-encoder-pro-reviewed-cad-5"
       ],
-      "sourceFile": "manufacturer-0-00_22_30_1.stl.gz",
-      "byteOffset": 723744,
+      "byteOffset": 688032,
       "vertexCount": 6732,
       "boundsMm": [
         [
-          -18.700000762939453,
-          -18.699935913085938,
-          -6.800000190734863
+          -18.699886322021484,
+          -18.699993133544922,
+          -9.5
         ],
         [
-          18.700000762939453,
-          18.699935913085938,
-          9.5
+          18.699886322021484,
+          18.699993133544922,
+          6.800000190734863
         ]
+      ],
+      "sourceFile": "manufacturer-0-00_22_30_1.stl.gz",
+      "sourceComponents": [
+        0
       ]
     },
     {
       "name": "cad-source-6",
-      "role": "component",
-      "color": "#405969",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        0
+      "role": "shell",
+      "color": "#1a201e",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "basis": "Native manufacturer STL, common rigid X180/Z−120 only; original facets retained",
+      "sourceIds": [
+        "lilygo-t-encoder-pro-reviewed-cad-6"
       ],
-      "sourceFile": "manufacturer-0-00_26_4_23_7_30.stl.gz",
-      "byteOffset": 885312,
+      "byteOffset": 849600,
       "vertexCount": 3192,
       "boundsMm": [
         [
-          -19.524076461791992,
-          -19.524076461791992,
-          -15.0
+          -19.5240535736084,
+          -19.523847579956055,
+          8.399999618530273
         ],
         [
-          19.524076461791992,
-          19.524076461791992,
-          -8.399999618530273
+          19.52360725402832,
+          19.523847579956055,
+          15.0
         ]
+      ],
+      "sourceFile": "manufacturer-0-00_26_4_23_7_30.stl.gz",
+      "sourceComponents": [
+        0
       ]
     },
     {
       "name": "cad-source-7",
       "role": "component",
-      "color": "#a1a7a4",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        0
+      "color": "#303934",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "basis": "Native manufacturer STL, common rigid X180/Z−120 only; original facets retained",
+      "sourceIds": [
+        "lilygo-t-encoder-pro-reviewed-cad-7"
       ],
-      "sourceFile": "manufacturer-0-00_27_3_20_15_33.stl.gz",
-      "byteOffset": 961920,
+      "byteOffset": 926208,
       "vertexCount": 4008,
       "boundsMm": [
         [
-          -15.317455291748047,
-          -15.317159652709961,
-          -14.0
+          -15.212725639343262,
+          -15.282283782958984,
+          1.5999996662139893
         ],
         [
-          15.300000190734863,
-          15.299995422363281,
-          -1.5999996662139893
+          15.316999435424805,
+          15.31282901763916,
+          14.0
         ]
+      ],
+      "sourceFile": "manufacturer-0-00_27_3_20_15_33.stl.gz",
+      "sourceComponents": [
+        0
       ]
     },
     {
       "name": "cad-source-8",
       "role": "component",
-      "color": "#d6b564",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        0
+      "color": "#303934",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "basis": "Native manufacturer STL, common rigid X180/Z−120 only; original facets retained",
+      "sourceIds": [
+        "lilygo-t-encoder-pro-reviewed-cad-8"
       ],
-      "sourceFile": "manufacturer-0-00_44_4_15_33_10.stl.gz",
-      "byteOffset": 1058112,
+      "byteOffset": 1022400,
       "vertexCount": 4248,
       "boundsMm": [
         [
-          -19.520000457763672,
-          -19.51990509033203,
+          -19.519956588745117,
+          -19.519996643066406,
+          4.09999942779541
+        ],
+        [
+          19.519956588745117,
+          19.519996643066406,
+          12.800000190734863
+        ]
+      ],
+      "sourceFile": "manufacturer-0-00_44_4_15_33_10.stl.gz",
+      "sourceComponents": [
+        0
+      ]
+    },
+    {
+      "name": "rotor-smooth-skin",
+      "role": "shell",
+      "color": "#171e1c",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "basis": "Photograph-derived smooth outer barrel over supplied ribbed print component;0.13mm skin estimate, not an additional manufacturer CAD part",
+      "sourceIds": [
+        "lilygo-t-encoder-pro-official-photo-0",
+        "lilygo-t-encoder-pro-official-photo-1"
+      ],
+      "byteOffset": 1124352,
+      "vertexCount": 9216,
+      "boundsMm": [
+        [
+          -20.049999237060547,
+          -20.049999237060547,
+          5.099999904632568
+        ],
+        [
+          20.049999237060547,
+          20.049999237060547,
+          14.0
+        ]
+      ],
+      "encoderId": "encoder",
+      "controlId": "encoder-press"
+    },
+    {
+      "name": "display-glass",
+      "role": "glass",
+      "color": "#080f11",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "basis": "Photo-derived coverR19.4±0.5mm spans the full native front rimR19.0241 including two slot sectors; thickness0.4mm estimated, not a labeled DXF glass diameter",
+      "sourceIds": [
+        "t-encoder-pro-shell-dxf",
+        "lilygo-t-encoder-pro-official-photo-0"
+      ],
+      "byteOffset": 1345536,
+      "vertexCount": 4596,
+      "boundsMm": [
+        [
+          -19.399999618530273,
+          -19.399999618530273,
+          15.0
+        ],
+        [
+          19.399999618530273,
+          19.399999618530273,
+          15.399999618530273
+        ]
+      ]
+    },
+    {
+      "name": "rear-4p-left-housing",
+      "role": "connector",
+      "color": "#e0ddc9",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "basis": "Four-pin socket from exact rear picture, mechanical aperture from native plate; pitch/depth and I2C/UART position identity unresolved",
+      "sourceIds": [
+        "lilygo-t-encoder-pro-official-photo-0",
+        "t-encoder-pro-schematic-pdf",
+        "lilygo-t-encoder-pro-reviewed-cad-2"
+      ],
+      "byteOffset": 1455840,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          4.915043354034424,
+          -11.358794212341309,
+          -13.050000190734863
+        ],
+        [
+          12.044208526611328,
+          -5.510717868804932,
+          -9.550000190734863
+        ]
+      ]
+    },
+    {
+      "name": "rear-4p-bottom-housing",
+      "role": "connector",
+      "color": "#e0ddc9",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "basis": "Four-pin socket from exact rear picture, mechanical aperture from native plate; pitch/depth and I2C/UART position identity unresolved",
+      "sourceIds": [
+        "lilygo-t-encoder-pro-official-photo-0",
+        "t-encoder-pro-schematic-pdf",
+        "lilygo-t-encoder-pro-reviewed-cad-2"
+      ],
+      "byteOffset": 1458144,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          -0.890645444393158,
+          -15.437427520751953,
+          -13.050000190734863
+        ],
+        [
+          6.031549453735352,
+          -11.354291915893555,
+          -9.550000190734863
+        ]
+      ]
+    },
+    {
+      "name": "usb-c-native",
+      "role": "connector",
+      "color": "#aeb8bc",
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "basis": "Disclosed T-QT front4mm cavity selected; rear mount clipped/unknown, exact Encoder-Pro part/mating not certified",
+      "sourceIds": [
+        "lilygo-t-encoder-pro-official-photo-0",
+        "t-encoder-pro-schematic-pdf",
+        "lilygo-t-qt-pro-manufacturer-cad"
+      ],
+      "byteOffset": 1460448,
+      "vertexCount": 1437,
+      "boundsMm": [
+        [
+          -14.542571067810059,
+          -6.7670159339904785,
+          -13.049999237060547
+        ],
+        [
+          -5.751868724822998,
+          -1.3768304586410522,
+          -9.049999237060547
+        ]
+      ]
+    },
+    {
+      "name": "usb-c-tongue",
+      "role": "connector",
+      "color": "#1e2728",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "basis": "Disclosed T-QT front4mm cavity selected; rear mount clipped/unknown, exact Encoder-Pro part/mating not certified",
+      "sourceIds": [
+        "lilygo-t-encoder-pro-official-photo-0",
+        "t-encoder-pro-schematic-pdf",
+        "lilygo-t-qt-pro-manufacturer-cad"
+      ],
+      "byteOffset": 1494936,
+      "vertexCount": 30,
+      "boundsMm": [
+        [
+          -13.24380874633789,
+          -5.46760368347168,
+          -12.549999237060547
+        ],
+        [
+          -7.051023006439209,
+          -2.6755928993225098,
+          -9.049999237060547
+        ]
+      ]
+    },
+    {
+      "name": "usb-c-rear",
+      "role": "connector",
+      "color": "#0c1111",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "basis": "Disclosed T-QT front4mm cavity selected; rear mount clipped/unknown, exact Encoder-Pro part/mating not certified",
+      "sourceIds": [
+        "lilygo-t-encoder-pro-official-photo-0",
+        "t-encoder-pro-schematic-pdf",
+        "lilygo-t-qt-pro-manufacturer-cad"
+      ],
+      "byteOffset": 1495656,
+      "vertexCount": 216,
+      "boundsMm": [
+        [
+          -14.242856979370117,
+          -6.466651916503906,
+          -9.049999237060547
+        ],
+        [
+          -6.051975250244141,
+          -1.6765446662902832,
+          -9.049999237060547
+        ]
+      ]
+    },
+    {
+      "name": "threaded-insert-1",
+      "role": "component",
+      "color": "#b99b5e",
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.4
+      },
+      "basis": "Visible gold ring on native mount-hole axis; insert/thread profile and hidden depth unknown",
+      "sourceIds": [
+        "lilygo-t-encoder-pro-official-photo-0",
+        "lilygo-t-encoder-pro-reviewed-cad-2"
+      ],
+      "byteOffset": 1500840,
+      "vertexCount": 3072,
+      "boundsMm": [
+        [
+          4.7766804695129395,
+          2.8499369621276855,
+          -13.050000190734863
+        ],
+        [
+          8.076680183410645,
+          6.149937152862549,
+          -12.25
+        ]
+      ]
+    },
+    {
+      "name": "threaded-insert-2",
+      "role": "component",
+      "color": "#b99b5e",
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.4
+      },
+      "basis": "Visible gold ring on native mount-hole axis; insert/thread profile and hidden depth unknown",
+      "sourceIds": [
+        "lilygo-t-encoder-pro-official-photo-0",
+        "lilygo-t-encoder-pro-reviewed-cad-2"
+      ],
+      "byteOffset": 1574568,
+      "vertexCount": 3072,
+      "boundsMm": [
+        [
+          -8.76049518585205,
+          1.6656618118286133,
+          -13.050000190734863
+        ],
+        [
+          -5.460494518280029,
+          4.965662002563477,
+          -12.25
+        ]
+      ]
+    },
+    {
+      "name": "threaded-insert-3",
+      "role": "component",
+      "color": "#b99b5e",
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.4
+      },
+      "basis": "Visible gold ring on native mount-hole axis; insert/thread profile and hidden depth unknown",
+      "sourceIds": [
+        "lilygo-t-encoder-pro-official-photo-0",
+        "lilygo-t-encoder-pro-reviewed-cad-2"
+      ],
+      "byteOffset": 1648296,
+      "vertexCount": 3072,
+      "boundsMm": [
+        [
+          -0.9662356972694397,
+          -9.465685844421387,
+          -13.050000190734863
+        ],
+        [
+          2.3337643146514893,
+          -6.165685653686523,
+          -12.25
+        ]
+      ]
+    },
+    {
+      "name": "rear-fastener-head-1",
+      "role": "component",
+      "color": "#4d5751",
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.4
+      },
+      "basis": "Visible two screw heads on native back-plate axes; no guessed hidden shaft",
+      "sourceIds": [
+        "lilygo-t-encoder-pro-official-photo-0",
+        "lilygo-t-encoder-pro-reviewed-cad-2"
+      ],
+      "byteOffset": 1722024,
+      "vertexCount": 384,
+      "boundsMm": [
+        [
+          -3.933192253112793,
+          -14.757227897644043,
+          -13.145000457763672
+        ],
+        [
+          -1.5331922769546509,
+          -12.35722827911377,
+          -12.895000457763672
+        ]
+      ]
+    },
+    {
+      "name": "rear-fastener-head-2",
+      "role": "component",
+      "color": "#4d5751",
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.4
+      },
+      "basis": "Visible two screw heads on native back-plate axes; no guessed hidden shaft",
+      "sourceIds": [
+        "lilygo-t-encoder-pro-official-photo-0",
+        "lilygo-t-encoder-pro-reviewed-cad-2"
+      ],
+      "byteOffset": 1731240,
+      "vertexCount": 384,
+      "boundsMm": [
+        [
+          11.673999786376953,
+          3.537621259689331,
+          -13.145000457763672
+        ],
+        [
+          14.073999404907227,
+          5.937621116638184,
+          -12.895000457763672
+        ]
+      ]
+    },
+    {
+      "name": "rear-boot-body",
+      "role": "component",
+      "color": "#b1b5aa",
+      "material": {
+        "metalness": 0.4,
+        "roughness": 0.4
+      },
+      "basis": "Manufacturer rearBOOT photograph/schematic; source back-plate opening, body dimensions estimated",
+      "sourceIds": [
+        "lilygo-t-encoder-pro-official-photo-0",
+        "t-encoder-pro-schematic-pdf",
+        "t-encoder-pro-boot-jpg"
+      ],
+      "byteOffset": 1740456,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -12.277144432067871,
+          5.575161933898926,
           -12.800000190734863
         ],
         [
-          19.520000457763672,
-          19.51990509033203,
-          -4.09999942779541
+          -7.905863285064697,
+          9.946442604064941,
+          -11.800000190734863
         ]
       ]
     },
     {
-      "name": "debug-screen-frame",
+      "name": "rear-boot-cap",
       "role": "component",
-      "color": "#20343d",
-      "basis": "debug-layout",
-      "byteOffset": 1160064,
-      "vertexCount": 1056,
-      "boundsMm": [
-        [
-          27.179018020629883,
-          -26.5,
-          -0.699999988079071
-        ],
-        [
-          75.17901611328125,
-          26.5,
-          0.699999988079071
-        ]
-      ]
-    },
-    {
-      "name": "debug-control:encoder-press",
-      "role": "component",
-      "color": "#24434c",
-      "controlId": "encoder-press",
-      "basis": "separate debug control; not a physical part",
+      "color": "#232e29",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "basis": "BOOT/KEY shared GPIO0 per manufacturer schematic, source aperture location",
       "sourceIds": [
-        "s3add-encoder-pro-readme",
-        "s3add-encoder-pro-pins",
-        "s3add-encoder-pro-factory",
-        "s3add-encoder-pro-display",
-        "s3add-encoder-pro-display-h",
-        "s3add-circle-touch",
-        "s3add-circle-touch-h",
-        "bar-lib-sensorlib-src-touch-touchclasscst816-cpp"
+        "lilygo-t-encoder-pro-official-photo-0",
+        "t-encoder-pro-schematic-pdf",
+        "t-encoder-pro-boot-jpg"
       ],
-      "byteOffset": 1185408,
-      "vertexCount": 528,
+      "byteOffset": 1741320,
+      "vertexCount": 384,
       "boundsMm": [
         [
-          45.67901611328125,
-          -32.5,
-          -0.6499999761581421
+          -10.891504287719727,
+          6.9608025550842285,
+          -13.149999618530273
         ],
         [
-          56.67901611328125,
-          -28.5,
-          0.6499999761581421
+          -9.29150390625,
+          8.560802459716797,
+          -12.800000190734863
         ]
-      ]
+      ],
+      "controlId": "encoder-press"
     }
   ],
   "artifacts": {
-    "geometry.bin.gz": "999a783eb1fb129262e63cce95d42fd793e0e62e06d45f9a5e2abd28bbd37e98",
     "reference-0.jpg": "f2891468c23647cf70bc439fa296f3f6bf2b3054a607739543acd32a1cb10491",
     "reference-1.jpg": "874f9b34997d36aee02afb0b54dc5e86dd8be0b7dbed900afdc3056f4fa81afa",
     "reference-2.jpg": "5a56c37732e93a90c15a2655d9d96c1d64858624fb60d349a38b196544bc305a",
@@ -1131,7 +2038,103 @@
     "manufacturer-0-00_26_4_23_7_30.stl.gz": "fb74a5037c4be6f7ad73d03ec6dc844131f43e1d68acd792036c1d7a7d4bf9d8",
     "manufacturer-0-00_27_3_20_15_33.stl.gz": "6aa4e9dc840f55b4d6460f87511bc6ecdf1194b3c570891de566c5671afc3f20",
     "manufacturer-0-00_44_4_15_33_10.stl.gz": "a9d96e830792161bee5945812720611f362e40fd0ffd99a6d5f00e953ec72366",
-    "manufacturer-LICENSE.txt": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    "manufacturer-LICENSE.txt": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "geometry.bin": "f6afbec0c3571e54716cc1037f9eacb3d696a9f808602a4b76c760a98e1faaa4"
   },
-  "binaryCompression": "gzip"
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "pcb-main",
+      "positionMm": [
+        -10.147414452178925,
+        -4.0715978472487695,
+        -6.450000000000001
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "tangent": [
+        -0.9396934551041358,
+        -0.3420178510464787,
+        0.0
+      ],
+      "sourceIds": [
+        "lilygo-t-encoder-pro-official-photo-0",
+        "t-encoder-pro-schematic-pdf",
+        "lilygo-t-encoder-pro-reviewed-cad-2",
+        "lilygo-t-qt-pro-manufacturer-cad"
+      ],
+      "allowConnections": false,
+      "basis": "Exact native rear aperture center/long axis; mouth offset0.15mm and PCB stack estimated",
+      "notes": "PCB local-to-assembly translation[0,0,−6.6]mm. Four-pin left/bottom identities are geometric only: I2C vs UART role/pitch/pin1 not position-mapped. No physical mating/firmware claim."
+    },
+    {
+      "id": "rear-4p-left",
+      "type": "4P-unknown-pitch",
+      "parentPart": "pcb-main",
+      "positionMm": [
+        8.479625913507103,
+        -8.434756189103547,
+        -6.450000000000001
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "tangent": [
+        0.8660254037844387,
+        -0.49999999999999983,
+        0.0
+      ],
+      "sourceIds": [
+        "lilygo-t-encoder-pro-official-photo-0",
+        "t-encoder-pro-schematic-pdf",
+        "lilygo-t-encoder-pro-reviewed-cad-2"
+      ],
+      "allowConnections": false,
+      "basis": "Exact native rear aperture center/long axis; mouth offset0.15mm and PCB stack estimated",
+      "notes": "PCB local-to-assembly translation[0,0,−6.6]mm. Four-pin left/bottom identities are geometric only: I2C vs UART role/pitch/pin1 not position-mapped. No physical mating/firmware claim."
+    },
+    {
+      "id": "rear-4p-bottom",
+      "type": "4P-unknown-pitch",
+      "parentPart": "pcb-main",
+      "positionMm": [
+        2.5704519167831874,
+        -13.395859983963923,
+        -6.450000000000001
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "tangent": [
+        -0.9848077781745259,
+        -0.17364803496427433,
+        0.0
+      ],
+      "sourceIds": [
+        "lilygo-t-encoder-pro-official-photo-0",
+        "t-encoder-pro-schematic-pdf",
+        "lilygo-t-encoder-pro-reviewed-cad-2"
+      ],
+      "allowConnections": false,
+      "basis": "Exact native rear aperture center/long axis; mouth offset0.15mm and PCB stack estimated",
+      "notes": "PCB local-to-assembly translation[0,0,−6.6]mm. Four-pin left/bottom identities are geometric only: I2C vs UART role/pitch/pin1 not position-mapped. No physical mating/firmware claim."
+    }
+  ],
+  "omittedComponents": [
+    {
+      "sourceFile": "manufacturer-0-00_15.stl.gz",
+      "sourceComponents": [
+        0
+      ],
+      "reason": "Small brace would protrude beyond photographed rear; intended assembly phase/location not established. Retained source, not silently interpreted as PCB or BOOT."
+    }
+  ]
 }

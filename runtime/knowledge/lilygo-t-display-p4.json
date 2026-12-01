@@ -8,7 +8,7 @@
   "summarySourceIds": [
     "spark-product-catalog"
   ],
-  "updatedAt": "2026-11-23T03:34:48Z",
+  "updatedAt": "2026-12-01T15:15:28.274640Z",
   "hardwareRevision": "T-Display-P4 V1.0 TFT; simulator selects P4 silicon rev < 3, not V2.0 evaluation hardware",
   "identity": {
     "manufacturer": "LILYGO",
@@ -203,6 +203,449 @@
         "official-factory-bin"
       ],
       "notes": "厂家将 LilygoBox 列为 T-Display-P4 最新出厂程序。此合并文件匹配 V1.0 主板及 ESP32-P4 V1.0 芯片，厂商同时发布了单独应用文件。"
+    },
+    {
+      "id": "source-model-review-round03-20261201",
+      "label": "当前来源模型、屏壳配置与接口观察映射",
+      "group": "mechanical",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "p4-README-md",
+        "p4-gitmodules",
+        "p4-sdkconfig-defaults",
+        "p4-main-idf_component-yml",
+        "p4-main-CMakeLists-txt",
+        "p4-t_display_p4_config-h",
+        "p4-t_display_p4_driver-h",
+        "p4-t_display_p4_driver-cpp",
+        "p4-xl9535",
+        "p4-tft-schematic",
+        "p4-idf-gpio-signals",
+        "p4-idf-interrupts",
+        "p4-idf-i2c-reg",
+        "p4-idf-soc-reg",
+        "p4-idf-interrupt-ids",
+        "p4-idf-p4-clkrst",
+        "p4-idf-p4-gpio",
+        "official-store-shopify-1",
+        "official-wiki-t-display-p4",
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-4",
+        "p4-repo-image-8",
+        "p4-store-h753",
+        "p4-exact-readme",
+        "p4-repo-image-6",
+        "p4-repo-image-5",
+        "p4-original-panel-spec",
+        "p4-tft-kit-photo"
+      ],
+      "value": {
+        "modelSha256": "bad3abebb40cd8db87a80242ab6f15ddd794390336c275887e855779b7adfdf0",
+        "modelUrl": "./assets/lilygo-t-display-p4/model.json",
+        "screen": {
+          "sizeMm": [
+            41.9904,
+            91.104
+          ],
+          "cornerRadiusMm": 3.5,
+          "positionMm": [
+            0,
+            0,
+            10.49215035
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "holesMm": [
+            [
+              [
+                1.3,
+                42.7
+              ],
+              [
+                1.2888783197859535,
+                42.86968404988607
+              ],
+              [
+                1.255703574175789,
+                43.03646475863328
+              ],
+              [
+                1.2010433922646728,
+                43.19748846207462
+              ],
+              [
+                1.1258330249197703,
+                43.35
+              ],
+              [
+                1.0313593423786058,
+                43.49138985771134
+              ],
+              [
+                0.9192388155425119,
+                43.619238815542516
+              ],
+              [
+                0.7913898577113369,
+                43.73135934237861
+              ],
+              [
+                0.6500000000000001,
+                43.825833024919774
+              ],
+              [
+                0.49748846207461683,
+                43.901043392264675
+              ],
+              [
+                0.33646475863327696,
+                43.95570357417579
+              ],
+              [
+                0.16968404988606722,
+                43.988878319785954
+              ],
+              [
+                7.960204194457797e-17,
+                44.0
+              ],
+              [
+                -0.16968404988606708,
+                43.988878319785954
+              ],
+              [
+                -0.33646475863327685,
+                43.95570357417579
+              ],
+              [
+                -0.4974884620746164,
+                43.901043392264675
+              ],
+              [
+                -0.6499999999999998,
+                43.825833024919774
+              ],
+              [
+                -0.7913898577113369,
+                43.73135934237861
+              ],
+              [
+                -0.9192388155425117,
+                43.619238815542516
+              ],
+              [
+                -1.0313593423786056,
+                43.49138985771134
+              ],
+              [
+                -1.1258330249197703,
+                43.35
+              ],
+              [
+                -1.2010433922646728,
+                43.19748846207462
+              ],
+              [
+                -1.2557035741757887,
+                43.03646475863328
+              ],
+              [
+                -1.2888783197859535,
+                42.86968404988607
+              ],
+              [
+                -1.3,
+                42.7
+              ],
+              [
+                -1.2888783197859535,
+                42.53031595011394
+              ],
+              [
+                -1.255703574175789,
+                42.363535241366726
+              ],
+              [
+                -1.201043392264673,
+                42.20251153792539
+              ],
+              [
+                -1.1258330249197706,
+                42.050000000000004
+              ],
+              [
+                -1.0313593423786058,
+                41.908610142288666
+              ],
+              [
+                -0.9192388155425123,
+                41.78076118445749
+              ],
+              [
+                -0.7913898577113372,
+                41.668640657621395
+              ],
+              [
+                -0.6500000000000006,
+                41.57416697508023
+              ],
+              [
+                -0.4974884620746164,
+                41.49895660773533
+              ],
+              [
+                -0.33646475863327685,
+                41.44429642582421
+              ],
+              [
+                -0.1696840498860671,
+                41.41112168021405
+              ],
+              [
+                -2.3880612583373386e-16,
+                41.400000000000006
+              ],
+              [
+                0.16968404988606667,
+                41.41112168021405
+              ],
+              [
+                0.3364647586332764,
+                41.44429642582421
+              ],
+              [
+                0.49748846207461594,
+                41.49895660773533
+              ],
+              [
+                0.6500000000000001,
+                41.57416697508023
+              ],
+              [
+                0.7913898577113359,
+                41.668640657621395
+              ],
+              [
+                0.9192388155425116,
+                41.78076118445749
+              ],
+              [
+                1.0313593423786054,
+                41.908610142288666
+              ],
+              [
+                1.1258330249197699,
+                42.050000000000004
+              ],
+              [
+                1.201043392264673,
+                42.20251153792539
+              ],
+              [
+                1.2557035741757885,
+                42.363535241366726
+              ],
+              [
+                1.2888783197859535,
+                42.53031595011394
+              ]
+            ]
+          ],
+          "basis": "Exact historic TFT active size, independently seated in native metal frame. Corner radius and centered pixel registration estimated from TFT photo; actual display driver/runtime unchanged.",
+          "sourceIds": [
+            "p4-original-panel-spec",
+            "lilygo-t-display-p4-manufacturer-cad",
+            "p4-tft-kit-photo"
+          ],
+          "notes": "Visible effective display face.005 ahead of specified module front; internal glass/LC layers are not separately resolved; 48-point hole center[0,42.7],R1.3 is photo estimate. Requires shared holesMm renderer contract; no claim of implemented P4 framebuffer transport."
+        },
+        "ports": [
+          {
+            "id": "micro-sd",
+            "name": "microSD / TF",
+            "type": "microSD",
+            "modelAnchorId": "micro-sd",
+            "sourceIds": [
+              "p4-README-md",
+              "p4-gitmodules",
+              "p4-sdkconfig-defaults",
+              "p4-main-idf_component-yml",
+              "p4-main-CMakeLists-txt",
+              "p4-t_display_p4_config-h",
+              "p4-t_display_p4_driver-h",
+              "p4-t_display_p4_driver-cpp",
+              "p4-xl9535",
+              "p4-tft-schematic",
+              "p4-idf-gpio-signals",
+              "p4-idf-interrupts",
+              "p4-idf-i2c-reg",
+              "p4-idf-soc-reg",
+              "p4-idf-interrupt-ids",
+              "p4-idf-p4-clkrst",
+              "p4-idf-p4-gpio",
+              "official-store-shopify-1",
+              "official-wiki-t-display-p4",
+              "lilygo-t-display-p4-manufacturer-cad",
+              "p4-hardware-overview",
+              "p4-tft-project",
+              "p4-repo-image-4"
+            ],
+            "notes": "默认准备 64 MiB FAT32 卡；SDMMC 传输已实现。"
+          },
+          {
+            "id": "mmcx-1",
+            "name": "MMCX1（射频口，版次待核）",
+            "type": "MMCX",
+            "modelAnchorId": "mmcx-1",
+            "sourceIds": [
+              "lilygo-t-display-p4-manufacturer-cad",
+              "p4-repo-image-8",
+              "p4-store-h753",
+              "p4-exact-readme"
+            ],
+            "notes": "Fixed README identifies RF connector1; store hardware bands400–520/830–945MHz. The visible socket body itself is the carrier; its mesh local-to-assembly is identity in canonical mm. Hidden PCB mounting/termination unverified. 物理可视定位草稿，精确料号/固定/插合/电气和新增固件行为均未认证。"
+          },
+          {
+            "id": "mmcx-2",
+            "name": "MMCX2（用途存在厂家版差异）",
+            "type": "MMCX",
+            "modelAnchorId": "mmcx-2",
+            "sourceIds": [
+              "lilygo-t-display-p4-manufacturer-cad",
+              "p4-repo-image-8",
+              "p4-store-h753",
+              "p4-exact-readme"
+            ],
+            "notes": "Role unresolved across manufacturer revisions: fixed README saysunused, current storeH753 says2.4GHzOnlyLR2021. Do not assert electrical route for this visual. The visible socket body itself is the carrier; its mesh local-to-assembly is identity in canonical mm. Hidden PCB mounting/termination unverified. 物理可视定位草稿，精确料号/固定/插合/电气和新增固件行为均未认证。"
+          },
+          {
+            "id": "c6-uart",
+            "name": "ESP32-C6 UART（SH1.0四针）",
+            "type": "UART-SH1.0-4P",
+            "modelAnchorId": "c6-uart",
+            "modelAnchorType": "SH1.0-4P",
+            "sourceIds": [
+              "lilygo-t-display-p4-manufacturer-cad",
+              "p4-tft-project",
+              "p4-repo-image-6"
+            ],
+            "notes": "CNC1 is dedicated ESP32-C6 UART, distinct from two side QWIIC sockets. Factory view left→right RX/TX/3V3/GND, local tangent−X; no UART transport newly implemented. The visible socket body itself is the carrier; its mesh local-to-assembly is identity in canonical mm. Hidden PCB mounting/termination unverified. 物理可视定位草稿，精确料号/固定/插合/电气和新增固件行为均未认证。"
+          },
+          {
+            "id": "usb-c-high-speed",
+            "name": "USB-C High Speed",
+            "type": "USB-C",
+            "modelAnchorId": "usb-c-high-speed",
+            "sourceIds": [
+              "lilygo-t-display-p4-manufacturer-cad",
+              "p4-hardware-overview",
+              "p4-tft-project",
+              "p4-store-h753"
+            ],
+            "notes": "Hollow source-photo reconstruction, approximate cavity depth and tongue; USB/electrical capability comes only from manufacturer role, no new runtime transport or mating permission. The visible socket body itself is the carrier; its mesh local-to-assembly is identity in canonical mm. Hidden PCB mounting/termination unverified. 物理可视定位草稿，精确料号/固定/插合/电气和新增固件行为均未认证。"
+          },
+          {
+            "id": "usb-c-basic",
+            "name": "USB-C Basic",
+            "type": "USB-C",
+            "modelAnchorId": "usb-c-basic",
+            "sourceIds": [
+              "lilygo-t-display-p4-manufacturer-cad",
+              "p4-hardware-overview",
+              "p4-tft-project",
+              "p4-store-h753"
+            ],
+            "notes": "Hollow source-photo reconstruction, approximate cavity depth and tongue; USB/electrical capability comes only from manufacturer role, no new runtime transport or mating permission. The visible socket body itself is the carrier; its mesh local-to-assembly is identity in canonical mm. Hidden PCB mounting/termination unverified. 物理可视定位草稿，精确料号/固定/插合/电气和新增固件行为均未认证。"
+          },
+          {
+            "id": "audio-jack",
+            "name": "3.5 mm 音频口（触点待核）",
+            "type": "3.5mm-audio",
+            "modelAnchorId": "audio-jack",
+            "sourceIds": [
+              "lilygo-t-display-p4-manufacturer-cad",
+              "p4-hardware-overview",
+              "p4-store-h753"
+            ],
+            "notes": "Visible open socket only; pole count, contact ordering, hidden depth and firmware audio route not certified. The visible socket body itself is the carrier; its mesh local-to-assembly is identity in canonical mm. Hidden PCB mounting/termination unverified. 物理可视定位草稿，精确料号/固定/插合/电气和新增固件行为均未认证。"
+          },
+          {
+            "id": "qwiic-upper",
+            "name": "QWIIC上侧四针座（CNC编号待核）",
+            "type": "SH1.0-4P",
+            "modelAnchorId": "qwiic-upper",
+            "sourceIds": [
+              "lilygo-t-display-p4-manufacturer-cad",
+              "p4-hardware-overview",
+              "p4-tft-project",
+              "p4-repo-image-4"
+            ],
+            "notes": "Upper/lower geometric roles only. CNC2 GPIO46/45 andCNC3 GPIO48/47 exist in schematic, but their spatial reference assignment/pin1 remains unresolved; no fabricated pins or I2C transport. Socket body is its own actual visible carrier; carrier-local to canonical assembly is identity. Source locates aperture; exact front depth and hidden mount remain estimates, not electrical/mating certification."
+          },
+          {
+            "id": "qwiic-lower",
+            "name": "QWIIC下侧四针座（CNC编号待核）",
+            "type": "SH1.0-4P",
+            "modelAnchorId": "qwiic-lower",
+            "sourceIds": [
+              "lilygo-t-display-p4-manufacturer-cad",
+              "p4-hardware-overview",
+              "p4-tft-project",
+              "p4-repo-image-4"
+            ],
+            "notes": "Upper/lower geometric roles only. CNC2 GPIO46/45 andCNC3 GPIO48/47 exist in schematic, but their spatial reference assignment/pin1 remains unresolved; no fabricated pins or I2C transport. Socket body is its own actual visible carrier; carrier-local to canonical assembly is identity. Source locates aperture; exact front depth and hidden mount remain estimates, not electrical/mating certification."
+          },
+          {
+            "id": "gpio-2x8",
+            "name": "GPIO 2×8（2.54mm，针1待核）",
+            "type": "GPIO-2x8-2.54mm",
+            "modelAnchorId": "gpio-2x8",
+            "sourceIds": [
+              "lilygo-t-display-p4-manufacturer-cad",
+              "p4-hardware-overview",
+              "p4-tft-project",
+              "p4-repo-image-4"
+            ],
+            "notes": "Composite samples are16actual socket holes, not carrier centre blocked by case. Contact lips recessed toX30.05; unverified pin1/reference orientation and electrical route, do not infer GPIO ordinal from visual row. Socket body is its own actual visible carrier; carrier-local to canonical assembly is identity. Source locates aperture; exact front depth and hidden mount remain estimates, not electrical/mating certification."
+          },
+          {
+            "id": "usb-a",
+            "name": "USB-A（原生闭盖）",
+            "type": "USB-A",
+            "modelAnchorId": "usb-a",
+            "sourceIds": [
+              "lilygo-t-display-p4-manufacturer-cad",
+              "p4-hardware-overview",
+              "p4-tft-project",
+              "p4-repo-image-5"
+            ],
+            "notes": "Original nativeUSB-A dust cover remains closed and truly occludes mouth; inspection relocates still-visible cover. Shell planeX−29.15 is an estimate inside case; sourceplug and hidden connector fit not certified. Socket body is its own actual visible carrier; carrier-local to canonical assembly is identity. Source locates aperture; exact front depth and hidden mount remain estimates, not electrical/mating certification."
+          },
+          {
+            "id": "ethernet",
+            "name": "Ethernet（原生闭盖，前沿估算）",
+            "type": "RJ45",
+            "modelAnchorId": "ethernet",
+            "sourceIds": [
+              "lilygo-t-display-p4-manufacturer-cad",
+              "p4-hardware-overview",
+              "p4-tft-project",
+              "p4-repo-image-5"
+            ],
+            "notes": "PositionX−26.5 is an explicitly estimated front behind native solidcover plug (main plug endsabout−26.7). Closed cover trulyblocks. It is a front-only draft, no RJ45 mating or complete hidden housing claim. Socket body is its own actual visible carrier; carrier-local to canonical assembly is identity. Source locates aperture; exact front depth and hidden mount remain estimates, not electrical/mating certification."
+          }
+        ],
+        "representationScope": "Native enclosure/middleframe/board-outline draft plus source-sized TFT stack; socket geometry and hidden camera/display routing not yet complete",
+        "status": "来源模型与观察配置草稿；未完成全实体口/隐藏结构/针1和完整插合校准",
+        "runtimePermissionChanged": false
+      },
+      "method": "读取本批冻结模型与该SKU来源计划中已记录的CAD/照片数值；绑定精确资产SHA，不新增独立实物测量或制造公差结论。",
+      "uncertainty": "位置/深度/可见承载的来源与估算分别见本批数值及负面结果；共享CAD不证明缺失排针、外壳和隐藏堆叠已补齐，版次用途冲突不合并为单一功能。"
     }
   ],
   "revisions": [],
@@ -643,6 +1086,96 @@
       "sha256": "588ead1bea2e954af281da2220454c5da466cfe7fbd3afb3a8fc20a0e642216d",
       "bytes": 4490512,
       "archiveName": "588ead1bea2e954af281da2220454c5da466cfe7fbd3afb3a8fc20a0e642216d.bin"
+    },
+    {
+      "id": "p4-hardware-overview",
+      "title": "LILYGO primary source · p4-hardware-overview",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/image/7.jpg",
+      "kind": "manufacturer-reference",
+      "status": "linked",
+      "checkedAt": "2026-12-01",
+      "notes": "本次模型来源索引；精确抓取版次与校验值见模型来源收据，未在此记录虚构新的抓取时间。"
+    },
+    {
+      "id": "p4-original-panel-spec",
+      "title": "LILYGO primary source · p4-original-panel-spec",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/814373590eee986df59253fad7eee8c54a451daf/README.md",
+      "kind": "manufacturer-reference",
+      "status": "linked",
+      "checkedAt": "2026-12-01",
+      "notes": "本次模型来源索引；精确抓取版次与校验值见模型来源收据，未在此记录虚构新的抓取时间。"
+    },
+    {
+      "id": "p4-tft-kit-photo",
+      "title": "LILYGO primary source · p4-tft-kit-photo",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display_-P4-H753-1_2.jpg?v=1765263396",
+      "kind": "manufacturer-reference",
+      "status": "linked",
+      "checkedAt": "2026-12-01",
+      "notes": "本次模型来源索引；精确抓取版次与校验值见模型来源收据，未在此记录虚构新的抓取时间。"
+    },
+    {
+      "id": "p4-exact-readme",
+      "title": "LILYGO primary source · p4-exact-readme",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/README.md",
+      "kind": "manufacturer-reference",
+      "status": "linked",
+      "checkedAt": "2026-12-01",
+      "notes": "本次模型来源索引；精确抓取版次与校验值见模型来源收据，未在此记录虚构新的抓取时间。"
+    },
+    {
+      "id": "p4-repo-image-6",
+      "title": "LILYGO primary source · p4-repo-image-6",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/image/6.jpg",
+      "kind": "manufacturer-reference",
+      "status": "linked",
+      "checkedAt": "2026-12-01",
+      "notes": "本次模型来源索引；精确抓取版次与校验值见模型来源收据，未在此记录虚构新的抓取时间。"
+    },
+    {
+      "id": "p4-repo-image-8",
+      "title": "LILYGO primary source · p4-repo-image-8",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/image/8.jpg",
+      "kind": "manufacturer-reference",
+      "status": "linked",
+      "checkedAt": "2026-12-01",
+      "notes": "本次模型来源索引；精确抓取版次与校验值见模型来源收据，未在此记录虚构新的抓取时间。"
+    },
+    {
+      "id": "p4-store-h753",
+      "title": "LILYGO primary source · p4-store-h753",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/H753.png?v=1787191504",
+      "kind": "manufacturer-reference",
+      "status": "linked",
+      "checkedAt": "2026-12-01",
+      "notes": "本次模型来源索引；精确抓取版次与校验值见模型来源收据，未在此记录虚构新的抓取时间。"
+    },
+    {
+      "id": "p4-tft-project",
+      "title": "LILYGO primary source · p4-tft-project",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/project/T-Display-P4_V1.0(H0405S002T002-V0)_202601061148.pdf",
+      "kind": "manufacturer-reference",
+      "status": "linked",
+      "checkedAt": "2026-12-01",
+      "notes": "本次模型来源索引；精确抓取版次与校验值见模型来源收据，未在此记录虚构新的抓取时间。"
+    },
+    {
+      "id": "p4-repo-image-4",
+      "title": "LILYGO primary source · p4-repo-image-4",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/image/4.jpg",
+      "kind": "manufacturer-reference",
+      "status": "linked",
+      "checkedAt": "2026-12-01",
+      "notes": "本次模型来源索引；精确抓取版次与校验值见模型来源收据，未在此记录虚构新的抓取时间。"
+    },
+    {
+      "id": "p4-repo-image-5",
+      "title": "LILYGO primary source · p4-repo-image-5",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/image/5.jpg",
+      "kind": "manufacturer-reference",
+      "status": "linked",
+      "checkedAt": "2026-12-01",
+      "notes": "本次模型来源索引；精确抓取版次与校验值见模型来源收据，未在此记录虚构新的抓取时间。"
     }
   ],
   "assets": [
@@ -710,7 +1243,8 @@
   "collectionNotes": [
     "目录来源的 generated_at 为 2026-06-26；抓取时间不代表商品发布日期或桌面端最新目录。",
     "商品图片未热链；未把预装软件名称、系列关系或 Spark 固件标签当作运行兼容证据。",
-    "2026-11-22 按官方版次日期优先、官方上架日期代用的顺序补充适配；日期不明的项目排在末尾。"
+    "2026-11-22 按官方版次日期优先、官方上架日期代用的顺序补充适配；日期不明的项目排在末尾。",
+    "2026-12-01第三批视觉来源修订：当前模型hash见source-model-review-round03-20261201；先前模型hash与评审记录按其原版本保留。端口可见/可转向不表示电气、完整机械或客体固件已验证。"
   ],
   "factoryFirmwareInvestigation": {
     "status": "image-pinned",

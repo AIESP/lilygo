@@ -8,7 +8,7 @@
   "summarySourceIds": [
     "spark-product-catalog"
   ],
-  "updatedAt": "2026-11-23T03:29:34Z",
+  "updatedAt": "2026-12-01T15:15:28.274640Z",
   "hardwareRevision": "T-Encoder-Pro V1.0 with latest TFD12MASBCTB4_V0_07 CO5300/CST816D display assembly",
   "identity": {
     "manufacturer": "LILYGO",
@@ -178,6 +178,87 @@
         "official-factory-bin"
       ],
       "notes": "厂家固件表注明这份 LVGL CIT 出厂测试对应 TFD12MASBCTB4 V0.07 面板，另一款面板有单列文件。"
+    },
+    {
+      "id": "source-model-review-round03-20261201",
+      "label": "当前来源模型、屏壳配置与接口观察映射",
+      "group": "mechanical",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "lilygo-t-encoder-pro-official-photo-0",
+        "t-encoder-pro-schematic-pdf",
+        "lilygo-t-encoder-pro-reviewed-cad-2",
+        "lilygo-t-qt-pro-manufacturer-cad"
+      ],
+      "value": {
+        "modelSha256": "8631e410747842f7902f047cfb28e95633e99176f644c63bc57e6351a4e5ceca",
+        "modelUrl": "./assets/lilygo-t-encoder-pro/model.json",
+        "screen": {
+          "shape": "circle",
+          "sizeMm": [
+            30.42,
+            30.42
+          ],
+          "positionMm": [
+            0,
+            0,
+            15.41
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "basis": "Legacy DXQ120 mechanicalAA30.42; currentCO5300 panel exact mechanics unprovided, family/photo estimate",
+          "sourceIds": [
+            "t-encoder-pro-display-spec-pdf",
+            "t-encoder-pro-shell-dxf",
+            "lilygo-t-encoder-pro-official-photo-0"
+          ],
+          "notes": "Photo-estimated coverR19.4±0.5mm, bottom seats on nativeZ15 rim across cardinal directions; native rim includes two diagonal slot sectors, not continuous360 contact. Cover front15.40/live15.41;0.4mm thickness and0.376mm radial overhang above top-bevel radius19.024 are photo estimates. Unlabeled DXF concentric circles are not claimed as glass/ink-window identities. Exact new-panel mechanics unconfirmed."
+        },
+        "ports": [
+          {
+            "id": "usb-c",
+            "name": "USB-C",
+            "type": "USB-C",
+            "modelAnchorId": "usb-c",
+            "sourceIds": [
+              "lilygo-t-encoder-pro-official-photo-0",
+              "t-encoder-pro-schematic-pdf",
+              "lilygo-t-encoder-pro-reviewed-cad-2",
+              "lilygo-t-qt-pro-manufacturer-cad"
+            ]
+          },
+          {
+            "id": "rear-4p-left",
+            "name": "背部左侧四针座（角色待核）",
+            "type": "4P-unknown-pitch",
+            "modelAnchorId": "rear-4p-left",
+            "sourceIds": [
+              "lilygo-t-encoder-pro-official-photo-0",
+              "t-encoder-pro-schematic-pdf",
+              "lilygo-t-encoder-pro-reviewed-cad-2"
+            ]
+          },
+          {
+            "id": "rear-4p-bottom",
+            "name": "背部下方四针座（角色待核）",
+            "type": "4P-unknown-pitch",
+            "modelAnchorId": "rear-4p-bottom",
+            "sourceIds": [
+              "lilygo-t-encoder-pro-official-photo-0",
+              "t-encoder-pro-schematic-pdf",
+              "lilygo-t-encoder-pro-reviewed-cad-2"
+            ]
+          }
+        ],
+        "representationScope": "Official H670 T-Encoder-Pro enclosure components, retaining source positions. The optional stand is excluded. Display glass, PCB and assembled mechanical tolerances are not inferred.",
+        "status": "来源模型与观察配置草稿；未完成全实体口/隐藏结构/针1和完整插合校准",
+        "runtimePermissionChanged": false
+      },
+      "method": "读取本批冻结模型与该SKU来源计划中已记录的CAD/照片数值；绑定精确资产SHA，不新增独立实物测量或制造公差结论。",
+      "uncertainty": "位置/深度/可见承载的来源与估算分别见本批数值及负面结果；共享CAD不证明缺失排针、外壳和隐藏堆叠已补齐，版次用途冲突不合并为单一功能。"
     }
   ],
   "revisions": [],
@@ -670,6 +751,24 @@
       "sha256": "a1f307aeb1ae35eaddd3293652ce35bbd68ef73cc6d9e2f18f267f9d15cd58d0",
       "bytes": 2465120,
       "archiveName": "a1f307aeb1ae35eaddd3293652ce35bbd68ef73cc6d9e2f18f267f9d15cd58d0.bin"
+    },
+    {
+      "id": "lilygo-t-qt-pro-manufacturer-cad",
+      "title": "LILYGO T-QT USB mechanical reference (disclosed cross-product reuse)",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/3D_file/T_QT_Pro.stp",
+      "kind": "manufacturer-reference",
+      "status": "linked",
+      "checkedAt": "2026-11-22",
+      "notes": "本次模型来源索引；精确抓取版次与校验值见模型来源收据，未在此记录虚构新的抓取时间。"
+    },
+    {
+      "id": "t-encoder-pro-schematic-pdf",
+      "title": "LILYGO source · t-encoder-pro-schematic-pdf",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/project/[SCH][T-Encoder-Pro_V1.0].pdf",
+      "kind": "manufacturer-reference",
+      "status": "linked",
+      "checkedAt": "2026-12-01",
+      "notes": "本次模型来源索引；精确抓取版次与校验值见模型来源收据，未在此记录虚构新的抓取时间。"
     }
   ],
   "assets": [
@@ -737,7 +836,8 @@
   "collectionNotes": [
     "目录来源的 generated_at 为 2026-06-26；抓取时间不代表商品发布日期或桌面端最新目录。",
     "商品图片未热链；未把预装软件名称、系列关系或 Spark 固件标签当作运行兼容证据。",
-    "2026-11-22 按官方版次日期优先、官方上架日期代用的顺序补充适配；日期不明的项目排在末尾。"
+    "2026-11-22 按官方版次日期优先、官方上架日期代用的顺序补充适配；日期不明的项目排在末尾。",
+    "2026-12-01第三批视觉来源修订：当前模型hash见source-model-review-round03-20261201；先前模型hash与评审记录按其原版本保留。端口可见/可转向不表示电气、完整机械或客体固件已验证。"
   ],
   "factoryFirmwareInvestigation": {
     "status": "image-pinned",

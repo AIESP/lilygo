@@ -1,28 +1,29 @@
 {
   "productId": "lilygo-t-encoder-pro",
-  "modelSha256": "1d50e62b766375ada216f067c9c1be482f77707885967bc2230fd517386352d1",
-  "geometrySha256": "1eb352c785ca8102188c2805d7991cd4864beeb2e8c22fa33277c51c87646058",
-  "storedGeometrySha256": "999a783eb1fb129262e63cce95d42fd793e0e62e06d45f9a5e2abd28bbd37e98",
-  "storedGeometryBytes": 322388,
-  "expandedGeometryBytes": 1198080,
-  "binaryCompression": "gzip",
-  "mode": "manufacturer-cad",
-  "partCount": 10,
-  "triangleCount": 16640,
-  "maxFloat32ExportErrorMm": 3.7594932678075565e-06,
+  "modelSha256": "8631e410747842f7902f047cfb28e95633e99176f644c63bc57e6351a4e5ceca",
+  "geometrySha256": "f6afbec0c3571e54716cc1037f9eacb3d696a9f808602a4b76c760a98e1faaa4",
+  "storedGeometrySha256": "f6afbec0c3571e54716cc1037f9eacb3d696a9f808602a4b76c760a98e1faaa4",
+  "storedGeometryBytes": 1750536,
+  "expandedGeometryBytes": 1750536,
+  "binaryCompression": null,
+  "mode": "source-bound-model-repair",
+  "partCount": 21,
+  "triangleCount": 24313,
   "geometryBoundsMm": [
     [
       -20.679018020629883,
-      -32.5,
-      -15.0
+      -20.049999237060547,
+      -13.149999618530273
     ],
     [
-      75.17901611328125,
-      26.5,
-      15.0
+      20.679018020629883,
+      20.049999237060547,
+      15.399999618530273
     ]
   ],
   "exportPassed": true,
-  "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
-  "runtimeValidation": false
+  "finiteScalars": 437634,
+  "physicalValidation": "Rebound export identity only; source geometry, screen/optic/closed-cover and hardware-version limits remain in exact stage05/08/09/10/11/12 evidence. Not manufacturing fit, source completeness or runtime certification.",
+  "runtimeValidation": false,
+  "historicalBuildCheckSha256": "50f65b0a5984215effe32579bdb2e0bb0efecc86fe6d4a7dd5df1af22a6dbc8b"
 }

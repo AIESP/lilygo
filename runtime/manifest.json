@@ -494,32 +494,109 @@
     },
     {
       "path": "web/platform/assets/lilygo-mini-e-paper-core/build-check.json",
-      "sha256": "7848cf24fea5288ed16ec27b36bce9ecb66919573e465d131f80c2e6cc280c48",
-      "bytes": 861,
+      "sha256": "bbf19e80de6fbca42ad4761406f42d7036c0f9b225ec31b32ee7a1b2aa37b229",
+      "bytes": 1128,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-mini-e-paper-core/build-check.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "7848cf24fea5288ed16ec27b36bce9ecb66919573e465d131f80c2e6cc280c48",
+        "bytes": 861,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "rebound-export-identity-after-source-frame-correction",
+          "receipt": "docs/platform/evidence/ports-round03-20261201/adoption.json",
+          "scope": "Actual final asset hashes and finite binary export only; no inferred calibration or firmware support"
+        }
+      ]
     },
     {
-      "path": "web/platform/assets/lilygo-mini-e-paper-core/geometry.bin.gz",
-      "sha256": "72d51b99fbb2f237bed97de21424145ccc04ddf9d9890905b89d0e76e1c00eed",
-      "bytes": 48588,
+      "path": "web/platform/assets/lilygo-mini-e-paper-core/geometry.bin",
+      "addedAfterImport": true,
+      "sha256": "5795e7cc98855f7600798cde575ca57a2033e6a2cd9092849ed6df496f194579",
+      "bytes": 312048,
       "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round03",
+          "receipt": "docs/platform/evidence/ports-round03-20261201/adoption.json",
+          "sourceRevision": "stage08",
+          "scope": "Visual source calibration/reconstruction draft only; unresolved covers/source variants retained; no new runtime or mating certification"
+        },
+        {
+          "kind": "explicit-source-stage-and-git-revision-binding",
+          "sourceStage": "08",
+          "sourceRevision": "8b997da6754a35a8304a1c4f47a16f4c2dc13abb",
+          "sourceArchiveSha256": "6cb961d5c74d6624fc13d72924e469e3054a03536efce474d4a87dc3948b3c74",
+          "clarifiesPriorSourceRevisionLabel": "stage08",
+          "scope": "Content bytes unchanged; pins stage label to exact retained source/tool revision and frozen payload archive."
+        }
+      ],
       "storage": {
         "module": "lilygo-runtime",
-        "path": "objects/72/72d51b99fbb2f237bed97de21424145ccc04ddf9d9890905b89d0e76e1c00eed.bin.gz"
+        "path": "objects/57/5795e7cc98855f7600798cde575ca57a2033e6a2cd9092849ed6df496f194579.bin"
       }
     },
     {
       "path": "web/platform/assets/lilygo-mini-e-paper-core/model.json",
-      "sha256": "0923078dbc10b26b7260deaccc77735d5e1f5fd01b636c2d6b809adad0c0aeb8",
-      "bytes": 24338,
+      "sha256": "7e99d131a94ed5ccb1fbccbaccb06622116cbf2f8a4e84d161fe0a2c7d7e710b",
+      "bytes": 52241,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-mini-e-paper-core/model.json"
+      },
+      "migrationSource": {
+        "sha256": "0923078dbc10b26b7260deaccc77735d5e1f5fd01b636c2d6b809adad0c0aeb8",
+        "bytes": 24338,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round03",
+          "receipt": "docs/platform/evidence/ports-round03-20261201/adoption.json",
+          "sourceRevision": "stage08",
+          "scope": "Visual source calibration/reconstruction draft only; unresolved covers/source variants retained; no new runtime or mating certification"
+        },
+        {
+          "kind": "explicit-source-stage-and-git-revision-binding",
+          "sourceStage": "08",
+          "sourceRevision": "8b997da6754a35a8304a1c4f47a16f4c2dc13abb",
+          "sourceArchiveSha256": "6cb961d5c74d6624fc13d72924e469e3054a03536efce474d4a87dc3948b3c74",
+          "clarifiesPriorSourceRevisionLabel": "stage08",
+          "scope": "Content bytes unchanged; pins stage label to exact retained source/tool revision and frozen payload archive."
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/lilygo-mini-e-paper-core/rear-reference.jpg",
+      "addedAfterImport": true,
+      "sha256": "108218c5ab3c2d5e41314af748eb982d6b251fe5846831f0d358bf58c40afd83",
+      "bytes": 56181,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round03",
+          "receipt": "docs/platform/evidence/ports-round03-20261201/adoption.json",
+          "sourceRevision": "stage08",
+          "scope": "Visual source calibration/reconstruction draft only; unresolved covers/source variants retained; no new runtime or mating certification"
+        },
+        {
+          "kind": "explicit-source-stage-and-git-revision-binding",
+          "sourceStage": "08",
+          "sourceRevision": "8b997da6754a35a8304a1c4f47a16f4c2dc13abb",
+          "sourceArchiveSha256": "6cb961d5c74d6624fc13d72924e469e3054a03536efce474d4a87dc3948b3c74",
+          "clarifiesPriorSourceRevisionLabel": "stage08",
+          "scope": "Content bytes unchanged; pins stage label to exact retained source/tool revision and frozen payload archive."
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/10/108218c5ab3c2d5e41314af748eb982d6b251fe5846831f0d358bf58c40afd83.jpg"
       }
     },
     {
@@ -2344,33 +2421,67 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-display-p4/build-check.json",
-      "sha256": "e84d68897113dbb5eca08eb54e655394c040c2f7979b02bfb430e75626f9dc6e",
-      "bytes": 888,
+      "sha256": "b3656077c0096eaf1daf6e9d1535fe838b9b70bf7134456e1b59fb7af6d062d3",
+      "bytes": 1126,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-display-p4/build-check.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "e84d68897113dbb5eca08eb54e655394c040c2f7979b02bfb430e75626f9dc6e",
+        "bytes": 888,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "rebound-export-identity-after-source-frame-correction",
+          "receipt": "docs/platform/evidence/ports-round03-20261201/adoption.json",
+          "scope": "Actual final asset hashes and finite binary export only; no inferred calibration or firmware support"
+        }
+      ]
     },
     {
-      "path": "web/platform/assets/lilygo-t-display-p4/geometry.bin.gz",
-      "sha256": "9e2d4ceb45a736012d756bb97bf69e7ecb4c32e232a9a12e9c1ddcf02fd2454e",
-      "bytes": 1913951,
+      "path": "web/platform/assets/lilygo-t-display-p4/geometry.bin",
+      "addedAfterImport": true,
+      "sha256": "0ad468a1f1fac2f5821f467f7ee2353749aaeebd5f89db9af424f5851f64d76b",
+      "bytes": 8892432,
       "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round03",
+          "receipt": "docs/platform/evidence/ports-round03-20261201/adoption.json",
+          "sourceRevision": "654a867e3079ca84074ff642efc969ed4081397b",
+          "scope": "Visual source calibration/reconstruction draft only; unresolved covers/source variants retained; no new runtime or mating certification"
+        }
+      ],
       "storage": {
         "module": "lilygo-runtime",
-        "path": "objects/9e/9e2d4ceb45a736012d756bb97bf69e7ecb4c32e232a9a12e9c1ddcf02fd2454e.bin.gz"
+        "path": "objects/0a/0ad468a1f1fac2f5821f467f7ee2353749aaeebd5f89db9af424f5851f64d76b.bin"
       }
     },
     {
       "path": "web/platform/assets/lilygo-t-display-p4/model.json",
-      "sha256": "61d0cc3f29a6940ff7a8460f1bea1c389fa1adccd8909e54721ef8a628ec2ffc",
-      "bytes": 39928,
+      "sha256": "bad3abebb40cd8db87a80242ab6f15ddd794390336c275887e855779b7adfdf0",
+      "bytes": 116615,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-display-p4/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "61d0cc3f29a6940ff7a8460f1bea1c389fa1adccd8909e54721ef8a628ec2ffc",
+        "bytes": 39928,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round03",
+          "receipt": "docs/platform/evidence/ports-round03-20261201/adoption.json",
+          "sourceRevision": "654a867e3079ca84074ff642efc969ed4081397b",
+          "scope": "Visual source calibration/reconstruction draft only; unresolved covers/source variants retained; no new runtime or mating certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-display-p4/reference-0.jpg",
@@ -2400,6 +2511,33 @@
       "storage": {
         "module": "lilygo-runtime",
         "path": "objects/a6/a625a2c3a2db4cb21069323b144f208897dc71a71bccc615da59a6a4f997d2f0.jpg"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-p4/tft-reference.jpg",
+      "addedAfterImport": true,
+      "sha256": "5b0b80b3b2d805c56f68d56eb75fa0b21305b0d37d273cded9e07ba5c4cf8eb4",
+      "bytes": 23286,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round03",
+          "receipt": "docs/platform/evidence/ports-round03-20261201/adoption.json",
+          "sourceRevision": "stage10",
+          "scope": "Visual source calibration/reconstruction draft only; unresolved covers/source variants retained; no new runtime or mating certification"
+        },
+        {
+          "kind": "explicit-source-stage-and-git-revision-binding",
+          "sourceStage": "10",
+          "sourceRevision": "7e89dc2da651d55339fcd5f5bcdf29120c17cd7b",
+          "sourceArchiveSha256": "d3814e5f562fc8484618c7daea8e8d481035fd352e7d6550e9207bf8352135f0",
+          "clarifiesPriorSourceRevisionLabel": "stage10",
+          "scope": "Content bytes unchanged; pins stage label to exact retained source/tool revision and frozen payload archive."
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/5b/5b0b80b3b2d805c56f68d56eb75fa0b21305b0d37d273cded9e07ba5c4cf8eb4.jpg"
       }
     },
     {
@@ -3607,22 +3745,51 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-encoder-pro/build-check.json",
-      "sha256": "50f65b0a5984215effe32579bdb2e0bb0efecc86fe6d4a7dd5df1af22a6dbc8b",
-      "bytes": 834,
+      "sha256": "ca0ac372afb1a72fc0d9fe2dae5e40689e195e9d7ee2ec237b22e455429b43c4",
+      "bytes": 1130,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-encoder-pro/build-check.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "50f65b0a5984215effe32579bdb2e0bb0efecc86fe6d4a7dd5df1af22a6dbc8b",
+        "bytes": 834,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "rebound-export-identity-after-source-frame-correction",
+          "receipt": "docs/platform/evidence/ports-round03-20261201/adoption.json",
+          "scope": "Actual final asset hashes and finite binary export only; no inferred calibration or firmware support"
+        }
+      ]
     },
     {
-      "path": "web/platform/assets/lilygo-t-encoder-pro/geometry.bin.gz",
-      "sha256": "999a783eb1fb129262e63cce95d42fd793e0e62e06d45f9a5e2abd28bbd37e98",
-      "bytes": 322388,
+      "path": "web/platform/assets/lilygo-t-encoder-pro/geometry.bin",
+      "addedAfterImport": true,
+      "sha256": "f6afbec0c3571e54716cc1037f9eacb3d696a9f808602a4b76c760a98e1faaa4",
+      "bytes": 1750536,
       "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round03",
+          "receipt": "docs/platform/evidence/ports-round03-20261201/adoption.json",
+          "sourceRevision": "stage05",
+          "scope": "Visual source calibration/reconstruction draft only; unresolved covers/source variants retained; no new runtime or mating certification"
+        },
+        {
+          "kind": "explicit-source-stage-and-git-revision-binding",
+          "sourceStage": "05",
+          "sourceRevision": "1d2029ebdc6cbfe59af55d73a12e5d65f7f12c7c",
+          "sourceArchiveSha256": "90ebc6cafdb95e7c4589cfd018c1634288c552cd34f05b8eba8d6a17a30808e1",
+          "clarifiesPriorSourceRevisionLabel": "stage05",
+          "scope": "Content bytes unchanged; pins stage label to exact retained source/tool revision and frozen payload archive."
+        }
+      ],
       "storage": {
         "module": "lilygo-runtime",
-        "path": "objects/99/999a783eb1fb129262e63cce95d42fd793e0e62e06d45f9a5e2abd28bbd37e98.bin.gz"
+        "path": "objects/f6/f6afbec0c3571e54716cc1037f9eacb3d696a9f808602a4b76c760a98e1faaa4.bin"
       }
     },
     {
@@ -3637,13 +3804,34 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-encoder-pro/model.json",
-      "sha256": "1d50e62b766375ada216f067c9c1be482f77707885967bc2230fd517386352d1",
-      "bytes": 45245,
+      "sha256": "8631e410747842f7902f047cfb28e95633e99176f644c63bc57e6351a4e5ceca",
+      "bytes": 79223,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-encoder-pro/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "1d50e62b766375ada216f067c9c1be482f77707885967bc2230fd517386352d1",
+        "bytes": 45245,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round03",
+          "receipt": "docs/platform/evidence/ports-round03-20261201/adoption.json",
+          "sourceRevision": "stage05",
+          "scope": "Visual source calibration/reconstruction draft only; unresolved covers/source variants retained; no new runtime or mating certification"
+        },
+        {
+          "kind": "explicit-source-stage-and-git-revision-binding",
+          "sourceStage": "05",
+          "sourceRevision": "1d2029ebdc6cbfe59af55d73a12e5d65f7f12c7c",
+          "sourceArchiveSha256": "90ebc6cafdb95e7c4589cfd018c1634288c552cd34f05b8eba8d6a17a30808e1",
+          "clarifiesPriorSourceRevisionLabel": "stage05",
+          "scope": "Content bytes unchanged; pins stage label to exact retained source/tool revision and frozen payload archive."
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-encoder-pro/reference-0.jpg",
@@ -3917,22 +4105,51 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-glass/build-check.json",
-      "sha256": "4e56bd8878b227e3b231b3951f40b69e303f00cfa2f60c8f5eeaf372c98022a0",
-      "bytes": 876,
+      "sha256": "25d15b9fc4474cb59b01cb2fd3764fba474ecfa1e0bd233e0a0fb53f52d92923",
+      "bytes": 1115,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-glass/build-check.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "4e56bd8878b227e3b231b3951f40b69e303f00cfa2f60c8f5eeaf372c98022a0",
+        "bytes": 876,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "rebound-export-identity-after-source-frame-correction",
+          "receipt": "docs/platform/evidence/ports-round03-20261201/adoption.json",
+          "scope": "Actual final asset hashes and finite binary export only; no inferred calibration or firmware support"
+        }
+      ]
     },
     {
-      "path": "web/platform/assets/lilygo-t-glass/geometry.bin.gz",
-      "sha256": "716f96a975eb81d375fd8044ce67027dbec0a20549d53d0705a9e3d3a0e56f09",
-      "bytes": 167380,
+      "path": "web/platform/assets/lilygo-t-glass/geometry.bin",
+      "addedAfterImport": true,
+      "sha256": "bf81c6abe8ff44ddd50d10ac90c4ca0fb18b5006c066a9d82d61c7254bed62bb",
+      "bytes": 684360,
       "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round03",
+          "receipt": "docs/platform/evidence/ports-round03-20261201/adoption.json",
+          "sourceRevision": "stage09",
+          "scope": "Visual source calibration/reconstruction draft only; unresolved covers/source variants retained; no new runtime or mating certification"
+        },
+        {
+          "kind": "explicit-source-stage-and-git-revision-binding",
+          "sourceStage": "09",
+          "sourceRevision": "0e5550c61d58fcb3c566917ef1b464fef413f647",
+          "sourceArchiveSha256": "3025c545b39ee9e1d6276975737cbd502bb0ffa76420f22a6ea0410d85cc0cdb",
+          "clarifiesPriorSourceRevisionLabel": "stage09",
+          "scope": "Content bytes unchanged; pins stage label to exact retained source/tool revision and frozen payload archive."
+        }
+      ],
       "storage": {
         "module": "lilygo-runtime",
-        "path": "objects/71/716f96a975eb81d375fd8044ce67027dbec0a20549d53d0705a9e3d3a0e56f09.bin.gz"
+        "path": "objects/bf/bf81c6abe8ff44ddd50d10ac90c4ca0fb18b5006c066a9d82d61c7254bed62bb.bin"
       }
     },
     {
@@ -3947,13 +4164,34 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-glass/model.json",
-      "sha256": "d9e4c2f7192942f3e65f29584716a29d45b9f666df5a6581cbab648c0ae71551",
-      "bytes": 22707,
+      "sha256": "2eb3280d4d92de90b481be192798d70d5104bf82d83703a2d658063964031600",
+      "bytes": 52656,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-glass/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "d9e4c2f7192942f3e65f29584716a29d45b9f666df5a6581cbab648c0ae71551",
+        "bytes": 22707,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round03",
+          "receipt": "docs/platform/evidence/ports-round03-20261201/adoption.json",
+          "sourceRevision": "stage09",
+          "scope": "Visual source calibration/reconstruction draft only; unresolved covers/source variants retained; no new runtime or mating certification"
+        },
+        {
+          "kind": "explicit-source-stage-and-git-revision-binding",
+          "sourceStage": "09",
+          "sourceRevision": "0e5550c61d58fcb3c566917ef1b464fef413f647",
+          "sourceArchiveSha256": "3025c545b39ee9e1d6276975737cbd502bb0ffa76420f22a6ea0410d85cc0cdb",
+          "clarifiesPriorSourceRevisionLabel": "stage09",
+          "scope": "Content bytes unchanged; pins stage label to exact retained source/tool revision and frozen payload archive."
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-glass/reference-0.jpg",
@@ -8511,13 +8749,26 @@
     },
     {
       "path": "web/platform/knowledge/lilygo-mini-e-paper-core.json",
-      "sha256": "6332d6a0f8b356a015022c921c8496a750709a282023a884c693a2f1cf90a6ab",
-      "bytes": 30338,
+      "sha256": "ceb8590fc1f275b3b56c6a0f01e48fc4714f997407e70e1860287f5fc3edb31f",
+      "bytes": 37849,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "knowledge/lilygo-mini-e-paper-core.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "6332d6a0f8b356a015022c921c8496a750709a282023a884c693a2f1cf90a6ab",
+        "bytes": 30338,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round03",
+          "receipt": "docs/platform/evidence/ports-round03-20261201/adoption.json",
+          "scope": "Visual source calibration/reconstruction draft only; unresolved covers/source variants retained; no new runtime or mating certification",
+          "sourceBaseCommit": "ea079d81032e6791254926b2a28866a54ddf9a2a"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/lilygo-t-01c3.json",
@@ -8791,13 +9042,26 @@
     },
     {
       "path": "web/platform/knowledge/lilygo-t-display-p4.json",
-      "sha256": "db95621400b4d6cf6a8473f58d91eb5db21134df7c731ec0a20633c9736168ec",
-      "bytes": 42084,
+      "sha256": "9f0e4e6332754ac25570249d91db7bcf8fe34368f639c605cb5ea020cce74611",
+      "bytes": 65075,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "knowledge/lilygo-t-display-p4.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "db95621400b4d6cf6a8473f58d91eb5db21134df7c731ec0a20633c9736168ec",
+        "bytes": 42084,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round03",
+          "receipt": "docs/platform/evidence/ports-round03-20261201/adoption.json",
+          "scope": "Visual source calibration/reconstruction draft only; unresolved covers/source variants retained; no new runtime or mating certification",
+          "sourceBaseCommit": "ea079d81032e6791254926b2a28866a54ddf9a2a"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/lilygo-t-display-s3-amoled-1-64.json",
@@ -8961,13 +9225,26 @@
     },
     {
       "path": "web/platform/knowledge/lilygo-t-encoder-pro.json",
-      "sha256": "33e98d0fb9a42a591e159ab90c2f252f149098d9a4d023beb11522237f3be236",
-      "bytes": 48830,
+      "sha256": "57aba48f8ff481fbf99d1475b065ee3c5245c1edc3dde1b29bd9011279b060d9",
+      "bytes": 53727,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "knowledge/lilygo-t-encoder-pro.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "33e98d0fb9a42a591e159ab90c2f252f149098d9a4d023beb11522237f3be236",
+        "bytes": 48830,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round03",
+          "receipt": "docs/platform/evidence/ports-round03-20261201/adoption.json",
+          "scope": "Visual source calibration/reconstruction draft only; unresolved covers/source variants retained; no new runtime or mating certification",
+          "sourceBaseCommit": "ea079d81032e6791254926b2a28866a54ddf9a2a"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/lilygo-t-energy-s3.json",
@@ -9011,13 +9288,26 @@
     },
     {
       "path": "web/platform/knowledge/lilygo-t-glass.json",
-      "sha256": "417ee1ee9c45f43346db103e8d5d0e9b245e9974133a3b4ab43c1cbe190d82b1",
-      "bytes": 30838,
+      "sha256": "081e4b32d9702572a97428d46a6b50333fd51483b28eef0eeb6e821c0c27c235",
+      "bytes": 36741,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "knowledge/lilygo-t-glass.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "417ee1ee9c45f43346db103e8d5d0e9b245e9974133a3b4ab43c1cbe190d82b1",
+        "bytes": 30838,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round03",
+          "receipt": "docs/platform/evidence/ports-round03-20261201/adoption.json",
+          "scope": "Visual source calibration/reconstruction draft only; unresolved covers/source variants retained; no new runtime or mating certification",
+          "sourceBaseCommit": "ea079d81032e6791254926b2a28866a54ddf9a2a"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/lilygo-t-higrow.json",
@@ -9769,8 +10059,8 @@
     },
     {
       "path": "controllers/lilygo-mini-e-paper-core/index.json",
-      "sha256": "14240086379ebac46d1c9af150de958a944ff51ca8692f1524ba8c63ce2c2d64",
-      "bytes": 1270
+      "sha256": "dacd190cea005b19d1151f926b7c377193ea0dfc4b9bae1896d2240d4e27342f",
+      "bytes": 3694
     },
     {
       "path": "controllers/lilygo-t-01c3/index.json",
@@ -9909,8 +10199,8 @@
     },
     {
       "path": "controllers/lilygo-t-display-p4/index.json",
-      "sha256": "738d387066a32d7f58aa74f84a0ecaeac032c09968e587886e44132e5dbdef4a",
-      "bytes": 1373
+      "sha256": "960654ba918b382056cf6a09f3db53975ad12208cdb746cab97db83ad1e02e18",
+      "bytes": 4355
     },
     {
       "path": "controllers/lilygo-t-display-s3-amoled-1-64/index.json",
@@ -9994,8 +10284,8 @@
     },
     {
       "path": "controllers/lilygo-t-encoder-pro/index.json",
-      "sha256": "6c8a8ccbb49cc2d8459e53f379e37946bdda4643da98201971881bbda01bee5b",
-      "bytes": 1356
+      "sha256": "1c3f5c5ca80087309189b234fc5afd7564dc9625a881f525cec6fe3693c23e09",
+      "bytes": 2579
     },
     {
       "path": "controllers/lilygo-t-energy-s3/index.json",
@@ -10019,8 +10309,8 @@
     },
     {
       "path": "controllers/lilygo-t-glass/index.json",
-      "sha256": "191e7c7202c1ffe05174f4c6c9f65895562f609c11af8446c69013c0f8ccdfec",
-      "bytes": 1270
+      "sha256": "c736e09a5a0a514cdead93f628a2c866fcfd48a6a2438c03bd3edb8d0083f1e0",
+      "bytes": 3373
     },
     {
       "path": "controllers/lilygo-t-higrow/index.json",

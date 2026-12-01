@@ -93,6 +93,16 @@
       }
     },
     {
+      "path": "web/platform/assets/lilygo-mini-e-paper-core/geometry.bin.gz",
+      "sha256": "72d51b99fbb2f237bed97de21424145ccc04ddf9d9890905b89d0e76e1c00eed",
+      "bytes": 48588,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/72/72d51b99fbb2f237bed97de21424145ccc04ddf9d9890905b89d0e76e1c00eed.bin.gz"
+      }
+    },
+    {
       "path": "web/platform/assets/lilygo-mini-e-paper-core/manufacturer-box_shell.stl.gz",
       "sha256": "34d5cc74c3d60a43025e61fbf0a2fe57a611fc7a18d076781ed47d44170de7b1",
       "bytes": 38478,
@@ -603,6 +613,16 @@
       }
     },
     {
+      "path": "web/platform/assets/lilygo-t-display-p4/geometry.bin.gz",
+      "sha256": "9e2d4ceb45a736012d756bb97bf69e7ecb4c32e232a9a12e9c1ddcf02fd2454e",
+      "bytes": 1913951,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/9e/9e2d4ceb45a736012d756bb97bf69e7ecb4c32e232a9a12e9c1ddcf02fd2454e.bin.gz"
+      }
+    },
+    {
       "path": "web/platform/assets/lilygo-t-display-p4/manufacturer-source.step.gz",
       "sha256": "c77c487f1c764d134cd0c82e5be4e84d25bb306689ab80da5147ab7ebb8f4033",
       "bytes": 1223056,
@@ -923,6 +943,16 @@
       }
     },
     {
+      "path": "web/platform/assets/lilygo-t-encoder-pro/geometry.bin.gz",
+      "sha256": "999a783eb1fb129262e63cce95d42fd793e0e62e06d45f9a5e2abd28bbd37e98",
+      "bytes": 322388,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/99/999a783eb1fb129262e63cce95d42fd793e0e62e06d45f9a5e2abd28bbd37e98.bin.gz"
+      }
+    },
+    {
       "path": "web/platform/assets/lilygo-t-encoder-pro/manufacturer-0-001_10.stl.gz",
       "sha256": "02ac2195cf93c7ff2d0d35d8bee9477978083c1b3bf27ee0e158a90d7a38a3e0",
       "bytes": 34411,
@@ -1050,6 +1080,16 @@
       "storage": {
         "module": "lilygo-sources",
         "path": "models/lilygo-t-fpga/model-plan.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-glass/geometry.bin.gz",
+      "sha256": "716f96a975eb81d375fd8044ce67027dbec0a20549d53d0705a9e3d3a0e56f09",
+      "bytes": 167380,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/71/716f96a975eb81d375fd8044ce67027dbec0a20549d53d0705a9e3d3a0e56f09.bin.gz"
       }
     },
     {
@@ -2173,7 +2213,9 @@
       }
     }
   ],
-  "dependencies": [],
+  "dependencies": [
+    "lilygo-runtime"
+  ],
   "metadataFiles": [
     {
       "path": "README.md",
@@ -2242,8 +2284,8 @@
     },
     {
       "path": "controllers/lilygo-mini-e-paper-core/index.json",
-      "sha256": "14240086379ebac46d1c9af150de958a944ff51ca8692f1524ba8c63ce2c2d64",
-      "bytes": 1270
+      "sha256": "dacd190cea005b19d1151f926b7c377193ea0dfc4b9bae1896d2240d4e27342f",
+      "bytes": 3694
     },
     {
       "path": "controllers/lilygo-t-01c3/index.json",
@@ -2382,8 +2424,8 @@
     },
     {
       "path": "controllers/lilygo-t-display-p4/index.json",
-      "sha256": "738d387066a32d7f58aa74f84a0ecaeac032c09968e587886e44132e5dbdef4a",
-      "bytes": 1373
+      "sha256": "960654ba918b382056cf6a09f3db53975ad12208cdb746cab97db83ad1e02e18",
+      "bytes": 4355
     },
     {
       "path": "controllers/lilygo-t-display-s3-amoled-1-64/index.json",
@@ -2467,8 +2509,8 @@
     },
     {
       "path": "controllers/lilygo-t-encoder-pro/index.json",
-      "sha256": "6c8a8ccbb49cc2d8459e53f379e37946bdda4643da98201971881bbda01bee5b",
-      "bytes": 1356
+      "sha256": "1c3f5c5ca80087309189b234fc5afd7564dc9625a881f525cec6fe3693c23e09",
+      "bytes": 2579
     },
     {
       "path": "controllers/lilygo-t-energy-s3/index.json",
@@ -2492,8 +2534,8 @@
     },
     {
       "path": "controllers/lilygo-t-glass/index.json",
-      "sha256": "191e7c7202c1ffe05174f4c6c9f65895562f609c11af8446c69013c0f8ccdfec",
-      "bytes": 1270
+      "sha256": "c736e09a5a0a514cdead93f628a2c866fcfd48a6a2438c03bd3edb8d0083f1e0",
+      "bytes": 3373
     },
     {
       "path": "controllers/lilygo-t-higrow/index.json",

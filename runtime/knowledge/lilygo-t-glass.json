@@ -8,7 +8,7 @@
   "summarySourceIds": [
     "spark-product-catalog"
   ],
-  "updatedAt": "2026-11-23T03:29:36Z",
+  "updatedAt": "2026-12-01T15:15:28.274640Z",
   "hardwareRevision": "T-Glass V2 optical assembly; GlassV2/GlassHelloWorld native bottom window",
   "identity": {
     "manufacturer": "LILYGO",
@@ -154,6 +154,67 @@
         "official-factory-bin"
       ],
       "notes": "T-Glass V2 带 IMU 版本的出厂程序。"
+    },
+    {
+      "id": "source-model-review-round03-20261201",
+      "label": "当前来源模型、屏壳配置与接口观察映射",
+      "group": "mechanical",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "lilygo-t-glass-reviewed-cad-1",
+        "t-glass-schematic",
+        "lilygo-t-glass-official-photo-1",
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "t-glass-v2-example",
+        "jd9613-family-primary"
+      ],
+      "value": {
+        "modelSha256": "2eb3280d4d92de90b481be192798d70d5104bf82d83703a2d658063964031600",
+        "modelUrl": "./assets/lilygo-t-glass/model.json",
+        "screen": {
+          "sizeMm": [
+            10.962,
+            10.962
+          ],
+          "positionMm": [
+            -45.481410064697265,
+            8.596616649627686,
+            73.52425527572632
+          ],
+          "rotation": [
+            0,
+            1.5707963267948966,
+            0
+          ],
+          "basis": "GlassV2 software renders bottom126×126 of294×126 native panel; family pitch.087mm gives10.962mm square, aligned by native11×11guide input; exact pixel-to-mm registration remains estimated",
+          "sourceIds": [
+            "lilygo-t-glass-reviewed-cad-1",
+            "t-glass-v2-example",
+            "jd9613-family-primary"
+          ],
+          "notes": "Live plane rawY2.335 lies .005mm ahead of estimated substrate and .005mm behind native prism flange backY2.34. Actual panel identification/hiddenFPC routing unclosed. Transparent prism is cosmetic geometry, not optical refraction or magnified image simulation. Closed direct sight is expected to intersect real optics; use separated inspection to observe the physical panel."
+        },
+        "ports": [
+          {
+            "id": "usb-c",
+            "name": "USB-C",
+            "type": "USB-C",
+            "modelAnchorId": "usb-c",
+            "sourceIds": [
+              "lilygo-t-glass-reviewed-cad-1",
+              "t-glass-schematic",
+              "lilygo-t-glass-official-photo-1",
+              "lilygo-t-qt-pro-manufacturer-cad"
+            ],
+            "notes": "源主板胶囊口沿与九条源壳体射线定位，承载pcb-main规范局部到装配为单位变换。封口粗包络替为披露跨产品参考腔体；料号、触点针序、插合、电气与固件未认证。"
+          }
+        ],
+        "representationScope": "Manufacturer T-Glass V2 printable glasses/housing assembly. V2 is selected explicitly; optical components, PCB and correspondence to other shell revisions are not claimed.",
+        "status": "来源模型与观察配置草稿；未完成全实体口/隐藏结构/针1和完整插合校准",
+        "runtimePermissionChanged": false
+      },
+      "method": "读取本批冻结模型与该SKU来源计划中已记录的CAD/照片数值；绑定精确资产SHA，不新增独立实物测量或制造公差结论。",
+      "uncertainty": "位置/深度/可见承载的来源与估算分别见本批数值及负面结果；共享CAD不证明缺失排针、外壳和隐藏堆叠已补齐，版次用途冲突不合并为单一功能。"
     }
   ],
   "revisions": [],
@@ -439,6 +500,51 @@
       "sha256": "0813ea47fd5955b0877e06e1b8d810c5cce26e9a7fad75f3786648a66481de54",
       "bytes": 1524224,
       "archiveName": "0813ea47fd5955b0877e06e1b8d810c5cce26e9a7fad75f3786648a66481de54.bin"
+    },
+    {
+      "id": "jd9613-family-primary",
+      "title": "Primary panel manufacturer family comparison; not certified exact T-Glass part",
+      "url": "https://goldenmorninglcd.com/amoled-display-screen/",
+      "kind": "manufacturer-reference",
+      "status": "linked",
+      "checkedAt": "2026-12-01",
+      "notes": "本次模型来源索引；精确抓取版次与校验值见模型来源收据，未在此记录虚构新的抓取时间。"
+    },
+    {
+      "id": "lilygo-t-qt-pro-manufacturer-cad",
+      "title": "LILYGO/panel manufacturer source · lilygo-t-qt-pro-manufacturer-cad",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/3D_file/T_QT_Pro.stp",
+      "kind": "manufacturer-reference",
+      "status": "linked",
+      "checkedAt": "2026-11-22",
+      "notes": "本次模型来源索引；精确抓取版次与校验值见模型来源收据，未在此记录虚构新的抓取时间。"
+    },
+    {
+      "id": "t-glass-prism-kit",
+      "title": "LILYGO/panel manufacturer source · t-glass-prism-kit",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-GLASS-PRISM.jpg?v=1730887274",
+      "kind": "manufacturer-reference",
+      "status": "linked",
+      "checkedAt": "2026-12-01",
+      "notes": "本次模型来源索引；精确抓取版次与校验值见模型来源收据，未在此记录虚构新的抓取时间。"
+    },
+    {
+      "id": "t-glass-schematic",
+      "title": "LILYGO/panel manufacturer source · t-glass-schematic",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/schematic/LilyGO-T-Wristband-and-T-Glass.pdf",
+      "kind": "manufacturer-reference",
+      "status": "linked",
+      "checkedAt": "2026-12-01",
+      "notes": "本次模型来源索引；精确抓取版次与校验值见模型来源收据，未在此记录虚构新的抓取时间。"
+    },
+    {
+      "id": "t-glass-v2-example",
+      "title": "LILYGO/panel manufacturer source · t-glass-v2-example",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/examples/GlassV2/GlassHelloWorld/GlassHelloWorld.ino",
+      "kind": "manufacturer-reference",
+      "status": "linked",
+      "checkedAt": "2026-12-01",
+      "notes": "本次模型来源索引；精确抓取版次与校验值见模型来源收据，未在此记录虚构新的抓取时间。"
     }
   ],
   "assets": [
@@ -506,7 +612,8 @@
   "collectionNotes": [
     "目录来源的 generated_at 为 2026-06-26；抓取时间不代表商品发布日期或桌面端最新目录。",
     "商品图片未热链；未把预装软件名称、系列关系或 Spark 固件标签当作运行兼容证据。",
-    "2026-11-22 按官方版次日期优先、官方上架日期代用的顺序补充适配；日期不明的项目排在末尾。"
+    "2026-11-22 按官方版次日期优先、官方上架日期代用的顺序补充适配；日期不明的项目排在末尾。",
+    "2026-12-01第三批视觉来源修订：当前模型hash见source-model-review-round03-20261201；先前模型hash与评审记录按其原版本保留。端口可见/可转向不表示电气、完整机械或客体固件已验证。"
   ],
   "factoryFirmwareInvestigation": {
     "status": "image-pinned",

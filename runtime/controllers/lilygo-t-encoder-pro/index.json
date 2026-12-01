@@ -32,6 +32,30 @@
       "title": "LILYGO Spark 固定提交产品目录",
       "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
       "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "lilygo-t-encoder-pro-official-photo-0",
+      "title": "LILYGO source · lilygo-t-encoder-pro-official-photo-0",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Encoder-Plus-LILYGO_8.jpg?v=1717485617",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "lilygo-t-encoder-pro-reviewed-cad-2",
+      "title": "LILYGO source · lilygo-t-encoder-pro-reviewed-cad-2",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/structure/H670-STL/0-001_10.stl",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "lilygo-t-qt-pro-manufacturer-cad",
+      "title": "LILYGO T-QT USB mechanical reference (disclosed cross-product reuse)",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/3D_file/T_QT_Pro.stp",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "t-encoder-pro-schematic-pdf",
+      "title": "LILYGO source · t-encoder-pro-schematic-pdf",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Encoder-Pro/eb878b19ce493c9cc4da7769daa384b7227d88d7/project/[SCH][T-Encoder-Pro_V1.0].pdf",
+      "checkedAt": "2026-12-01"
     }
   ],
   "model": {

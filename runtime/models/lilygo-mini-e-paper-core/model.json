@@ -1,204 +1,299 @@
 {
   "id": "lilygo-mini-e-paper-core",
   "dimensions": {
-    "width": 24.739999771118164,
-    "height": 38.000001430511475,
-    "depth": 11.699999809265137,
-    "basis": "retained CAD envelope; STL units interpreted as mm using cited outside dimensions"
+    "width": 24.74,
+    "height": 40.3,
+    "depth": 11.7,
+    "basis": "Native case and estimated top rocker; no external debug geometry"
   },
   "presentation": {
     "bodySizeMm": [
-      105.86499977111816,
-      65.0,
-      11.699999809265137
+      24.74,
+      40.3,
+      11.7
     ],
     "screen": {
       "sizeMm": [
-        28.125,
-        45.0
+        14,
+        21.76
       ],
       "positionMm": [
-        34.43249988555908,
-        1,
-        0.72
+        0,
+        3.29,
+        3.36
       ],
       "rotation": [
         0,
         0,
         0
       ],
-      "notes": "Separate native-orientation debug panel, not an uncalibrated physical window."
-    }
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-manufacturer-box_shell-stl",
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "gooddisplay-gdew0102t4-spec"
+      ],
+      "basis": "GDEW0102T4 manufacturer active14×21.76, native80×128 orientation; source aperture14.3×22.3, centerY3.29",
+      "notes": "Glass/frontZ3.35/live3.36 vs native underside seat3.35 and inner lip3.85, recess.49mm; outer decorative bezel reaches5.85. Hidden stack/optical registration estimates, no extra fictitious cover."
+    },
+    "inspectionGroups": [
+      {
+        "id": "front",
+        "parts": [
+          "cad-front-shell",
+          "epaper-glass-substrate",
+          "live-display"
+        ],
+        "offsetMm": [
+          0,
+          28,
+          15
+        ],
+        "sourceIds": [
+          "lilygo-mini-e-paper-core-manufacturer-box_shell-stl",
+          "lilygo-mini-e-paper-core-official-photo-0",
+          "gooddisplay-gdew0102t4-spec"
+        ],
+        "notes": "Native front shell and supported optical substrate move together for viewing; no hidden parts."
+      },
+      {
+        "id": "core",
+        "parts": [
+          "pcb-main",
+          "header-7p-housing",
+          "header-7p-contact-1",
+          "header-7p-contact-2",
+          "header-7p-contact-3",
+          "header-7p-contact-4",
+          "header-7p-contact-5",
+          "header-7p-contact-6",
+          "header-7p-contact-7",
+          "header-8p-housing",
+          "header-8p-contact-1",
+          "header-8p-contact-2",
+          "header-8p-contact-3",
+          "header-8p-contact-4",
+          "header-8p-contact-5",
+          "header-8p-contact-6",
+          "header-8p-contact-7",
+          "header-8p-contact-8",
+          "dial-left",
+          "dial-center",
+          "dial-right"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          5
+        ],
+        "sourceIds": [
+          "mini-core-schematic",
+          "mini-core-pinmap"
+        ],
+        "notes": "Estimated core PCB, source headers and dial retain one rigid viewing offset; no physical disassembly claim."
+      },
+      {
+        "id": "sd-usb",
+        "parts": [
+          "pcb-sd-usb",
+          "micro-sd",
+          "type-c-uart-native",
+          "type-c-uart-tongue",
+          "type-c-uart-rear"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -5
+        ],
+        "sourceIds": [
+          "mini-core-sd-usb-schematic",
+          "lilygo-mini-e-paper-core-official-photo-0"
+        ],
+        "notes": "Estimated SD-USB board and its two exterior mouths move together; no hidden parts."
+      },
+      {
+        "id": "rear",
+        "parts": [
+          "cad-rear-cover",
+          "rear-cover-photo-label"
+        ],
+        "offsetMm": [
+          0,
+          -28,
+          -15
+        ],
+        "sourceIds": [
+          "lilygo-mini-e-paper-core-manufacturer-box_shell-stl",
+          "lilygo-mini-e-paper-core-official-photo-0"
+        ],
+        "notes": "Native rear cover and source label remain together; all real openings retained."
+      }
+    ]
   },
   "derivedParts": [
     {
       "id": "pcb-main",
       "kind": "pcb-placeholder",
-      "basis": "unknown internal board",
+      "color": "#31524a",
+      "basis": "Two manufacturer schematic sheets prove separate boards; main19×33/aux13×31mm outlines,.8mm thickness and stack estimated, auxiliary outline stays between tall headers; circuitry/holes unknown",
       "sourceIds": [
+        "mini-core-schematic",
+        "mini-core-sd-usb-schematic",
         "lilygo-mini-e-paper-core-manufacturer-box_shell-stl"
       ],
-      "color": "#536066",
       "geometry": {
         "sizeMm": [
           19,
+          33,
+          0.8
+        ],
+        "centerMm": [
+          0,
+          0,
+          1.5
+        ],
+        "labelSide": "both",
+        "labelSizeMm": [
+          14,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "pcb-sd-usb",
+      "kind": "pcb-placeholder",
+      "color": "#31524a",
+      "basis": "Two manufacturer schematic sheets prove separate boards; main19×33/aux13×31mm outlines,.8mm thickness and stack estimated, auxiliary outline stays between tall headers; circuitry/holes unknown",
+      "sourceIds": [
+        "mini-core-schematic",
+        "mini-core-sd-usb-schematic",
+        "lilygo-mini-e-paper-core-manufacturer-box_shell-stl"
+      ],
+      "geometry": {
+        "sizeMm": [
+          13,
           31,
           0.8
         ],
         "centerMm": [
           0,
           0,
+          -0.2
+        ],
+        "labelSide": "both",
+        "labelSizeMm": [
+          10.5,
+          3.5
+        ]
+      }
+    },
+    {
+      "id": "micro-sd",
+      "kind": "connector-visual",
+      "connectorType": "microSD",
+      "allowConnections": false,
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-pinmap",
+        "mini-core-sd-usb-schematic",
+        "lilygo-mini-e-paper-core-manufacturer-box_shell-stl"
+      ],
+      "basis": "Source top13mm-wide opening and TF mark;12.1×1.65 mouth envelope, hidden depth3mm estimated",
+      "geometry": {
+        "centerMm": [
+          0,
+          19.05,
+          -2.42
+        ],
+        "rotation": [
+          -1.5707963267948966,
+          0,
           0
         ],
-        "labelSide": "back",
-        "labelSizeMm": [
-          15,
-          3.75
-        ]
+        "widthMm": 12.1,
+        "heightMm": 1.65,
+        "depthMm": 3
       }
     },
     {
-      "id": "debug-panel-label",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
+      "id": "rear-cover-photo-label",
+      "kind": "photo-surface",
+      "texture": "rear-reference.jpg",
       "sourceIds": [
-        "classic-lilygo-mini-epaper-b33563055168",
-        "classic-lilygo-mini-epaper-be6a3c229cfc",
-        "classic-lilygo-mini-epaper-ef602c11eb5c",
-        "classic-lilygo-mini-epaper-7dfaad16544e",
-        "classic-lilygo-mini-epaper-4df7367dc7fc",
-        "classic-esp32-pico-d4-datasheet",
-        "official-store-shopify-1"
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "lilygo-mini-e-paper-core-manufacturer-box_shell-stl"
       ],
-      "lines": [
-        "LIVE DEBUG"
-      ],
-      "color": "#bde5d8",
+      "basis": "Unchanged manufacturer rear label photograph, affine registration from casing boundary; holes explicitly excluded, approximate registration. Not PCB circuitry.",
       "geometry": {
-        "sizeMm": [
-          28.125,
-          3.2
+        "outlineMm": [
+          [
+            -10.4,
+            -17.75
+          ],
+          [
+            10.4,
+            -17.75
+          ],
+          [
+            10.4,
+            17.75
+          ],
+          [
+            -10.4,
+            17.75
+          ]
+        ],
+        "holesMm": [
+          [
+            [
+              6.85,
+              -4.3999999999999995
+            ],
+            [
+              9.549999999999999,
+              -4.3999999999999995
+            ],
+            [
+              9.549999999999999,
+              13.3
+            ],
+            [
+              6.85,
+              13.3
+            ]
+          ],
+          [
+            [
+              -9.549999999999999,
+              -4.3999999999999995
+            ],
+            [
+              -6.85,
+              -4.3999999999999995
+            ],
+            [
+              -6.85,
+              16.3
+            ],
+            [
+              -9.549999999999999,
+              16.3
+            ]
+          ]
         ],
         "centerMm": [
-          34.43249988555908,
-          -24.5,
-          0.72
-        ]
-      }
-    },
-    {
-      "id": "debug-control-label:boot",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "classic-lilygo-mini-epaper-b33563055168",
-        "classic-lilygo-mini-epaper-be6a3c229cfc",
-        "classic-lilygo-mini-epaper-ef602c11eb5c",
-        "classic-lilygo-mini-epaper-7dfaad16544e",
-        "classic-lilygo-mini-epaper-4df7367dc7fc",
-        "classic-esp32-pico-d4-datasheet",
-        "official-store-shopify-1"
-      ],
-      "lines": [
-        "BOOT"
-      ],
-      "color": "#dcf1e9",
-      "geometry": {
-        "sizeMm": [
-          10.120000000000001,
-          3.2
+          0,
+          0,
+          -5.86
         ],
-        "centerMm": [
-          21.432499885559082,
-          -30.5,
-          0.67
-        ]
-      }
-    },
-    {
-      "id": "debug-control-label:button-1",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "classic-lilygo-mini-epaper-b33563055168",
-        "classic-lilygo-mini-epaper-be6a3c229cfc",
-        "classic-lilygo-mini-epaper-ef602c11eb5c",
-        "classic-lilygo-mini-epaper-7dfaad16544e",
-        "classic-lilygo-mini-epaper-4df7367dc7fc",
-        "classic-esp32-pico-d4-datasheet",
-        "official-store-shopify-1"
-      ],
-      "lines": [
-        "按键1"
-      ],
-      "color": "#dcf1e9",
-      "geometry": {
-        "sizeMm": [
-          10.120000000000001,
-          3.2
-        ],
-        "centerMm": [
-          34.43249988555908,
-          -30.5,
-          0.67
-        ]
-      }
-    },
-    {
-      "id": "debug-control-label:button-2",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "classic-lilygo-mini-epaper-b33563055168",
-        "classic-lilygo-mini-epaper-be6a3c229cfc",
-        "classic-lilygo-mini-epaper-ef602c11eb5c",
-        "classic-lilygo-mini-epaper-7dfaad16544e",
-        "classic-lilygo-mini-epaper-4df7367dc7fc",
-        "classic-esp32-pico-d4-datasheet",
-        "official-store-shopify-1"
-      ],
-      "lines": [
-        "按键2"
-      ],
-      "color": "#dcf1e9",
-      "geometry": {
-        "sizeMm": [
-          10.120000000000001,
-          3.2
-        ],
-        "centerMm": [
-          47.43249988555908,
-          -30.5,
-          0.67
-        ]
-      }
-    },
-    {
-      "id": "debug-control-label:heading",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "classic-lilygo-mini-epaper-b33563055168",
-        "classic-lilygo-mini-epaper-be6a3c229cfc",
-        "classic-lilygo-mini-epaper-ef602c11eb5c",
-        "classic-lilygo-mini-epaper-7dfaad16544e",
-        "classic-lilygo-mini-epaper-4df7367dc7fc",
-        "classic-esp32-pico-d4-datasheet",
-        "official-store-shopify-1"
-      ],
-      "lines": [
-        "DEBUG INPUT"
-      ],
-      "color": "#49656d",
-      "geometry": {
-        "sizeMm": [
-          39,
-          3
-        ],
-        "centerMm": [
-          34.43249988555908,
-          -26.5,
-          0.67
+        "side": "back",
+        "uvFromMm": [
+          -0.0162,
+          0,
+          0.718,
+          0,
+          0.0162,
+          0.478
         ]
       }
     }
@@ -417,6 +512,100 @@
         "archiveName": "esp32-pico-d4-datasheet.pdf",
         "sourceCachePath": "target/lilygo-classic-sources/esp32-pico-d4-datasheet.pdf",
         "kind": "chip-manufacturer-datasheet"
+      },
+      {
+        "id": "mini-core-readme",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-Mini-Epaper/73441be24a207b9789e49c5781b137550eef1f56/README.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-Mini-Epaper/73441be24a207b9789e49c5781b137550eef1f56/README.md",
+        "mediaType": "text/plain",
+        "bytes": 3301,
+        "sha256": "6e63caceb5f2fc3d32cd403857f7f60496362eccbdbe9e43301cbe715d0bffa8",
+        "fetchedAt": "2026-12-01T13:03:17.995263+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage08/sources/readme.md"
+      },
+      {
+        "id": "mini-core-pinmap",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-Mini-Epaper/73441be24a207b9789e49c5781b137550eef1f56/images/MINI1.02CORE.jpg",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-Mini-Epaper/73441be24a207b9789e49c5781b137550eef1f56/images/MINI1.02CORE.jpg",
+        "mediaType": "image/jpeg",
+        "bytes": 1474261,
+        "sha256": "680022af2373ceace678eb76a7fcee47718d12eed57e69a3787b21fa3ea0e152",
+        "fetchedAt": "2026-12-01T13:03:18.698748+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage08/sources/pinmap.jpg"
+      },
+      {
+        "id": "mini-core-schematic",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-Mini-Epaper/73441be24a207b9789e49c5781b137550eef1f56/schematic/Mini-Epaper-ESP32-PICO.pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-Mini-Epaper/73441be24a207b9789e49c5781b137550eef1f56/schematic/Mini-Epaper-ESP32-PICO.pdf",
+        "mediaType": "application/octet-stream",
+        "bytes": 64942,
+        "sha256": "df238f2cb9f518baa94a120b2fae00650d8252e32744e6158d831d94312e574a",
+        "fetchedAt": "2026-12-01T13:03:19.124040+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage08/sources/core-schematic.pdf"
+      },
+      {
+        "id": "mini-core-sd-usb-schematic",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-Mini-Epaper/73441be24a207b9789e49c5781b137550eef1f56/schematic/Mini-Epaper-SD-USB.pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-Mini-Epaper/73441be24a207b9789e49c5781b137550eef1f56/schematic/Mini-Epaper-SD-USB.pdf",
+        "mediaType": "application/octet-stream",
+        "bytes": 68660,
+        "sha256": "a5151a19e14ad2adbf403da48be6d8c780ca7bbcfd197f2be7d4f11346604920",
+        "fetchedAt": "2026-12-01T13:03:19.639224+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage08/sources/sd-usb-schematic.pdf"
+      },
+      {
+        "id": "mini-core-panel-header",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-Mini-Epaper/73441be24a207b9789e49c5781b137550eef1f56/lib/GxEPD/src/GxGDGDEW0102T4/GxGDGDEW0102T4.h",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-Mini-Epaper/73441be24a207b9789e49c5781b137550eef1f56/lib/GxEPD/src/GxGDGDEW0102T4/GxGDGDEW0102T4.h",
+        "mediaType": "text/plain",
+        "bytes": 5292,
+        "sha256": "69024ec5511fea07c5086e5365483a25467d863ad09913f920bdcff5fc87a4e4",
+        "fetchedAt": "2026-12-01T13:03:20.111259+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage08/sources/panel.h"
+      },
+      {
+        "id": "gooddisplay-gdew0102t4-spec",
+        "url": "https://www.good-display.com/product/207.html",
+        "title": "GDEW0102T4 manufacturer active and outline dimensions",
+        "checkedAt": "2026-12-01",
+        "kind": "manufacturer-specification",
+        "status": "read-primary-page",
+        "mechanicalFactsMm": {
+          "outline": [
+            32.57,
+            18.6,
+            0.98
+          ],
+          "active": [
+            21.76,
+            14
+          ]
+        }
+      },
+      {
+        "id": "lilygo-t-qt-pro-manufacturer-cad",
+        "productId": "lilygo-t-qt-pro",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/3D_file/T_QT_Pro.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/3D_file/T_QT_Pro.stp",
+        "repository": "Xinyuan-LilyGO/T-QT",
+        "repositoryPath": "3D_file/T_QT_Pro.stp",
+        "scope": "T-QT Pro assembly; not C6",
+        "fetchedAt": "2026-11-22T07:04:13.650959+00:00",
+        "bytes": 1202391,
+        "sha256": "628a593d4c508e09a1c0fc001afae97277dea1010c2c8539f63e15475ed6b37f",
+        "mediaType": "text/plain",
+        "status": "fetched",
+        "rawSha256": "628a593d4c508e09a1c0fc001afae97277dea1010c2c8539f63e15475ed6b37f",
+        "archiveSha256": "f7f7255019984a4617587b2d66c97223ba1a5943058959167ed5a0c41dcfccb3",
+        "sourceFormat": "STEP",
+        "sourceUnit": "mm",
+        "compression": "gzip",
+        "kind": "manufacturer-cad",
+        "storedSha256": "f7f7255019984a4617587b2d66c97223ba1a5943058959167ed5a0c41dcfccb3",
+        "hashScope": "sha256/bytes describe original fetched STEP; storedSha256 describes gzip artifact.",
+        "blobSha": "d66959337fbd1f42f2f3568368d21ef62e61a0b2",
+        "revisionType": "pinned-git-revision",
+        "revision": "230f0c0ea7677fdde29ca7a49a419dbf597e6b3e"
       }
     ],
     "license": "Upstream license retained as SOURCE-LICENSE.txt; manufacturer photo rights remain separate.",
@@ -424,39 +613,15 @@
     "tessellation": "Original STL triangle connectivity, source units not encoded; interpreted as mm and no rescaling."
   },
   "limitations": [
-    "官方几何按固定仓库快照保存；只表示源文件实际提供的部分，不能据此推断完整硬件或固件支持。",
-    "未校准的显示位置使用独立 LIVE DEBUG 面板；真实屏幕上不会贴官方演示照片。",
-    "按键与内部电子器件只在另有来源时加入；未知板层明确标示 UNKNOWN。",
-    "STL 未编码单位；按官方尺寸照片采用 mm，原坐标不缩放。CAD 约24.74×38×11.7，对照图24.5×40×12，长度差保留。",
-    "这里只是共享的基础屏幕模块盒壳，不代表 S3 商品图中的整套长手柄/天线装置。",
-    "标记 DEBUG INPUT 的按键是独立调试控件，不表示已核实的实物按键位置。"
+    "两份闭合壳件全部保留厂家三角形，仅刚性Y180旋转；源毫米解释由24.5×40×12实物尺寸照独立支持，CAD24.74×38×11.7差异不缩放。",
+    "真实屏幕放回原生14.3×22.3开口，GDEW0102T4玻璃外形/厚度与AA尺寸来自面板厂家；窗口中偏移和内部两板堆叠仍估算。",
+    "两板存在由独立Core和SD-USB原理图支持，但轮廓、安装孔、隐藏电路和2×8板间连接器位置未给；两个UNKNOWN载体不冒充完整内部板。",
+    "后部U19七孔、U21八孔和2.54mm节距有原理图及照片独立支持；孔深、触片和隐藏焊脚为视觉估算，不认证插合/制造公差。",
+    "Type-C外形下载/供电口按源原理图复用UART/EN/IO0，Core依赖T-U2T，不声称原生USB数据；机械几何披露借用T-QT，精确料号待核。",
+    "TF/拨动键共享顶部源开口的Z分配与内部载体堆叠按照片估算，原卡运行参数保留；原理图P3 PH-2电池座与内部2×8连接器暂无独立几何位置，保留未定位。",
+    "三向拨动键按厂家GPIO36/0/39绑定已有三控件，轮廓为照片估算；RST外形/内部按键与电池座仍缺源位置，不虚构额外按钮。",
+    "电气、极性、插合、协议、固件和实物公差均未验证，所有锚点allowConnections保持false。"
   ],
-  "reviewViews": {
-    "front": {
-      "position": [
-        0,
-        0,
-        300
-      ],
-      "span": 127.03799972534179
-    },
-    "back": {
-      "position": [
-        0,
-        0,
-        -300
-      ],
-      "span": 127.03799972534179
-    },
-    "side": {
-      "position": [
-        300,
-        0,
-        0
-      ],
-      "span": 127.03799972534179
-    }
-  },
   "debugPreview": {
     "mode": "manufacturer-cad",
     "isPhysicalReplica": false,
@@ -490,7 +655,7 @@
   "sourceTransform": {
     "matrixRows": [
       [
-        1.0,
+        -1.0,
         0.0,
         0.0,
         0.0
@@ -504,8 +669,8 @@
       [
         0.0,
         0.0,
-        1.0,
-        3.3499999046325684
+        -1.0,
+        -3.3499999046325684
       ],
       [
         0.0,
@@ -515,156 +680,941 @@
       ]
     ],
     "scale": 1,
-    "sourceUnit": "unitless STL interpreted as mm",
+    "sourceUnit": "Unencoded STL units interpreted as mm; native24.74×38×11.7 compared independently with manufacturer24.5×40×12 photo, small range/revision differences retained, no scaling.",
     "note": "STL does not encode units; see sourceUnit and dimensionChecks for the stated interpretation and independent checks. No rescaling."
   },
   "schemaVersion": "1",
   "unit": "mm",
   "strideFloats": 6,
-  "binary": "geometry.bin.gz",
+  "binary": "geometry.bin",
   "parts": [
     {
-      "name": "cad-box_shell",
+      "name": "cad-front-shell",
       "role": "shell",
-      "color": "#bdc2c1",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        0
+      "color": "#eeede4",
+      "basis": "Manufacturer STL connected component, rigidY180 only; all source triangles retained",
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-manufacturer-box_shell-stl"
       ],
-      "sourceFile": "manufacturer-box_shell.stl.gz",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7
+      },
       "byteOffset": 0,
-      "vertexCount": 7974,
+      "vertexCount": 6078,
       "boundsMm": [
         [
           -12.369999885559082,
           -19.0,
-          -5.849999904632568
+          -4.649999618530273
         ],
         [
           12.369999885559082,
           19.0,
           5.849999904632568
         ]
+      ],
+      "sourceFile": "manufacturer-box_shell.stl.gz",
+      "sourceComponents": [
+        0
       ]
     },
     {
-      "name": "debug-screen-frame",
-      "role": "component",
-      "color": "#20343d",
-      "basis": "debug-layout",
+      "name": "cad-rear-cover",
+      "role": "shell",
+      "color": "#eeede4",
+      "basis": "Manufacturer STL connected component, rigidY180 only; all source triangles retained",
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-manufacturer-box_shell-stl"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 145872,
+      "vertexCount": 1896,
+      "boundsMm": [
+        [
+          -11.5,
+          -19.0,
+          -5.849999904632568
+        ],
+        [
+          11.5,
+          19.0,
+          -3.494211435317993
+        ]
+      ],
+      "sourceFile": "manufacturer-box_shell.stl.gz",
+      "sourceComponents": [
+        1
+      ]
+    },
+    {
+      "name": "epaper-glass-substrate",
+      "role": "glass",
+      "color": "#b8bcb5",
+      "basis": "GDEW0102T4 outline18.6×32.57×.98mm; frontZ3.35 seats against native underside plane, AA centered in source opening",
+      "sourceIds": [
+        "gooddisplay-gdew0102t4-spec",
+        "lilygo-mini-e-paper-core-manufacturer-box_shell-stl",
+        "lilygo-mini-e-paper-core-official-photo-0"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7
+      },
       "byteOffset": 191376,
-      "vertexCount": 1056,
+      "vertexCount": 36,
       "boundsMm": [
         [
-          18.869998931884766,
-          -26.5,
-          -0.699999988079071
+          -9.300000190734863,
+          -15.484999656677246,
+          2.369999885559082
         ],
         [
-          49.994998931884766,
-          26.5,
-          0.699999988079071
+          9.300000190734863,
+          17.084999084472656,
+          3.3499999046325684
         ]
       ]
     },
     {
-      "name": "debug-control:boot",
-      "role": "component",
-      "color": "#24434c",
-      "controlId": "boot",
-      "basis": "separate debug control; not a physical part",
+      "name": "header-7p-housing",
+      "role": "connector",
+      "color": "#222722",
+      "basis": "Source7/8female row and2.54pitch; estimated1.2mm square bores,6.95mm depth ends.05mm below PCB, front.05mm outside native cover; contact details unknown",
       "sourceIds": [
-        "classic-lilygo-mini-epaper-b33563055168",
-        "classic-lilygo-mini-epaper-be6a3c229cfc",
-        "classic-lilygo-mini-epaper-ef602c11eb5c",
-        "classic-lilygo-mini-epaper-7dfaad16544e",
-        "classic-lilygo-mini-epaper-4df7367dc7fc",
-        "classic-esp32-pico-d4-datasheet",
-        "official-store-shopify-1"
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-pinmap",
+        "mini-core-schematic",
+        "lilygo-mini-e-paper-core-manufacturer-box_shell-stl"
       ],
-      "byteOffset": 216720,
-      "vertexCount": 528,
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 192240,
+      "vertexCount": 456,
       "boundsMm": [
         [
-          15.932499885559082,
-          -32.5,
-          -0.6499999761581421
+          6.929999828338623,
+          -4.440000057220459,
+          -5.900000095367432
         ],
         [
-          26.932498931884766,
-          -28.5,
-          0.6499999761581421
+          9.470000267028809,
+          13.34000015258789,
+          1.0499999523162842
         ]
       ]
     },
     {
-      "name": "debug-control:button-1",
-      "role": "component",
-      "color": "#24434c",
-      "controlId": "button-1",
-      "basis": "separate debug control; not a physical part",
+      "name": "header-7p-contact-1",
+      "role": "connector",
+      "color": "#b9a67b",
+      "basis": "Generic annular visual contact, not calibrated leaf-contact or mating geometry",
       "sourceIds": [
-        "classic-lilygo-mini-epaper-b33563055168",
-        "classic-lilygo-mini-epaper-be6a3c229cfc",
-        "classic-lilygo-mini-epaper-ef602c11eb5c",
-        "classic-lilygo-mini-epaper-7dfaad16544e",
-        "classic-lilygo-mini-epaper-4df7367dc7fc",
-        "classic-esp32-pico-d4-datasheet",
-        "official-store-shopify-1"
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-schematic"
       ],
-      "byteOffset": 229392,
-      "vertexCount": 528,
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35
+      },
+      "byteOffset": 203184,
+      "vertexCount": 96,
       "boundsMm": [
         [
-          28.932498931884766,
-          -32.5,
-          -0.6499999761581421
+          7.679999828338623,
+          -3.690000057220459,
+          -5.400000095367432
         ],
         [
-          39.932498931884766,
-          -28.5,
-          0.6499999761581421
+          8.720000267028809,
+          -2.6500000953674316,
+          -4.75
         ]
       ]
     },
     {
-      "name": "debug-control:button-2",
-      "role": "component",
-      "color": "#24434c",
-      "controlId": "button-2",
-      "basis": "separate debug control; not a physical part",
+      "name": "header-7p-contact-2",
+      "role": "connector",
+      "color": "#b9a67b",
+      "basis": "Generic annular visual contact, not calibrated leaf-contact or mating geometry",
       "sourceIds": [
-        "classic-lilygo-mini-epaper-b33563055168",
-        "classic-lilygo-mini-epaper-be6a3c229cfc",
-        "classic-lilygo-mini-epaper-ef602c11eb5c",
-        "classic-lilygo-mini-epaper-7dfaad16544e",
-        "classic-lilygo-mini-epaper-4df7367dc7fc",
-        "classic-esp32-pico-d4-datasheet",
-        "official-store-shopify-1"
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-schematic"
       ],
-      "byteOffset": 242064,
-      "vertexCount": 528,
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35
+      },
+      "byteOffset": 205488,
+      "vertexCount": 96,
       "boundsMm": [
         [
-          41.932498931884766,
-          -32.5,
-          -0.6499999761581421
+          7.679999828338623,
+          -1.149999976158142,
+          -5.400000095367432
         ],
         [
-          52.932498931884766,
-          -28.5,
-          0.6499999761581421
+          8.720000267028809,
+          -0.10999999940395355,
+          -4.75
         ]
       ]
+    },
+    {
+      "name": "header-7p-contact-3",
+      "role": "connector",
+      "color": "#b9a67b",
+      "basis": "Generic annular visual contact, not calibrated leaf-contact or mating geometry",
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-schematic"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35
+      },
+      "byteOffset": 207792,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          7.679999828338623,
+          1.3899999856948853,
+          -5.400000095367432
+        ],
+        [
+          8.720000267028809,
+          2.430000066757202,
+          -4.75
+        ]
+      ]
+    },
+    {
+      "name": "header-7p-contact-4",
+      "role": "connector",
+      "color": "#b9a67b",
+      "basis": "Generic annular visual contact, not calibrated leaf-contact or mating geometry",
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-schematic"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35
+      },
+      "byteOffset": 210096,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          7.679999828338623,
+          3.930000066757202,
+          -5.400000095367432
+        ],
+        [
+          8.720000267028809,
+          4.96999979019165,
+          -4.75
+        ]
+      ]
+    },
+    {
+      "name": "header-7p-contact-5",
+      "role": "connector",
+      "color": "#b9a67b",
+      "basis": "Generic annular visual contact, not calibrated leaf-contact or mating geometry",
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-schematic"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35
+      },
+      "byteOffset": 212400,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          7.679999828338623,
+          6.46999979019165,
+          -5.400000095367432
+        ],
+        [
+          8.720000267028809,
+          7.510000228881836,
+          -4.75
+        ]
+      ]
+    },
+    {
+      "name": "header-7p-contact-6",
+      "role": "connector",
+      "color": "#b9a67b",
+      "basis": "Generic annular visual contact, not calibrated leaf-contact or mating geometry",
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-schematic"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35
+      },
+      "byteOffset": 214704,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          7.679999828338623,
+          9.010000228881836,
+          -5.400000095367432
+        ],
+        [
+          8.720000267028809,
+          10.050000190734863,
+          -4.75
+        ]
+      ]
+    },
+    {
+      "name": "header-7p-contact-7",
+      "role": "connector",
+      "color": "#b9a67b",
+      "basis": "Generic annular visual contact, not calibrated leaf-contact or mating geometry",
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-schematic"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35
+      },
+      "byteOffset": 217008,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          7.679999828338623,
+          11.550000190734863,
+          -5.400000095367432
+        ],
+        [
+          8.720000267028809,
+          12.59000015258789,
+          -4.75
+        ]
+      ]
+    },
+    {
+      "name": "header-8p-housing",
+      "role": "connector",
+      "color": "#222722",
+      "basis": "Source7/8female row and2.54pitch; estimated1.2mm square bores,6.95mm depth ends.05mm below PCB, front.05mm outside native cover; contact details unknown",
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-pinmap",
+        "mini-core-schematic",
+        "lilygo-mini-e-paper-core-manufacturer-box_shell-stl"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 219312,
+      "vertexCount": 516,
+      "boundsMm": [
+        [
+          -9.470000267028809,
+          -4.210000038146973,
+          -5.900000095367432
+        ],
+        [
+          -6.929999828338623,
+          16.110000610351562,
+          1.0499999523162842
+        ]
+      ]
+    },
+    {
+      "name": "header-8p-contact-1",
+      "role": "connector",
+      "color": "#b9a67b",
+      "basis": "Generic annular visual contact, not calibrated leaf-contact or mating geometry",
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-schematic"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35
+      },
+      "byteOffset": 231696,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          -8.720000267028809,
+          -3.4600000381469727,
+          -5.400000095367432
+        ],
+        [
+          -7.679999828338623,
+          -2.4200000762939453,
+          -4.75
+        ]
+      ]
+    },
+    {
+      "name": "header-8p-contact-2",
+      "role": "connector",
+      "color": "#b9a67b",
+      "basis": "Generic annular visual contact, not calibrated leaf-contact or mating geometry",
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-schematic"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35
+      },
+      "byteOffset": 234000,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          -8.720000267028809,
+          -0.9200000166893005,
+          -5.400000095367432
+        ],
+        [
+          -7.679999828338623,
+          0.11999999731779099,
+          -4.75
+        ]
+      ]
+    },
+    {
+      "name": "header-8p-contact-3",
+      "role": "connector",
+      "color": "#b9a67b",
+      "basis": "Generic annular visual contact, not calibrated leaf-contact or mating geometry",
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-schematic"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35
+      },
+      "byteOffset": 236304,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          -8.720000267028809,
+          1.6200000047683716,
+          -5.400000095367432
+        ],
+        [
+          -7.679999828338623,
+          2.6600000858306885,
+          -4.75
+        ]
+      ]
+    },
+    {
+      "name": "header-8p-contact-4",
+      "role": "connector",
+      "color": "#b9a67b",
+      "basis": "Generic annular visual contact, not calibrated leaf-contact or mating geometry",
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-schematic"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35
+      },
+      "byteOffset": 238608,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          -8.720000267028809,
+          4.159999847412109,
+          -5.400000095367432
+        ],
+        [
+          -7.679999828338623,
+          5.199999809265137,
+          -4.75
+        ]
+      ]
+    },
+    {
+      "name": "header-8p-contact-5",
+      "role": "connector",
+      "color": "#b9a67b",
+      "basis": "Generic annular visual contact, not calibrated leaf-contact or mating geometry",
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-schematic"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35
+      },
+      "byteOffset": 240912,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          -8.720000267028809,
+          6.699999809265137,
+          -5.400000095367432
+        ],
+        [
+          -7.679999828338623,
+          7.739999771118164,
+          -4.75
+        ]
+      ]
+    },
+    {
+      "name": "header-8p-contact-6",
+      "role": "connector",
+      "color": "#b9a67b",
+      "basis": "Generic annular visual contact, not calibrated leaf-contact or mating geometry",
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-schematic"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35
+      },
+      "byteOffset": 243216,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          -8.720000267028809,
+          9.239999771118164,
+          -5.400000095367432
+        ],
+        [
+          -7.679999828338623,
+          10.279999732971191,
+          -4.75
+        ]
+      ]
+    },
+    {
+      "name": "header-8p-contact-7",
+      "role": "connector",
+      "color": "#b9a67b",
+      "basis": "Generic annular visual contact, not calibrated leaf-contact or mating geometry",
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-schematic"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35
+      },
+      "byteOffset": 245520,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          -8.720000267028809,
+          11.779999732971191,
+          -5.400000095367432
+        ],
+        [
+          -7.679999828338623,
+          12.819999694824219,
+          -4.75
+        ]
+      ]
+    },
+    {
+      "name": "header-8p-contact-8",
+      "role": "connector",
+      "color": "#b9a67b",
+      "basis": "Generic annular visual contact, not calibrated leaf-contact or mating geometry",
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-schematic"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35
+      },
+      "byteOffset": 247824,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          -8.720000267028809,
+          14.319999694824219,
+          -5.400000095367432
+        ],
+        [
+          -7.679999828338623,
+          15.359999656677246,
+          -4.75
+        ]
+      ]
+    },
+    {
+      "name": "type-c-uart-native",
+      "role": "connector",
+      "color": "#aeb8bc",
+      "basis": "T-QT native Type-C mechanical reference translated into exact Core housing aperture; Core repurposes data/CC/SBU pins as UART/EN/IO0",
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-sd-usb-schematic",
+        "lilygo-mini-e-paper-core-manufacturer-box_shell-stl",
+        "lilygo-t-qt-pro-manufacturer-cad"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.35
+      },
+      "byteOffset": 250128,
+      "vertexCount": 1458,
+      "boundsMm": [
+        [
+          -4.474998474121094,
+          -19.049999237060547,
+          -4.051746845245361
+        ],
+        [
+          4.475001335144043,
+          -11.451688766479492,
+          -0.7917470932006836
+        ]
+      ]
+    },
+    {
+      "name": "type-c-uart-tongue",
+      "role": "connector",
+      "color": "#1e2728",
+      "basis": "T-QT native Type-C mechanical reference translated into exact Core housing aperture; Core repurposes data/CC/SBU pins as UART/EN/IO0",
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-sd-usb-schematic",
+        "lilygo-mini-e-paper-core-manufacturer-box_shell-stl",
+        "lilygo-t-qt-pro-manufacturer-cad"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 285120,
+      "vertexCount": 30,
+      "boundsMm": [
+        [
+          -3.1749985218048096,
+          -18.549999237060547,
+          -2.7517471313476562
+        ],
+        [
+          3.175001621246338,
+          -15.049999237060547,
+          -2.0917470455169678
+        ]
+      ]
+    },
+    {
+      "name": "type-c-uart-rear",
+      "role": "connector",
+      "color": "#0c1111",
+      "basis": "T-QT native Type-C mechanical reference translated into exact Core housing aperture; Core repurposes data/CC/SBU pins as UART/EN/IO0",
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-sd-usb-schematic",
+        "lilygo-mini-e-paper-core-manufacturer-box_shell-stl",
+        "lilygo-t-qt-pro-manufacturer-cad"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 285840,
+      "vertexCount": 216,
+      "boundsMm": [
+        [
+          -4.174998760223389,
+          -15.049999237060547,
+          -3.7517471313476562
+        ],
+        [
+          4.175001621246338,
+          -15.049999237060547,
+          -1.0917470455169678
+        ]
+      ]
+    },
+    {
+      "name": "dial-left",
+      "role": "component",
+      "color": "#1a211e",
+      "basis": "One TS-004 three-way dial shown in source; contiguous hit regions follow rear pinmapGPIO36/0/39, envelope estimated",
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-pinmap",
+        "mini-core-schematic"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 291024,
+      "vertexCount": 420,
+      "boundsMm": [
+        [
+          -4.099999904632568,
+          18.700000762939453,
+          -0.8999999761581421
+        ],
+        [
+          -1.2000000476837158,
+          21.299999237060547,
+          0.8999999761581421
+        ]
+      ],
+      "controlId": "button-2"
+    },
+    {
+      "name": "dial-center",
+      "role": "component",
+      "color": "#1a211e",
+      "basis": "One TS-004 three-way dial shown in source; contiguous hit regions follow rear pinmapGPIO36/0/39, envelope estimated",
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-pinmap",
+        "mini-core-schematic"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 301104,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -1.2000000476837158,
+          18.700000762939453,
+          -0.8999999761581421
+        ],
+        [
+          1.2000000476837158,
+          21.299999237060547,
+          0.8999999761581421
+        ]
+      ],
+      "controlId": "boot"
+    },
+    {
+      "name": "dial-right",
+      "role": "component",
+      "color": "#1a211e",
+      "basis": "One TS-004 three-way dial shown in source; contiguous hit regions follow rear pinmapGPIO36/0/39, envelope estimated",
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-pinmap",
+        "mini-core-schematic"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 301968,
+      "vertexCount": 420,
+      "boundsMm": [
+        [
+          1.2000000476837158,
+          18.700000762939453,
+          -0.8999999761581421
+        ],
+        [
+          4.099999904632568,
+          21.299999237060547,
+          0.8999999761581421
+        ]
+      ],
+      "controlId": "button-1"
     }
   ],
   "artifacts": {
-    "geometry.bin.gz": "72d51b99fbb2f237bed97de21424145ccc04ddf9d9890905b89d0e76e1c00eed",
     "reference-0.jpg": "108218c5ab3c2d5e41314af748eb982d6b251fe5846831f0d358bf58c40afd83",
     "reference-1.jpg": "23deb8caad1f840e64ab9c42f59b9be6e5e5fe498fa9270e4d4bb34b6a7ca780",
     "reference-2.jpg": "7d927592f23fac57330989a934ee19dfde808e0b1fccf0f9dd09348f6e46952d",
     "manufacturer-box_shell.stl.gz": "34d5cc74c3d60a43025e61fbf0a2fe57a611fc7a18d076781ed47d44170de7b1",
-    "SOURCE-LICENSE.txt": "2a9352675d2914c96ab6444efca745ba7e91ebe2f75bef9e9f28d7ee6c066b8c"
+    "SOURCE-LICENSE.txt": "2a9352675d2914c96ab6444efca745ba7e91ebe2f75bef9e9f28d7ee6c066b8c",
+    "geometry.bin": "5795e7cc98855f7600798cde575ca57a2033e6a2cd9092849ed6df496f194579",
+    "rear-reference.jpg": "108218c5ab3c2d5e41314af748eb982d6b251fe5846831f0d358bf58c40afd83"
   },
-  "binaryCompression": "gzip"
+  "connectorAnchors": [
+    {
+      "id": "header-7p",
+      "type": "2.54mm-7p-female",
+      "parentPart": "pcb-main",
+      "positionMm": [
+        8.2,
+        4.45,
+        -7.4
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          8.2,
+          -3.17,
+          -7.4
+        ],
+        [
+          8.2,
+          -0.6299999999999999,
+          -7.4
+        ],
+        [
+          8.2,
+          1.9100000000000001,
+          -7.4
+        ],
+        [
+          8.2,
+          4.45,
+          -7.4
+        ],
+        [
+          8.2,
+          6.99,
+          -7.4
+        ],
+        [
+          8.2,
+          9.530000000000001,
+          -7.4
+        ],
+        [
+          8.2,
+          12.07,
+          -7.4
+        ]
+      ],
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-pinmap",
+        "mini-core-schematic",
+        "lilygo-mini-e-paper-core-manufacturer-box_shell-stl"
+      ],
+      "allowConnections": false,
+      "basis": "Native rear cover slot, exact7/8pin and2.54pitch manufacturer schematic; mouth/carrier stack estimate",
+      "notes": "U19 physical row. Positions are PCB-local mm; local-to-assembly translateZ1.5mm. Pin roles observed in source label; no inferred mating/hidden trace geometry."
+    },
+    {
+      "id": "header-8p",
+      "type": "2.54mm-8p-female",
+      "parentPart": "pcb-main",
+      "positionMm": [
+        -8.2,
+        5.95,
+        -7.4
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -8.2,
+          -2.9400000000000004,
+          -7.4
+        ],
+        [
+          -8.2,
+          -0.39999999999999947,
+          -7.4
+        ],
+        [
+          -8.2,
+          2.14,
+          -7.4
+        ],
+        [
+          -8.2,
+          4.68,
+          -7.4
+        ],
+        [
+          -8.2,
+          7.220000000000001,
+          -7.4
+        ],
+        [
+          -8.2,
+          9.76,
+          -7.4
+        ],
+        [
+          -8.2,
+          12.3,
+          -7.4
+        ],
+        [
+          -8.2,
+          14.84,
+          -7.4
+        ]
+      ],
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-pinmap",
+        "mini-core-schematic",
+        "lilygo-mini-e-paper-core-manufacturer-box_shell-stl"
+      ],
+      "allowConnections": false,
+      "basis": "Native rear cover slot, exact7/8pin and2.54pitch manufacturer schematic; mouth/carrier stack estimate",
+      "notes": "U21 physical row. Positions are PCB-local mm; local-to-assembly translateZ1.5mm. Pin roles observed in source label; no inferred mating/hidden trace geometry."
+    },
+    {
+      "id": "type-c-uart",
+      "type": "USB-C",
+      "parentPart": "pcb-sd-usb",
+      "positionMm": [
+        0.0,
+        -19.05,
+        -2.2217469999999997
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-sd-usb-schematic",
+        "lilygo-mini-e-paper-core-manufacturer-box_shell-stl",
+        "lilygo-t-qt-pro-manufacturer-cad"
+      ],
+      "allowConnections": false,
+      "basis": "Native10.3306×4.4565mm housing opening and photographed bottom port; custom UART/EN/IO0 in manufacturer SD-USB schematic",
+      "notes": "Physical Type-C shape only; Core requires T-U2T programming adapter, UART/control wiring is not USB protocol. Actual connector part/hidden mount/PCB stack unverified. pcb-sd-usb local-to-assembly translateZ−.2mm."
+    }
+  ]
 }

@@ -8,7 +8,7 @@
   "summarySourceIds": [
     "spark-product-catalog"
   ],
-  "updatedAt": "2026-11-22T09:33:51Z",
+  "updatedAt": "2026-12-01T15:15:28.274640Z",
   "hardwareRevision": "LILYGO_MINI_EPAPER_ESP32 exact HelloWorld GxGDGDEW0102T4 target, not ESP32-S3 or GDEW0102I4F alternative",
   "identity": {
     "manufacturer": "LILYGO",
@@ -148,6 +148,111 @@
         "official-store-shopify-1"
       ],
       "notes": "物理硬件与已实现模拟能力分开记录；出厂固件运行不由引脚或协议单测推导。"
+    },
+    {
+      "id": "source-model-review-round03-20261201",
+      "label": "当前来源模型、屏壳配置与接口观察映射",
+      "group": "mechanical",
+      "basis": "image-measurement",
+      "sourceIds": [
+        "classic-lilygo-mini-epaper-ef602c11eb5c",
+        "mini-core-sd-usb-schematic",
+        "lilygo-mini-e-paper-core-manufacturer-box_shell-stl",
+        "lilygo-mini-e-paper-core-official-photo-0",
+        "mini-core-pinmap",
+        "mini-core-schematic",
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "gooddisplay-gdew0102t4-spec"
+      ],
+      "value": {
+        "modelSha256": "7e99d131a94ed5ccb1fbccbaccb06622116cbf2f8a4e84d161fe0a2c7d7e710b",
+        "modelUrl": "./assets/lilygo-mini-e-paper-core/model.json",
+        "screen": {
+          "sizeMm": [
+            14,
+            21.76
+          ],
+          "positionMm": [
+            0,
+            3.29,
+            3.36
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "sourceIds": [
+            "lilygo-mini-e-paper-core-manufacturer-box_shell-stl",
+            "lilygo-mini-e-paper-core-official-photo-0",
+            "gooddisplay-gdew0102t4-spec"
+          ],
+          "basis": "GDEW0102T4 manufacturer active14×21.76, native80×128 orientation; source aperture14.3×22.3, centerY3.29",
+          "notes": "Glass/frontZ3.35/live3.36 vs native underside seat3.35 and inner lip3.85, recess.49mm; outer decorative bezel reaches5.85. Hidden stack/optical registration estimates, no extra fictitious cover."
+        },
+        "ports": [
+          {
+            "id": "micro-sd",
+            "name": "microSD / TF",
+            "type": "microSD",
+            "modelAnchorId": "micro-sd",
+            "sourceIds": [
+              "classic-lilygo-mini-epaper-ef602c11eb5c",
+              "mini-core-sd-usb-schematic",
+              "lilygo-mini-e-paper-core-manufacturer-box_shell-stl",
+              "lilygo-mini-e-paper-core-official-photo-0"
+            ],
+            "notes": "默认准备 64 MiB FAT32 卡；SPI 传输已实现。"
+          },
+          {
+            "id": "header-7p",
+            "name": "U19 七针排母",
+            "type": "GPIO",
+            "modelAnchorId": "header-7p",
+            "modelAnchorType": "2.54mm-7p-female",
+            "sourceIds": [
+              "lilygo-mini-e-paper-core-official-photo-0",
+              "mini-core-pinmap",
+              "mini-core-schematic",
+              "lilygo-mini-e-paper-core-manufacturer-box_shell-stl"
+            ],
+            "notes": "口沿位置/源外壳开口已核；针序按后视图从底到顶及Core原理图，内部载体轮廓/堆叠与插合待核。"
+          },
+          {
+            "id": "header-8p",
+            "name": "U21 八针排母",
+            "type": "GPIO",
+            "modelAnchorId": "header-8p",
+            "modelAnchorType": "2.54mm-8p-female",
+            "sourceIds": [
+              "lilygo-mini-e-paper-core-official-photo-0",
+              "mini-core-pinmap",
+              "mini-core-schematic",
+              "lilygo-mini-e-paper-core-manufacturer-box_shell-stl"
+            ],
+            "notes": "口沿位置/源外壳开口已核；针序按后视图从底到顶及Core原理图，内部载体轮廓/堆叠与插合待核。"
+          },
+          {
+            "id": "type-c-uart",
+            "name": "Type-C 自定义串口/供电",
+            "type": "custom-UART-Type-C",
+            "modelAnchorId": "type-c-uart",
+            "modelAnchorType": "USB-C",
+            "sourceIds": [
+              "lilygo-mini-e-paper-core-official-photo-0",
+              "mini-core-sd-usb-schematic",
+              "lilygo-mini-e-paper-core-manufacturer-box_shell-stl",
+              "lilygo-t-qt-pro-manufacturer-cad"
+            ],
+            "notes": "源SD-USB原理图将Type-C的DP/DN、CC/SBU复用于UART/IO0/EN；Core使用T-U2T下载器。仅视觉形状与位置，未认证USB数据或物理插合。"
+          }
+        ],
+        "representationScope": "Official shared Mini E-paper base module box only. S3 and ESP32-PICO repositories publish the identical STL blob; industrial handle/antenna/accessory assembly excluded.",
+        "status": "来源模型与观察配置草稿；未完成全实体口/隐藏结构/针1和完整插合校准",
+        "runtimePermissionChanged": false
+      },
+      "method": "读取本批冻结模型与该SKU来源计划中已记录的CAD/照片数值；绑定精确资产SHA，不新增独立实物测量或制造公差结论。",
+      "uncertainty": "位置/深度/可见承载的来源与估算分别见本批数值及负面结果；共享CAD不证明缺失排针、外壳和隐藏堆叠已补齐，版次用途冲突不合并为单一功能。"
     }
   ],
   "revisions": [],
@@ -380,6 +485,51 @@
       "sourceCachePath": "target/lilygo-classic-sources/esp32-pico-d4-datasheet.pdf",
       "kind": "chip-manufacturer-datasheet",
       "title": "classic esp32 pico d4 datasheet"
+    },
+    {
+      "id": "gooddisplay-gdew0102t4-spec",
+      "title": "GDEW0102T4 manufacturer active and outline dimensions",
+      "url": "https://www.good-display.com/product/207.html",
+      "kind": "manufacturer-reference",
+      "status": "linked",
+      "checkedAt": "2026-12-01",
+      "notes": "本次模型来源索引；精确抓取版次与校验值见模型来源收据，未在此记录虚构新的抓取时间。"
+    },
+    {
+      "id": "lilygo-t-qt-pro-manufacturer-cad",
+      "title": "LILYGO/GoodDisplay source · lilygo-t-qt-pro-manufacturer-cad",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/3D_file/T_QT_Pro.stp",
+      "kind": "manufacturer-reference",
+      "status": "linked",
+      "checkedAt": "2026-11-22",
+      "notes": "本次模型来源索引；精确抓取版次与校验值见模型来源收据，未在此记录虚构新的抓取时间。"
+    },
+    {
+      "id": "mini-core-pinmap",
+      "title": "LILYGO/GoodDisplay source · mini-core-pinmap",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-Mini-Epaper/73441be24a207b9789e49c5781b137550eef1f56/images/MINI1.02CORE.jpg",
+      "kind": "manufacturer-reference",
+      "status": "linked",
+      "checkedAt": "2026-12-01",
+      "notes": "本次模型来源索引；精确抓取版次与校验值见模型来源收据，未在此记录虚构新的抓取时间。"
+    },
+    {
+      "id": "mini-core-schematic",
+      "title": "LILYGO/GoodDisplay source · mini-core-schematic",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-Mini-Epaper/73441be24a207b9789e49c5781b137550eef1f56/schematic/Mini-Epaper-ESP32-PICO.pdf",
+      "kind": "manufacturer-reference",
+      "status": "linked",
+      "checkedAt": "2026-12-01",
+      "notes": "本次模型来源索引；精确抓取版次与校验值见模型来源收据，未在此记录虚构新的抓取时间。"
+    },
+    {
+      "id": "mini-core-sd-usb-schematic",
+      "title": "LILYGO/GoodDisplay source · mini-core-sd-usb-schematic",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-Mini-Epaper/73441be24a207b9789e49c5781b137550eef1f56/schematic/Mini-Epaper-SD-USB.pdf",
+      "kind": "manufacturer-reference",
+      "status": "linked",
+      "checkedAt": "2026-12-01",
+      "notes": "本次模型来源索引；精确抓取版次与校验值见模型来源收据，未在此记录虚构新的抓取时间。"
     }
   ],
   "assets": [
@@ -457,7 +607,8 @@
   "collectionNotes": [
     "目录来源的 generated_at 为 2026-06-26；抓取时间不代表商品发布日期或桌面端最新目录。",
     "商品图片未热链；未把预装软件名称、系列关系或 Spark 固件标签当作运行兼容证据。",
-    "2026-11-22 按官方版次日期优先、官方上架日期代用的顺序补充适配；日期不明的项目排在末尾。"
+    "2026-11-22 按官方版次日期优先、官方上架日期代用的顺序补充适配；日期不明的项目排在末尾。",
+    "2026-12-01第三批视觉来源修订：当前模型hash见source-model-review-round03-20261201；先前模型hash与评审记录按其原版本保留。端口可见/可转向不表示电气、完整机械或客体固件已验证。"
   ],
   "factoryFirmwareInvestigation": {
     "status": "not-found-in-inspected-pages",

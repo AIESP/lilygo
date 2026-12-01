@@ -1,130 +1,120 @@
 {
   "id": "lilygo-t-glass",
   "dimensions": {
-    "width": 158.84923553466797,
-    "height": 67.7062463760376,
-    "depth": 170.64851093292236,
-    "basis": "Retained CAD component envelope after a rigid viewing transform; not a certified full-device measurement. STL units, where used, are interpreted as mm and remain uncalibrated."
+    "width": 158.85,
+    "height": 67.71,
+    "depth": 170.65,
+    "basis": "Native glasses/frame assembly extent, all source transform scale1; product photo range differs"
   },
   "presentation": {
     "bodySizeMm": [
-      230.84923553466797,
-      87.7062463760376,
-      170.64851093292236
+      158.85,
+      67.71,
+      170.65
     ],
     "screen": {
       "sizeMm": [
-        45.0,
-        45.0
+        10.962,
+        10.962
       ],
       "positionMm": [
-        109.92461776733398,
-        1,
-        0.72
+        -45.481410064697265,
+        8.596616649627686,
+        73.52425527572632
       ],
       "rotation": [
         0,
-        0,
+        1.5707963267948966,
         0
       ],
-      "notes": "Separate native-orientation debug panel, not an uncalibrated physical window."
-    }
+      "basis": "GlassV2 software renders bottom126×126 of294×126 native panel; family pitch.087mm gives10.962mm square, aligned by native11×11guide input; exact pixel-to-mm registration remains estimated",
+      "sourceIds": [
+        "lilygo-t-glass-reviewed-cad-1",
+        "t-glass-v2-example",
+        "jd9613-family-primary"
+      ],
+      "notes": "Live plane rawY2.335 lies .005mm ahead of estimated substrate and .005mm behind native prism flange backY2.34. Actual panel identification/hiddenFPC routing unclosed. Transparent prism is cosmetic geometry, not optical refraction or magnified image simulation. Closed direct sight is expected to intersect real optics; use separated inspection to observe the physical panel."
+    },
+    "inspectionGroups": [
+      {
+        "id": "optics-housing",
+        "parts": [
+          "cad-part-001",
+          "cad-part-002",
+          "cad-part-010"
+        ],
+        "offsetMm": [
+          -36,
+          22,
+          0
+        ],
+        "sourceIds": [
+          "lilygo-t-glass-reviewed-cad-1"
+        ],
+        "notes": "Native optical housing and hex mount separate for viewing; no validated disassembly path."
+      },
+      {
+        "id": "prism",
+        "parts": [
+          "prism-native"
+        ],
+        "offsetMm": [
+          36,
+          0,
+          24
+        ],
+        "sourceIds": [
+          "lilygo-t-glass-reviewed-cad-1",
+          "t-glass-prism-kit"
+        ],
+        "notes": "All native prism/flange triangles retained and moved together, never hidden to certify direct optical visibility."
+      },
+      {
+        "id": "arm-case",
+        "parts": [
+          "cad-part-004",
+          "cad-part-005",
+          "cad-part-009",
+          "cad-part-011"
+        ],
+        "offsetMm": [
+          0,
+          28,
+          -36
+        ],
+        "sourceIds": [
+          "lilygo-t-glass-reviewed-cad-1"
+        ],
+        "notes": "Native temple shells/power-slider candidate/hinge hardware separate only for inspection; no moving-joint simulation."
+      },
+      {
+        "id": "electronics",
+        "parts": [
+          "pcb-main",
+          "pcb-touch",
+          "cad-part-007",
+          "display-fpc",
+          "fpc-stiffener",
+          "display-substrate",
+          "live-display",
+          "usb-c-native",
+          "usb-c-tongue",
+          "usb-c-rear"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -10
+        ],
+        "sourceIds": [
+          "lilygo-t-glass-reviewed-cad-1",
+          "t-glass-schematic"
+        ],
+        "notes": "Native PCB/FPC and source-constrained panel/USB remain a common viewing offset; source coarseFPC routing and hidden assembly fit unverified."
+      }
+    ]
   },
-  "derivedParts": [
-    {
-      "id": "debug-panel-label",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "s3add-glass-readme",
-        "s3add-glass-h",
-        "s3add-glass-cpp",
-        "s3add-glass-display-h",
-        "s3add-glass-init",
-        "s3add-glass-helper",
-        "s3add-glass-v2-example",
-        "official-store-shopify-1",
-        "official-wiki-t-glass"
-      ],
-      "lines": [
-        "LIVE DEBUG"
-      ],
-      "color": "#bde5d8",
-      "geometry": {
-        "sizeMm": [
-          45.0,
-          3.2
-        ],
-        "centerMm": [
-          109.92461776733398,
-          -24.5,
-          0.72
-        ]
-      }
-    },
-    {
-      "id": "debug-control-label:boot",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "s3add-glass-readme",
-        "s3add-glass-h",
-        "s3add-glass-cpp",
-        "s3add-glass-display-h",
-        "s3add-glass-init",
-        "s3add-glass-helper",
-        "s3add-glass-v2-example",
-        "official-store-shopify-1",
-        "official-wiki-t-glass"
-      ],
-      "lines": [
-        "BOOT"
-      ],
-      "color": "#dcf1e9",
-      "geometry": {
-        "sizeMm": [
-          10.120000000000001,
-          3.2
-        ],
-        "centerMm": [
-          109.92461776733398,
-          -41.8531231880188,
-          0.67
-        ]
-      }
-    },
-    {
-      "id": "debug-control-label:heading",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "s3add-glass-readme",
-        "s3add-glass-h",
-        "s3add-glass-cpp",
-        "s3add-glass-display-h",
-        "s3add-glass-init",
-        "s3add-glass-helper",
-        "s3add-glass-v2-example",
-        "official-store-shopify-1",
-        "official-wiki-t-glass"
-      ],
-      "lines": [
-        "DEBUG INPUT"
-      ],
-      "color": "#49656d",
-      "geometry": {
-        "sizeMm": [
-          20,
-          3
-        ],
-        "centerMm": [
-          109.92461776733398,
-          -37.8531231880188,
-          0.67
-        ]
-      }
-    }
-  ],
+  "derivedParts": [],
   "referencePhotos": [
     {
       "sourceId": "lilygo-t-glass-official-photo-0",
@@ -384,46 +374,249 @@
         "mediaType": "text/plain; charset=utf-8",
         "archiveName": "s3add-glass-v2-example.source",
         "archiveStorage": "Ignored source cache; pinned public URL and content hash permit re-fetch."
+      },
+      {
+        "id": "t-glass-readme",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/README.MD",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/README.MD",
+        "mediaType": "text/plain",
+        "bytes": 13764,
+        "sha256": "931e0ba902095a961972f1d1dd2c1a7c90a74316d036be62fe9fdb33f45c9abc",
+        "fetchedAt": "2026-12-01T13:18:48.055955+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage09/sources/readme.md"
+      },
+      {
+        "id": "t-glass-v2-part-00",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/Shell/V2/00.stl",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/Shell/V2/00.stl",
+        "mediaType": "application/octet-stream",
+        "bytes": 42284,
+        "sha256": "49e674ba17ebc1f8f84a0f1a0b7642b93a3511772069c0aaa6b33b5ad283d9af",
+        "fetchedAt": "2026-12-01T13:18:48.679332+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage09/sources/00.stl"
+      },
+      {
+        "id": "t-glass-v2-part-01",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/Shell/V2/01.stl",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/Shell/V2/01.stl",
+        "mediaType": "application/octet-stream",
+        "bytes": 170384,
+        "sha256": "3088b728eaa42646caac60b2072a6ce67f101ddc3fe83eb54b2341e4f8b7b464",
+        "fetchedAt": "2026-12-01T13:18:49.541710+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage09/sources/01.stl"
+      },
+      {
+        "id": "t-glass-v2-part-02",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/Shell/V2/02.stl",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/Shell/V2/02.stl",
+        "mediaType": "application/octet-stream",
+        "bytes": 131784,
+        "sha256": "071d1b943cfd1d21addcbe88a0fff37044665fd6ed532e13d03fdb8772100d59",
+        "fetchedAt": "2026-12-01T13:18:50.356334+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage09/sources/02.stl"
+      },
+      {
+        "id": "t-glass-v2-part-03",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/Shell/V2/03.stl",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/Shell/V2/03.stl",
+        "mediaType": "application/octet-stream",
+        "bytes": 40884,
+        "sha256": "e1099ec8d37928969affdc02d71e2f04bf8b89663f3d97d507c1ddca042cf9db",
+        "fetchedAt": "2026-12-01T13:18:50.834563+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage09/sources/03.stl"
+      },
+      {
+        "id": "t-glass-v2-part-04",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/Shell/V2/04.stl",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/Shell/V2/04.stl",
+        "mediaType": "application/octet-stream",
+        "bytes": 13884,
+        "sha256": "b62bbba11e8465ae39f699ccf7380d7fe87a654efa8849dd27a3cb706d11e110",
+        "fetchedAt": "2026-12-01T13:18:51.222955+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage09/sources/04.stl"
+      },
+      {
+        "id": "t-glass-spec-photo",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-GLAS_1.jpg?v=1731306105",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-GLAS_1.jpg?v=1731306105",
+        "mediaType": "image/jpeg",
+        "bytes": 63614,
+        "sha256": "a5f74c669c5223fa74aef3a905253c7726d7cdaa837132996cf2f45b6efb5ebb",
+        "fetchedAt": "2026-12-01T13:20:47.848363+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage09/sources/spec.jpg"
+      },
+      {
+        "id": "t-glass-manufacturing-tips",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/H715_1.png?v=1731307546",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/H715_1.png?v=1731307546",
+        "mediaType": "image/png",
+        "bytes": 216812,
+        "sha256": "2bb5f4e876abb2fad0f80cc49be63e6f60f2c4429e3945f65d71a22e927a05d4",
+        "fetchedAt": "2026-12-01T13:20:48.621103+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage09/sources/dimension.png"
+      },
+      {
+        "id": "t-glass-prism-photo",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-NEW_6.png?v=1717484109",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-NEW_6.png?v=1717484109",
+        "mediaType": "image/png",
+        "bytes": 68389,
+        "sha256": "a5078fc823441b9494f60c9c9eb3fd9050e30a6493ef7eab5d33f61b8f147e2e",
+        "fetchedAt": "2026-12-01T13:20:49.438351+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage09/sources/prism.png"
+      },
+      {
+        "id": "t-glass-pinmap",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-Glass_2.jpg?v=1717484443",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-Glass_2.jpg?v=1717484443",
+        "mediaType": "image/jpeg",
+        "bytes": 211383,
+        "sha256": "0dde8f06d2263bdf6266ccc6e617c7aa46f4f1912d6cf3502fbdae586a320bb3",
+        "fetchedAt": "2026-12-01T13:20:50.198563+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage09/sources/pinmap.jpg"
+      },
+      {
+        "id": "t-glass-schematic",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/schematic/LilyGO-T-Wristband-and-T-Glass.pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/schematic/LilyGO-T-Wristband-and-T-Glass.pdf",
+        "mediaType": "application/octet-stream",
+        "bytes": 872398,
+        "sha256": "84d143d75f6c80e675cbb8219207989ce69b62bbef7569a8d926f27fddaef9c3",
+        "fetchedAt": "2026-12-01T13:20:50.764210+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage09/sources/schematic.pdf"
+      },
+      {
+        "id": "t-glass-panel-driver",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/datasheet/JD9613_DS_Preliminary_V0.02_20210325.pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/datasheet/JD9613_DS_Preliminary_V0.02_20210325.pdf",
+        "mediaType": "application/octet-stream",
+        "bytes": 4493274,
+        "sha256": "a47340ae585a36b5716d53954e24b92313c1f6f0e4bc70c4a3093d2e543ef6e8",
+        "fetchedAt": "2026-12-01T13:20:51.610441+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage09/sources/jd9613.pdf"
+      },
+      {
+        "id": "t-glass-native-display-helper",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/src/LV_Helper.cpp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/src/LV_Helper.cpp",
+        "mediaType": "text/plain",
+        "bytes": 2886,
+        "sha256": "13cc7023db8c8bee36749e9c9ea063568c127c20211c6e229798f1a1615abdb2",
+        "fetchedAt": "2026-12-01T13:20:51.972405+00:00",
+        "transportOriginalBytes": 2883,
+        "transportOriginalSha256": "550f294cc9ddc9cebfdf06d5a47aa3722a0da6bd26578058f8e1cc94a99d9965",
+        "contentIsSanitized": true,
+        "redaction": "Public author email omitted; author name, license, copyright and all executable source content preserved.",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage09/sources/lv-helper.cpp"
+      },
+      {
+        "id": "t-glass-v2-example",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/examples/GlassV2/GlassHelloWorld/GlassHelloWorld.ino",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/examples/GlassV2/GlassHelloWorld/GlassHelloWorld.ino",
+        "mediaType": "text/plain",
+        "bytes": 2049,
+        "sha256": "9fc4194ec97d74fe3550873edd684e287fbb53321c62bfa620c9edce050a4e02",
+        "fetchedAt": "2026-12-01T13:20:52.358314+00:00",
+        "transportOriginalBytes": 2046,
+        "transportOriginalSha256": "201f263200f9ab37a5676079908b767792bc1acb41ff51a45532dd38f9ae93d4",
+        "contentIsSanitized": true,
+        "redaction": "Public author email omitted; author name, license, copyright and all executable source content preserved.",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage09/sources/example-v2.ino"
+      },
+      {
+        "id": "t-glass-photo17",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-GLASS_17.jpg?v=1729584309",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-GLASS_17.jpg?v=1729584309",
+        "mediaType": "image/jpeg",
+        "bytes": 25811,
+        "sha256": "31864c4c55ffbbbc18d3602e90f4c6c9e7d299a175385e6f5c72f2af35603a86",
+        "fetchedAt": "2026-12-01T13:23:25.770665+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage09/sources/photo17.jpg"
+      },
+      {
+        "id": "t-glass-photo18",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-GLASS_18.jpg?v=1729584309",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-GLASS_18.jpg?v=1729584309",
+        "mediaType": "image/jpeg",
+        "bytes": 22380,
+        "sha256": "f09b4b59f025a4fb7f07cdca98f1940f11b744e1f0ecd37966f4786219f6f078",
+        "fetchedAt": "2026-12-01T13:23:26.394239+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage09/sources/photo18.jpg"
+      },
+      {
+        "id": "t-glass-prism-kit",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-GLASS-PRISM.jpg?v=1730887274",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-GLASS-PRISM.jpg?v=1730887274",
+        "mediaType": "image/jpeg",
+        "bytes": 22832,
+        "sha256": "e191efc84ae1f01d6a3633cfaa9aec82ff1e44cee73a88ebdf24a6845a04656e",
+        "fetchedAt": "2026-12-01T13:23:26.981060+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage09/sources/prism-kit.jpg"
+      },
+      {
+        "id": "jd9613-family-primary",
+        "url": "https://goldenmorninglcd.com/amoled-display-screen/",
+        "title": "Primary panel manufacturer family comparison; not certified exact T-Glass part",
+        "checkedAt": "2026-12-01",
+        "kind": "manufacturer-specification",
+        "facts": {
+          "outlineMm": [
+            12.96,
+            30.94,
+            0.8
+          ],
+          "activeApproxMm": [
+            10.96,
+            25.6
+          ],
+          "driver": "JD9613",
+          "resolution": [
+            126,
+            294
+          ]
+        }
+      },
+      {
+        "id": "lilygo-t-qt-pro-manufacturer-cad",
+        "productId": "lilygo-t-qt-pro",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/3D_file/T_QT_Pro.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/3D_file/T_QT_Pro.stp",
+        "repository": "Xinyuan-LilyGO/T-QT",
+        "repositoryPath": "3D_file/T_QT_Pro.stp",
+        "scope": "T-QT Pro assembly; not C6",
+        "fetchedAt": "2026-11-22T07:04:13.650959+00:00",
+        "bytes": 1202391,
+        "sha256": "628a593d4c508e09a1c0fc001afae97277dea1010c2c8539f63e15475ed6b37f",
+        "mediaType": "text/plain",
+        "status": "fetched",
+        "rawSha256": "628a593d4c508e09a1c0fc001afae97277dea1010c2c8539f63e15475ed6b37f",
+        "archiveSha256": "f7f7255019984a4617587b2d66c97223ba1a5943058959167ed5a0c41dcfccb3",
+        "sourceFormat": "STEP",
+        "sourceUnit": "mm",
+        "compression": "gzip",
+        "kind": "manufacturer-cad",
+        "storedSha256": "f7f7255019984a4617587b2d66c97223ba1a5943058959167ed5a0c41dcfccb3",
+        "hashScope": "sha256/bytes describe original fetched STEP; storedSha256 describes gzip artifact.",
+        "blobSha": "d66959337fbd1f42f2f3568368d21ef62e61a0b2",
+        "revisionType": "pinned-git-revision",
+        "revision": "230f0c0ea7677fdde29ca7a49a419dbf597e6b3e"
       }
     ],
     "license": "Retained manufacturer CAD and photographs retain their original rights; repository LICENSE is archived when present. Generated debug controls follow this repository license; source CAD is not relicensed.",
     "sourcePolicy": "Official CAD candidates are recorded independently in the model source audit; an uncalibrated model is not silently substituted for another SKU."
   },
   "limitations": [
-    "采用固定版本官方 CAD；仅做刚体旋转和平移，不拉伸源几何。",
-    "Manufacturer T-Glass V2 printable glasses/housing assembly. V2 is selected explicitly; optical components, PCB and correspondence to other shell revisions are not claimed.",
-    "STL 不携带单位；按 mm 解读仅为预览约定，未完成实物测量或装配公差验证。",
-    "中性色材质用于调试，不表示已核实的实际材质和颜色。",
-    "实体屏幕窗口和按键位置未逐一校准；实时屏幕和语义按键由单独标记的调试面板提供。",
-    "官方照片仅作外观来源，不把照片中的演示内容作为实时固件画面。",
-    "标记 DEBUG INPUT 的按键是独立调试控件，不表示已核实的实物按键位置。"
+    "原生full.stl十五连通件按原位分件，除主板边缘50面封口USB占位体及源FPC穿过估算面板的末段外全部三角面与法向保留。00–04独立打印件与full的网格细分有差异，本模型不混用。",
+    "source件11与04打印件对应，只保留电源滑块候选身份，不把8.9mm长闭块误认成USB；USB另由主板source6的9.44×3.5胶囊口沿/4.18深体及源原理图辨识。",
+    "USB原封口占位体不冒充中空插座，披露换为T-QT前4mm内腔参考；原始50面编号和坐标单独保留以便复核，精确T-Glass连接器料号/背部安装未知。",
+    "厂家prism-only照片证明矩形底片与长光导是光学单元，未把它直接认证成OLED。另补估算.8mm面板，背面rawY1.53/前2.33，源后平面1.5、棱镜背2.34；间隙.03/.01mm是源空间约束估算，不是装配公差。",
+    "126下窗来自确切GlassV2例程，10.962mm由同驱动家族.087mm节距估算；实际面板型号、像素到光导毫米注册与光学放大/反射未封口。源FPC直尾本会穿过新增面板，因此在rawY1.52截至面板背1.53前.01mm并补.2mm厚端封面；保留原其余路线，不绘造连接器或隐藏折叠，真实终接路径仍未知。只在实体承载面放LIVE，不在光导机外端面伪造发光屏。",
+    "透明度.22仅为厂家清透光导外观的近似，不是折射、投影或视场仿真；真实光学件仍参与视线阻挡。厂家14mm/16×8mm棱镜说明与CAD11mm截面/28.85长的范围或版次差异保留，不缩放抹平。",
+    "主板source6/触摸板source8已有CAD简化封装，器件身份和精确材质未获PCB实照，不绘造内部线路；独立BOOT触摸位置与固件触摸行为不从粗略块体猜绑定。",
+    "官网通用资料称2×QWIIC，但当前独立原理图/实照没有给这两口的位置；P2电池座也未独立确认几何位置，继续留为未定位，不造外露口。",
+    "STL未编码单位，30.94×12.96底片与原厂同驱动家族封装尺寸支持毫米尺度；眼镜架/光导范围与官网尺寸版次仍不同，不称完整校准。",
+    "所有连接权限false，电气、极性、插合、固件和制造公差均未验证。"
   ],
-  "reviewViews": {
-    "front": {
-      "position": [
-        0,
-        0,
-        639.9319159984589
-      ],
-      "span": 277.0190826416015
-    },
-    "back": {
-      "position": [
-        0,
-        0,
-        -639.9319159984589
-      ],
-      "span": 277.0190826416015
-    },
-    "side": {
-      "position": [
-        639.9319159984589,
-        0,
-        0
-      ],
-      "span": 277.0190826416015
-    }
-  },
   "debugPreview": {
     "mode": "manufacturer-cad",
     "isPhysicalReplica": false,
@@ -470,92 +663,665 @@
   "schemaVersion": "1",
   "unit": "mm",
   "strideFloats": 6,
-  "binary": "geometry.bin.gz",
+  "binary": "geometry.bin",
   "parts": [
     {
-      "name": "cad-source-1",
-      "role": "component",
-      "color": "#283f4c",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        0
+      "name": "cad-part-000",
+      "role": "shell",
+      "color": "#161d20",
+      "basis": "Native source connected component; unidentified package details remain source envelopes",
+      "sourceIds": [
+        "lilygo-t-glass-reviewed-cad-1",
+        "lilygo-t-glass-official-photo-1"
       ],
-      "sourceFile": "manufacturer-full.stl.gz",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7,
+        "opacity": 1
+      },
       "byteOffset": 0,
-      "vertexCount": 26934,
+      "vertexCount": 6258,
       "boundsMm": [
         [
-          -79.42462158203125,
+          -61.2574348449707,
           -33.85312271118164,
           -85.32425689697266
         ],
         [
           79.42462158203125,
+          21.61840057373047,
+          71.11036682128906
+        ]
+      ],
+      "sourceFile": "manufacturer-full.stl.gz",
+      "sourceComponents": [
+        0
+      ]
+    },
+    {
+      "name": "cad-part-001",
+      "role": "shell",
+      "color": "#161d20",
+      "basis": "Native source connected component; unidentified package details remain source envelopes",
+      "sourceIds": [
+        "lilygo-t-glass-reviewed-cad-1",
+        "lilygo-t-glass-official-photo-1"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7,
+        "opacity": 1
+      },
+      "byteOffset": 150192,
+      "vertexCount": 6948,
+      "boundsMm": [
+        [
+          -79.42462158203125,
+          -8.866016387939453,
+          52.1242561340332
+        ],
+        [
+          -35.816410064697266,
           33.85312271118164,
+          84.31051635742188
+        ]
+      ],
+      "sourceFile": "manufacturer-full.stl.gz",
+      "sourceComponents": [
+        1
+      ]
+    },
+    {
+      "name": "cad-part-002",
+      "role": "shell",
+      "color": "#161d20",
+      "basis": "Native source connected component; unidentified package details remain source envelopes",
+      "sourceIds": [
+        "lilygo-t-glass-reviewed-cad-1",
+        "lilygo-t-glass-official-photo-1"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7,
+        "opacity": 1
+      },
+      "byteOffset": 316944,
+      "vertexCount": 1800,
+      "boundsMm": [
+        [
+          -79.42462158203125,
+          -7.258917331695557,
+          51.908565521240234
+        ],
+        [
+          -44.316410064697266,
+          33.85312271118164,
+          84.31051635742188
+        ]
+      ],
+      "sourceFile": "manufacturer-full.stl.gz",
+      "sourceComponents": [
+        2
+      ]
+    },
+    {
+      "name": "prism-native",
+      "role": "glass",
+      "color": "#cddde0",
+      "basis": "Native source connected component; unidentified package details remain source envelopes",
+      "sourceIds": [
+        "lilygo-t-glass-reviewed-cad-1",
+        "lilygo-t-glass-official-photo-1"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7,
+        "opacity": 0.22
+      },
+      "byteOffset": 360144,
+      "vertexCount": 84,
+      "boundsMm": [
+        [
+          -45.476409912109375,
+          -2.2433838844299316,
+          67.04425811767578
+        ],
+        [
+          -15.16640853881836,
+          28.696617126464844,
+          80.00425720214844
+        ]
+      ],
+      "sourceFile": "manufacturer-full.stl.gz",
+      "sourceComponents": [
+        3
+      ]
+    },
+    {
+      "name": "cad-part-004",
+      "role": "shell",
+      "color": "#161d20",
+      "basis": "Native source connected component; unidentified package details remain source envelopes",
+      "sourceIds": [
+        "lilygo-t-glass-reviewed-cad-1",
+        "lilygo-t-glass-official-photo-1"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7,
+        "opacity": 1
+      },
+      "byteOffset": 362160,
+      "vertexCount": 7044,
+      "boundsMm": [
+        [
+          -78.91641235351562,
+          -5.108694553375244,
+          -26.781057357788086
+        ],
+        [
+          -60.916412353515625,
+          14.501928329467773,
+          59.74964904785156
+        ]
+      ],
+      "sourceFile": "manufacturer-full.stl.gz",
+      "sourceComponents": [
+        4
+      ]
+    },
+    {
+      "name": "cad-part-005",
+      "role": "shell",
+      "color": "#161d20",
+      "basis": "Native source connected component; unidentified package details remain source envelopes",
+      "sourceIds": [
+        "lilygo-t-glass-reviewed-cad-1",
+        "lilygo-t-glass-official-photo-1"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7,
+        "opacity": 1
+      },
+      "byteOffset": 531216,
+      "vertexCount": 2028,
+      "boundsMm": [
+        [
+          -67.41641235351562,
+          -3.497345447540283,
+          -26.36970329284668
+        ],
+        [
+          -57.216407775878906,
+          17.390579223632812,
+          59.75040054321289
+        ]
+      ],
+      "sourceFile": "manufacturer-full.stl.gz",
+      "sourceComponents": [
+        5
+      ]
+    },
+    {
+      "name": "pcb-main",
+      "role": "pcb",
+      "color": "#2e5447",
+      "basis": "Native source connected component; unidentified package details remain source envelopes",
+      "sourceIds": [
+        "lilygo-t-glass-reviewed-cad-1",
+        "lilygo-t-glass-official-photo-1"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7,
+        "opacity": 1
+      },
+      "byteOffset": 579888,
+      "vertexCount": 582,
+      "boundsMm": [
+        [
+          -75.81640625,
+          -2.8033833503723145,
+          -21.84284782409668
+        ],
+        [
+          -72.51641082763672,
+          11.79661750793457,
+          13.524255752563477
+        ]
+      ],
+      "sourceFile": "manufacturer-full.stl.gz",
+      "sourceComponents": [
+        6
+      ]
+    },
+    {
+      "name": "cad-part-007",
+      "role": "component",
+      "color": "#bfc4bf",
+      "basis": "Native source connected component; unidentified package details remain source envelopes",
+      "sourceIds": [
+        "lilygo-t-glass-reviewed-cad-1",
+        "lilygo-t-glass-official-photo-1"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7,
+        "opacity": 1
+      },
+      "byteOffset": 593856,
+      "vertexCount": 276,
+      "boundsMm": [
+        [
+          -72.31640625,
+          -2.8033833503723145,
+          -21.512845993041992
+        ],
+        [
+          -65.51641082763672,
+          11.696617126464844,
+          5.48715353012085
+        ]
+      ],
+      "sourceFile": "manufacturer-full.stl.gz",
+      "sourceComponents": [
+        7
+      ]
+    },
+    {
+      "name": "pcb-touch",
+      "role": "pcb",
+      "color": "#2e5447",
+      "basis": "Native source connected component; unidentified package details remain source envelopes",
+      "sourceIds": [
+        "lilygo-t-glass-reviewed-cad-1",
+        "lilygo-t-glass-official-photo-1"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7,
+        "opacity": 1
+      },
+      "byteOffset": 600480,
+      "vertexCount": 564,
+      "boundsMm": [
+        [
+          -65.11640930175781,
+          -3.155914783477783,
+          -14.120534896850586
+        ],
+        [
+          -62.916412353515625,
+          12.646615982055664,
+          3.2394652366638184
+        ]
+      ],
+      "sourceFile": "manufacturer-full.stl.gz",
+      "sourceComponents": [
+        8
+      ]
+    },
+    {
+      "name": "cad-part-009",
+      "role": "component",
+      "color": "#bfc4bf",
+      "basis": "Native source connected component; unidentified package details remain source envelopes",
+      "sourceIds": [
+        "lilygo-t-glass-reviewed-cad-1",
+        "lilygo-t-glass-official-photo-1"
+      ],
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 614016,
+      "vertexCount": 108,
+      "boundsMm": [
+        [
+          -74.11640930175781,
+          -5.8033833503723145,
+          54.099327087402344
+        ],
+        [
+          -68.51641082763672,
+          14.196617126464844,
+          58.94918441772461
+        ]
+      ],
+      "sourceFile": "manufacturer-full.stl.gz",
+      "sourceComponents": [
+        9
+      ]
+    },
+    {
+      "name": "cad-part-010",
+      "role": "component",
+      "color": "#bfc4bf",
+      "basis": "Native source connected component; unidentified package details remain source envelopes",
+      "sourceIds": [
+        "lilygo-t-glass-reviewed-cad-1",
+        "lilygo-t-glass-official-photo-1"
+      ],
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 616608,
+      "vertexCount": 108,
+      "boundsMm": [
+        [
+          -60.566410064697266,
+          -0.5533833503723145,
+          80.27425384521484
+        ],
+        [
+          -52.066410064697266,
+          7.9466166496276855,
           85.32425689697266
         ]
+      ],
+      "sourceFile": "manufacturer-full.stl.gz",
+      "sourceComponents": [
+        10
       ]
     },
     {
-      "name": "debug-screen-frame",
-      "role": "component",
-      "color": "#20343d",
-      "basis": "debug-layout",
-      "byteOffset": 646416,
-      "vertexCount": 1056,
+      "name": "cad-part-011",
+      "role": "shell",
+      "color": "#161d20",
+      "basis": "Native source connected component; unidentified package details remain source envelopes",
+      "sourceIds": [
+        "lilygo-t-glass-reviewed-cad-1",
+        "lilygo-t-glass-official-photo-1"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7,
+        "opacity": 1
+      },
+      "byteOffset": 619200,
+      "vertexCount": 468,
       "boundsMm": [
         [
-          85.92462158203125,
-          -26.5,
-          -0.699999988079071
+          -66.30419158935547,
+          12.04661750793457,
+          -8.443204879760742
         ],
         [
-          133.92462158203125,
-          26.5,
-          0.699999988079071
+          -62.51641082763672,
+          15.546616554260254,
+          0.45176076889038086
+        ]
+      ],
+      "sourceFile": "manufacturer-full.stl.gz",
+      "sourceComponents": [
+        11
+      ]
+    },
+    {
+      "name": "display-fpc",
+      "role": "component",
+      "color": "#ae7735",
+      "basis": "Native source connected component; unidentified package details remain source envelopes",
+      "sourceIds": [
+        "lilygo-t-glass-reviewed-cad-1",
+        "lilygo-t-glass-official-photo-1"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7,
+        "opacity": 1
+      },
+      "byteOffset": 630432,
+      "vertexCount": 240,
+      "boundsMm": [
+        [
+          -74.45503234863281,
+          -6.176498889923096,
+          10.837396621704102
+        ],
+        [
+          -46.296409606933594,
+          7.6966166496276855,
+          76.07218933105469
+        ]
+      ],
+      "sourceFile": "manufacturer-full.stl.gz",
+      "sourceComponents": [
+        12
+      ]
+    },
+    {
+      "name": "fpc-stiffener",
+      "role": "component",
+      "color": "#bfc4bf",
+      "basis": "Native source connected component; unidentified package details remain source envelopes",
+      "sourceIds": [
+        "lilygo-t-glass-reviewed-cad-1",
+        "lilygo-t-glass-official-photo-1"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7,
+        "opacity": 1
+      },
+      "byteOffset": 636192,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -74.45503234863281,
+          -1.7360234260559082,
+          16.13739585876465
+        ],
+        [
+          -74.2550277709961,
+          6.763976573944092,
+          20.3373966217041
+        ]
+      ],
+      "sourceFile": "manufacturer-full.stl.gz",
+      "sourceComponents": [
+        13
+      ]
+    },
+    {
+      "name": "cad-part-014",
+      "role": "shell",
+      "color": "#161d20",
+      "basis": "Native source connected component; unidentified package details remain source envelopes",
+      "sourceIds": [
+        "lilygo-t-glass-reviewed-cad-1",
+        "lilygo-t-glass-official-photo-1"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7,
+        "opacity": 1
+      },
+      "byteOffset": 637056,
+      "vertexCount": 252,
+      "boundsMm": [
+        [
+          -68.2164077758789,
+          -4.83159875869751,
+          15.253889083862305
+        ],
+        [
+          -62.51641082763672,
+          5.608762264251709,
+          34.495689392089844
+        ]
+      ],
+      "sourceFile": "manufacturer-full.stl.gz",
+      "sourceComponents": [
+        14
+      ]
+    },
+    {
+      "name": "display-substrate",
+      "role": "glass",
+      "color": "#101919",
+      "basis": "Estimated family12.96×30.94×.8mm OLED substrate behind native prism flange; rawY1.53..2.33 fits source backplane1.5/prismback2.34. Exact panel part/AA registration unverified",
+      "sourceIds": [
+        "lilygo-t-glass-reviewed-cad-1",
+        "lilygo-t-glass-official-photo-1",
+        "t-glass-v2-example",
+        "jd9613-family-primary"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7,
+        "opacity": 1
+      },
+      "byteOffset": 643104,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -46.28641128540039,
+          -2.2433838844299316,
+          67.04425811767578
+        ],
+        [
+          -45.486412048339844,
+          28.696617126464844,
+          80.00425720214844
         ]
       ]
     },
     {
-      "name": "debug-control:boot",
-      "role": "component",
-      "color": "#24434c",
-      "controlId": "boot",
-      "basis": "separate debug control; not a physical part",
+      "name": "usb-c-native",
+      "role": "connector",
+      "color": "#aeb8bc",
+      "basis": "Replaces source solid Type-C envelope with disclosed T-QT front4mm hollow reference; source mouth unchanged, exact T-Glass part/mating unverified",
       "sourceIds": [
-        "s3add-glass-readme",
-        "s3add-glass-h",
-        "s3add-glass-cpp",
-        "s3add-glass-display-h",
-        "s3add-glass-init",
-        "s3add-glass-helper",
-        "s3add-glass-v2-example",
-        "official-store-shopify-1",
-        "official-wiki-t-glass"
+        "lilygo-t-glass-reviewed-cad-1",
+        "t-glass-schematic",
+        "lilygo-t-glass-official-photo-1",
+        "lilygo-t-qt-pro-manufacturer-cad"
       ],
-      "byteOffset": 671760,
-      "vertexCount": 528,
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 643968,
+      "vertexCount": 1437,
       "boundsMm": [
         [
-          104.42462158203125,
-          -43.85312271118164,
-          -0.6499999761581421
+          -76.0964126586914,
+          -2.8033833503723145,
+          1.2892546653747559
         ],
         [
-          115.42462158203125,
-          -39.85312271118164,
-          0.6499999761581421
+          -72.83641052246094,
+          1.1966166496276855,
+          10.239255905151367
+        ]
+      ]
+    },
+    {
+      "name": "usb-c-tongue",
+      "role": "connector",
+      "color": "#1e2728",
+      "basis": "Replaces source solid Type-C envelope with disclosed T-QT front4mm hollow reference; source mouth unchanged, exact T-Glass part/mating unverified",
+      "sourceIds": [
+        "lilygo-t-glass-reviewed-cad-1",
+        "t-glass-schematic",
+        "lilygo-t-glass-official-photo-1",
+        "lilygo-t-qt-pro-manufacturer-cad"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7,
+        "opacity": 1
+      },
+      "byteOffset": 678456,
+      "vertexCount": 30,
+      "boundsMm": [
+        [
+          -74.7964096069336,
+          -2.3033833503723145,
+          2.589250087738037
+        ],
+        [
+          -74.13641357421875,
+          1.1966166496276855,
+          8.93925666809082
+        ]
+      ]
+    },
+    {
+      "name": "usb-c-rear",
+      "role": "connector",
+      "color": "#0c1111",
+      "basis": "Replaces source solid Type-C envelope with disclosed T-QT front4mm hollow reference; source mouth unchanged, exact T-Glass part/mating unverified",
+      "sourceIds": [
+        "lilygo-t-glass-reviewed-cad-1",
+        "t-glass-schematic",
+        "lilygo-t-glass-official-photo-1",
+        "lilygo-t-qt-pro-manufacturer-cad"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7,
+        "opacity": 1
+      },
+      "byteOffset": 679176,
+      "vertexCount": 216,
+      "boundsMm": [
+        [
+          -75.7964096069336,
+          1.1966166496276855,
+          1.589250087738037
+        ],
+        [
+          -73.13641357421875,
+          1.1966166496276855,
+          9.939252853393555
         ]
       ]
     }
   ],
   "artifacts": {
-    "geometry.bin.gz": "716f96a975eb81d375fd8044ce67027dbec0a20549d53d0705a9e3d3a0e56f09",
     "reference-0.jpg": "da5f610fdf4b1b3917c880ebde221d0b8123c59625f5e873139606fb341728b8",
     "reference-1.jpg": "03b87389c493d58cf9dd39724a8b4f1fcba6e0cd4a3f48bf1601c63ff48d5dbd",
     "reference-2.jpg": "637c6d0bc1dad94ff2335e62aed5361efebd6ddb6eff25beb3976e6c3a27a395",
     "manufacturer-full.stl.gz": "ad5e12e539ab3f7a1cbd76934f1f25f153c977ebb62ac18a203caae25e4e7c6f",
-    "manufacturer-LICENSE.txt": "913879919918761b5b79f9aa804a772f1033e1fa28d425d6fa368448046ccc42"
+    "manufacturer-LICENSE.txt": "913879919918761b5b79f9aa804a772f1033e1fa28d425d6fa368448046ccc42",
+    "geometry.bin": "bf81c6abe8ff44ddd50d10ac90c4ca0fb18b5006c066a9d82d61c7254bed62bb"
   },
-  "binaryCompression": "gzip"
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "pcb-main",
+      "positionMm": [
+        -74.46641006469727,
+        -2.8033833503723145,
+        5.764255275726313
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "tangent": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "sourceIds": [
+        "lilygo-t-glass-reviewed-cad-1",
+        "t-glass-schematic",
+        "lilygo-t-glass-official-photo-1",
+        "lilygo-t-qt-pro-manufacturer-cad"
+      ],
+      "allowConnections": false,
+      "basis": "Native main-PCB capsule front at rawX−23.5, centerY−26.65/Z67.76; exact-product Type-C schematic and9source case rays confirm outward−rawX",
+      "notes": "Actual native main PCB is carrier with canonical local-to-assembly identity. Source50solid package triangles retained as rejected envelope evidence, replaced by a disclosed cross-product4mm cavity, no hidden rear mount or electrical/mating certification."
+    }
+  ]
 }

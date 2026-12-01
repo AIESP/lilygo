@@ -8,153 +8,399 @@
   },
   "presentation": {
     "bodySizeMm": [
-      110.44838314908631,
-      131.1661913549356,
-      22.404431322792497
+      63,
+      109,
+      22
+    ],
+    "buttons": [
+      {
+        "id": "boot",
+        "shape": "rectangle",
+        "sizeMm": [
+          3.6,
+          3.6
+        ],
+        "positionMm": [
+          -28.745,
+          27.1,
+          -3.2
+        ],
+        "rotation": [
+          0,
+          -1.5707963267948966,
+          0
+        ],
+        "sourceIds": [
+          "lilygo-t-display-p4-manufacturer-cad",
+          "p4-hardware-overview"
+        ],
+        "notes": "P4 BOOT upper half of native dual cap solid0, source outer plane X27.702558. Transparent hit region does not invent a visible switch; runtime control preserved."
+      }
     ],
     "screen": {
       "sizeMm": [
-        20.804794520547944,
-        44.99999999999999
+        41.9904,
+        91.104
       ],
+      "cornerRadiusMm": 3.5,
       "positionMm": [
-        49.724191574543156,
-        1,
-        0.72
+        0,
+        0,
+        10.49215035
       ],
       "rotation": [
         0,
         0,
         0
       ],
-      "notes": "Physical display preview only; the selected runtime has no implemented framebuffer transport."
-    }
+      "holesMm": [
+        [
+          [
+            1.3,
+            42.7
+          ],
+          [
+            1.2888783197859535,
+            42.86968404988607
+          ],
+          [
+            1.255703574175789,
+            43.03646475863328
+          ],
+          [
+            1.2010433922646728,
+            43.19748846207462
+          ],
+          [
+            1.1258330249197703,
+            43.35
+          ],
+          [
+            1.0313593423786058,
+            43.49138985771134
+          ],
+          [
+            0.9192388155425119,
+            43.619238815542516
+          ],
+          [
+            0.7913898577113369,
+            43.73135934237861
+          ],
+          [
+            0.6500000000000001,
+            43.825833024919774
+          ],
+          [
+            0.49748846207461683,
+            43.901043392264675
+          ],
+          [
+            0.33646475863327696,
+            43.95570357417579
+          ],
+          [
+            0.16968404988606722,
+            43.988878319785954
+          ],
+          [
+            7.960204194457797e-17,
+            44.0
+          ],
+          [
+            -0.16968404988606708,
+            43.988878319785954
+          ],
+          [
+            -0.33646475863327685,
+            43.95570357417579
+          ],
+          [
+            -0.4974884620746164,
+            43.901043392264675
+          ],
+          [
+            -0.6499999999999998,
+            43.825833024919774
+          ],
+          [
+            -0.7913898577113369,
+            43.73135934237861
+          ],
+          [
+            -0.9192388155425117,
+            43.619238815542516
+          ],
+          [
+            -1.0313593423786056,
+            43.49138985771134
+          ],
+          [
+            -1.1258330249197703,
+            43.35
+          ],
+          [
+            -1.2010433922646728,
+            43.19748846207462
+          ],
+          [
+            -1.2557035741757887,
+            43.03646475863328
+          ],
+          [
+            -1.2888783197859535,
+            42.86968404988607
+          ],
+          [
+            -1.3,
+            42.7
+          ],
+          [
+            -1.2888783197859535,
+            42.53031595011394
+          ],
+          [
+            -1.255703574175789,
+            42.363535241366726
+          ],
+          [
+            -1.201043392264673,
+            42.20251153792539
+          ],
+          [
+            -1.1258330249197706,
+            42.050000000000004
+          ],
+          [
+            -1.0313593423786058,
+            41.908610142288666
+          ],
+          [
+            -0.9192388155425123,
+            41.78076118445749
+          ],
+          [
+            -0.7913898577113372,
+            41.668640657621395
+          ],
+          [
+            -0.6500000000000006,
+            41.57416697508023
+          ],
+          [
+            -0.4974884620746164,
+            41.49895660773533
+          ],
+          [
+            -0.33646475863327685,
+            41.44429642582421
+          ],
+          [
+            -0.1696840498860671,
+            41.41112168021405
+          ],
+          [
+            -2.3880612583373386e-16,
+            41.400000000000006
+          ],
+          [
+            0.16968404988606667,
+            41.41112168021405
+          ],
+          [
+            0.3364647586332764,
+            41.44429642582421
+          ],
+          [
+            0.49748846207461594,
+            41.49895660773533
+          ],
+          [
+            0.6500000000000001,
+            41.57416697508023
+          ],
+          [
+            0.7913898577113359,
+            41.668640657621395
+          ],
+          [
+            0.9192388155425116,
+            41.78076118445749
+          ],
+          [
+            1.0313593423786054,
+            41.908610142288666
+          ],
+          [
+            1.1258330249197699,
+            42.050000000000004
+          ],
+          [
+            1.201043392264673,
+            42.20251153792539
+          ],
+          [
+            1.2557035741757885,
+            42.363535241366726
+          ],
+          [
+            1.2888783197859535,
+            42.53031595011394
+          ]
+        ]
+      ],
+      "basis": "Exact historic TFT active size, independently seated in native metal frame. Corner radius and centered pixel registration estimated from TFT photo; actual display driver/runtime unchanged.",
+      "sourceIds": [
+        "p4-original-panel-spec",
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-tft-kit-photo"
+      ],
+      "notes": "Visible effective display face.005 ahead of specified module front; internal glass/LC layers are not separately resolved; 48-point hole center[0,42.7],R1.3 is photo estimate. Requires shared holesMm renderer contract; no claim of implemented P4 framebuffer transport."
+    },
+    "inspectionGroups": [
+      {
+        "id": "surround",
+        "parts": [
+          "source-fit-black-surround"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          28
+        ],
+        "sourceIds": [
+          "p4-tft-kit-photo",
+          "lilygo-t-display-p4-manufacturer-cad"
+        ],
+        "notes": "Estimated surround constrained by exact native sections, separate for observation; hidden backing unknown."
+      },
+      {
+        "id": "display",
+        "parts": [
+          "tft-module",
+          "live-display",
+          "front-camera-visible-lens",
+          "front-camera-visible-rim"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          14
+        ],
+        "sourceIds": [
+          "p4-original-panel-spec",
+          "lilygo-t-display-p4-manufacturer-cad",
+          "p4-tft-kit-photo"
+        ],
+        "notes": "Module/live/camera-visible surfaces move together; hidden camera mount/FPC are unknown."
+      },
+      {
+        "id": "rear-cover",
+        "parts": [
+          "rear-cover"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -28
+        ],
+        "sourceIds": [
+          "lilygo-t-display-p4-manufacturer-cad"
+        ],
+        "notes": "Native rear camera-like aperture retained as source variant difference; TFT camera is front-facing."
+      },
+      {
+        "id": "port-covers",
+        "parts": [
+          "ethernet-dust-cap",
+          "usb-a-dust-cap"
+        ],
+        "offsetMm": [
+          -22,
+          0,
+          20
+        ],
+        "sourceIds": [
+          "lilygo-t-display-p4-manufacturer-cad",
+          "p4-hardware-overview"
+        ],
+        "notes": "Both real native covers stay visible; inspection offset separates them laterally/upward for observation, not a verified opening trajectory. Closed cap coordinates and all triangles unchanged."
+      },
+      {
+        "id": "edge-sockets",
+        "parts": [
+          "mmcx-1-shell",
+          "mmcx-1-insulator",
+          "mmcx-1-contact-ring",
+          "mmcx-2-shell",
+          "mmcx-2-insulator",
+          "mmcx-2-contact-ring",
+          "c6-uart-socket",
+          "c6-uart-contact-1",
+          "c6-uart-contact-2",
+          "c6-uart-contact-3",
+          "c6-uart-contact-4",
+          "usb-c-high-speed-shell",
+          "usb-c-high-speed-tongue",
+          "usb-c-basic-shell",
+          "usb-c-basic-tongue",
+          "audio-jack-body"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -14
+        ],
+        "sourceIds": [
+          "lilygo-t-display-p4-manufacturer-cad",
+          "p4-hardware-overview",
+          "p4-tft-project"
+        ],
+        "notes": "Socket shell/tongues/contacts remain one viewing offset and carry their anchors. This is not a verified disassembly or hidden mount."
+      },
+      {
+        "id": "side-sockets",
+        "parts": [
+          "micro-sd-mouth-shell",
+          "qwiic-upper-housing",
+          "qwiic-upper-contact-1",
+          "qwiic-upper-contact-2",
+          "qwiic-upper-contact-3",
+          "qwiic-upper-contact-4",
+          "qwiic-lower-housing",
+          "qwiic-lower-contact-1",
+          "qwiic-lower-contact-2",
+          "qwiic-lower-contact-3",
+          "qwiic-lower-contact-4",
+          "gpio-2x8-contact-array",
+          "gpio-2x8-rear-housing",
+          "usb-a-shell",
+          "usb-a-tongue",
+          "ethernet-front-rim",
+          "ethernet-visible-contact-1",
+          "ethernet-visible-contact-2",
+          "ethernet-visible-contact-3",
+          "ethernet-visible-contact-4",
+          "ethernet-visible-contact-5",
+          "ethernet-visible-contact-6",
+          "ethernet-visible-contact-7",
+          "ethernet-visible-contact-8"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -14
+        ],
+        "sourceIds": [
+          "lilygo-t-display-p4-manufacturer-cad",
+          "p4-hardware-overview",
+          "p4-tft-project"
+        ],
+        "notes": "Separate socket fronts/carriers for observation; hidden installation not validated. Closed-world coordinates unchanged."
+      }
+    ]
   },
-  "derivedParts": [
-    {
-      "id": "debug-panel-label",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "p4-README-md",
-        "p4-gitmodules",
-        "p4-sdkconfig-defaults",
-        "p4-main-idf_component-yml",
-        "p4-main-CMakeLists-txt",
-        "p4-t_display_p4_config-h",
-        "p4-t_display_p4_driver-h",
-        "p4-t_display_p4_driver-cpp",
-        "p4-xl9535",
-        "p4-tft-schematic",
-        "p4-idf-gpio-signals",
-        "p4-idf-interrupts",
-        "p4-idf-i2c-reg",
-        "p4-idf-soc-reg",
-        "p4-idf-interrupt-ids",
-        "p4-idf-p4-clkrst",
-        "p4-idf-p4-gpio",
-        "official-store-shopify-1",
-        "official-wiki-t-display-p4"
-      ],
-      "lines": [
-        "DISPLAY PREVIEW"
-      ],
-      "color": "#bde5d8",
-      "geometry": {
-        "sizeMm": [
-          20.804794520547944,
-          3.2
-        ],
-        "centerMm": [
-          49.724191574543156,
-          -24.499999999999996,
-          0.72
-        ]
-      }
-    },
-    {
-      "id": "debug-control-label:boot",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "p4-README-md",
-        "p4-gitmodules",
-        "p4-sdkconfig-defaults",
-        "p4-main-idf_component-yml",
-        "p4-main-CMakeLists-txt",
-        "p4-t_display_p4_config-h",
-        "p4-t_display_p4_driver-h",
-        "p4-t_display_p4_driver-cpp",
-        "p4-xl9535",
-        "p4-tft-schematic",
-        "p4-idf-gpio-signals",
-        "p4-idf-interrupts",
-        "p4-idf-i2c-reg",
-        "p4-idf-soc-reg",
-        "p4-idf-interrupt-ids",
-        "p4-idf-p4-clkrst",
-        "p4-idf-p4-gpio",
-        "official-store-shopify-1",
-        "official-wiki-t-display-p4"
-      ],
-      "lines": [
-        "P4 BOOT"
-      ],
-      "color": "#dcf1e9",
-      "geometry": {
-        "sizeMm": [
-          10.120000000000001,
-          3.2
-        ],
-        "centerMm": [
-          49.724191574543156,
-          -63.583095677467796,
-          0.67
-        ]
-      }
-    },
-    {
-      "id": "debug-control-label:heading",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "p4-README-md",
-        "p4-gitmodules",
-        "p4-sdkconfig-defaults",
-        "p4-main-idf_component-yml",
-        "p4-main-CMakeLists-txt",
-        "p4-t_display_p4_config-h",
-        "p4-t_display_p4_driver-h",
-        "p4-t_display_p4_driver-cpp",
-        "p4-xl9535",
-        "p4-tft-schematic",
-        "p4-idf-gpio-signals",
-        "p4-idf-interrupts",
-        "p4-idf-i2c-reg",
-        "p4-idf-soc-reg",
-        "p4-idf-interrupt-ids",
-        "p4-idf-p4-clkrst",
-        "p4-idf-p4-gpio",
-        "official-store-shopify-1",
-        "official-wiki-t-display-p4"
-      ],
-      "lines": [
-        "DEBUG INPUT"
-      ],
-      "color": "#49656d",
-      "geometry": {
-        "sizeMm": [
-          20,
-          3
-        ],
-        "centerMm": [
-          49.724191574543156,
-          -59.583095677467796,
-          0.67
-        ]
-      }
-    }
-  ],
+  "derivedParts": [],
   "referencePhotos": [
     {
       "sourceId": "lilygo-t-display-p4-official-photo-0",
@@ -173,6 +419,12 @@
       "file": "reference-2.jpg",
       "view": "official gallery view 2",
       "notes": "Original manufacturer image; no generated imagery."
+    },
+    {
+      "sourceId": "p4-tft-kit-photo",
+      "file": "tft-reference.jpg",
+      "view": "Exact TFT factory kit front; photo geometry estimates disclosed",
+      "notes": "Original manufacturer bitmap, unchanged; family AMOLED sources are not TFT mechanical proof."
     }
   ],
   "provenance": {
@@ -550,6 +802,173 @@
         "path": "components/soc/esp32p4/register/hw_ver1/soc/gpio_reg.h",
         "repository": "espressif/esp-idf",
         "mediaType": "text/plain"
+      },
+      {
+        "id": "p4-exact-readme",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/README.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/README.md",
+        "mediaType": "text/plain",
+        "bytes": 17011,
+        "sha256": "9844043e3247490d8ee417609d8a8627c9e1730678d819e28d9316aaef96473e",
+        "fetchedAt": "2026-12-01T13:48:54.379873+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage10/sources/readme.md"
+      },
+      {
+        "id": "p4-tft-kit-photo",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display_-P4-H753-1_2.jpg?v=1765263396",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display_-P4-H753-1_2.jpg?v=1765263396",
+        "mediaType": "image/jpeg",
+        "bytes": 23286,
+        "sha256": "5b0b80b3b2d805c56f68d56eb75fa0b21305b0d37d273cded9e07ba5c4cf8eb4",
+        "fetchedAt": "2026-12-01T13:49:41.735308+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage10/sources/tft-kit.jpg"
+      },
+      {
+        "id": "p4-amoled-kit-photo",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISPLAY-P4-H753_2.jpg?v=1765273397",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISPLAY-P4-H753_2.jpg?v=1765273397",
+        "mediaType": "image/jpeg",
+        "bytes": 22345,
+        "sha256": "66f0243e066a22b5b25b43b81eb4ba63521e7f916675a40fd417e9baa481f6a6",
+        "fetchedAt": "2026-12-01T13:49:42.017475+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage10/sources/amoled-kit.jpg"
+      },
+      {
+        "id": "p4-tft-project",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/project/T-Display-P4_V1.0(H0405S002T002-V0)_202601061148.pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/project/T-Display-P4_V1.0(H0405S002T002-V0)_202601061148.pdf",
+        "mediaType": "application/octet-stream",
+        "bytes": 2743319,
+        "sha256": "e3bfc63ab524e3fa13b5dc026390c243fdf4126571cd8fd74a81e4d11eb3fce9",
+        "fetchedAt": "2026-12-01T13:49:42.830756+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage10/sources/tft-project.pdf"
+      },
+      {
+        "id": "p4-board-dxf",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/structure/T-Display-P4_V1.0_PCB.dxf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/structure/T-Display-P4_V1.0_PCB.dxf",
+        "mediaType": "application/octet-stream",
+        "bytes": 743300,
+        "sha256": "8acc3db9852b11cdce20180a56af0eda1afc7f8d944d5a8fe35b1b2a6ef32c02",
+        "fetchedAt": "2026-12-01T13:49:43.460294+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage10/sources/pcb.dxf"
+      },
+      {
+        "id": "p4-hardware-overview",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/image/7.jpg",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/image/7.jpg",
+        "mediaType": "image/jpeg",
+        "bytes": 219838,
+        "sha256": "d6702ed1c54cc659c7e7b70ea57e6465f768e65075fa7d1829fc59a1cdad24cf",
+        "fetchedAt": "2026-12-01T13:49:44.077700+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage10/sources/hardware.jpg"
+      },
+      {
+        "id": "p4-historic-readme-fd475e04",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/fd475e048a903ac6b71e13956d34eaca30183407/README.md",
+        "mediaType": "text/plain",
+        "bytes": 10728,
+        "sha256": "2dbb1a3e7c9140828d56e8666cfdadf761354645be0b2e01654da5470d45237f",
+        "fetchedAt": "2026-12-01T13:54:55.601628+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage10/sources/readme-fd475e04.md"
+      },
+      {
+        "id": "p4-historic-readme-dd85176a",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/dd85176aaadc380b16989e05aedb42c035631406/README.md",
+        "mediaType": "text/plain",
+        "bytes": 8510,
+        "sha256": "2583ab660269816938ebe92f0af3ed18e880f0b014535e2ced8c8acf30ef7b61",
+        "fetchedAt": "2026-12-01T13:54:56.013262+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage10/sources/readme-dd85176a.md"
+      },
+      {
+        "id": "p4-original-panel-spec",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/814373590eee986df59253fad7eee8c54a451daf/README.md",
+        "mediaType": "text/plain",
+        "bytes": 18903,
+        "sha256": "22e9710c062f896951c2e89749ef38481dbeab4600e6cdd18b99ffa629218fed",
+        "fetchedAt": "2026-12-01T13:56:30.362878+00:00",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage10/sources/readme-2025-spec.md"
+      },
+      {
+        "id": "p4-repo-image-6",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/image/6.jpg",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/image/6.jpg",
+        "fetchedAt": "2026-12-01T14:25:10.370859+00:00",
+        "mediaType": "image/jpeg",
+        "bytes": 42182,
+        "sha256": "14b27a5fd15dc53d9346e3e60eb7b92b02b7b244a62cf64624ea3a309d09fffa",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage11/sources/6.jpg"
+      },
+      {
+        "id": "p4-repo-image-8",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/image/8.jpg",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/image/8.jpg",
+        "fetchedAt": "2026-12-01T14:25:10.990517+00:00",
+        "mediaType": "image/jpeg",
+        "bytes": 30456,
+        "sha256": "e84c4e5cf3a90f6a103947965c0606c88aaa3edacc98ec1f603223907222d479",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage11/sources/8.jpg"
+      },
+      {
+        "id": "p4-repo-image-2",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/image/2.jpg",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/image/2.jpg",
+        "fetchedAt": "2026-12-01T14:25:11.887137+00:00",
+        "mediaType": "image/jpeg",
+        "bytes": 62231,
+        "sha256": "8e71e9b6d52d0babc245a0bbe4aea14648245bfd7e304106247b6701ca1de94a",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage11/sources/2.jpg"
+      },
+      {
+        "id": "p4-repo-image-3",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/image/3.jpg",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/image/3.jpg",
+        "fetchedAt": "2026-12-01T14:25:12.351124+00:00",
+        "mediaType": "image/jpeg",
+        "bytes": 50123,
+        "sha256": "1f0de2155ce4623411016125d46910dd33412ba9c32e1adc17fb6c194b745825",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage11/sources/3.jpg"
+      },
+      {
+        "id": "p4-repo-image-4",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/image/4.jpg",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/image/4.jpg",
+        "fetchedAt": "2026-12-01T14:25:12.744599+00:00",
+        "mediaType": "image/jpeg",
+        "bytes": 48463,
+        "sha256": "4e8d2584e845fceefd04b5f28715ac2021ab440710d273f9e27a18127c748643",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage11/sources/4.jpg"
+      },
+      {
+        "id": "p4-repo-image-5",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/image/5.jpg",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-P4/10da1bac3ea3843f9950533a81d65ff18a0d42a4/image/5.jpg",
+        "fetchedAt": "2026-12-01T14:25:13.266257+00:00",
+        "mediaType": "image/jpeg",
+        "bytes": 40081,
+        "sha256": "9ecfb0e24c374363f88e4928ffe46ea0059f66611090c023b8960fc687e01afd",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage11/sources/5.jpg"
+      },
+      {
+        "id": "p4-store-hardware",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Dsiplay-p4.jpg?v=1765266244",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Dsiplay-p4.jpg?v=1765266244",
+        "fetchedAt": "2026-12-01T14:29:29.452492+00:00",
+        "mediaType": "image/jpeg",
+        "bytes": 29623,
+        "sha256": "07d2506bbb0a20dc9c2e75f9d6f18265d3ba89ecf067b5b9688f15592a967766",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage11/sources/store-hardware.jpg"
+      },
+      {
+        "id": "p4-store-h753",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/H753.png?v=1787191504",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/H753.png?v=1787191504",
+        "fetchedAt": "2026-12-01T14:29:31.319945+00:00",
+        "mediaType": "image/png",
+        "bytes": 333094,
+        "sha256": "6b1a92cceefc9fa9f30b7e10bf8021c8a7e9d2c6cc8272f243ab983af0ad946b",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage11/sources/store-h753.png"
       }
     ],
     "license": "The upstream repository license is retained as SOURCE-LICENSE.txt; photographs and third-party linked artifacts keep their separate rights.",
@@ -557,63 +976,36 @@
     "tessellation": "OpenCascade 7.8.1.1; 0.05 mm absolute deflection, 0.2 rad angular deflection; native millimetres and retained rigid source transform."
   },
   "limitations": [
-    "采用固定仓库快照的官方 STEP 几何，保留原始毫米尺度；本条只表示文件中实际提供的部分。",
-    "未提供的组件、PCB 内部或精确显示窗口不从名字推定；保留官方照片用于比较。",
-    "独立 LIVE DEBUG 面板仅提供原生比例的实时调试画面，不代表未校准的实体屏幕位置。",
-    "供应商 CAD 文件与商品实物的版本差异仍需逐款核验；无制造精度或整机支持保证。",
-    "DISPLAY PREVIEW 仅表示已核实的实体屏幕尺寸比例；此板运行时尚未实现显示总线和帧输出。",
-    "标记 DEBUG INPUT 的按键是独立调试控件，不表示已核实的实物按键位置。"
+    "厂家STEP没有显示器、玻璃或完整插座，原solid1是金属中框、solid6是板外形及开槽；全部19件原生三角形只作统一刚性转向，未把防尘塞当USB-A/网口。",
+    "原模型方向颠倒；按厂家C6/P4按键居上、电源拨键居下、MMCX在顶/USB在底共同纠正，源朝向变换保留。",
+    "精确TFT历史规格：AA41.9904×91.104、module44×95.5×1.46mm。当前AMOLED图不能作为TFT面板尺寸来源；原参考0–2仅保留为家族来源，新增TFT实照。",
+    "模组XY居中、R5、AA圆角R3.5与像素注册由照片估算；无模组机械图。模组背9.02715距离源中框最高8.98715约.04mm，前10.48715。未虚构FPC及背部接口。",
+    "原先估算49.1×101.7×.6独立大盖板会穿入源护边，已拒绝并保留50个碰撞样本。最终只采用厂家44×95.5×1.46模组范围，不单独猜内部玻璃/液晶分层。正面黑色包边以原机壳和两端护边在Z10.47715/10.48715的真实剖面共同约束，补齐模组至原生开口间的空隙；.01mm面层厚度/背部材料未知。模组正面10.48715比内唇10.62715低.14、比端护边11.12715低.64，均为源面空间关系，不称实际制造公差。",
+    "前摄真穿孔48点中心[0,42.7]/R1.3由TFT实照估算，孔位置约±.6mm、半径约±.3mm；仅重建可见镜头/环，隐藏传感器、固定及走线未知。源后盖中心圆孔属于共用源版差异，保留但不虚构第二摄像头。",
+    "屏幕实时面位于实际模组前表面+0.005mm，正对真实屏幕；测试LIVE纹理仅为几何夹具，P4当前没有实现framebuffer传输，未声明固件图像或触摸验证。",
+    "源端口开槽与厂家功能图已查；SD、两USB-C、USB-A、网口、双SH1.0、GPIO2x8与MMCX仍待补准确插座/承载。MMCX2当前未使用，不能猜天线功能。旧micro-sd目录接口、SDMMC引脚与卡内容保留；本包不伪造该接口模型映射。",
+    "未授予任何物理连接、极性、插合、电气或制造认证。",
+    "本阶段只补顶部MMCX两口/C6-UART和底部两USB-C/音频六口；所有口采用真实原生开槽+独立厂商图定位，插座可见壳/舌片/触点为估算，隐藏料号、PCB固定及深度未封口。尚未补TF、两侧SH、GPIO、USB-A、Ethernet，不称完整产品。",
+    "MMCX2存在厂家版次冲突：固定README声明unused，而当前商城H753.png标LoRa2.4GHzOnlyLR2021；仅做物理口，不统一猜RF连通或路由。",
+    "各锚点承载为真实重建插座外壳自身（毫米局部到装配identity），不把未知安装关系绑到宽泛PCB并忽略它；所有实体原壳/防尘盖仍参与有限视线检查。",
+    "侧面六口补的是来源约束可见插座/前面，隐藏安装及精确前后深度未知；GPIO16孔来自原生CAD投影±.025mm，2.54节距有原理图，针1与行列电气编号不猜。两SH上下几何身份已定位，CNC2/CNC3及针1仍留未知。",
+    "USB-A及Ethernet保留厂家闭盖。Ethernet盖内塞实心且填满原生开窗，源码没有实际插座；仅在其后X−26.5估算可见前沿/八触点，不虚构完整RJ45外壳，端口深度待开盖实照/CAD独立校准。不得将闭盖状态宣称外部可见。",
+    "本包增量不改变原屏幕或所有旧几何字节；只把观察用盖组偏移从[−22,0,0]改为[−22,0,20]以展示实盖和内口，closed状态原位不变。没有改法向或共用相机preset。"
   ],
-  "reviewViews": {
-    "front": {
-      "position": [
-        0,
-        0,
-        300
-      ],
-      "span": 157.3994296259227
-    },
-    "back": {
-      "position": [
-        0,
-        0,
-        -300
-      ],
-      "span": 157.3994296259227
-    },
-    "side": {
-      "position": [
-        300,
-        0,
-        0
-      ],
-      "span": 157.3994296259227
-    }
-  },
-  "debugPreview": {
-    "mode": "manufacturer-cad",
-    "isPhysicalReplica": false,
-    "physicalDimensionsVerified": false,
-    "displayPlacement": "separate-native-orientation-debug-panel",
-    "reason": "Manufacturer CAD exists; selected scope and omitted geometry are explicit. CAD availability does not imply firmware or dimensional validation.",
-    "liveFramebuffer": false,
-    "physicalDisplay": true,
-    "controlPlacement": "Separate labeled debugging controls where physical locations are uncalibrated; official physical matches are preserved."
-  },
-  "representationScope": "H753 handset enclosure assembly; K270 is a different assembly",
+  "representationScope": "Native enclosure/middleframe/board-outline draft plus source-sized TFT stack; socket geometry and hidden camera/display routing not yet complete",
   "sourceTransform": {
     "matrixRows": [
       [
-        -1.0,
+        1.0,
         0.0,
         0.0,
-        -1.0374416327443807
+        0.0
       ],
       [
         0.0,
-        1.0,
+        -1.0,
         0.0,
-        1.999996612767063e-09
+        -1.999996612767063e-09
       ],
       [
         0.0,
@@ -630,539 +1022,2764 @@
     ],
     "scale": 1,
     "sourceUnit": "mm",
-    "note": "Rigid transform only; supplied assembly placements and native millimetres retained."
+    "note": "Common rigid orientation correction based on factory C6/P4 keys at top, power slide at bottom, topMMCX and bottomUSB; no native geometry scaled or independently moved."
   },
   "schemaVersion": "1",
   "unit": "mm",
   "strideFloats": 6,
-  "binary": "geometry.bin.gz",
+  "binary": "geometry.bin",
   "parts": [
     {
       "name": "cad-part-000",
       "role": "component",
-      "color": "#9aa3a5",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        0
+      "color": "#62686a",
+      "basis": "All native triangles/normals retained by one common Z180+recenter transform; exact part identity only where independently supported",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview"
       ],
-      "sourceFile": "manufacturer-source.step.gz",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
       "byteOffset": 0,
       "vertexCount": 25230,
       "boundsMm": [
         [
-          23.402559280395508,
-          -29.520000457763672,
+          -28.739999771118164,
+          9.170000076293945,
           -6.3428497314453125
         ],
         [
-          27.702558517456055,
-          -9.170000076293945,
+          -24.440000534057617,
+          29.520000457763672,
           2.307150363922119
         ]
-      ]
+      ],
+      "sourceComponents": [
+        0
+      ],
+      "sourceFile": "manufacturer-source.step.gz"
     },
     {
-      "name": "cad-part-001",
+      "name": "display-middleframe",
       "role": "component",
-      "color": "#9aa3a5",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        1
+      "color": "#bec1bd",
+      "basis": "All native triangles/normals retained by one common Z180+recenter transform; exact part identity only where independently supported",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview"
       ],
-      "sourceFile": "manufacturer-source.step.gz",
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.36,
+        "opacity": 1
+      },
       "byteOffset": 605520,
       "vertexCount": 26646,
       "boundsMm": [
         [
-          -26.66058349609375,
-          -51.90167236328125,
+          -25.650402069091797,
+          -51.91486740112305,
           -2.372849702835083
         ],
         [
-          24.612960815429688,
-          51.91486740112305,
+          25.62314224243164,
+          51.90167236328125,
           9.92715072631836
         ]
-      ]
+      ],
+      "sourceComponents": [
+        1
+      ],
+      "sourceFile": "manufacturer-source.step.gz"
     },
     {
       "name": "cad-part-002",
-      "role": "component",
-      "color": "#9aa3a5",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        2
+      "role": "shell",
+      "color": "#737a7e",
+      "basis": "All native triangles/normals retained by one common Z180+recenter transform; exact part identity only where independently supported",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview"
       ],
-      "sourceFile": "manufacturer-source.step.gz",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
       "byteOffset": 1245024,
       "vertexCount": 5730,
       "boundsMm": [
         [
-          -28.710784912109375,
-          -53.953372955322266,
-          7.380465507507324
-        ],
-        [
-          26.635929107666016,
-          -42.21989822387695,
-          11.127150535583496
-        ]
-      ]
-    },
-    {
-      "name": "cad-part-003",
-      "role": "component",
-      "color": "#9aa3a5",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        3
-      ],
-      "sourceFile": "manufacturer-source.step.gz",
-      "byteOffset": 1382544,
-      "vertexCount": 5730,
-      "boundsMm": [
-        [
-          -28.710786819458008,
+          -27.673370361328125,
           42.21989822387695,
           7.380465507507324
         ],
         [
-          26.635900497436523,
-          53.953346252441406,
+          27.673343658447266,
+          53.953372955322266,
           11.127150535583496
         ]
-      ]
+      ],
+      "sourceComponents": [
+        2
+      ],
+      "sourceFile": "manufacturer-source.step.gz"
+    },
+    {
+      "name": "cad-part-003",
+      "role": "shell",
+      "color": "#737a7e",
+      "basis": "All native triangles/normals retained by one common Z180+recenter transform; exact part identity only where independently supported",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 1382544,
+      "vertexCount": 5730,
+      "boundsMm": [
+        [
+          -27.673341751098633,
+          -53.953346252441406,
+          7.380465507507324
+        ],
+        [
+          27.6733455657959,
+          -42.21989822387695,
+          11.127150535583496
+        ]
+      ],
+      "sourceComponents": [
+        3
+      ],
+      "sourceFile": "manufacturer-source.step.gz"
     },
     {
       "name": "cad-part-004",
       "role": "component",
-      "color": "#9aa3a5",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        4
+      "color": "#62686a",
+      "basis": "All native triangles/normals retained by one common Z180+recenter transform; exact part identity only where independently supported",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview"
       ],
-      "sourceFile": "manufacturer-source.step.gz",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
       "byteOffset": 1520064,
       "vertexCount": 26742,
       "boundsMm": [
         [
-          22.478702545166016,
-          -47.648807525634766,
+          -28.739999771118164,
+          30.958171844482422,
           -6.3428497314453125
         ],
         [
-          27.702558517456055,
-          -30.958171844482422,
+          -23.516143798828125,
+          47.648807525634766,
           2.307150363922119
         ]
-      ]
+      ],
+      "sourceComponents": [
+        4
+      ],
+      "sourceFile": "manufacturer-source.step.gz"
     },
     {
       "name": "cad-part-005",
       "role": "component",
-      "color": "#9aa3a5",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        5
+      "color": "#62686a",
+      "basis": "All native triangles/normals retained by one common Z180+recenter transform; exact part identity only where independently supported",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview"
       ],
-      "sourceFile": "manufacturer-source.step.gz",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
       "byteOffset": 2161872,
       "vertexCount": 5004,
       "boundsMm": [
         [
-          -29.677440643310547,
-          33.860904693603516,
+          24.239999771118164,
+          -41.16107177734375,
           -4.442849636077881
         ],
         [
-          -25.277441024780273,
-          41.16107177734375,
+          28.639999389648438,
+          -33.860904693603516,
           -0.5428496599197388
         ]
-      ]
+      ],
+      "sourceComponents": [
+        5
+      ],
+      "sourceFile": "manufacturer-source.step.gz"
     },
     {
-      "name": "cad-part-006",
-      "role": "component",
-      "color": "#9aa3a5",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        6
+      "name": "native-board-outline",
+      "role": "pcb",
+      "color": "#325943",
+      "basis": "All native triangles/normals retained by one common Z180+recenter transform; exact part identity only where independently supported",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview"
       ],
-      "sourceFile": "manufacturer-source.step.gz",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
       "byteOffset": 2281968,
       "vertexCount": 10794,
       "boundsMm": [
         [
-          -31.089208602905273,
+          -27.02849769592285,
           -53.30849838256836,
           -9.442850112915039
         ],
         [
-          25.991056442260742,
+          30.051767349243164,
           53.30849838256836,
           -1.4428496360778809
         ]
-      ]
+      ],
+      "sourceComponents": [
+        6
+      ],
+      "sourceFile": "manufacturer-source.step.gz"
     },
     {
       "name": "cad-part-007",
       "role": "component",
-      "color": "#9aa3a5",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        7
+      "color": "#62686a",
+      "basis": "All native triangles/normals retained by one common Z180+recenter transform; exact part identity only where independently supported",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview"
       ],
-      "sourceFile": "manufacturer-source.step.gz",
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.36,
+        "opacity": 1
+      },
       "byteOffset": 2541024,
       "vertexCount": 1536,
       "boundsMm": [
         [
-          -13.578195571899414,
-          -45.57369613647461,
+          9.340754508972168,
+          42.373695373535156,
           2.957150459289551
         ],
         [
-          -10.378195762634277,
-          -42.373695373535156,
+          12.540754318237305,
+          45.57369613647461,
           6.957150459289551
         ]
-      ]
+      ],
+      "sourceComponents": [
+        7
+      ],
+      "sourceFile": "manufacturer-source.step.gz"
     },
     {
       "name": "cad-part-008",
       "role": "component",
-      "color": "#9aa3a5",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        8
+      "color": "#62686a",
+      "basis": "All native triangles/normals retained by one common Z180+recenter transform; exact part identity only where independently supported",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview"
       ],
-      "sourceFile": "manufacturer-source.step.gz",
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.36,
+        "opacity": 1
+      },
       "byteOffset": 2577888,
       "vertexCount": 1536,
       "boundsMm": [
         [
-          9.82180404663086,
-          -45.57369613647461,
+          -14.059245109558105,
+          42.373695373535156,
           2.957150459289551
         ],
         [
-          13.021803855895996,
-          -42.373695373535156,
+          -10.859245300292969,
+          45.57369613647461,
           6.957150459289551
         ]
-      ]
+      ],
+      "sourceComponents": [
+        8
+      ],
+      "sourceFile": "manufacturer-source.step.gz"
     },
     {
       "name": "cad-part-009",
-      "role": "component",
-      "color": "#9aa3a5",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        9
+      "role": "shell",
+      "color": "#737a7e",
+      "basis": "All native triangles/normals retained by one common Z180+recenter transform; exact part identity only where independently supported",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview"
       ],
-      "sourceFile": "manufacturer-source.step.gz",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
       "byteOffset": 2614752,
       "vertexCount": 131184,
       "boundsMm": [
         [
-          -31.3093318939209,
+          -30.271888732910156,
           -54.55437469482422,
           -7.443043231964111
         ],
         [
-          29.234447479248047,
+          30.27189064025879,
           54.55437469482422,
           10.627172470092773
         ]
-      ]
+      ],
+      "sourceComponents": [
+        9
+      ],
+      "sourceFile": "manufacturer-source.step.gz"
     },
     {
       "name": "cad-part-010",
       "role": "component",
-      "color": "#9aa3a5",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        10
+      "color": "#62686a",
+      "basis": "All native triangles/normals retained by one common Z180+recenter transform; exact part identity only where independently supported",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview"
       ],
-      "sourceFile": "manufacturer-source.step.gz",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
       "byteOffset": 5763168,
       "vertexCount": 1536,
       "boundsMm": [
         [
-          -29.10729217529297,
-          -19.5,
+          26.06985092163086,
+          16.5,
           -4.942849636077881
         ],
         [
-          -27.10729217529297,
-          -16.5,
+          28.06985092163086,
+          19.5,
           -1.9428496360778809
         ]
-      ]
+      ],
+      "sourceComponents": [
+        10
+      ],
+      "sourceFile": "manufacturer-source.step.gz"
     },
     {
       "name": "cad-part-011",
       "role": "component",
-      "color": "#9aa3a5",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        11
+      "color": "#62686a",
+      "basis": "All native triangles/normals retained by one common Z180+recenter transform; exact part identity only where independently supported",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview"
       ],
-      "sourceFile": "manufacturer-source.step.gz",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
       "byteOffset": 5800032,
       "vertexCount": 1536,
       "boundsMm": [
         [
-          -28.67744255065918,
-          42.5,
+          25.64000129699707,
+          -45.5,
           -4.942849636077881
         ],
         [
-          -26.67744255065918,
-          45.5,
+          27.64000129699707,
+          -42.5,
           -1.9428496360778809
         ]
-      ]
+      ],
+      "sourceComponents": [
+        11
+      ],
+      "sourceFile": "manufacturer-source.step.gz"
     },
     {
       "name": "cad-part-012",
       "role": "component",
-      "color": "#9aa3a5",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        12
+      "color": "#62686a",
+      "basis": "All native triangles/normals retained by one common Z180+recenter transform; exact part identity only where independently supported",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview"
       ],
-      "sourceFile": "manufacturer-source.step.gz",
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.36,
+        "opacity": 1
+      },
       "byteOffset": 5836896,
       "vertexCount": 1536,
       "boundsMm": [
         [
-          -24.03744125366211,
-          -51.0,
+          21.0,
+          49.0,
           -5.442849636077881
         ],
         [
-          -22.03744125366211,
-          -49.0,
+          23.0,
+          51.0,
           -1.4428496360778809
         ]
-      ]
+      ],
+      "sourceComponents": [
+        12
+      ],
+      "sourceFile": "manufacturer-source.step.gz"
     },
     {
       "name": "cad-part-013",
       "role": "component",
-      "color": "#9aa3a5",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        13
+      "color": "#62686a",
+      "basis": "All native triangles/normals retained by one common Z180+recenter transform; exact part identity only where independently supported",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview"
       ],
-      "sourceFile": "manufacturer-source.step.gz",
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.36,
+        "opacity": 1
+      },
       "byteOffset": 5873760,
       "vertexCount": 1536,
       "boundsMm": [
         [
-          19.96255874633789,
-          -51.0,
+          -23.0,
+          49.0,
           -5.442849636077881
         ],
         [
-          21.96255874633789,
-          -49.0,
+          -21.0,
+          51.0,
           -1.4428496360778809
         ]
-      ]
+      ],
+      "sourceComponents": [
+        13
+      ],
+      "sourceFile": "manufacturer-source.step.gz"
     },
     {
       "name": "cad-part-014",
       "role": "component",
-      "color": "#9aa3a5",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        14
+      "color": "#62686a",
+      "basis": "All native triangles/normals retained by one common Z180+recenter transform; exact part identity only where independently supported",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview"
       ],
-      "sourceFile": "manufacturer-source.step.gz",
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.36,
+        "opacity": 1
+      },
       "byteOffset": 5910624,
       "vertexCount": 1536,
       "boundsMm": [
         [
-          -24.03744125366211,
-          49.0,
+          21.0,
+          -51.0,
           -5.442849636077881
         ],
         [
-          -22.03744125366211,
-          51.0,
+          23.0,
+          -49.0,
           -1.4428496360778809
         ]
-      ]
+      ],
+      "sourceComponents": [
+        14
+      ],
+      "sourceFile": "manufacturer-source.step.gz"
     },
     {
       "name": "cad-part-015",
       "role": "component",
-      "color": "#9aa3a5",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        15
+      "color": "#62686a",
+      "basis": "All native triangles/normals retained by one common Z180+recenter transform; exact part identity only where independently supported",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview"
       ],
-      "sourceFile": "manufacturer-source.step.gz",
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.36,
+        "opacity": 1
+      },
       "byteOffset": 5947488,
       "vertexCount": 1536,
       "boundsMm": [
         [
-          19.96255874633789,
-          49.0,
+          -23.0,
+          -51.0,
           -5.442849636077881
         ],
         [
-          21.96255874633789,
-          51.0,
+          -21.0,
+          -49.0,
           -1.4428496360778809
         ]
-      ]
+      ],
+      "sourceComponents": [
+        15
+      ],
+      "sourceFile": "manufacturer-source.step.gz"
     },
     {
-      "name": "cad-part-016",
-      "role": "component",
-      "color": "#9aa3a5",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        16
+      "name": "rear-cover",
+      "role": "shell",
+      "color": "#f0a520",
+      "basis": "All native triangles/normals retained by one common Z180+recenter transform; exact part identity only where independently supported",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview"
       ],
-      "sourceFile": "manufacturer-source.step.gz",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
       "byteOffset": 5984352,
       "vertexCount": 48708,
       "boundsMm": [
         [
-          -31.3093318939209,
+          -30.271892547607422,
           -54.55437469482422,
           -10.942850112915039
         ],
         [
-          29.234451293945312,
+          30.27189064025879,
           54.55437469482422,
           -7.442849636077881
         ]
-      ]
+      ],
+      "sourceComponents": [
+        16
+      ],
+      "sourceFile": "manufacturer-source.step.gz"
     },
     {
-      "name": "cad-part-017",
+      "name": "ethernet-dust-cap",
       "role": "component",
-      "color": "#9aa3a5",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        17
+      "color": "#f0a520",
+      "basis": "All native triangles/normals retained by one common Z180+recenter transform; exact part identity only where independently supported",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview"
       ],
-      "sourceFile": "manufacturer-source.step.gz",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
       "byteOffset": 7153344,
       "vertexCount": 10404,
       "boundsMm": [
         [
-          18.62797737121582,
-          15.800000190734863,
+          -32.3154182434082,
+          -34.400001525878906,
           -8.442850112915039
         ],
         [
-          31.277976989746094,
-          34.400001525878906,
+          -19.66541862487793,
+          -15.800000190734863,
           1.5571503639221191
         ]
-      ]
+      ],
+      "sourceComponents": [
+        17
+      ],
+      "sourceFile": "manufacturer-source.step.gz"
     },
     {
-      "name": "cad-part-018",
+      "name": "usb-a-dust-cap",
       "role": "component",
-      "color": "#9aa3a5",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        18
+      "color": "#737a7e",
+      "basis": "All native triangles/normals retained by one common Z180+recenter transform; exact part identity only where independently supported",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview"
       ],
-      "sourceFile": "manufacturer-source.step.gz",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
       "byteOffset": 7403040,
       "vertexCount": 12606,
       "boundsMm": [
         [
-          21.312559127807617,
-          -3.5999999046325684,
+          -32.3154182434082,
+          -15.0,
           -8.142849922180176
         ],
         [
-          31.277976989746094,
-          15.0,
+          -22.350000381469727,
+          3.5999999046325684,
           -1.342849612236023
         ]
-      ]
+      ],
+      "sourceComponents": [
+        18
+      ],
+      "sourceFile": "manufacturer-source.step.gz"
     },
     {
-      "name": "debug-screen-frame",
-      "role": "component",
-      "color": "#20343d",
-      "basis": "debug-layout",
+      "name": "tft-module",
+      "role": "glass",
+      "color": "#10171a",
+      "basis": "Exact historic TFT outline44×95.5×1.46; XY registration/cornerR5/photo hole are estimates; back.04 above source raised support8.98715035",
+      "sourceIds": [
+        "p4-original-panel-spec",
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-tft-kit-photo"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
       "byteOffset": 7705584,
-      "vertexCount": 1056,
+      "vertexCount": 1776,
       "boundsMm": [
         [
-          37.82179260253906,
-          -26.5,
-          -0.699999988079071
+          -22.0,
+          -47.75,
+          9.02715015411377
         ],
         [
-          61.626590728759766,
-          26.5,
-          0.699999988079071
+          22.0,
+          47.75,
+          10.487150192260742
         ]
       ]
     },
     {
-      "name": "debug-control:boot",
+      "name": "source-fit-black-surround",
       "role": "component",
-      "color": "#24434c",
-      "controlId": "boot",
-      "basis": "separate debug control; not a physical part",
+      "color": "#080d10",
+      "basis": "Photo-backed black surround clipped to exact native case/endguard sections at both Z faces; thickness/material and hidden backing unknown. Does not invent a larger glass cover.",
       "sourceIds": [
-        "p4-README-md",
-        "p4-gitmodules",
-        "p4-sdkconfig-defaults",
-        "p4-main-idf_component-yml",
-        "p4-main-CMakeLists-txt",
-        "p4-t_display_p4_config-h",
-        "p4-t_display_p4_driver-h",
-        "p4-t_display_p4_driver-cpp",
-        "p4-xl9535",
-        "p4-tft-schematic",
-        "p4-idf-gpio-signals",
-        "p4-idf-interrupts",
-        "p4-idf-i2c-reg",
-        "p4-idf-soc-reg",
-        "p4-idf-interrupt-ids",
-        "p4-idf-p4-clkrst",
-        "p4-idf-p4-gpio",
-        "official-store-shopify-1",
-        "official-wiki-t-display-p4"
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-tft-kit-photo"
       ],
-      "byteOffset": 7730928,
-      "vertexCount": 528,
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 7748208,
+      "vertexCount": 3216,
       "boundsMm": [
         [
-          44.22418975830078,
-          -65.58309936523438,
-          -0.6499999761581421
+          -24.247339248657227,
+          -50.52000045776367,
+          10.477149963378906
         ],
         [
-          55.22418975830078,
-          -61.58309555053711,
-          0.6499999761581421
+          24.247339248657227,
+          50.52000045776367,
+          10.487150192260742
+        ]
+      ]
+    },
+    {
+      "name": "front-camera-visible-lens",
+      "role": "component",
+      "color": "#243646",
+      "basis": "Only photographed visible lens surface, top10.45 recessed.037 from module front; hidden sensor and mount unknown",
+      "sourceIds": [
+        "p4-tft-kit-photo"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 7825392,
+      "vertexCount": 1140,
+      "boundsMm": [
+        [
+          -1.1200000047683716,
+          41.58000183105469,
+          10.369999885559082
+        ],
+        [
+          1.1200000047683716,
+          43.81999969482422,
+          10.449999809265137
+        ]
+      ]
+    },
+    {
+      "name": "front-camera-visible-rim",
+      "role": "component",
+      "color": "#12191b",
+      "basis": "Photo-estimated visible annulus inside true punch hole; hidden camera module not reconstructed",
+      "sourceIds": [
+        "p4-tft-kit-photo"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 7852752,
+      "vertexCount": 1728,
+      "boundsMm": [
+        [
+          -1.2999999523162842,
+          41.400001525878906,
+          10.369999885559082
+        ],
+        [
+          1.2999999523162842,
+          44.0,
+          10.430000305175781
+        ]
+      ]
+    },
+    {
+      "name": "mmcx-1-shell",
+      "role": "connector",
+      "color": "#c4a164",
+      "basis": "NativeR1.95aperture axis; photographed gold coax body, visibleR1.8/R1.2 estimate",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-repo-image-8",
+        "p4-store-h753",
+        "p4-exact-readme"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 7894224,
+      "vertexCount": 3072,
+      "boundsMm": [
+        [
+          9.140753746032715,
+          52.599998474121094,
+          3.207150459289551
+        ],
+        [
+          12.740754127502441,
+          54.0,
+          6.807150363922119
+        ]
+      ]
+    },
+    {
+      "name": "mmcx-1-insulator",
+      "role": "connector",
+      "color": "#dfd9c3",
+      "basis": "Estimated visible dielectric behind coax rim, hidden RF launch not reconstructed",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-repo-image-8",
+        "p4-store-h753",
+        "p4-exact-readme"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 7967952,
+      "vertexCount": 2688,
+      "boundsMm": [
+        [
+          9.740754127502441,
+          53.20000076293945,
+          3.807150363922119
+        ],
+        [
+          12.140753746032715,
+          53.5,
+          6.207150459289551
+        ]
+      ]
+    },
+    {
+      "name": "mmcx-1-contact-ring",
+      "role": "connector",
+      "color": "#bf984a",
+      "basis": "Estimated female central contact annulus, no mating precision",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-repo-image-8",
+        "p4-store-h753",
+        "p4-exact-readme"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8032464,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          10.540754318237305,
+          52.900001525878906,
+          4.607150554656982
+        ],
+        [
+          11.340754508972168,
+          53.400001525878906,
+          5.4071502685546875
+        ]
+      ]
+    },
+    {
+      "name": "mmcx-2-shell",
+      "role": "connector",
+      "color": "#c4a164",
+      "basis": "NativeR1.95aperture axis; photographed gold coax body, visibleR1.8/R1.2 estimate",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-repo-image-8",
+        "p4-store-h753",
+        "p4-exact-readme"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8087760,
+      "vertexCount": 3072,
+      "boundsMm": [
+        [
+          -14.259245872497559,
+          52.599998474121094,
+          3.207150459289551
+        ],
+        [
+          -10.659245491027832,
+          54.0,
+          6.807150363922119
+        ]
+      ]
+    },
+    {
+      "name": "mmcx-2-insulator",
+      "role": "connector",
+      "color": "#dfd9c3",
+      "basis": "Estimated visible dielectric behind coax rim, hidden RF launch not reconstructed",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-repo-image-8",
+        "p4-store-h753",
+        "p4-exact-readme"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 8161488,
+      "vertexCount": 2688,
+      "boundsMm": [
+        [
+          -13.659245491027832,
+          53.20000076293945,
+          3.807150363922119
+        ],
+        [
+          -11.259245872497559,
+          53.5,
+          6.207150459289551
+        ]
+      ]
+    },
+    {
+      "name": "mmcx-2-contact-ring",
+      "role": "connector",
+      "color": "#bf984a",
+      "basis": "Estimated female central contact annulus, no mating precision",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-repo-image-8",
+        "p4-store-h753",
+        "p4-exact-readme"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8226000,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          -12.859246253967285,
+          52.900001525878906,
+          4.607150554656982
+        ],
+        [
+          -12.059246063232422,
+          53.400001525878906,
+          5.4071502685546875
+        ]
+      ]
+    },
+    {
+      "name": "c6-uart-socket",
+      "role": "connector",
+      "color": "#d7d3c5",
+      "basis": "Source top6.9×3.5window + CNC1 ZX-SH1.0-4PWT; visible body dimensions/depth photoestimate",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-tft-project",
+        "p4-repo-image-6"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 8281296,
+      "vertexCount": 2400,
+      "boundsMm": [
+        [
+          -16.454317092895508,
+          50.70000076293945,
+          -4.442849636077881
+        ],
+        [
+          -10.454316139221191,
+          53.900001525878906,
+          -1.5428496599197388
+        ]
+      ]
+    },
+    {
+      "name": "c6-uart-contact-1",
+      "role": "connector",
+      "color": "#bfa05f",
+      "basis": "Four pitch1mm visible contacts, factory photo orderRX/TX/3V3/GND; mating/pin electrical certification absent",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-tft-project",
+        "p4-repo-image-6"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8338896,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -12.08431625366211,
+          51.70000076293945,
+          -3.6428496837615967
+        ],
+        [
+          -11.824316024780273,
+          53.29999923706055,
+          -3.192849636077881
+        ]
+      ]
+    },
+    {
+      "name": "c6-uart-contact-2",
+      "role": "connector",
+      "color": "#bfa05f",
+      "basis": "Four pitch1mm visible contacts, factory photo orderRX/TX/3V3/GND; mating/pin electrical certification absent",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-tft-project",
+        "p4-repo-image-6"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8339760,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -13.08431625366211,
+          51.70000076293945,
+          -3.6428496837615967
+        ],
+        [
+          -12.824316024780273,
+          53.29999923706055,
+          -3.192849636077881
+        ]
+      ]
+    },
+    {
+      "name": "c6-uart-contact-3",
+      "role": "connector",
+      "color": "#bfa05f",
+      "basis": "Four pitch1mm visible contacts, factory photo orderRX/TX/3V3/GND; mating/pin electrical certification absent",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-tft-project",
+        "p4-repo-image-6"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8340624,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -14.08431625366211,
+          51.70000076293945,
+          -3.6428496837615967
+        ],
+        [
+          -13.824316024780273,
+          53.29999923706055,
+          -3.192849636077881
+        ]
+      ]
+    },
+    {
+      "name": "c6-uart-contact-4",
+      "role": "connector",
+      "color": "#bfa05f",
+      "basis": "Four pitch1mm visible contacts, factory photo orderRX/TX/3V3/GND; mating/pin electrical certification absent",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-tft-project",
+        "p4-repo-image-6"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8341488,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -15.08431625366211,
+          51.70000076293945,
+          -3.6428496837615967
+        ],
+        [
+          -14.824316024780273,
+          53.29999923706055,
+          -3.192849636077881
+        ]
+      ]
+    },
+    {
+      "name": "usb-c-high-speed-shell",
+      "role": "connector",
+      "color": "#bfc2ba",
+      "basis": "Native9.34×3.56case window; actual socket absent inCAD. Photo-estimated9×3.1hollow metal shell fits real aperture, exact connector part unknown",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-store-h753"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8342352,
+      "vertexCount": 2352,
+      "boundsMm": [
+        [
+          -4.5,
+          -54.0,
+          -4.572849750518799
+        ],
+        [
+          4.5,
+          -50.5,
+          -1.4728496074676514
+        ]
+      ]
+    },
+    {
+      "name": "usb-c-high-speed-tongue",
+      "role": "connector",
+      "color": "#242a29",
+      "basis": "Estimated recessed Type-C tongue, real front cavity retained; no hidden rear attachment invented",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-store-h753"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 8398800,
+      "vertexCount": 1188,
+      "boundsMm": [
+        [
+          -3.299999952316284,
+          -53.0,
+          -3.297849655151367
+        ],
+        [
+          3.299999952316284,
+          -50.5,
+          -2.747849702835083
+        ]
+      ]
+    },
+    {
+      "name": "usb-c-basic-shell",
+      "role": "connector",
+      "color": "#bfc2ba",
+      "basis": "Native9.34×3.56case window; actual socket absent inCAD. Photo-estimated9×3.1hollow metal shell fits real aperture, exact connector part unknown",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-store-h753"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8427312,
+      "vertexCount": 2352,
+      "boundsMm": [
+        [
+          7.440000057220459,
+          -54.0,
+          -4.572849750518799
+        ],
+        [
+          16.440000534057617,
+          -50.5,
+          -1.4728496074676514
+        ]
+      ]
+    },
+    {
+      "name": "usb-c-basic-tongue",
+      "role": "connector",
+      "color": "#242a29",
+      "basis": "Estimated recessed Type-C tongue, real front cavity retained; no hidden rear attachment invented",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-store-h753"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 8483760,
+      "vertexCount": 1188,
+      "boundsMm": [
+        [
+          8.640000343322754,
+          -53.0,
+          -3.297849655151367
+        ],
+        [
+          15.239999771118164,
+          -50.5,
+          -2.747849702835083
+        ]
+      ]
+    },
+    {
+      "name": "audio-jack-body",
+      "role": "connector",
+      "color": "#202423",
+      "basis": "NativeR3case aperture and manufactureraudio label; visibleR2.95body/R1.75socket estimated. FullTRRSinternal contacts/standard unconfirmed",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-store-h753"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 8512272,
+      "vertexCount": 3072,
+      "boundsMm": [
+        [
+          -14.449999809265137,
+          -54.0,
+          -7.392849445343018
+        ],
+        [
+          -8.550000190734863,
+          -50.599998474121094,
+          -1.4928497076034546
+        ]
+      ]
+    },
+    {
+      "name": "micro-sd-mouth-shell",
+      "role": "connector",
+      "color": "#bfc3bd",
+      "basis": "Native12.95×1.775TFwindow, photo/schematicMP3T-F; estimated visible metal mouth12.4×1.4, rear and board mounting unknown",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-4"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8586000,
+      "vertexCount": 2400,
+      "boundsMm": [
+        [
+          25.0,
+          25.575000762939453,
+          0.13750000298023224
+        ],
+        [
+          27.799999237060547,
+          37.974998474121094,
+          1.537500023841858
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-upper-housing",
+      "role": "connector",
+      "color": "#d9d4c3",
+      "basis": "Native shared sideQWIICopening; two ZX-SH1.0-4PWT confirmed.6.25×2.86front/depth estimate, lower face on native board-frontZ−5.44285",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-4"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 8643600,
+      "vertexCount": 2400,
+      "boundsMm": [
+        [
+          25.950000762939453,
+          -21.575000762939453,
+          -5.422849655151367
+        ],
+        [
+          29.549999237060547,
+          -15.324999809265137,
+          -2.562849521636963
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-upper-contact-1",
+      "role": "connector",
+      "color": "#ba9b59",
+      "basis": "Four pitch1.0mm visible strips estimated; pin1 and CNC2/CNC3 upper/lower correspondence not certified",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-4"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8701200,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          27.299999237060547,
+          -20.06999969482422,
+          -4.642849445343018
+        ],
+        [
+          28.899999618530273,
+          -19.829999923706055,
+          -4.2128496170043945
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-upper-contact-2",
+      "role": "connector",
+      "color": "#ba9b59",
+      "basis": "Four pitch1.0mm visible strips estimated; pin1 and CNC2/CNC3 upper/lower correspondence not certified",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-4"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8702064,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          27.299999237060547,
+          -19.06999969482422,
+          -4.642849445343018
+        ],
+        [
+          28.899999618530273,
+          -18.829999923706055,
+          -4.2128496170043945
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-upper-contact-3",
+      "role": "connector",
+      "color": "#ba9b59",
+      "basis": "Four pitch1.0mm visible strips estimated; pin1 and CNC2/CNC3 upper/lower correspondence not certified",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-4"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8702928,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          27.299999237060547,
+          -18.06999969482422,
+          -4.642849445343018
+        ],
+        [
+          28.899999618530273,
+          -17.829999923706055,
+          -4.2128496170043945
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-upper-contact-4",
+      "role": "connector",
+      "color": "#ba9b59",
+      "basis": "Four pitch1.0mm visible strips estimated; pin1 and CNC2/CNC3 upper/lower correspondence not certified",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-4"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8703792,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          27.299999237060547,
+          -17.06999969482422,
+          -4.642849445343018
+        ],
+        [
+          28.899999618530273,
+          -16.829999923706055,
+          -4.2128496170043945
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-lower-housing",
+      "role": "connector",
+      "color": "#d9d4c3",
+      "basis": "Native shared sideQWIICopening; two ZX-SH1.0-4PWT confirmed.6.25×2.86front/depth estimate, lower face on native board-frontZ−5.44285",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-4"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 8704656,
+      "vertexCount": 2400,
+      "boundsMm": [
+        [
+          25.950000762939453,
+          -28.725000381469727,
+          -5.422849655151367
+        ],
+        [
+          29.549999237060547,
+          -22.475000381469727,
+          -2.562849521636963
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-lower-contact-1",
+      "role": "connector",
+      "color": "#ba9b59",
+      "basis": "Four pitch1.0mm visible strips estimated; pin1 and CNC2/CNC3 upper/lower correspondence not certified",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-4"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8762256,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          27.299999237060547,
+          -27.219999313354492,
+          -4.642849445343018
+        ],
+        [
+          28.899999618530273,
+          -26.979999542236328,
+          -4.2128496170043945
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-lower-contact-2",
+      "role": "connector",
+      "color": "#ba9b59",
+      "basis": "Four pitch1.0mm visible strips estimated; pin1 and CNC2/CNC3 upper/lower correspondence not certified",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-4"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8763120,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          27.299999237060547,
+          -26.219999313354492,
+          -4.642849445343018
+        ],
+        [
+          28.899999618530273,
+          -25.979999542236328,
+          -4.2128496170043945
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-lower-contact-3",
+      "role": "connector",
+      "color": "#ba9b59",
+      "basis": "Four pitch1.0mm visible strips estimated; pin1 and CNC2/CNC3 upper/lower correspondence not certified",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-4"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8763984,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          27.299999237060547,
+          -25.219999313354492,
+          -4.642849445343018
+        ],
+        [
+          28.899999618530273,
+          -24.979999542236328,
+          -4.2128496170043945
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-lower-contact-4",
+      "role": "connector",
+      "color": "#ba9b59",
+      "basis": "Four pitch1.0mm visible strips estimated; pin1 and CNC2/CNC3 upper/lower correspondence not certified",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-4"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8764848,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          27.299999237060547,
+          -24.219999313354492,
+          -4.642849445343018
+        ],
+        [
+          28.899999618530273,
+          -23.979999542236328,
+          -4.2128496170043945
+        ]
+      ]
+    },
+    {
+      "name": "gpio-2x8-contact-array",
+      "role": "connector",
+      "color": "#a98c50",
+      "basis": "Sixteen female square tubesOD.9/ID.55depth2.3 estimated inside source1.15mmcaseholes; exact sourceJ1pitch2.54, hole registration0.025mmresolution",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-4"
+      ],
+      "material": {
+        "metalness": 0.75,
+        "roughness": 0.4
+      },
+      "byteOffset": 8765712,
+      "vertexCount": 1536,
+      "boundsMm": [
+        [
+          27.75,
+          -13.25,
+          -6.2728495597839355
+        ],
+        [
+          30.049999237060547,
+          5.429999828338623,
+          -2.8328497409820557
+        ]
+      ]
+    },
+    {
+      "name": "gpio-2x8-rear-housing",
+      "role": "connector",
+      "color": "#242927",
+      "basis": "Estimated hidden header front backing entirely behind nativecaseinnerwall; native board cutout checked, exact header part unknown",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-4"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 8802576,
+      "vertexCount": 828,
+      "boundsMm": [
+        [
+          25.950000762939453,
+          -14.0600004196167,
+          -7.0328497886657715
+        ],
+        [
+          27.75,
+          6.239999771118164,
+          -2.072849750518799
+        ]
+      ]
+    },
+    {
+      "name": "usb-a-shell",
+      "role": "connector",
+      "color": "#bfc1b9",
+      "basis": "Native13.775×6.35caseopening, photoidentifiesUSB-A;13×5.7estimated hollow front, actual connector part/hidden mount unknown",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-5"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8822448,
+      "vertexCount": 2400,
+      "boundsMm": [
+        [
+          -29.149999618530273,
+          -10.800000190734863,
+          -8.100000381469727
+        ],
+        [
+          -26.549999237060547,
+          2.200000047683716,
+          -2.4000000953674316
+        ]
+      ]
+    },
+    {
+      "name": "usb-a-tongue",
+      "role": "connector",
+      "color": "#242928",
+      "basis": "Photo-backed USB-A visible tongue estimate, lower side clear of native dustcap plug strip; exact contacts not reconstructed",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-5"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 8880048,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -28.350000381469727,
+          -9.800000190734863,
+          -7.25
+        ],
+        [
+          -26.549999237060547,
+          1.2000000476837158,
+          -6.099999904632568
+        ]
+      ]
+    },
+    {
+      "name": "ethernet-front-rim",
+      "role": "connector",
+      "color": "#262c2a",
+      "basis": "Only estimated visible Ethernet front rim behind real nativecover plug; source stepped aperture12.625wide main/6.65wide lower latch×9.95total; rectangle draft rejected. Full hidden RJ45 housing and rear termination deliberately unmodeled",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-5"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 8880912,
+      "vertexCount": 192,
+      "boundsMm": [
+        [
+          -26.5,
+          -28.337499618530273,
+          -8.274999618530273
+        ],
+        [
+          -26.25,
+          -15.987500190734863,
+          1.350000023841858
+        ]
+      ]
+    },
+    {
+      "name": "ethernet-visible-contact-1",
+      "role": "connector",
+      "color": "#bca267",
+      "basis": "Eight visible contact-front strips approximate generic8P8C appearance; actual part/pin order/hidden spring shape unknown",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-5"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8885520,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -26.149999618530273,
+          -18.74250030517578,
+          -0.8500000238418579
+        ],
+        [
+          -25.950000762939453,
+          -18.482500076293945,
+          0.25
+        ]
+      ]
+    },
+    {
+      "name": "ethernet-visible-contact-2",
+      "role": "connector",
+      "color": "#bca267",
+      "basis": "Eight visible contact-front strips approximate generic8P8C appearance; actual part/pin order/hidden spring shape unknown",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-5"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8886384,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -26.149999618530273,
+          -19.756500244140625,
+          -0.8500000238418579
+        ],
+        [
+          -25.950000762939453,
+          -19.49650001525879,
+          0.25
+        ]
+      ]
+    },
+    {
+      "name": "ethernet-visible-contact-3",
+      "role": "connector",
+      "color": "#bca267",
+      "basis": "Eight visible contact-front strips approximate generic8P8C appearance; actual part/pin order/hidden spring shape unknown",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-5"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8887248,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -26.149999618530273,
+          -20.77050018310547,
+          -0.8500000238418579
+        ],
+        [
+          -25.950000762939453,
+          -20.510499954223633,
+          0.25
+        ]
+      ]
+    },
+    {
+      "name": "ethernet-visible-contact-4",
+      "role": "connector",
+      "color": "#bca267",
+      "basis": "Eight visible contact-front strips approximate generic8P8C appearance; actual part/pin order/hidden spring shape unknown",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-5"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8888112,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -26.149999618530273,
+          -21.784500122070312,
+          -0.8500000238418579
+        ],
+        [
+          -25.950000762939453,
+          -21.524499893188477,
+          0.25
+        ]
+      ]
+    },
+    {
+      "name": "ethernet-visible-contact-5",
+      "role": "connector",
+      "color": "#bca267",
+      "basis": "Eight visible contact-front strips approximate generic8P8C appearance; actual part/pin order/hidden spring shape unknown",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-5"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8888976,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -26.149999618530273,
+          -22.798500061035156,
+          -0.8500000238418579
+        ],
+        [
+          -25.950000762939453,
+          -22.53849983215332,
+          0.25
+        ]
+      ]
+    },
+    {
+      "name": "ethernet-visible-contact-6",
+      "role": "connector",
+      "color": "#bca267",
+      "basis": "Eight visible contact-front strips approximate generic8P8C appearance; actual part/pin order/hidden spring shape unknown",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-5"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8889840,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -26.149999618530273,
+          -23.8125,
+          -0.8500000238418579
+        ],
+        [
+          -25.950000762939453,
+          -23.552499771118164,
+          0.25
+        ]
+      ]
+    },
+    {
+      "name": "ethernet-visible-contact-7",
+      "role": "connector",
+      "color": "#bca267",
+      "basis": "Eight visible contact-front strips approximate generic8P8C appearance; actual part/pin order/hidden spring shape unknown",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-5"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8890704,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -26.149999618530273,
+          -24.826499938964844,
+          -0.8500000238418579
+        ],
+        [
+          -25.950000762939453,
+          -24.566499710083008,
+          0.25
+        ]
+      ]
+    },
+    {
+      "name": "ethernet-visible-contact-8",
+      "role": "connector",
+      "color": "#bca267",
+      "basis": "Eight visible contact-front strips approximate generic8P8C appearance; actual part/pin order/hidden spring shape unknown",
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-5"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 8891568,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -26.149999618530273,
+          -25.840499877929688,
+          -0.8500000238418579
+        ],
+        [
+          -25.950000762939453,
+          -25.58049964904785,
+          0.25
         ]
       ]
     }
   ],
   "artifacts": {
-    "geometry.bin.gz": "9e2d4ceb45a736012d756bb97bf69e7ecb4c32e232a9a12e9c1ddcf02fd2454e",
     "reference-0.jpg": "cc5a0cca1694ab3a34175c77259c3ebf3d869e0b973f8a420a1c34eb4a82c500",
     "reference-1.jpg": "f11d50214985462c94af897e1ee1bce33cf8e145320af7ba5e61fe64a6347f58",
     "reference-2.jpg": "a625a2c3a2db4cb21069323b144f208897dc71a71bccc615da59a6a4f997d2f0",
     "manufacturer-source.step.gz": "c77c487f1c764d134cd0c82e5be4e84d25bb306689ab80da5147ab7ebb8f4033",
-    "SOURCE-LICENSE.txt": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    "SOURCE-LICENSE.txt": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "geometry.bin": "0ad468a1f1fac2f5821f467f7ee2353749aaeebd5f89db9af424f5851f64d76b",
+    "tft-reference.jpg": "5b0b80b3b2d805c56f68d56eb75fa0b21305b0d37d273cded9e07ba5c4cf8eb4"
   },
-  "binaryCompression": "gzip"
+  "connectorAnchors": [
+    {
+      "id": "mmcx-1",
+      "type": "MMCX",
+      "parentPart": "mmcx-1-shell",
+      "positionMm": [
+        10.94075416929,
+        54.0,
+        5.0071504239
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        -1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-repo-image-8",
+        "p4-store-h753",
+        "p4-exact-readme"
+      ],
+      "allowConnections": false,
+      "basis": "Exact native aperture axes and independent top photo identify physical side; rim depth estimated from shell exterior bounds53.99mm",
+      "notes": "Fixed README identifies RF connector1; store hardware bands400–520/830–945MHz. The visible socket body itself is the carrier; its mesh local-to-assembly is identity in canonical mm. Hidden PCB mounting/termination unverified.",
+      "mouthViewSamplesMm": [
+        [
+          10.94075416929,
+          54.0,
+          5.0071504239
+        ],
+        [
+          10.14075416929,
+          54.0,
+          5.0071504239
+        ],
+        [
+          11.740754169290001,
+          54.0,
+          5.0071504239
+        ],
+        [
+          10.94075416929,
+          54.0,
+          5.8071504239
+        ],
+        [
+          10.94075416929,
+          54.0,
+          4.2071504239
+        ]
+      ]
+    },
+    {
+      "id": "mmcx-2",
+      "type": "MMCX",
+      "parentPart": "mmcx-2-shell",
+      "positionMm": [
+        -12.4592457787,
+        54.0,
+        5.0071504239
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        -1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-repo-image-8",
+        "p4-store-h753",
+        "p4-exact-readme"
+      ],
+      "allowConnections": false,
+      "basis": "Exact native aperture axes and independent top photo identify physical side; rim depth estimated from shell exterior bounds53.99mm",
+      "notes": "Role unresolved across manufacturer revisions: fixed README saysunused, current storeH753 says2.4GHzOnlyLR2021. Do not assert electrical route for this visual. The visible socket body itself is the carrier; its mesh local-to-assembly is identity in canonical mm. Hidden PCB mounting/termination unverified.",
+      "mouthViewSamplesMm": [
+        [
+          -12.4592457787,
+          54.0,
+          5.0071504239
+        ],
+        [
+          -13.2592457787,
+          54.0,
+          5.0071504239
+        ],
+        [
+          -11.659245778699999,
+          54.0,
+          5.0071504239
+        ],
+        [
+          -12.4592457787,
+          54.0,
+          5.8071504239
+        ],
+        [
+          -12.4592457787,
+          54.0,
+          4.2071504239
+        ]
+      ]
+    },
+    {
+      "id": "c6-uart",
+      "type": "SH1.0-4P",
+      "parentPart": "c6-uart-socket",
+      "positionMm": [
+        -13.45431627469,
+        53.9,
+        -2.9928496491
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        -1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-tft-project",
+        "p4-repo-image-6"
+      ],
+      "allowConnections": false,
+      "basis": "Native source9top window rounded corner axesX−16.7043/−10.2043 Z−4.54285/−1.44285 and manufacturerimage6",
+      "notes": "CNC1 is dedicated ESP32-C6 UART, distinct from two side QWIIC sockets. Factory view left→right RX/TX/3V3/GND, local tangent−X; no UART transport newly implemented. The visible socket body itself is the carrier; its mesh local-to-assembly is identity in canonical mm. Hidden PCB mounting/termination unverified.",
+      "mouthViewSamplesMm": [
+        [
+          -13.45431627469,
+          53.9,
+          -2.9928496491
+        ],
+        [
+          -11.45431627469,
+          53.9,
+          -3.5928496491
+        ],
+        [
+          -11.45431627469,
+          53.9,
+          -2.3928496491
+        ],
+        [
+          -13.45431627469,
+          53.9,
+          -3.5928496491
+        ],
+        [
+          -13.45431627469,
+          53.9,
+          -2.3928496491
+        ],
+        [
+          -15.45431627469,
+          53.9,
+          -3.5928496491
+        ],
+        [
+          -15.45431627469,
+          53.9,
+          -2.3928496491
+        ]
+      ]
+    },
+    {
+      "id": "usb-c-high-speed",
+      "type": "USB-C",
+      "parentPart": "usb-c-high-speed-shell",
+      "positionMm": [
+        0.0,
+        -54.0,
+        -3.022849665
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-store-h753"
+      ],
+      "allowConnections": false,
+      "basis": "Bottom native9case cylindrical edge pairs provide source mouth centre; photo labels high-speed centre/basic+X",
+      "notes": "Hollow source-photo reconstruction, approximate cavity depth and tongue; USB/electrical capability comes only from manufacturer role, no new runtime transport or mating permission. The visible socket body itself is the carrier; its mesh local-to-assembly is identity in canonical mm. Hidden PCB mounting/termination unverified.",
+      "mouthViewSamplesMm": [
+        [
+          0.0,
+          -54.0,
+          -3.022849665
+        ],
+        [
+          -3.5,
+          -54.0,
+          -3.8228496649999997
+        ],
+        [
+          -3.5,
+          -54.0,
+          -2.222849665
+        ],
+        [
+          0.0,
+          -54.0,
+          -3.8228496649999997
+        ],
+        [
+          0.0,
+          -54.0,
+          -2.222849665
+        ],
+        [
+          3.5,
+          -54.0,
+          -3.8228496649999997
+        ],
+        [
+          3.5,
+          -54.0,
+          -2.222849665
+        ]
+      ]
+    },
+    {
+      "id": "usb-c-basic",
+      "type": "USB-C",
+      "parentPart": "usb-c-basic-shell",
+      "positionMm": [
+        11.94000008998,
+        -54.0,
+        -3.022849665
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-store-h753"
+      ],
+      "allowConnections": false,
+      "basis": "Bottom native9case cylindrical edge pairs provide source mouth centre; photo labels high-speed centre/basic+X",
+      "notes": "Hollow source-photo reconstruction, approximate cavity depth and tongue; USB/electrical capability comes only from manufacturer role, no new runtime transport or mating permission. The visible socket body itself is the carrier; its mesh local-to-assembly is identity in canonical mm. Hidden PCB mounting/termination unverified.",
+      "mouthViewSamplesMm": [
+        [
+          11.94000008998,
+          -54.0,
+          -3.022849665
+        ],
+        [
+          8.44000008998,
+          -54.0,
+          -3.8228496649999997
+        ],
+        [
+          8.44000008998,
+          -54.0,
+          -2.222849665
+        ],
+        [
+          11.94000008998,
+          -54.0,
+          -3.8228496649999997
+        ],
+        [
+          11.94000008998,
+          -54.0,
+          -2.222849665
+        ],
+        [
+          15.44000008998,
+          -54.0,
+          -3.8228496649999997
+        ],
+        [
+          15.44000008998,
+          -54.0,
+          -2.222849665
+        ]
+      ]
+    },
+    {
+      "id": "audio-jack",
+      "type": "3.5mm-audio",
+      "parentPart": "audio-jack-body",
+      "positionMm": [
+        -11.5,
+        -54.0,
+        -4.4428496491
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-store-h753"
+      ],
+      "allowConnections": false,
+      "basis": "Native source9face102axis exactX−11.5/Z−4.44285; source bottom photo independently confirms leftmost audio jack",
+      "notes": "Visible open socket only; pole count, contact ordering, hidden depth and firmware audio route not certified. The visible socket body itself is the carrier; its mesh local-to-assembly is identity in canonical mm. Hidden PCB mounting/termination unverified.",
+      "mouthViewSamplesMm": [
+        [
+          -11.5,
+          -54.0,
+          -4.4428496491
+        ],
+        [
+          -10.3,
+          -54.0,
+          -4.4428496491
+        ],
+        [
+          -12.7,
+          -54.0,
+          -4.4428496491
+        ],
+        [
+          -11.5,
+          -54.0,
+          -3.2428496491
+        ],
+        [
+          -11.5,
+          -54.0,
+          -5.6428496491
+        ]
+      ]
+    },
+    {
+      "id": "micro-sd",
+      "type": "microSD",
+      "parentPart": "micro-sd-mouth-shell",
+      "positionMm": [
+        27.8,
+        31.775,
+        0.8375
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          27.8,
+          31.775,
+          0.8375
+        ],
+        [
+          27.8,
+          26.674999999999997,
+          0.8375
+        ],
+        [
+          27.8,
+          36.875,
+          0.8375
+        ],
+        [
+          27.8,
+          26.974999999999998,
+          0.5875
+        ],
+        [
+          27.8,
+          26.974999999999998,
+          1.0875
+        ],
+        [
+          27.8,
+          36.574999999999996,
+          0.5875
+        ],
+        [
+          27.8,
+          36.574999999999996,
+          1.0875
+        ]
+      ],
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-4"
+      ],
+      "allowConnections": false,
+      "basis": "Original native case9+16projection atX26.5; source slot identity confirmed by independent TF label",
+      "notes": "Keep existing SDMMC/carddata/runtime. Canonical slot mouthX27.8 is recessed photo estimate; no pin order/card insertion mechanics certification. Socket body is its own actual visible carrier; carrier-local to canonical assembly is identity. Source locates aperture; exact front depth and hidden mount remain estimates, not electrical/mating certification."
+    },
+    {
+      "id": "qwiic-upper",
+      "type": "SH1.0-4P",
+      "parentPart": "qwiic-upper-housing",
+      "positionMm": [
+        29.55,
+        -18.45,
+        -3.992849636
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          29.55,
+          -18.45,
+          -3.992849636
+        ],
+        [
+          29.55,
+          -20.45,
+          -4.5928496359999995
+        ],
+        [
+          29.55,
+          -20.45,
+          -3.392849636
+        ],
+        [
+          29.55,
+          -18.45,
+          -4.5928496359999995
+        ],
+        [
+          29.55,
+          -18.45,
+          -3.392849636
+        ],
+        [
+          29.55,
+          -16.45,
+          -4.5928496359999995
+        ],
+        [
+          29.55,
+          -16.45,
+          -3.392849636
+        ]
+      ],
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-4"
+      ],
+      "allowConnections": false,
+      "basis": "Two photographed receptacles within nativeY−29.25..−14.8/Z−7.425..−1.375window; bottom aligned to source board-front",
+      "notes": "Upper/lower geometric roles only. CNC2 GPIO46/45 andCNC3 GPIO48/47 exist in schematic, but their spatial reference assignment/pin1 remains unresolved; no fabricated pins or I2C transport. Socket body is its own actual visible carrier; carrier-local to canonical assembly is identity. Source locates aperture; exact front depth and hidden mount remain estimates, not electrical/mating certification."
+    },
+    {
+      "id": "qwiic-lower",
+      "type": "SH1.0-4P",
+      "parentPart": "qwiic-lower-housing",
+      "positionMm": [
+        29.55,
+        -25.6,
+        -3.992849636
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          29.55,
+          -25.6,
+          -3.992849636
+        ],
+        [
+          29.55,
+          -27.6,
+          -4.5928496359999995
+        ],
+        [
+          29.55,
+          -27.6,
+          -3.392849636
+        ],
+        [
+          29.55,
+          -25.6,
+          -4.5928496359999995
+        ],
+        [
+          29.55,
+          -25.6,
+          -3.392849636
+        ],
+        [
+          29.55,
+          -23.6,
+          -4.5928496359999995
+        ],
+        [
+          29.55,
+          -23.6,
+          -3.392849636
+        ]
+      ],
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-4"
+      ],
+      "allowConnections": false,
+      "basis": "Two photographed receptacles within nativeY−29.25..−14.8/Z−7.425..−1.375window; bottom aligned to source board-front",
+      "notes": "Upper/lower geometric roles only. CNC2 GPIO46/45 andCNC3 GPIO48/47 exist in schematic, but their spatial reference assignment/pin1 remains unresolved; no fabricated pins or I2C transport. Socket body is its own actual visible carrier; carrier-local to canonical assembly is identity. Source locates aperture; exact front depth and hidden mount remain estimates, not electrical/mating certification."
+    },
+    {
+      "id": "gpio-2x8",
+      "type": "GPIO-2x8-2.54mm",
+      "parentPart": "gpio-2x8-contact-array",
+      "positionMm": [
+        30.05,
+        -3.91,
+        -4.552849649
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          30.05,
+          -12.8,
+          -5.822849649
+        ],
+        [
+          30.05,
+          -10.260000000000002,
+          -5.822849649
+        ],
+        [
+          30.05,
+          -7.720000000000001,
+          -5.822849649
+        ],
+        [
+          30.05,
+          -5.180000000000001,
+          -5.822849649
+        ],
+        [
+          30.05,
+          -2.6400000000000006,
+          -5.822849649
+        ],
+        [
+          30.05,
+          -0.10000000000000142,
+          -5.822849649
+        ],
+        [
+          30.05,
+          2.4399999999999995,
+          -5.822849649
+        ],
+        [
+          30.05,
+          4.98,
+          -5.822849649
+        ],
+        [
+          30.05,
+          -12.8,
+          -3.2828496489999996
+        ],
+        [
+          30.05,
+          -10.260000000000002,
+          -3.2828496489999996
+        ],
+        [
+          30.05,
+          -7.720000000000001,
+          -3.2828496489999996
+        ],
+        [
+          30.05,
+          -5.180000000000001,
+          -3.2828496489999996
+        ],
+        [
+          30.05,
+          -2.6400000000000006,
+          -3.2828496489999996
+        ],
+        [
+          30.05,
+          -0.10000000000000142,
+          -3.2828496489999996
+        ],
+        [
+          30.05,
+          2.4399999999999995,
+          -3.2828496489999996
+        ],
+        [
+          30.05,
+          4.98,
+          -3.2828496489999996
+        ]
+      ],
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-4"
+      ],
+      "allowConnections": false,
+      "basis": "Native actual16case holes fitted to exact schematicJ1HX PM2.54-2x8P, raster registration±.025mm",
+      "notes": "Composite samples are16actual socket holes, not carrier centre blocked by case. Contact lips recessed toX30.05; unverified pin1/reference orientation and electrical route, do not infer GPIO ordinal from visual row. Socket body is its own actual visible carrier; carrier-local to canonical assembly is identity. Source locates aperture; exact front depth and hidden mount remain estimates, not electrical/mating certification."
+    },
+    {
+      "id": "usb-a",
+      "type": "USB-A",
+      "parentPart": "usb-a-shell",
+      "positionMm": [
+        -29.15,
+        -4.3,
+        -5.25
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        -1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -29.15,
+          -4.3,
+          -5.25
+        ],
+        [
+          -29.15,
+          0.7000000000000002,
+          -6.95
+        ],
+        [
+          -29.15,
+          0.7000000000000002,
+          -3.55
+        ],
+        [
+          -29.15,
+          -4.3,
+          -6.95
+        ],
+        [
+          -29.15,
+          -4.3,
+          -3.55
+        ],
+        [
+          -29.15,
+          -9.3,
+          -6.95
+        ],
+        [
+          -29.15,
+          -9.3,
+          -3.55
+        ]
+      ],
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-5"
+      ],
+      "allowConnections": false,
+      "basis": "Native case9+16opening centroid from clipped source projection, independent USB-A image5 label",
+      "notes": "Original nativeUSB-A dust cover remains closed and truly occludes mouth; inspection relocates still-visible cover. Shell planeX−29.15 is an estimate inside case; sourceplug and hidden connector fit not certified. Socket body is its own actual visible carrier; carrier-local to canonical assembly is identity. Source locates aperture; exact front depth and hidden mount remain estimates, not electrical/mating certification."
+    },
+    {
+      "id": "ethernet",
+      "type": "RJ45",
+      "parentPart": "ethernet-front-rim",
+      "positionMm": [
+        -26.5,
+        -22.1625,
+        -3.45
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        -1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -26.5,
+          -22.1625,
+          -3.45
+        ],
+        [
+          -26.5,
+          -17.1625,
+          0.25
+        ],
+        [
+          -26.5,
+          -27.1625,
+          0.25
+        ],
+        [
+          -26.5,
+          -17.1625,
+          -5.050000000000001
+        ],
+        [
+          -26.5,
+          -27.1625,
+          -5.050000000000001
+        ],
+        [
+          -26.5,
+          -19.8625,
+          -7.55
+        ],
+        [
+          -26.5,
+          -24.462500000000002,
+          -7.55
+        ]
+      ],
+      "sourceIds": [
+        "lilygo-t-display-p4-manufacturer-cad",
+        "p4-hardware-overview",
+        "p4-tft-project",
+        "p4-repo-image-5"
+      ],
+      "allowConnections": false,
+      "basis": "Source stepped case9+16opening and nativeethernet dust cover17 independently identify interface; internal socket depth lacks open photo",
+      "notes": "PositionX−26.5 is an explicitly estimated front behind native solidcover plug (main plug endsabout−26.7). Closed cover trulyblocks. It is a front-only draft, no RJ45 mating or complete hidden housing claim. Socket body is its own actual visible carrier; carrier-local to canonical assembly is identity. Source locates aperture; exact front depth and hidden mount remain estimates, not electrical/mating certification."
+    }
+  ]
 }

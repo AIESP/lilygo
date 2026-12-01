@@ -31,6 +31,48 @@
       "title": "LILYGO Spark 固定提交产品目录",
       "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
       "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "jd9613-family-primary",
+      "title": "Primary panel manufacturer family comparison; not certified exact T-Glass part",
+      "url": "https://goldenmorninglcd.com/amoled-display-screen/",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "lilygo-t-glass-official-photo-1",
+      "title": "LILYGO/panel manufacturer source · lilygo-t-glass-official-photo-1",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-GLASS_10.jpg?v=1729584309",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "lilygo-t-glass-reviewed-cad-1",
+      "title": "Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass Shell/V2/full.stl",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/Shell/V2/full.stl",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "lilygo-t-qt-pro-manufacturer-cad",
+      "title": "LILYGO/panel manufacturer source · lilygo-t-qt-pro-manufacturer-cad",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/3D_file/T_QT_Pro.stp",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "t-glass-prism-kit",
+      "title": "LILYGO/panel manufacturer source · t-glass-prism-kit",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-GLASS-PRISM.jpg?v=1730887274",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "t-glass-schematic",
+      "title": "LILYGO/panel manufacturer source · t-glass-schematic",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/schematic/LilyGO-T-Wristband-and-T-Glass.pdf",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "t-glass-v2-example",
+      "title": "LILYGO/panel manufacturer source · t-glass-v2-example",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-Wristband-and-T-Glass/99ae22477daeaec55714f6b31e0219407dd52439/examples/GlassV2/GlassHelloWorld/GlassHelloWorld.ino",
+      "checkedAt": "2026-12-01"
     }
   ],
   "model": {
