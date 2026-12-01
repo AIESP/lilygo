@@ -1,28 +1,29 @@
 {
   "productId": "lilygo-t-display-s3-amoled-1-64",
-  "modelSha256": "007966003979fd8269f051fe071d6ba38f7cc961a08ebb0b2359018b34e50447",
-  "geometrySha256": "252a8e5112681d043b7dbed81d945c217fb47443d169ba4ce6614fe5e22cd6c4",
-  "storedGeometrySha256": "c002e55a28f39dee43502fcbcf2e6c2bb88fe49807b0ab558c73b8918a62f939",
-  "storedGeometryBytes": 245741,
-  "expandedGeometryBytes": 1136304,
-  "binaryCompression": "gzip",
-  "mode": "manufacturer-cad",
-  "partCount": 3,
-  "triangleCount": 15782,
-  "maxFloat32ExportErrorMm": 1.8964399401966148e-06,
+  "modelSha256": "3cb3553a0835a310e94d946e616f5f8e1916711bd999e5a306838c06b63bb3dc",
+  "geometrySha256": "ac6ea436e799cd571e4c40726a979b892b9aca4235c30498cb35828eada40b87",
+  "storedGeometrySha256": "ac6ea436e799cd571e4c40726a979b892b9aca4235c30498cb35828eada40b87",
+  "storedGeometryBytes": 3583080,
+  "expandedGeometryBytes": 3583080,
+  "binaryCompression": null,
+  "mode": "source-bound-model-repair",
+  "partCount": 17,
+  "triangleCount": 49765,
   "geometryBoundsMm": [
     [
-      -18.5,
-      -43.5,
-      -12.0
+      -13.920000076293945,
+      -20.83003807067871,
+      -6.0
     ],
     [
-      55.6315803527832,
-      33.5,
-      12.0
+      13.920000076293945,
+      21.28499984741211,
+      4.340000152587891
     ]
   ],
   "exportPassed": true,
-  "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
-  "runtimeValidation": false
+  "finiteScalars": 895770,
+  "physicalValidation": "CAD/photo evidence and limits are in the model and source review. This byte/finite export receipt does not certify fit.",
+  "runtimeValidation": false,
+  "historicalBuildCheckSha256": "0fa2e078585a9e77d424dac322986d448d7bfffcec2b90eab95fccf1a2c136a3"
 }

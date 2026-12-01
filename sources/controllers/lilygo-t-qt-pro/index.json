@@ -31,6 +31,24 @@
       "title": "LILYGO Spark 固定提交产品目录",
       "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
       "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "lilygo-t-qt-pro-manufacturer-cad",
+      "title": "LILYGO manufacturer CAD · lilygo-t-qt-pro-manufacturer-cad",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/3D_file/T_QT_Pro.stp",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "t-qt-pinmap.jpg",
+      "title": "LILYGO exact-product source · t-qt-pinmap.jpg",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/image/pinmap_en.jpg",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "t-qt-specifications.jpg",
+      "title": "LILYGO exact-product source · t-qt-specifications.jpg",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/image/specifications_en.jpg",
+      "checkedAt": "2026-12-01"
     }
   ],
   "model": {

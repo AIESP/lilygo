@@ -2404,22 +2404,43 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3-amoled-1-64/build-check.json",
-      "sha256": "0fa2e078585a9e77d424dac322986d448d7bfffcec2b90eab95fccf1a2c136a3",
-      "bytes": 829,
+      "sha256": "12cffd1c6c64fc516b69606313609bae32b6d2fe7c15921b5a7727a36847f2ff",
+      "bytes": 1024,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-display-s3-amoled-1-64/build-check.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "0fa2e078585a9e77d424dac322986d448d7bfffcec2b90eab95fccf1a2c136a3",
+        "bytes": 829,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "export-receipt-rebinding",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201/adoption.json",
+          "originalSha256": "0fa2e078585a9e77d424dac322986d448d7bfffcec2b90eab95fccf1a2c136a3"
+        }
+      ]
     },
     {
-      "path": "web/platform/assets/lilygo-t-display-s3-amoled-1-64/geometry.bin.gz",
-      "sha256": "c002e55a28f39dee43502fcbcf2e6c2bb88fe49807b0ab558c73b8918a62f939",
-      "bytes": 245741,
+      "path": "web/platform/assets/lilygo-t-display-s3-amoled-1-64/geometry.bin",
+      "addedAfterImport": true,
+      "sha256": "ac6ea436e799cd571e4c40726a979b892b9aca4235c30498cb35828eada40b87",
+      "bytes": 3583080,
       "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201/adoption.json",
+          "payloadSha256": "ac6ea436e799cd571e4c40726a979b892b9aca4235c30498cb35828eada40b87",
+          "scope": "Source CAD/photo model repair and visual anchor; physical mating and firmware not certified"
+        }
+      ],
       "storage": {
         "module": "lilygo-runtime",
-        "path": "objects/c0/c002e55a28f39dee43502fcbcf2e6c2bb88fe49807b0ab558c73b8918a62f939.bin.gz"
+        "path": "objects/ac/ac6ea436e799cd571e4c40726a979b892b9aca4235c30498cb35828eada40b87.bin"
       }
     },
     {
@@ -2434,13 +2455,26 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3-amoled-1-64/model.json",
-      "sha256": "007966003979fd8269f051fe071d6ba38f7cc961a08ebb0b2359018b34e50447",
-      "bytes": 19782,
+      "sha256": "3cb3553a0835a310e94d946e616f5f8e1916711bd999e5a306838c06b63bb3dc",
+      "bytes": 29129,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-display-s3-amoled-1-64/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "007966003979fd8269f051fe071d6ba38f7cc961a08ebb0b2359018b34e50447",
+        "bytes": 19782,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201/adoption.json",
+          "payloadSha256": "3cb3553a0835a310e94d946e616f5f8e1916711bd999e5a306838c06b63bb3dc",
+          "scope": "Source CAD/photo model repair and visual anchor; physical mating and firmware not certified"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3-amoled-1-64/reference-0.jpg",
@@ -2544,33 +2578,67 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3-amoled/build-check.json",
-      "sha256": "fd15d0a6f27c0e5a4720cfdf89d094a0dc647469c6cf77ce3cc8217265da446f",
-      "bytes": 886,
+      "sha256": "e25dd466ea1b80badb930476ef37e5357c40edafa2a2c82d94ca6a5f76d203b7",
+      "bytes": 1028,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-display-s3-amoled/build-check.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "fd15d0a6f27c0e5a4720cfdf89d094a0dc647469c6cf77ce3cc8217265da446f",
+        "bytes": 886,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "export-receipt-rebinding",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201/adoption.json",
+          "originalSha256": "fd15d0a6f27c0e5a4720cfdf89d094a0dc647469c6cf77ce3cc8217265da446f"
+        }
+      ]
     },
     {
-      "path": "web/platform/assets/lilygo-t-display-s3-amoled/geometry.bin.gz",
-      "sha256": "399297cce461ccd06f9aa44411dc912d19911b523bc75920ac08e7ffce69aa84",
-      "bytes": 66197,
+      "path": "web/platform/assets/lilygo-t-display-s3-amoled/geometry.bin",
+      "addedAfterImport": true,
+      "sha256": "3b47353c77820908bf22ca62a5b91896e5c3f919bfb3be7a6650004fa9bddbbd",
+      "bytes": 460800,
       "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201/adoption.json",
+          "payloadSha256": "3b47353c77820908bf22ca62a5b91896e5c3f919bfb3be7a6650004fa9bddbbd",
+          "scope": "Source CAD/photo model repair and visual anchor; physical mating and firmware not certified"
+        }
+      ],
       "storage": {
         "module": "lilygo-runtime",
-        "path": "objects/39/399297cce461ccd06f9aa44411dc912d19911b523bc75920ac08e7ffce69aa84.bin.gz"
+        "path": "objects/3b/3b47353c77820908bf22ca62a5b91896e5c3f919bfb3be7a6650004fa9bddbbd.bin"
       }
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3-amoled/model.json",
-      "sha256": "cd4ab4ab12b15d79ee3fbac41dd0ea83be9df48befd3ab3129d7930b70a2b67d",
-      "bytes": 20269,
+      "sha256": "64b8c117a030abc01a3a3dbe167a9b8ef616c716e31e7fe5bff41b799bb0ab23",
+      "bytes": 20744,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-display-s3-amoled/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "cd4ab4ab12b15d79ee3fbac41dd0ea83be9df48befd3ab3129d7930b70a2b67d",
+        "bytes": 20269,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201/adoption.json",
+          "payloadSha256": "64b8c117a030abc01a3a3dbe167a9b8ef616c716e31e7fe5bff41b799bb0ab23",
+          "scope": "Source CAD/photo model repair and visual anchor; physical mating and firmware not certified"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3-amoled/reference-0.jpg",
@@ -2870,17 +2938,43 @@
       "storage": {
         "module": "lilygo-runtime",
         "path": "objects/d8/d88ef0c70420a2a03c04a5395d3f8c94225cb5fbb1fe3b14cf2f44be8f021a7c.bin"
-      }
+      },
+      "migrationSource": {
+        "sha256": "d88ef0c70420a2a03c04a5395d3f8c94225cb5fbb1fe3b14cf2f44be8f021a7c",
+        "bytes": 1320192,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201/adoption.json",
+          "payloadSha256": "d88ef0c70420a2a03c04a5395d3f8c94225cb5fbb1fe3b14cf2f44be8f021a7c",
+          "scope": "Source CAD/photo model repair and visual anchor; physical mating and firmware not certified"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3/model.json",
-      "sha256": "922283815b82fe62f17846c4af9689cb4a284e6afb001f9fface4cfde1b61964",
-      "bytes": 8442,
+      "sha256": "962dd5d99625fab6da3f83f6b84331c49e3f50bb3eaf3c302e1d12f15f2494b2",
+      "bytes": 11383,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-display-s3/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "922283815b82fe62f17846c4af9689cb4a284e6afb001f9fface4cfde1b61964",
+        "bytes": 8442,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201/adoption.json",
+          "payloadSha256": "962dd5d99625fab6da3f83f6b84331c49e3f50bb3eaf3c302e1d12f15f2494b2",
+          "scope": "Source CAD/photo model repair and visual anchor; physical mating and firmware not certified"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3/reference-t-display-s3-1.jpg",
@@ -4934,33 +5028,67 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-qt-pro/build-check.json",
-      "sha256": "6c993013b60a6e16101f673e02226244fc4bbc2d71fd74ec8ce7b22ece2cc301",
-      "bytes": 880,
+      "sha256": "ffa1dc24ad2c8537a4b96b088dd42976ae2ed03d2a8ea2c36813176160e33030",
+      "bytes": 1019,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-qt-pro/build-check.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "6c993013b60a6e16101f673e02226244fc4bbc2d71fd74ec8ce7b22ece2cc301",
+        "bytes": 880,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "export-receipt-rebinding",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201/adoption.json",
+          "originalSha256": "6c993013b60a6e16101f673e02226244fc4bbc2d71fd74ec8ce7b22ece2cc301"
+        }
+      ]
     },
     {
-      "path": "web/platform/assets/lilygo-t-qt-pro/geometry.bin.gz",
-      "sha256": "abb881fb33f6bc843d69a9931f21bd5a3ff8e29a398b6ddb8660a721ef60909b",
-      "bytes": 267991,
+      "path": "web/platform/assets/lilygo-t-qt-pro/geometry.bin",
+      "addedAfterImport": true,
+      "sha256": "9215d099f1da39659c6735a7b48b729fb4cc3538b00d1842ecfc11fb43f0cc8b",
+      "bytes": 576864,
       "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201/adoption.json",
+          "payloadSha256": "9215d099f1da39659c6735a7b48b729fb4cc3538b00d1842ecfc11fb43f0cc8b",
+          "scope": "Source CAD/photo model repair and visual anchor; physical mating and firmware not certified"
+        }
+      ],
       "storage": {
         "module": "lilygo-runtime",
-        "path": "objects/ab/abb881fb33f6bc843d69a9931f21bd5a3ff8e29a398b6ddb8660a721ef60909b.bin.gz"
+        "path": "objects/92/9215d099f1da39659c6735a7b48b729fb4cc3538b00d1842ecfc11fb43f0cc8b.bin"
       }
     },
     {
       "path": "web/platform/assets/lilygo-t-qt-pro/model.json",
-      "sha256": "1f5b544d80f0a3a9dd345190adc68bd3743018c9107af6e88596a0d97b3f6341",
-      "bytes": 23418,
+      "sha256": "c7bd8fda9d69e4d6021670960c46b697853cfd0b345a31c0ef989451bfaae7c7",
+      "bytes": 37857,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-qt-pro/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "1f5b544d80f0a3a9dd345190adc68bd3743018c9107af6e88596a0d97b3f6341",
+        "bytes": 23418,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201/adoption.json",
+          "payloadSha256": "c7bd8fda9d69e4d6021670960c46b697853cfd0b345a31c0ef989451bfaae7c7",
+          "scope": "Source CAD/photo model repair and visual anchor; physical mating and firmware not certified"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-qt-pro/reference-0.jpg",
@@ -9341,14 +9469,14 @@
       "bytes": 1250
     },
     {
-      "path": "controllers/lilygo-esp32-s2/index.json",
-      "sha256": "7f477681d9a1e0361e335abc6d9fd4e5479f41105abb783f089e86fe644497cd",
-      "bytes": 1242
-    },
-    {
       "path": "controllers/lilygo-esp32-s2-woor/index.json",
       "sha256": "9c06b9af3ac71ed863c5b9580f9baf7bcfa7bf8cc3d4bb39290701ef4fd50d0a",
       "bytes": 1282
+    },
+    {
+      "path": "controllers/lilygo-esp32-s2/index.json",
+      "sha256": "7f477681d9a1e0361e335abc6d9fd4e5479f41105abb783f089e86fe644497cd",
+      "bytes": 1242
     },
     {
       "path": "controllers/lilygo-helium-t-beam/index.json",
@@ -9416,14 +9544,14 @@
       "bytes": 1268
     },
     {
-      "path": "controllers/lilygo-t-beam-supreme/index.json",
-      "sha256": "b396a6ccc40dc5b4ff475a4eeb2062d2029be33a111624640f70bbb335a50202",
-      "bytes": 1327
-    },
-    {
       "path": "controllers/lilygo-t-beam-supreme-meshtastic/index.json",
       "sha256": "cfc1aa88e49021d0398df222ce7b325f3eabf7d63f331b359f8ee4ba9a416f9e",
       "bytes": 1330
+    },
+    {
+      "path": "controllers/lilygo-t-beam-supreme/index.json",
+      "sha256": "b396a6ccc40dc5b4ff475a4eeb2062d2029be33a111624640f70bbb335a50202",
+      "bytes": 1327
     },
     {
       "path": "controllers/lilygo-t-beam-v1-2/index.json",
@@ -9456,19 +9584,14 @@
       "bytes": 1286
     },
     {
-      "path": "controllers/lilygo-t-connect/index.json",
-      "sha256": "cd352c34c376a0cc61ffb0dbbe540a518901da1541dc9d65586a56a8f73f9312",
-      "bytes": 1294
-    },
-    {
       "path": "controllers/lilygo-t-connect-pro/index.json",
       "sha256": "222cdb69b0b81bfe9f4d908b8b67f3b49dbfa25c3075f0511bacd7e128449dfb",
       "bytes": 1271
     },
     {
-      "path": "controllers/lilygo-t-deck/index.json",
-      "sha256": "7be1fa857a4002c0be26a33574b8c53446d49c1c9cfe78a60f2a43e70febf7bd",
-      "bytes": 1511
+      "path": "controllers/lilygo-t-connect/index.json",
+      "sha256": "cd352c34c376a0cc61ffb0dbbe540a518901da1541dc9d65586a56a8f73f9312",
+      "bytes": 1294
     },
     {
       "path": "controllers/lilygo-t-deck-meshtastic/index.json",
@@ -9486,14 +9609,19 @@
       "bytes": 1320
     },
     {
+      "path": "controllers/lilygo-t-deck-pro-meshtastic/index.json",
+      "sha256": "7ae48857dd1e535b91953ad0157fb1a97772cea42d4c7ea37aa3214ca74256e5",
+      "bytes": 1312
+    },
+    {
       "path": "controllers/lilygo-t-deck-pro/index.json",
       "sha256": "2ae91a937acbfd7ff7a4cfc1fafc7b3b9475135409f70e33a6e38b8093011f0c",
       "bytes": 1305
     },
     {
-      "path": "controllers/lilygo-t-deck-pro-meshtastic/index.json",
-      "sha256": "7ae48857dd1e535b91953ad0157fb1a97772cea42d4c7ea37aa3214ca74256e5",
-      "bytes": 1312
+      "path": "controllers/lilygo-t-deck/index.json",
+      "sha256": "7be1fa857a4002c0be26a33574b8c53446d49c1c9cfe78a60f2a43e70febf7bd",
+      "bytes": 1511
     },
     {
       "path": "controllers/lilygo-t-display-amoled-lite/index.json",
@@ -9516,19 +9644,9 @@
       "bytes": 1373
     },
     {
-      "path": "controllers/lilygo-t-display-s3/index.json",
-      "sha256": "d1cf958a28da1351cbfefb435b6f8275fa31a95a5696c766ed41e41b13713020",
-      "bytes": 1581
-    },
-    {
-      "path": "controllers/lilygo-t-display-s3-amoled/index.json",
-      "sha256": "dd844795b2776c1b1772bed6b10b821bc4e2304c1b338f71d7d5dfff0573920b",
-      "bytes": 1389
-    },
-    {
       "path": "controllers/lilygo-t-display-s3-amoled-1-64/index.json",
-      "sha256": "ab6a36984d100007da08aa8b3b3110e1c44de8554e266597170ad3a5d2c3f8cb",
-      "bytes": 1435
+      "sha256": "be655fd4985685fba7dc86dd8712994e1724ee6e904ee4e0679a8a72d72ae5fd",
+      "bytes": 1789
     },
     {
       "path": "controllers/lilygo-t-display-s3-amoled-plus/index.json",
@@ -9536,14 +9654,14 @@
       "bytes": 1420
     },
     {
+      "path": "controllers/lilygo-t-display-s3-amoled/index.json",
+      "sha256": "04d50ffa677d2b0fb98844393275610c5d972a040753955b8906b6877bc26411",
+      "bytes": 2098
+    },
+    {
       "path": "controllers/lilygo-t-display-s3-long/index.json",
       "sha256": "ea85d114adca1fc26a495d9668a4cd4298acf8d3c2a78468ac4364de19495f21",
       "bytes": 1357
-    },
-    {
-      "path": "controllers/lilygo-t-display-s3-pro/index.json",
-      "sha256": "ec8cb01dc234c450e70436660837e1dc181512376648976fed31a5cd9d13668c",
-      "bytes": 1348
     },
     {
       "path": "controllers/lilygo-t-display-s3-pro-external/index.json",
@@ -9554,6 +9672,16 @@
       "path": "controllers/lilygo-t-display-s3-pro-lr1121/index.json",
       "sha256": "9a0f5d6de34051dc239d847d2487adec4877924f695dc860e2ac13a403332dd3",
       "bytes": 1337
+    },
+    {
+      "path": "controllers/lilygo-t-display-s3-pro/index.json",
+      "sha256": "ec8cb01dc234c450e70436660837e1dc181512376648976fed31a5cd9d13668c",
+      "bytes": 1348
+    },
+    {
+      "path": "controllers/lilygo-t-display-s3/index.json",
+      "sha256": "646846f749d1ccf56387183a69da036633b44915d14afbfe6bc36c64a11dfe5b",
+      "bytes": 2428
     },
     {
       "path": "controllers/lilygo-t-dongle-c5/index.json",
@@ -9571,9 +9699,9 @@
       "bytes": 1303
     },
     {
-      "path": "controllers/lilygo-t-embed/index.json",
-      "sha256": "a93070dfeeefa1d6d84de48e2cd0a4a12f39b725c20d80f597f844e214d9824e",
-      "bytes": 1335
+      "path": "controllers/lilygo-t-embed-cc1101-plus/index.json",
+      "sha256": "76c1197f006ca06614a79b2abe0c4ea44ce6a1b07eb5fd97e0a5aa474c2c7dd2",
+      "bytes": 1374
     },
     {
       "path": "controllers/lilygo-t-embed-cc1101/index.json",
@@ -9581,14 +9709,14 @@
       "bytes": 1628
     },
     {
-      "path": "controllers/lilygo-t-embed-cc1101-plus/index.json",
-      "sha256": "76c1197f006ca06614a79b2abe0c4ea44ce6a1b07eb5fd97e0a5aa474c2c7dd2",
-      "bytes": 1374
-    },
-    {
       "path": "controllers/lilygo-t-embed-si4732/index.json",
       "sha256": "3b29d9726cd0641045f10b68a5500431d1158c234c38e152bc080ab9637f65ae",
       "bytes": 1350
+    },
+    {
+      "path": "controllers/lilygo-t-embed/index.json",
+      "sha256": "a93070dfeeefa1d6d84de48e2cd0a4a12f39b725c20d80f597f844e214d9824e",
+      "bytes": 1335
     },
     {
       "path": "controllers/lilygo-t-encoder-esp32/index.json",
@@ -9676,14 +9804,14 @@
       "bytes": 1218
     },
     {
-      "path": "controllers/lilygo-t-lora-pager/index.json",
-      "sha256": "abfed86064d8faea4f6831e41a2019c05ef9a4529adad745d3a259fc3e727bb8",
-      "bytes": 1345
-    },
-    {
       "path": "controllers/lilygo-t-lora-pager-meshtastic/index.json",
       "sha256": "1087a9c430410a5336a9a090420d8a265f7d1764d4a88eeb3fd2b2987b1ea423",
       "bytes": 1350
+    },
+    {
+      "path": "controllers/lilygo-t-lora-pager/index.json",
+      "sha256": "abfed86064d8faea4f6831e41a2019c05ef9a4529adad745d3a259fc3e727bb8",
+      "bytes": 1345
     },
     {
       "path": "controllers/lilygo-t-micro32-s3/index.json",
@@ -9717,13 +9845,8 @@
     },
     {
       "path": "controllers/lilygo-t-qt-pro/index.json",
-      "sha256": "395eb89e34a084a6b7548d67c8fa7fbe1f2975ced8f80a3faf07a341fb0e18db",
-      "bytes": 1276
-    },
-    {
-      "path": "controllers/lilygo-t-relay/index.json",
-      "sha256": "b951031891203c33135b5bce4c4171b2899c61c13bf83cddb92af48335f52906",
-      "bytes": 1221
+      "sha256": "05e06231a25575526581bcf13db122f0041ead00d24209bc5dce089ce56f6107",
+      "bytes": 2147
     },
     {
       "path": "controllers/lilygo-t-relay-5v-8-channel-relay/index.json",
@@ -9734,6 +9857,11 @@
       "path": "controllers/lilygo-t-relay-s3/index.json",
       "sha256": "cc67fb9e62ed973ab510049b9e825b110f1d620e3be151999d7b4a1980f777d8",
       "bytes": 1273
+    },
+    {
+      "path": "controllers/lilygo-t-relay/index.json",
+      "sha256": "b951031891203c33135b5bce4c4171b2899c61c13bf83cddb92af48335f52906",
+      "bytes": 1221
     },
     {
       "path": "controllers/lilygo-t-rgb/index.json",
@@ -9776,14 +9904,14 @@
       "bytes": 1266
     },
     {
-      "path": "controllers/lilygo-t-sim7600e/index.json",
-      "sha256": "4c7c981785f1f8ed180e9f942f6e3d8aa1770a37193f972a6b60a36d360502d2",
-      "bytes": 1241
-    },
-    {
       "path": "controllers/lilygo-t-sim7600e-l1/index.json",
       "sha256": "5f93eb5fd0b0c4061842839ac5a71140c422cc0b23c7ac6997070cb168de8f9a",
       "bytes": 1262
+    },
+    {
+      "path": "controllers/lilygo-t-sim7600e/index.json",
+      "sha256": "4c7c981785f1f8ed180e9f942f6e3d8aa1770a37193f972a6b60a36d360502d2",
+      "bytes": 1241
     },
     {
       "path": "controllers/lilygo-t-simcam/index.json",
@@ -9806,11 +9934,6 @@
       "bytes": 1230
     },
     {
-      "path": "controllers/lilygo-t-twr/index.json",
-      "sha256": "52360e3403a53e5b5d8af8113771d2987877b4393677bdfe617af959cd123f2b",
-      "bytes": 1231
-    },
-    {
       "path": "controllers/lilygo-t-twr-plus/index.json",
       "sha256": "81056d2436c0ce326332ac2908cc839e189562cfb627ce4dfd1d989111efe5b3",
       "bytes": 1326
@@ -9819,6 +9942,11 @@
       "path": "controllers/lilygo-t-twr-rev2-1/index.json",
       "sha256": "b43ed32ec2b7e314c0be28d85e90dbdc7ae2b81ab463339c9b30b4e836948d59",
       "bytes": 1325
+    },
+    {
+      "path": "controllers/lilygo-t-twr/index.json",
+      "sha256": "52360e3403a53e5b5d8af8113771d2987877b4393677bdfe617af959cd123f2b",
+      "bytes": 1231
     },
     {
       "path": "controllers/lilygo-t-vending/index.json",
@@ -9831,14 +9959,14 @@
       "bytes": 1348
     },
     {
-      "path": "controllers/lilygo-t-watch-s3/index.json",
-      "sha256": "be8f2384b1965ba8ad24dcdd78c044442d91bbfc9507fe4f29cdfd0aa9f24f7e",
-      "bytes": 1693
-    },
-    {
       "path": "controllers/lilygo-t-watch-s3-plus/index.json",
       "sha256": "8e3f9d46dbe487d954f48d392c6ace0b03d42b2e80b2c5ccc361280440cd2fea",
       "bytes": 1337
+    },
+    {
+      "path": "controllers/lilygo-t-watch-s3/index.json",
+      "sha256": "be8f2384b1965ba8ad24dcdd78c044442d91bbfc9507fe4f29cdfd0aa9f24f7e",
+      "bytes": 1693
     },
     {
       "path": "controllers/lilygo-t-watch-ultra/index.json",

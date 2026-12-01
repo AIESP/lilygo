@@ -1,121 +1,11 @@
 {
   "id": "lilygo-t-display-s3-amoled-1-64",
   "dimensions": {
-    "width": 37.0,
-    "height": 67.0,
-    "depth": 24.0,
-    "basis": "Retained CAD component envelope after a rigid viewing transform; not a certified full-device measurement. STL units, where used, are interpreted as mm and remain uncalibrated."
+    "width": 27.84000015258789,
+    "height": 42.11503791809082,
+    "depth": 10.34000015258789,
+    "basis": "Combined manufacturer PCB and selected assembly geometry; source transforms recorded, incomplete semiconductor heights remain unknown."
   },
-  "presentation": {
-    "bodySizeMm": [
-      91.63157894736842,
-      87.0,
-      24.0
-    ],
-    "screen": {
-      "sizeMm": [
-        27.63157894736842,
-        45.0
-      ],
-      "positionMm": [
-        40.31578947368421,
-        1,
-        0.72
-      ],
-      "rotation": [
-        0,
-        0,
-        0
-      ],
-      "notes": "Separate native-orientation debug panel, not an uncalibrated physical window."
-    }
-  },
-  "derivedParts": [
-    {
-      "id": "debug-panel-label",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "amoled164-readme-md",
-        "amoled164-examples-gfx-gfx-ino",
-        "amoled164-libraries-mylibrary-pin_config-h",
-        "official-store-shopify-1",
-        "official-wiki-t-display-s3-amoled-1.64",
-        "amoled164-ft3168-address"
-      ],
-      "lines": [
-        "LIVE DEBUG"
-      ],
-      "color": "#bde5d8",
-      "geometry": {
-        "sizeMm": [
-          27.63157894736842,
-          3.2
-        ],
-        "centerMm": [
-          40.31578947368421,
-          -24.5,
-          0.72
-        ]
-      }
-    },
-    {
-      "id": "debug-control-label:boot",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "amoled164-readme-md",
-        "amoled164-examples-gfx-gfx-ino",
-        "amoled164-libraries-mylibrary-pin_config-h",
-        "official-store-shopify-1",
-        "official-wiki-t-display-s3-amoled-1.64",
-        "amoled164-ft3168-address"
-      ],
-      "lines": [
-        "BOOT"
-      ],
-      "color": "#dcf1e9",
-      "geometry": {
-        "sizeMm": [
-          10.120000000000001,
-          3.2
-        ],
-        "centerMm": [
-          40.31578947368421,
-          -41.5,
-          0.67
-        ]
-      }
-    },
-    {
-      "id": "debug-control-label:heading",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "amoled164-readme-md",
-        "amoled164-examples-gfx-gfx-ino",
-        "amoled164-libraries-mylibrary-pin_config-h",
-        "official-store-shopify-1",
-        "official-wiki-t-display-s3-amoled-1.64",
-        "amoled164-ft3168-address"
-      ],
-      "lines": [
-        "DEBUG INPUT"
-      ],
-      "color": "#49656d",
-      "geometry": {
-        "sizeMm": [
-          20,
-          3
-        ],
-        "centerMm": [
-          40.31578947368421,
-          -37.5,
-          0.67
-        ]
-      }
-    }
-  ],
   "referencePhotos": [
     {
       "sourceId": "lilygo-t-display-s3-amoled-1-64-official-photo-0",
@@ -314,46 +204,42 @@
         "file": "manufacturer-LICENSE.txt",
         "archiveName": "manufacturer-LICENSE.txt",
         "revision": "e236a4dfb3295c473d8ac7c240cbea93313707c0"
+      },
+      {
+        "id": "amoled164-board-cad",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-AMOLED-1.64/e236a4dfb3295c473d8ac7c240cbea93313707c0/structure/T-Display-S3-AMOLED-1.64_202607221136.step",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-AMOLED-1.64/e236a4dfb3295c473d8ac7c240cbea93313707c0/structure/T-Display-S3-AMOLED-1.64_202607221136.step",
+        "fetchedAt": "2026-12-01T08:25:30.458892+00:00",
+        "mediaType": "text/plain; charset=utf-8",
+        "bytes": 778931,
+        "sha256": "cfb224df777ec9749f7c30f58e7f47e5bdc39bd5df9b1dcd8bcd7a830cd6d3f8",
+        "status": "fetched",
+        "file": "T-Display-S3-AMOLED-1.64_202607221136.step",
+        "commit": "e236a4dfb3295c473d8ac7c240cbea93313707c0"
+      },
+      {
+        "id": "amoled164-display-spec",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-AMOLED-1.64/e236a4dfb3295c473d8ac7c240cbea93313707c0/information/SPEC-DO0164FMST02-20240126.pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-AMOLED-1.64/e236a4dfb3295c473d8ac7c240cbea93313707c0/information/SPEC-DO0164FMST02-20240126.pdf",
+        "fetchedAt": "2026-12-01T08:25:34.929017+00:00",
+        "mediaType": "application/octet-stream",
+        "bytes": 5076363,
+        "sha256": "929e57c134c650f9917487351fc516d069159d90a85a961364299204e525f398",
+        "status": "fetched",
+        "file": "SPEC-DO0164FMST02-20240126.pdf",
+        "commit": "e236a4dfb3295c473d8ac7c240cbea93313707c0"
       }
     ],
     "license": "Retained manufacturer CAD and photographs retain their original rights; repository LICENSE is archived when present. Generated debug controls follow this repository license; source CAD is not relicensed.",
-    "sourcePolicy": "Official CAD candidates are recorded independently in the model source audit; an uncalibrated model is not silently substituted for another SKU."
+    "sourcePolicy": "Official CAD candidates are recorded independently in the model source audit; an uncalibrated model is not silently substituted for another SKU.",
+    "tessellation": "OpenCascade 8.0.1.1; absolute deflection0.05mm, angle0.2rad, solids plus orphan shells/faces; native mm, no scale fitting."
   },
   "limitations": [
-    "采用固定版本官方 CAD；仅做刚体旋转和平移，不拉伸源几何。",
-    "Official 1.64-inch reference assembly, including PCB/display representations and optional H708 enclosure. Solids 0–6 retain their supplied placement. The zero-thickness two-triangle reference plane (component 7) is omitted. The 37 × 67 × 24 mm envelope belongs to these enclosure components, not the shipped bare-board dimensions; compatibility with the separate July 2026 enclosure is not claimed.",
-    "STEP 原生毫米；源模型的部件范围不等于整机尺寸或制造验证。",
-    "中性色材质用于调试，不表示已核实的实际材质和颜色。",
-    "实体屏幕窗口和按键位置未逐一校准；实时屏幕和语义按键由单独标记的调试面板提供。",
-    "官方照片仅作外观来源，不把照片中的演示内容作为实时固件画面。",
-    "标记 DEBUG INPUT 的按键是独立调试控件，不表示已核实的实物按键位置。"
+    "厂家板级 CAD 仅提供 PCB、部分被动件、按钮与天线座；ESP32、存储、充电芯片等可见器件高度和封装未完整提供，当前未补造。",
+    "显示盖板与所选插座沿用同仓库装配 CAD；资料之间的批次对应仍待逐项核对。",
+    "接口插入、针序、电气、协议和固件运行尚未验证；排针焊盘、TF口及两个扩展座口沿仍待逐口校准。",
+    "删除机外debug面板与非实物壳体块，按官方有效区把真实帧缓冲贴回显示盖板；不据此宣称整机完成。"
   ],
-  "reviewViews": {
-    "front": {
-      "position": [
-        0,
-        0,
-        251.25
-      ],
-      "span": 109.9578947368421
-    },
-    "back": {
-      "position": [
-        0,
-        0,
-        -251.25
-      ],
-      "span": 109.9578947368421
-    },
-    "side": {
-      "position": [
-        251.25,
-        0,
-        0
-      ],
-      "span": 109.9578947368421
-    }
-  },
   "debugPreview": {
     "mode": "manufacturer-cad",
     "isPhysicalReplica": false,
@@ -369,8 +255,541 @@
   "omittedComponents": [
     {
       "sourceFile": "manufacturer-3D_File.stp.gz",
-      "component": 7,
-      "reason": "Zero-thickness two-triangle reference plane extending outside the assembly; not a solid device component."
+      "sourceComponents": [
+        4,
+        5,
+        6
+      ],
+      "reason": "Optional oversized enclosure layers absent from supplied bare-product photograph; no longer mistaken for the bare device envelope."
+    },
+    {
+      "sourceFile": "manufacturer-3D_File.stp.gz",
+      "sourceComponents": [
+        1
+      ],
+      "reason": "Overlapping low-detail old PCB omitted; only independently selected connector surfaces retained alongside official current PCB."
+    }
+  ],
+  "schemaVersion": "1",
+  "unit": "mm",
+  "strideFloats": 6,
+  "binary": "geometry.bin",
+  "parts": [
+    {
+      "name": "pcb-main",
+      "role": "pcb",
+      "color": "#173128",
+      "basis": "manufacturer-cad",
+      "sourceFile": "T-Display-S3-AMOLED-1.64_202607221136.step",
+      "sourceComponents": [
+        0
+      ],
+      "byteOffset": 0,
+      "vertexCount": 27096,
+      "boundsMm": [
+        [
+          -12.80049991607666,
+          -20.83003807067871,
+          -2.299999952316284
+        ],
+        [
+          12.80049991607666,
+          20.83003807067871,
+          -1.1773200035095215
+        ]
+      ]
+    },
+    {
+      "name": "native-component-1",
+      "role": "component",
+      "color": "#bbbdb5",
+      "basis": "manufacturer-cad",
+      "sourceFile": "T-Display-S3-AMOLED-1.64_202607221136.step",
+      "sourceComponents": [
+        1
+      ],
+      "byteOffset": 650304,
+      "vertexCount": 4608,
+      "boundsMm": [
+        [
+          2.2709872722625732,
+          -17.490554809570312,
+          -2.799999952316284
+        ],
+        [
+          2.7709872722625732,
+          -17.240554809570312,
+          -2.299999952316284
+        ]
+      ]
+    },
+    {
+      "name": "native-component-2",
+      "role": "component",
+      "color": "#bbbdb5",
+      "basis": "manufacturer-cad",
+      "sourceFile": "T-Display-S3-AMOLED-1.64_202607221136.step",
+      "sourceComponents": [
+        2
+      ],
+      "byteOffset": 760896,
+      "vertexCount": 4608,
+      "boundsMm": [
+        [
+          2.2709872722625732,
+          -16.740554809570312,
+          -2.799999952316284
+        ],
+        [
+          2.7709872722625732,
+          -16.490554809570312,
+          -2.299999952316284
+        ]
+      ]
+    },
+    {
+      "name": "native-component-3",
+      "role": "component",
+      "color": "#343a36",
+      "basis": "manufacturer-cad",
+      "sourceFile": "T-Display-S3-AMOLED-1.64_202607221136.step",
+      "sourceComponents": [
+        3
+      ],
+      "byteOffset": 871488,
+      "vertexCount": 804,
+      "boundsMm": [
+        [
+          2.2709872722625732,
+          -17.240554809570312,
+          -2.799999952316284
+        ],
+        [
+          2.7709872722625732,
+          -16.740554809570312,
+          -2.299999952316284
+        ]
+      ]
+    },
+    {
+      "name": "native-component-4",
+      "role": "component",
+      "color": "#bbbdb5",
+      "basis": "manufacturer-cad",
+      "sourceFile": "T-Display-S3-AMOLED-1.64_202607221136.step",
+      "sourceComponents": [
+        4
+      ],
+      "byteOffset": 890784,
+      "vertexCount": 4608,
+      "boundsMm": [
+        [
+          -3.7194149494171143,
+          -3.0929183959960938,
+          -2.799999952316284
+        ],
+        [
+          -3.4694149494171143,
+          -2.5929183959960938,
+          -2.299999952316284
+        ]
+      ]
+    },
+    {
+      "name": "native-component-5",
+      "role": "component",
+      "color": "#bbbdb5",
+      "basis": "manufacturer-cad",
+      "sourceFile": "T-Display-S3-AMOLED-1.64_202607221136.step",
+      "sourceComponents": [
+        5
+      ],
+      "byteOffset": 1001376,
+      "vertexCount": 4608,
+      "boundsMm": [
+        [
+          -2.9694151878356934,
+          -3.092918634414673,
+          -2.799999952316284
+        ],
+        [
+          -2.7194149494171143,
+          -2.592918634414673,
+          -2.299999952316284
+        ]
+      ]
+    },
+    {
+      "name": "native-component-6",
+      "role": "component",
+      "color": "#343a36",
+      "basis": "manufacturer-cad",
+      "sourceFile": "T-Display-S3-AMOLED-1.64_202607221136.step",
+      "sourceComponents": [
+        6
+      ],
+      "byteOffset": 1111968,
+      "vertexCount": 804,
+      "boundsMm": [
+        [
+          -3.4694151878356934,
+          -3.092918634414673,
+          -2.799999952316284
+        ],
+        [
+          -2.9694149494171143,
+          -2.5929183959960938,
+          -2.299999952316284
+        ]
+      ]
+    },
+    {
+      "name": "native-component-7",
+      "role": "component",
+      "color": "#bbbdb5",
+      "basis": "manufacturer-cad",
+      "sourceFile": "T-Display-S3-AMOLED-1.64_202607221136.step",
+      "sourceComponents": [
+        7
+      ],
+      "byteOffset": 1131264,
+      "vertexCount": 19653,
+      "boundsMm": [
+        [
+          9.546350479125977,
+          -20.064594268798828,
+          -4.300000190734863
+        ],
+        [
+          13.84635066986084,
+          -15.414593696594238,
+          -2.000000476837158
+        ]
+      ]
+    },
+    {
+      "name": "native-component-8",
+      "role": "component",
+      "color": "#bbbdb5",
+      "basis": "manufacturer-cad",
+      "sourceFile": "T-Display-S3-AMOLED-1.64_202607221136.step",
+      "sourceComponents": [
+        8
+      ],
+      "byteOffset": 1602936,
+      "vertexCount": 19653,
+      "boundsMm": [
+        [
+          -13.866005897521973,
+          -20.108753204345703,
+          -4.3000006675720215
+        ],
+        [
+          -9.56600570678711,
+          -15.458752632141113,
+          -2.000000476837158
+        ]
+      ]
+    },
+    {
+      "name": "native-component-9",
+      "role": "connector",
+      "color": "#b49b68",
+      "basis": "manufacturer-cad",
+      "sourceFile": "T-Display-S3-AMOLED-1.64_202607221136.step",
+      "sourceComponents": [
+        9
+      ],
+      "byteOffset": 2074608,
+      "vertexCount": 22221,
+      "boundsMm": [
+        [
+          5.949304580688477,
+          -19.481239318847656,
+          -3.549999952316284
+        ],
+        [
+          9.049304962158203,
+          -16.481239318847656,
+          -2.2899999618530273
+        ]
+      ]
+    },
+    {
+      "name": "native-component-10",
+      "role": "component",
+      "color": "#343a36",
+      "basis": "manufacturer-cad",
+      "sourceFile": "T-Display-S3-AMOLED-1.64_202607221136.step",
+      "sourceComponents": [
+        10
+      ],
+      "byteOffset": 2607912,
+      "vertexCount": 1812,
+      "boundsMm": [
+        [
+          7.655463218688965,
+          9.403884887695312,
+          -3.4000000953674316
+        ],
+        [
+          9.88284969329834,
+          11.631271362304688,
+          -2.299999952316284
+        ]
+      ]
+    },
+    {
+      "name": "display-cover",
+      "role": "glass",
+      "color": "#0d1215",
+      "basis": "manufacturer-cad",
+      "sourceFile": "manufacturer-3D_File.stp.gz",
+      "sourceComponents": [
+        0
+      ],
+      "byteOffset": 2651400,
+      "vertexCount": 11340,
+      "boundsMm": [
+        [
+          -13.920000076293945,
+          -20.78499984741211,
+          1.600000023841858
+        ],
+        [
+          13.920000076293945,
+          20.78499984741211,
+          4.340000152587891
+        ]
+      ]
+    },
+    {
+      "name": "usb-c-native",
+      "role": "connector",
+      "color": "#b2babd",
+      "basis": "manufacturer-cad",
+      "sourceFile": "manufacturer-3D_File.stp.gz",
+      "sourceComponents": [
+        2
+      ],
+      "byteOffset": 2923560,
+      "vertexCount": 23760,
+      "boundsMm": [
+        [
+          -5.769999980926514,
+          14.085000038146973,
+          -2.759999990463257
+        ],
+        [
+          5.769999980926514,
+          21.28499984741211,
+          0.4011249840259552
+        ]
+      ]
+    },
+    {
+      "name": "display-support",
+      "role": "component",
+      "color": "#262d29",
+      "basis": "manufacturer-cad",
+      "sourceFile": "manufacturer-3D_File.stp.gz",
+      "sourceComponents": [
+        3
+      ],
+      "byteOffset": 3493800,
+      "vertexCount": 3606,
+      "boundsMm": [
+        [
+          -11.850000381469727,
+          -19.885000228881836,
+          -1.2999999523162842
+        ],
+        [
+          11.850000381469727,
+          18.735000610351562,
+          2.5999999046325684
+        ]
+      ]
+    },
+    {
+      "name": "expansion-left-native",
+      "role": "connector",
+      "color": "#dcd8c9",
+      "basis": "manufacturer-assembly-cad-selected-connector-surfaces",
+      "sourceFile": "manufacturer-3D_File.stp.gz",
+      "sourceComponents": [
+        1
+      ],
+      "byteOffset": 3580344,
+      "vertexCount": 42,
+      "boundsMm": [
+        [
+          -8.598369598388672,
+          13.886587142944336,
+          -5.5
+        ],
+        [
+          -4.398369789123535,
+          19.886587142944336,
+          -2.299999952316284
+        ]
+      ]
+    },
+    {
+      "name": "expansion-right-native",
+      "role": "connector",
+      "color": "#dcd8c9",
+      "basis": "manufacturer-assembly-cad-selected-connector-surfaces",
+      "sourceFile": "manufacturer-3D_File.stp.gz",
+      "sourceComponents": [
+        1
+      ],
+      "byteOffset": 3581352,
+      "vertexCount": 42,
+      "boundsMm": [
+        [
+          4.4112324714660645,
+          13.886587142944336,
+          -5.5
+        ],
+        [
+          8.61123275756836,
+          19.886587142944336,
+          -2.299999952316284
+        ]
+      ]
+    },
+    {
+      "name": "battery-native",
+      "role": "connector",
+      "color": "#dcd8c9",
+      "basis": "manufacturer-assembly-cad-selected-connector-surfaces",
+      "sourceFile": "manufacturer-3D_File.stp.gz",
+      "sourceComponents": [
+        1
+      ],
+      "byteOffset": 3582360,
+      "vertexCount": 30,
+      "boundsMm": [
+        [
+          -8.449946403503418,
+          7.496696949005127,
+          -6.0
+        ],
+        [
+          -1.4499467611312866,
+          11.696697235107422,
+          -2.299999952316284
+        ]
+      ]
+    }
+  ],
+  "derivedParts": [],
+  "presentation": {
+    "bodySizeMm": [
+      27.84000015258789,
+      42.11503791809082,
+      10.34000015258789
+    ],
+    "screen": {
+      "sizeMm": [
+        21.84,
+        35.57
+      ],
+      "positionMm": [
+        0,
+        0,
+        4.35
+      ],
+      "cornerRadiusMm": 2.8,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "basis": "manufacturer-display-specification-and-source-cover",
+      "sourceIds": [
+        "amoled164-display-spec",
+        "lilygo-t-display-s3-amoled-1-64-reviewed-cad-1"
+      ],
+      "notes": "Official AA21.84×35.57 mm with R2.8 corners; source cover front Z4.34 mm, live surface0.01 mm above to avoid z-fighting. Cover opening22.84×36.57 mm gives0.50 mm support on each edge. Position/cover assembly still photo-derived; do not claim manufacturing fit."
+    },
+    "inspectionGroups": [
+      {
+        "id": "board",
+        "parts": [
+          "pcb-main",
+          "native-component-1",
+          "native-component-2",
+          "native-component-3",
+          "native-component-4",
+          "native-component-5",
+          "native-component-6",
+          "native-component-7",
+          "native-component-8",
+          "native-component-9",
+          "native-component-10",
+          "usb-c-native",
+          "expansion-left-native",
+          "expansion-right-native",
+          "battery-native"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -15
+        ],
+        "sourceIds": [
+          "amoled164-board-cad"
+        ],
+        "notes": "PCB, manufacturer components and selected connectors move as a single soldered assembly; missing chip geometry remains a limitation."
+      },
+      {
+        "id": "display",
+        "parts": [
+          "display-cover",
+          "display-support",
+          "live-display"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          15
+        ],
+        "sourceIds": [
+          "lilygo-t-display-s3-amoled-1-64-reviewed-cad-1",
+          "amoled164-display-spec"
+        ],
+        "notes": "Display cover/support and live surface separate together. No manufacturer optional enclosure blocks are fitted."
+      }
+    ]
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "pcb-main",
+      "positionMm": [
+        0,
+        21.285,
+        -1.18
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-display-s3-amoled-1-64-reviewed-cad-1"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-assembly-cad",
+      "notes": "Mouth center from original assembly solid2 planar face191, transformed rigidly; exact physical mating remains unverified."
     }
   ],
   "sourceTransform": {
@@ -379,19 +798,19 @@
         1.0,
         0.0,
         0.0,
-        -0.0
-      ],
-      [
-        0.0,
-        0.0,
-        1.0,
-        -0.0
+        12.65549969
       ],
       [
         0.0,
         -1.0,
         0.0,
-        -3.3900000000000006
+        20.57596055
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        -2.3
       ],
       [
         0.0,
@@ -402,100 +821,14 @@
     ],
     "scale": 1,
     "sourceUnit": "mm",
-    "note": "Rigid transform only; supplied assembly placements and native millimetres retained."
+    "note": "New official board source transformed rigidly; selected optional assembly parts use separate transform in reconstruction receipt."
   },
-  "schemaVersion": "1",
-  "unit": "mm",
-  "strideFloats": 6,
-  "binary": "geometry.bin.gz",
-  "parts": [
-    {
-      "name": "cad-source-1",
-      "role": "component",
-      "color": "#283f4c",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
-      "sourceFile": "manufacturer-3D_File.stp.gz",
-      "byteOffset": 0,
-      "vertexCount": 45762,
-      "boundsMm": [
-        [
-          -18.5,
-          -33.5,
-          -12.0
-        ],
-        [
-          18.5,
-          33.5,
-          12.0
-        ]
-      ]
-    },
-    {
-      "name": "debug-screen-frame",
-      "role": "component",
-      "color": "#20343d",
-      "basis": "debug-layout",
-      "byteOffset": 1098288,
-      "vertexCount": 1056,
-      "boundsMm": [
-        [
-          25.0,
-          -26.5,
-          -0.699999988079071
-        ],
-        [
-          55.6315803527832,
-          26.5,
-          0.699999988079071
-        ]
-      ]
-    },
-    {
-      "name": "debug-control:boot",
-      "role": "component",
-      "color": "#24434c",
-      "controlId": "boot",
-      "basis": "separate debug control; not a physical part",
-      "sourceIds": [
-        "amoled164-readme-md",
-        "amoled164-examples-gfx-gfx-ino",
-        "amoled164-libraries-mylibrary-pin_config-h",
-        "official-store-shopify-1",
-        "official-wiki-t-display-s3-amoled-1.64",
-        "amoled164-ft3168-address"
-      ],
-      "byteOffset": 1123632,
-      "vertexCount": 528,
-      "boundsMm": [
-        [
-          34.81578826904297,
-          -43.5,
-          -0.6499999761581421
-        ],
-        [
-          45.81578826904297,
-          -39.5,
-          0.6499999761581421
-        ]
-      ]
-    }
-  ],
   "artifacts": {
-    "geometry.bin.gz": "c002e55a28f39dee43502fcbcf2e6c2bb88fe49807b0ab558c73b8918a62f939",
     "reference-0.jpg": "70ad83126fa0da93add3469db89d1e8980311bc5ab289bc1fe07c6f58277af7c",
     "reference-1.jpg": "1d82a6ca4964074622183bc195b00f6031580ed854cd061169b2f93b13e03099",
     "reference-2.jpg": "cb3abb12d827fc89bb6270dd4c6ff70a07556ca58855061a3c7960f8a36f2b75",
     "manufacturer-3D_File.stp.gz": "06ca547f497270008651d77d1450e32de3b84394b7e4dc7b3340bde612c1a41c",
-    "manufacturer-LICENSE.txt": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
-  },
-  "binaryCompression": "gzip"
+    "manufacturer-LICENSE.txt": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "geometry.bin": "ac6ea436e799cd571e4c40726a979b892b9aca4235c30498cb35828eada40b87"
+  }
 }

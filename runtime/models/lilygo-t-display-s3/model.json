@@ -106,10 +106,10 @@
     "note": "A common rigid orientation/translation preserves source geometry and assembly. No scale fitting. Explicit excluded optional/header/unplaced parts are documented. Grouping only combines source triangles with the same presentation material."
   },
   "dimensions": {
-    "width": 61.9822,
-    "height": 26.3126,
-    "depth": 9.88,
-    "basis": "cad-measurement"
+    "width": 61.982208251953125,
+    "height": 26.31262493133545,
+    "depth": 9.880000114440918,
+    "basis": "Selected native CAD triangle extents, including source connectors and excluding documented optional/debug parts; not manufacturing certification."
   },
   "presentation": {
     "bodySizeMm": [
@@ -241,6 +241,18 @@
         "bytes": 33930,
         "sha256": "129b81364b4f71aede49c51c0ce05688c5a8ecb8b67eb88a3457f921195c3a38",
         "kind": "product-photo"
+      },
+      {
+        "id": "t-display-s3-readme.md",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3/1cc41eb1c76b2f3215130a3dd64e7138ce00b482/README.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3/1cc41eb1c76b2f3215130a3dd64e7138ce00b482/README.md",
+        "fetchedAt": "2026-12-01T08:15:07.089943+00:00",
+        "mediaType": "text/plain; charset=utf-8",
+        "bytes": 15588,
+        "sha256": "32e008969fe26495e481cb0e041fb42139e1e8dccc9ea32d0e1b9a6b15162254",
+        "status": "fetched",
+        "file": "t-display-s3-readme.md",
+        "kind": "manufacturer-document"
       }
     ],
     "tessellation": "OpenCascade 7.8.1.1; 0.05 mm absolute deflection, 0.2 rad angle; solids plus orphan shells and faces; native millimetres. Empty, untessellatable topology is listed as omitted.",
@@ -253,13 +265,98 @@
     "未验证接口插合与逐脚线序；模型不声明可连接线缆。",
     "非触摸 T-Display-S3；PCB 与 LCD 均保留厂家机械模型，不套用触摸版。",
     "厂家 PCB STEP 为单一组合实体；当前未逐组件恢复颜色/背面丝印。",
-    "有效显示区依据照片及170×320比例估算；CAD外形与独立产品尺寸未完成公差验证。"
+    "有效显示区依据照片及170×320比例估算；CAD外形与独立产品尺寸未完成公差验证。",
+    "本次端口为有来源的坐标草稿；未完成全部外露焊盘的逐口坐标、针序、插合与运行验证。"
   ],
   "artifacts": {
-    "geometry.bin": "d88ef0c70420a2a03c04a5395d3f8c94225cb5fbb1fe3b14cf2f44be8f021a7c",
     "t-display-s3-full.stp": "d33dc105aa1e25a1408f3effda5a59319ef69044984d57ccb6d482bb78a589a5",
     "LICENSE": "50ccab4158478096cd982dbdf5b117c32f52f755122d6dcb659cf5c713568405",
     "reference-t-display-s3-1.jpg": "45e99d47a8207fdec39f5705730deda8a9298301bdb5866a58c05f04fd0525c0",
-    "reference-t-display-s3-2.jpg": "129b81364b4f71aede49c51c0ce05688c5a8ecb8b67eb88a3457f921195c3a38"
-  }
+    "reference-t-display-s3-2.jpg": "129b81364b4f71aede49c51c0ce05688c5a8ecb8b67eb88a3457f921195c3a38",
+    "geometry.bin": "d88ef0c70420a2a03c04a5395d3f8c94225cb5fbb1fe3b14cf2f44be8f021a7c"
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "pcb-main",
+      "positionMm": [
+        -30.9911,
+        -0.43033,
+        1.34
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "sourceIds": [
+        "source-df95d3c84b5f",
+        "photo-fc295b2ace9c"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-cad-and-exact-product-photograph",
+      "notes": "STEP solid0 face21 outer rim, transformed by original source matrix. Width 8.95 mm, height3.16 mm; exact connector mating model not certified."
+    },
+    {
+      "id": "battery",
+      "type": "JST-1.25-2P",
+      "parentPart": "pcb-main",
+      "positionMm": [
+        -24.32429,
+        -0.39453,
+        -3.19
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "sourceIds": [
+        "source-df95d3c84b5f",
+        "photo-c232e8c014c2",
+        "t-display-s3-readme.md"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-cad-and-exact-product-photograph",
+      "notes": "Source solid0 faces181/191–193 identify the side-facing battery receptacle opening towards board interior +X. Manufacturer README specifies JST1.25 battery connector. Pin order unverified."
+    },
+    {
+      "id": "antenna",
+      "type": "U.FL",
+      "parentPart": "pcb-main",
+      "positionMm": [
+        21.87855,
+        8.44495,
+        -2.64
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "source-df95d3c84b5f",
+        "photo-c232e8c014c2"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-cad-and-exact-product-photograph",
+      "notes": "Source solid0 cylinder faces342–350 give antenna mouth axis on rear face. Exact mating variant unverified."
+    }
+  ]
 }

@@ -31,6 +31,12 @@
       "title": "LILYGO Spark 固定提交产品目录",
       "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
       "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "lilygo-t-display-s3-amoled-1-64-reviewed-cad-1",
+      "title": "LILYGO manufacturer CAD · lilygo-t-display-s3-amoled-1-64-reviewed-cad-1",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-AMOLED-1.64/e236a4dfb3295c473d8ac7c240cbea93313707c0/information/3D_File.stp",
+      "checkedAt": "2026-11-22"
     }
   ],
   "model": {

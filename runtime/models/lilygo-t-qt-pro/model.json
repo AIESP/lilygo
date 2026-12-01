@@ -1,150 +1,120 @@
 {
   "id": "lilygo-t-qt-pro",
   "dimensions": {
-    "width": 18.137390644669168,
-    "height": 32.80117364466916,
-    "depth": 10.801173644669163,
-    "basis": "manufacturer-cad; conservative OpenCascade source bounds; emitted mesh bounds in build-check.json"
+    "width": 18.13621711730957,
+    "height": 32.79999923706055,
+    "depth": 8.800000190734863,
+    "basis": "Selected native CAD triangle extents, including source connectors and excluding documented optional/debug parts; not manufacturing certification."
   },
   "presentation": {
     "bodySizeMm": [
-      79.45815351370413,
-      52.80117364466916,
-      10.801173644669163
+      18.14,
+      32.8,
+      8.8
     ],
     "screen": {
       "sizeMm": [
-        21.320762869034958,
-        21.320762869034958
+        15.2064,
+        15.2064
       ],
       "positionMm": [
-        27.729076756852063,
-        1,
-        0.72
+        0.186691,
+        4.495111,
+        5.21
       ],
       "rotation": [
         0,
         0,
         0
       ],
-      "notes": "Separate native-aspect live debug panel until CAD screen plane is calibrated."
-    }
-  },
-  "derivedParts": [
-    {
-      "id": "debug-panel-label",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
+      "basis": "manufacturer-display-area-and-cad-glass-face",
       "sourceIds": [
+        "t-qt-specifications.jpg",
         "lilygo-t-qt-pro-manufacturer-cad"
       ],
-      "lines": [
-        "LIVE DEBUG"
-      ],
-      "color": "#bde5d8",
-      "geometry": {
-        "sizeMm": [
-          21.320762869034958,
-          3.2
-        ],
-        "centerMm": [
-          27.729076756852063,
-          -12.660381434517479,
-          0.72
-        ]
-      }
+      "notes": "Official 15.2064 mm square active area. Center is the 16×16 mm CAD active recess; live surface is 0.01 mm above native glass front at z=5.20 to avoid z-fighting. No case is fitted. Active region and glass are distinct."
     },
-    {
-      "id": "debug-control-label:boot",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "qt-readme-md",
-        "qt-lib-tft_espi-tft_drivers-gc9a01_rotation-h",
-        "pro-readme-md",
-        "pro-examples-factory-utilities-h",
-        "pro-lib-tft_espi-user_setups-setup214_lilygo_t_display_s3_pro-h",
-        "pro-lib-tft_espi-tft_drivers-st7796_rotation-h",
-        "pro-lib-sensorlib-src-touch-touchclasscst226-cpp",
-        "official-store-shopify-1"
-      ],
-      "lines": [
-        "BOOT"
-      ],
-      "color": "#dcf1e9",
-      "geometry": {
+    "buttons": [
+      {
+        "id": "boot",
+        "shape": "capsule",
         "sizeMm": [
-          10.120000000000001,
-          3.2
+          3.4192,
+          2.2
         ],
-        "centerMm": [
-          21.229076756852063,
-          -24.40058682233458,
-          0.67
+        "positionMm": [
+          -6.43381,
+          -11.02419,
+          3.21
+        ],
+        "rotation": [
+          0,
+          0,
+          1.5707963267948966
+        ]
+      },
+      {
+        "id": "user",
+        "shape": "capsule",
+        "sizeMm": [
+          3.4192,
+          2.2
+        ],
+        "positionMm": [
+          6.79959,
+          -10.94799,
+          3.21
+        ],
+        "rotation": [
+          0,
+          0,
+          1.5707963267948966
         ]
       }
-    },
-    {
-      "id": "debug-control-label:user",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "qt-readme-md",
-        "qt-lib-tft_espi-tft_drivers-gc9a01_rotation-h",
-        "pro-readme-md",
-        "pro-examples-factory-utilities-h",
-        "pro-lib-tft_espi-user_setups-setup214_lilygo_t_display_s3_pro-h",
-        "pro-lib-tft_espi-tft_drivers-st7796_rotation-h",
-        "pro-lib-sensorlib-src-touch-touchclasscst226-cpp",
-        "official-store-shopify-1"
-      ],
-      "lines": [
-        "User"
-      ],
-      "color": "#dcf1e9",
-      "geometry": {
-        "sizeMm": [
-          10.120000000000001,
-          3.2
+    ],
+    "inspectionGroups": [
+      {
+        "id": "board",
+        "notes": "Exact bare board and its soldered connectors/control hit surfaces remain one rigid assembly.",
+        "parts": [
+          "cad-part-000",
+          "cover-key:boot",
+          "cover-key:user",
+          "usb-c-native",
+          "qwiic-native",
+          "antenna-native",
+          "button-boot-native",
+          "button-user-native"
         ],
-        "centerMm": [
-          34.229076756852066,
-          -24.40058682233458,
-          0.67
+        "offsetMm": [
+          0,
+          0,
+          -15
+        ],
+        "sourceIds": [
+          "lilygo-t-qt-pro-manufacturer-cad"
+        ]
+      },
+      {
+        "id": "display",
+        "notes": "Manufacturer LCD and PMMA support move together; live framebuffer follows the source glass.",
+        "parts": [
+          "cad-part-001",
+          "cad-part-002",
+          "live-display"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          15
+        ],
+        "sourceIds": [
+          "lilygo-t-qt-pro-manufacturer-cad"
         ]
       }
-    },
-    {
-      "id": "debug-control-label:heading",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "qt-readme-md",
-        "qt-lib-tft_espi-tft_drivers-gc9a01_rotation-h",
-        "pro-readme-md",
-        "pro-examples-factory-utilities-h",
-        "pro-lib-tft_espi-user_setups-setup214_lilygo_t_display_s3_pro-h",
-        "pro-lib-tft_espi-tft_drivers-st7796_rotation-h",
-        "pro-lib-sensorlib-src-touch-touchclasscst226-cpp",
-        "official-store-shopify-1"
-      ],
-      "lines": [
-        "DEBUG INPUT"
-      ],
-      "color": "#49656d",
-      "geometry": {
-        "sizeMm": [
-          26,
-          3
-        ],
-        "centerMm": [
-          27.729076756852063,
-          -20.40058682233458,
-          0.67
-        ]
-      }
-    }
-  ],
+    ]
+  },
+  "derivedParts": [],
   "referencePhotos": [
     {
       "sourceId": "lilygo-t-qt-pro-official-photo-0",
@@ -381,6 +351,42 @@
         "status": "fetched",
         "file": "SOURCE-LICENSE.txt",
         "scope": "Upstream repository license; no claim that unrelated photographs or CAD from another repository share it."
+      },
+      {
+        "id": "t-qt-readme",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/README.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/README.md",
+        "fetchedAt": "2026-12-01T08:20:05.190571+00:00",
+        "sha256": "376b75549d0dddcce724ff05583985092b06ecbf9d6fa95faaf86ab7ea03d426",
+        "bytes": 5338,
+        "mediaType": "text/plain; charset=utf-8",
+        "status": "fetched",
+        "file": "t-qt-readme.md",
+        "kind": "manufacturer-document"
+      },
+      {
+        "id": "t-qt-specifications.jpg",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/image/specifications_en.jpg",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/image/specifications_en.jpg",
+        "fetchedAt": "2026-12-01T08:21:52.720191+00:00",
+        "mediaType": "image/jpeg",
+        "bytes": 501261,
+        "sha256": "15e3f18f1d3344cf2db3049e73859ddb529da74bf13851c675dd1022ee961747",
+        "status": "fetched",
+        "file": "t-qt-specifications.jpg",
+        "kind": "manufacturer-document"
+      },
+      {
+        "id": "t-qt-pinmap.jpg",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/image/pinmap_en.jpg",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/image/pinmap_en.jpg",
+        "fetchedAt": "2026-12-01T08:21:54.065995+00:00",
+        "mediaType": "image/jpeg",
+        "bytes": 359160,
+        "sha256": "4f6a2b8e2392c5a7cf449f1e1390dc5cab40017b3de671dfb4c7777f2e63dd40",
+        "status": "fetched",
+        "file": "t-qt-pinmap.jpg",
+        "kind": "manufacturer-document"
       }
     ],
     "license": "The upstream repository license is retained as SOURCE-LICENSE.txt; photographs and third-party linked artifacts keep their separate rights.",
@@ -392,7 +398,8 @@
     "未提供的组件、PCB 内部或精确显示窗口不从名字推定；保留官方照片用于比较。",
     "独立 LIVE DEBUG 面板仅提供原生比例的实时调试画面，不代表未校准的实体屏幕位置。",
     "供应商 CAD 文件与商品实物的版本差异仍需逐款核验；无制造精度或整机支持保证。",
-    "标记 DEBUG INPUT 的按键是独立调试控件，不表示已核实的实物按键位置。"
+    "标记 DEBUG INPUT 的按键是独立调试控件，不表示已核实的实物按键位置。",
+    "本次端口为有来源的坐标草稿；未完成全部外露焊盘的逐口坐标、针序、插合与运行验证。"
   ],
   "reviewViews": {
     "front": {
@@ -465,36 +472,156 @@
   "schemaVersion": "1",
   "unit": "mm",
   "strideFloats": 6,
-  "binary": "geometry.bin.gz",
+  "binary": "geometry.bin",
   "parts": [
     {
-      "name": "cad-part-000",
-      "role": "component",
-      "color": "#9aa3a5",
-      "basis": "manufacturer-cad",
+      "name": "usb-c-native",
+      "role": "connector",
+      "color": "#aeb7ba",
+      "sourceFile": "manufacturer-source.step.gz",
       "sourceComponents": [
         0
       ],
-      "sourceFile": "manufacturer-source.step.gz",
+      "basis": "manufacturer-cad",
       "byteOffset": 0,
-      "vertexCount": 22308,
+      "vertexCount": 1704,
       "boundsMm": [
         [
-          -9.068108558654785,
+          -4.292108535766602,
           -16.399999618530273,
-          -3.4000000953674316
+          0.6000000238418579
         ],
         [
-          9.05810832977295,
-          16.395111083984375,
+          4.657891273498535,
+          -8.801689147949219,
           3.859999895095825
         ]
       ]
     },
     {
-      "name": "cad-part-001",
+      "name": "qwiic-native",
+      "role": "connector",
+      "color": "#dddac9",
+      "sourceFile": "manufacturer-source.step.gz",
+      "sourceComponents": [
+        0
+      ],
+      "basis": "manufacturer-cad",
+      "byteOffset": 40896,
+      "vertexCount": 261,
+      "boundsMm": [
+        [
+          -3.784304618835449,
+          -13.402645111083984,
+          -3.4000000953674316
+        ],
+        [
+          2.521012544631958,
+          -7.699481010437012,
+          -0.4000000059604645
+        ]
+      ]
+    },
+    {
+      "name": "antenna-native",
+      "role": "connector",
+      "color": "#b99d62",
+      "sourceFile": "manufacturer-source.step.gz",
+      "sourceComponents": [
+        0
+      ],
+      "basis": "manufacturer-cad",
+      "byteOffset": 47160,
+      "vertexCount": 1566,
+      "boundsMm": [
+        [
+          -7.976548671722412,
+          13.571029663085938,
+          -1.899999976158142
+        ],
+        [
+          -4.16654634475708,
+          16.136430740356445,
+          -0.4000000059604645
+        ]
+      ]
+    },
+    {
+      "name": "button-boot-native",
       "role": "component",
-      "color": "#9aa3a5",
+      "color": "#e4dfc3",
+      "sourceFile": "manufacturer-source.step.gz",
+      "sourceComponents": [
+        0
+      ],
+      "basis": "manufacturer-cad",
+      "byteOffset": 84744,
+      "vertexCount": 588,
+      "boundsMm": [
+        [
+          -7.533808708190918,
+          -12.733789443969727,
+          2.4000000953674316
+        ],
+        [
+          -5.333808422088623,
+          -9.31458854675293,
+          3.200000047683716
+        ]
+      ]
+    },
+    {
+      "name": "button-user-native",
+      "role": "component",
+      "color": "#e4dfc3",
+      "sourceFile": "manufacturer-source.step.gz",
+      "sourceComponents": [
+        0
+      ],
+      "basis": "manufacturer-cad",
+      "byteOffset": 98856,
+      "vertexCount": 588,
+      "boundsMm": [
+        [
+          5.699591636657715,
+          -12.657588958740234,
+          2.4000000953674316
+        ],
+        [
+          7.899591445922852,
+          -9.238389015197754,
+          3.200000047683716
+        ]
+      ]
+    },
+    {
+      "name": "cad-part-000",
+      "role": "pcb",
+      "color": "#202b23",
+      "sourceFile": "manufacturer-source.step.gz",
+      "sourceComponents": [
+        0
+      ],
+      "basis": "manufacturer-cad",
+      "byteOffset": 112968,
+      "vertexCount": 17601,
+      "boundsMm": [
+        [
+          -9.068108558654785,
+          -15.199999809265137,
+          -2.200000047683716
+        ],
+        [
+          9.05810832977295,
+          16.395111083984375,
+          2.4000000953674316
+        ]
+      ]
+    },
+    {
+      "name": "cad-part-001",
+      "role": "glass",
+      "color": "#202221",
       "basis": "manufacturer-cad",
       "sourceComponents": [
         1
@@ -517,8 +644,8 @@
     },
     {
       "name": "cad-part-002",
-      "role": "component",
-      "color": "#9aa3a5",
+      "role": "glass",
+      "color": "#101416",
       "basis": "manufacturer-cad",
       "sourceComponents": [
         2
@@ -538,121 +665,538 @@
           5.199999809265137
         ]
       ]
-    },
-    {
-      "name": "cad-part-003",
-      "role": "component",
-      "color": "#9aa3a5",
-      "basis": "manufacturer-cad",
-      "sourceComponents": [
-        3
-      ],
-      "sourceFile": "manufacturer-source.step.gz",
-      "byteOffset": 576864,
-      "vertexCount": 52080,
-      "boundsMm": [
-        [
-          -8.721891403198242,
-          -16.399999618530273,
-          -5.400000095367432
-        ],
-        [
-          9.05810832977295,
-          16.395111083984375,
-          3.859999895095825
-        ]
-      ]
-    },
-    {
-      "name": "debug-screen-frame",
-      "role": "component",
-      "color": "#20343d",
-      "basis": "debug-layout",
-      "byteOffset": 1826784,
-      "vertexCount": 1056,
-      "boundsMm": [
-        [
-          15.568695068359375,
-          -14.660381317138672,
-          -0.699999988079071
-        ],
-        [
-          39.88945770263672,
-          14.660381317138672,
-          0.699999988079071
-        ]
-      ]
-    },
-    {
-      "name": "debug-control:boot",
-      "role": "component",
-      "color": "#24434c",
-      "controlId": "boot",
-      "basis": "separate debug control; not a physical part",
-      "sourceIds": [
-        "qt-readme-md",
-        "qt-lib-tft_espi-tft_drivers-gc9a01_rotation-h",
-        "pro-readme-md",
-        "pro-examples-factory-utilities-h",
-        "pro-lib-tft_espi-user_setups-setup214_lilygo_t_display_s3_pro-h",
-        "pro-lib-tft_espi-tft_drivers-st7796_rotation-h",
-        "pro-lib-sensorlib-src-touch-touchclasscst226-cpp",
-        "official-store-shopify-1"
-      ],
-      "byteOffset": 1852128,
-      "vertexCount": 528,
-      "boundsMm": [
-        [
-          15.729076385498047,
-          -26.40058708190918,
-          -0.6499999761581421
-        ],
-        [
-          26.729076385498047,
-          -22.40058708190918,
-          0.6499999761581421
-        ]
-      ]
-    },
-    {
-      "name": "debug-control:user",
-      "role": "component",
-      "color": "#24434c",
-      "controlId": "user",
-      "basis": "separate debug control; not a physical part",
-      "sourceIds": [
-        "qt-readme-md",
-        "qt-lib-tft_espi-tft_drivers-gc9a01_rotation-h",
-        "pro-readme-md",
-        "pro-examples-factory-utilities-h",
-        "pro-lib-tft_espi-user_setups-setup214_lilygo_t_display_s3_pro-h",
-        "pro-lib-tft_espi-tft_drivers-st7796_rotation-h",
-        "pro-lib-sensorlib-src-touch-touchclasscst226-cpp",
-        "official-store-shopify-1"
-      ],
-      "byteOffset": 1864800,
-      "vertexCount": 528,
-      "boundsMm": [
-        [
-          28.729076385498047,
-          -26.40058708190918,
-          -0.6499999761581421
-        ],
-        [
-          39.72907638549805,
-          -22.40058708190918,
-          0.6499999761581421
-        ]
-      ]
     }
   ],
   "artifacts": {
-    "geometry.bin.gz": "abb881fb33f6bc843d69a9931f21bd5a3ff8e29a398b6ddb8660a721ef60909b",
     "reference-0.jpg": "b223bbc453fb4ebba29e7bbbe386eb9e0b472bba4a50034abf1283315acaca61",
     "reference-1.jpg": "c1941eb004a0afda45147a6797fad6543163388abf5f804a4e7e1839631505de",
     "reference-2.jpg": "1dd5c0b3778d9fec5ed80fa97db51312dd07fedd6d8d0480fdb2640fa3088f2f",
     "manufacturer-source.step.gz": "f7f7255019984a4617587b2d66c97223ba1a5943058959167ed5a0c41dcfccb3",
-    "SOURCE-LICENSE.txt": "50ccab4158478096cd982dbdf5b117c32f52f755122d6dcb659cf5c713568405"
+    "SOURCE-LICENSE.txt": "50ccab4158478096cd982dbdf5b117c32f52f755122d6dcb659cf5c713568405",
+    "geometry.bin": "9215d099f1da39659c6735a7b48b729fb4cc3538b00d1842ecfc11fb43f0cc8b"
   },
-  "binaryCompression": "gzip"
+  "omittedComponents": [
+    {
+      "sourceFile": "manufacturer-source.step.gz",
+      "sourceComponents": [
+        3
+      ],
+      "reason": "Alternative PCB-00 assembly overlaps the bare PCB and includes two 2.54 mm header rows absent from exact Pro reference photographs. Keep the photographed unsoldered-header configuration, not both configurations at once."
+    }
+  ],
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "cad-part-000",
+      "positionMm": [
+        0.18289,
+        -16.4,
+        2.23
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "t-qt-specifications.jpg"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-cad-and-exact-product-photograph",
+      "notes": "STEP solid0 face18 mouth outer rim; inner opening retained by native CAD."
+    },
+    {
+      "id": "qwiic",
+      "type": "JST-SH-4P",
+      "parentPart": "cad-part-000",
+      "positionMm": [
+        -0.62921,
+        -13.40265,
+        -1.9
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "t-qt-specifications.jpg"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-cad-and-exact-product-photograph",
+      "notes": "Official rear view identifies JST-SH 1.0 mm four-pin STEMMA QT/Qwiic. Mouth frame from STEP solid0 faces272/275–279. Pin order remains unverified."
+    },
+    {
+      "id": "antenna",
+      "type": "U.FL",
+      "parentPart": "cad-part-000",
+      "positionMm": [
+        -6.07155,
+        14.85373,
+        -1.9
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "t-qt-pinmap.jpg"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-cad-and-exact-product-photograph",
+      "notes": "Official pinmap labels external antenna base; STEP solid0 faces94–98. Exact mating family not certified."
+    },
+    {
+      "id": "pad-left-1",
+      "type": "plated-through-hole",
+      "parentPart": "cad-part-000",
+      "positionMm": [
+        -7.4625085,
+        8.546511,
+        -0.4
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "t-qt-pinmap.jpg"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-cad-and-exact-product-photograph",
+      "notes": "Unsoldered pad IO34, exact source cylinder axis. Source CAD radius0.7500005 mm; not a populated header or a certified mating standard. Back-facing accessible observation frame."
+    },
+    {
+      "id": "pad-left-2",
+      "type": "plated-through-hole",
+      "parentPart": "cad-part-000",
+      "positionMm": [
+        -7.4625085,
+        6.006511,
+        -0.4
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "t-qt-pinmap.jpg"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-cad-and-exact-product-photograph",
+      "notes": "Unsoldered pad IO33, exact source cylinder axis. Source CAD radius0.7500005 mm; not a populated header or a certified mating standard. Back-facing accessible observation frame."
+    },
+    {
+      "id": "pad-left-3",
+      "type": "plated-through-hole",
+      "parentPart": "cad-part-000",
+      "positionMm": [
+        -7.4625085,
+        3.466511,
+        -0.4
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "t-qt-pinmap.jpg"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-cad-and-exact-product-photograph",
+      "notes": "Unsoldered pad IO39, exact source cylinder axis. Source CAD radius0.7500005 mm; not a populated header or a certified mating standard. Back-facing accessible observation frame."
+    },
+    {
+      "id": "pad-left-4",
+      "type": "plated-through-hole",
+      "parentPart": "cad-part-000",
+      "positionMm": [
+        -7.4625085,
+        0.926511,
+        -0.4
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "t-qt-pinmap.jpg"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-cad-and-exact-product-photograph",
+      "notes": "Unsoldered pad IO38, exact source cylinder axis. Source CAD radius0.7500005 mm; not a populated header or a certified mating standard. Back-facing accessible observation frame."
+    },
+    {
+      "id": "pad-left-5",
+      "type": "plated-through-hole",
+      "parentPart": "cad-part-000",
+      "positionMm": [
+        -7.4625085,
+        -1.613489,
+        -0.4
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "t-qt-pinmap.jpg"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-cad-and-exact-product-photograph",
+      "notes": "Unsoldered pad IO37, exact source cylinder axis. Source CAD radius0.7500005 mm; not a populated header or a certified mating standard. Back-facing accessible observation frame."
+    },
+    {
+      "id": "pad-left-6",
+      "type": "plated-through-hole",
+      "parentPart": "cad-part-000",
+      "positionMm": [
+        -7.4625085,
+        -4.153489,
+        -0.4
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "t-qt-pinmap.jpg"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-cad-and-exact-product-photograph",
+      "notes": "Unsoldered pad IO36, exact source cylinder axis. Source CAD radius0.7500005 mm; not a populated header or a certified mating standard. Back-facing accessible observation frame."
+    },
+    {
+      "id": "pad-left-7",
+      "type": "plated-through-hole",
+      "parentPart": "cad-part-000",
+      "positionMm": [
+        -7.4625085,
+        -6.693489,
+        -0.4
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "t-qt-pinmap.jpg"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-cad-and-exact-product-photograph",
+      "notes": "Unsoldered pad IO35, exact source cylinder axis. Source CAD radius0.7500005 mm; not a populated header or a certified mating standard. Back-facing accessible observation frame."
+    },
+    {
+      "id": "pad-right-1",
+      "type": "plated-through-hole",
+      "parentPart": "cad-part-000",
+      "positionMm": [
+        7.7774915,
+        8.546311,
+        -0.4
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "t-qt-pinmap.jpg"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-cad-and-exact-product-photograph",
+      "notes": "Unsoldered pad 5V, exact source cylinder axis. Source CAD radius0.7500005 mm; not a populated header or a certified mating standard. Back-facing accessible observation frame."
+    },
+    {
+      "id": "pad-right-2",
+      "type": "plated-through-hole",
+      "parentPart": "cad-part-000",
+      "positionMm": [
+        7.7774915,
+        6.006311,
+        -0.4
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "t-qt-pinmap.jpg"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-cad-and-exact-product-photograph",
+      "notes": "Unsoldered pad GND, exact source cylinder axis. Source CAD radius0.7500005 mm; not a populated header or a certified mating standard. Back-facing accessible observation frame."
+    },
+    {
+      "id": "pad-right-3",
+      "type": "plated-through-hole",
+      "parentPart": "cad-part-000",
+      "positionMm": [
+        7.7774915,
+        3.466311,
+        -0.4
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "t-qt-pinmap.jpg"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-cad-and-exact-product-photograph",
+      "notes": "Unsoldered pad 3V3, exact source cylinder axis. Source CAD radius0.7500005 mm; not a populated header or a certified mating standard. Back-facing accessible observation frame."
+    },
+    {
+      "id": "pad-right-4",
+      "type": "plated-through-hole",
+      "parentPart": "cad-part-000",
+      "positionMm": [
+        7.7774915,
+        0.926311,
+        -0.4
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "t-qt-pinmap.jpg"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-cad-and-exact-product-photograph",
+      "notes": "Unsoldered pad IO16, exact source cylinder axis. Source CAD radius0.7500005 mm; not a populated header or a certified mating standard. Back-facing accessible observation frame."
+    },
+    {
+      "id": "pad-right-5",
+      "type": "plated-through-hole",
+      "parentPart": "cad-part-000",
+      "positionMm": [
+        7.7774915,
+        -1.613689,
+        -0.4
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "t-qt-pinmap.jpg"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-cad-and-exact-product-photograph",
+      "notes": "Unsoldered pad IO17, exact source cylinder axis. Source CAD radius0.7500005 mm; not a populated header or a certified mating standard. Back-facing accessible observation frame."
+    },
+    {
+      "id": "pad-right-6",
+      "type": "plated-through-hole",
+      "parentPart": "cad-part-000",
+      "positionMm": [
+        7.7774915,
+        -4.153689,
+        -0.4
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "t-qt-pinmap.jpg"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-cad-and-exact-product-photograph",
+      "notes": "Unsoldered pad IO18, exact source cylinder axis. Source CAD radius0.7500005 mm; not a populated header or a certified mating standard. Back-facing accessible observation frame."
+    },
+    {
+      "id": "pad-right-7",
+      "type": "plated-through-hole",
+      "parentPart": "cad-part-000",
+      "positionMm": [
+        7.7774915,
+        -6.693689,
+        -0.4
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "t-qt-pinmap.jpg"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-cad-and-exact-product-photograph",
+      "notes": "Unsoldered pad IO48, exact source cylinder axis. Source CAD radius0.7500005 mm; not a populated header or a certified mating standard. Back-facing accessible observation frame."
+    },
+    {
+      "id": "battery-pad-1",
+      "type": "battery-solder-pad",
+      "parentPart": "cad-part-000",
+      "positionMm": [
+        8.0321085,
+        -12.155,
+        -0.4
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "t-qt-pinmap.jpg"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-cad-and-exact-product-photograph",
+      "notes": "Official battery solder-pad region; exact source cylinder axis. Positive/negative identity not promoted until independent pin-order inspection."
+    },
+    {
+      "id": "battery-pad-2",
+      "type": "battery-solder-pad",
+      "parentPart": "cad-part-000",
+      "positionMm": [
+        6.8881085,
+        -14.11,
+        -0.4
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "t-qt-pinmap.jpg"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer-cad-and-exact-product-photograph",
+      "notes": "Official battery solder-pad region; exact source cylinder axis. Positive/negative identity not promoted until independent pin-order inspection."
+    }
+  ]
 }

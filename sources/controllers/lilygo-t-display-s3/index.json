@@ -30,7 +30,8 @@
     {
       "title": "LILYGO 官方仓库说明",
       "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3/1cc41eb1c76b2f3215130a3dd64e7138ce00b482/README.md",
-      "checkedAt": "2026-10-28"
+      "checkedAt": "2026-10-28",
+      "id": "t-display-s3-readme.md"
     },
     {
       "title": "LILYGO 官方固件说明",
@@ -40,6 +41,24 @@
     {
       "title": "官方原理图",
       "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3/1cc41eb1c76b2f3215130a3dd64e7138ce00b482/schematic/T_Display_S3.pdf",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "photo-c232e8c014c2",
+      "title": "LILYGO exact-product source · photo-c232e8c014c2",
+      "url": "https://wiki.lilygo.cc/products/t-display-series/t-display-s3/index/image/t-display-s3-2.jpg",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "photo-fc295b2ace9c",
+      "title": "LILYGO exact-product source · photo-fc295b2ace9c",
+      "url": "https://wiki.lilygo.cc/products/t-display-series/t-display-s3/index/image/t-display-s3-1.jpg",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "source-df95d3c84b5f",
+      "title": "LILYGO manufacturer CAD · source-df95d3c84b5f",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3/1cc41eb1c76b2f3215130a3dd64e7138ce00b482/dimensions/t-display-s3-full.stp",
       "checkedAt": "2026-10-28"
     }
   ],
