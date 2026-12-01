@@ -583,6 +583,16 @@
       }
     },
     {
+      "path": "web/platform/assets/lilygo-t-display-amoled-lite/geometry.bin",
+      "sha256": "d1678efadf1b24a055c80c22e350b8022e0d4e1796f3f4aa35f37abeccf158d8",
+      "bytes": 52992,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/d1/d1678efadf1b24a055c80c22e350b8022e0d4e1796f3f4aa35f37abeccf158d8.bin"
+      }
+    },
+    {
       "path": "web/platform/assets/lilygo-t-display-amoled-lite/model-plan.json",
       "sha256": "aed5662b4efa1920e4e18bab03a015f7c61d59f9e1d1b7a9c83db22b9cec678f",
       "bytes": 18256,

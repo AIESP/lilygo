@@ -1,28 +1,71 @@
 {
   "productId": "lilygo-t-display-amoled-lite",
-  "modelSha256": "1938da17bc2f0249c13df005656c79c36a59093a4681a31dd68fadc5efe7fd1a",
-  "geometrySha256": "d1678efadf1b24a055c80c22e350b8022e0d4e1796f3f4aa35f37abeccf158d8",
-  "storedGeometrySha256": "d1678efadf1b24a055c80c22e350b8022e0d4e1796f3f4aa35f37abeccf158d8",
-  "storedGeometryBytes": 52992,
-  "expandedGeometryBytes": 52992,
-  "binaryCompression": "none",
-  "mode": "photo-derived",
-  "partCount": 4,
-  "triangleCount": 736,
-  "maxFloat32ExportErrorMm": 3.777292960194245e-06,
+  "modelSha256": "2cc9012f78a9d1588eeed85a5182f2f26dd2dee4e34b80a4c8cc56b144b3fce0",
+  "geometrySha256": "47fa8c6b337c0778581e5405149edf7e49686e8b4bb574cd4169df9b71ef2ca4",
+  "storedGeometrySha256": "a2d3cd2a0bb2c974175a0de54ed6e6411d196fe5c11380ad19c978b2fcbca8c6",
+  "storedGeometryBytes": 6303025,
+  "expandedGeometryBytes": 31016592,
+  "binaryCompression": "gzip",
+  "mode": "manufacturer-native-board-and-qualified-display-carrier-reconstruction",
+  "partCount": 33,
+  "triangleCount": 430786,
   "geometryBoundsMm": [
     [
-      -30.0,
-      -38.05647659301758,
-      -3.3667774200439453
+      -27.28335952758789,
+      -13.714950561523438,
+      -4.166721820831299
     ],
     [
-      84.5,
-      27.85714340209961,
-      3.3667774200439453
+      26.100000381469727,
+      13.649140357971191,
+      5.800000190734863
     ]
   ],
   "exportPassed": true,
   "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
-  "runtimeValidation": false
+  "runtimeValidation": false,
+  "finiteCoordinates": true,
+  "finiteBounds": true,
+  "partByteRangesCoverBinaryExactly": true,
+  "maxStoredNormalLengthError": 5.960464477539063e-08,
+  "historicalBuildChecks": [
+    {
+      "fileSha256": "e65b0cc5c5df3f59d5d3deeaab7b546b902c4526736c834cc3fe5e7f25bcad48",
+      "record": {
+        "productId": "lilygo-t-display-amoled-lite",
+        "modelSha256": "1938da17bc2f0249c13df005656c79c36a59093a4681a31dd68fadc5efe7fd1a",
+        "geometrySha256": "d1678efadf1b24a055c80c22e350b8022e0d4e1796f3f4aa35f37abeccf158d8",
+        "storedGeometrySha256": "d1678efadf1b24a055c80c22e350b8022e0d4e1796f3f4aa35f37abeccf158d8",
+        "storedGeometryBytes": 52992,
+        "expandedGeometryBytes": 52992,
+        "binaryCompression": "none",
+        "mode": "photo-derived",
+        "partCount": 4,
+        "triangleCount": 736,
+        "maxFloat32ExportErrorMm": 3.777292960194245e-06,
+        "geometryBoundsMm": [
+          [
+            -30.0,
+            -38.05647659301758,
+            -3.3667774200439453
+          ],
+          [
+            84.5,
+            27.85714340209961,
+            3.3667774200439453
+          ]
+        ],
+        "exportPassed": true,
+        "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
+        "runtimeValidation": false
+      }
+    }
+  ],
+  "currentCheckScope": "Exact final18 model/binary bytes, finite stored vertices/normals, per-part ranges and bounds only. No new source export error, precision, analytic fit, optical/electrical or firmware validation.",
+  "rebindEvidence": {
+    "basis": "read-only frozen17→18 final asset byte recalculation",
+    "beforeMainCommit": "507eaff0abb22a9c450703c942b023629214e49a",
+    "reboundAt": "2026-12-01T20:02:10.206609Z",
+    "oldFloat32ErrorHistoricalOnly": true
+  }
 }

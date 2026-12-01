@@ -8,7 +8,7 @@
   "summarySourceIds": [
     "spark-product-catalog"
   ],
-  "updatedAt": "2026-11-23T03:32:34Z",
+  "updatedAt": "2026-12-01T20:02:10.206609Z",
   "hardwareRevision": "source-defined board; see selected scope",
   "identity": {
     "manufacturer": "LILYGO",
@@ -163,6 +163,93 @@
         "official-factory-bin"
       ],
       "notes": "厂家固件表明确列出 AMOLED Lite、原版 T-Display-S3 AMOLED、AMOLED Plus 和 T4-S3 共用同一份出厂测试镜像。"
+    },
+    {
+      "id": "derived-model-stage18-binding",
+      "label": "派生模型及原生板来源复核",
+      "value": {
+        "modelSha256": "2cc9012f78a9d1588eeed85a5182f2f26dd2dee4e34b80a4c8cc56b144b3fce0",
+        "storedBinary": "geometry.bin.gz",
+        "storedBinarySha256": "a2d3cd2a0bb2c974175a0de54ed6e6411d196fe5c11380ad19c978b2fcbca8c6",
+        "expandedBinarySha256": "47fa8c6b337c0778581e5405149edf7e49686e8b4bb574cd4169df9b71ef2ca4",
+        "partCount": 33,
+        "triangleCount": 430786,
+        "nativeSourceEntities": 1237,
+        "nativeNondegenerateTriangles": 416108,
+        "copperPadVisuals": 24,
+        "factoryManufacturingCertified": false
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "amoled-lite-manufacturer-native-cad",
+        "amoled-lite-board-dwg",
+        "lilygo-t-display-amoled-lite-official-photo-0"
+      ],
+      "method": "读取冻结stage17→18派生model.json与geometry.bin.gz，独立重算SHA、有限坐标、部件字节范围、包围盒与计数；1237原生实体有效三角按固定刚性变换保留。文件hash属于本地派生产物，不是厂家下载hash。",
+      "notes": "原始厂商下载记录及assets保持原身份。399个零面积导出退化三角单列；简化2mm旧板和重复PMMA参考体未沿用。原生CAD版次不能推定当前所有量产实物版次；原生CAD有效不等于导出网格闭合或制造精度认证。"
+    },
+    {
+      "id": "derived-visual-ports-stage18",
+      "label": "7组真实承载件视觉锚点草稿",
+      "value": {
+        "anchorIds": [
+          "usb-c",
+          "uart-sh4",
+          "i2c-sh4",
+          "battery-1-25-2p",
+          "antenna-micro-coax",
+          "gpio-pad-row-x-low-12p",
+          "gpio-pad-row-x-high-12p"
+        ],
+        "anchorCount": 7,
+        "allAllowConnections": false,
+        "scope": "visual-location-only",
+        "pcbThroughHolesKeptOpen": 24,
+        "pin1AndMatingCertified": false,
+        "electricalOrFirmwareValidationAdded": false
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "amoled-lite-manufacturer-native-cad",
+        "amoled-lite-board-dwg",
+        "amoled-lite-schematic",
+        "amoled-lite-store-image-0",
+        "amoled-lite-store-image-9",
+        "amoled-lite-readme-primary"
+      ],
+      "method": "按原生USB/双SH/1.25-2P电池/IPEX金属或壳体面与DWG两排各12孔铜环定位；局部毫米架与承载件/装配刚性变换独立核对，有限相机84构图/708射线、28组旋转展开映射见冻结18数值证据。",
+      "notes": "厂家清晰技术图确认UART与I2C身份，未核实针序/VCC细节/真实插入插合不补猜。铜环为两面零厚度视觉外观，实际铜厚未知，24孔保持贯通。视觉定位不进入物理连接注册表，未新增SD、路由、电气或完整固件能力。"
+    },
+    {
+      "id": "derived-display-carrier-stage17",
+      "label": "实际显示盖板与承载面重建草稿",
+      "value": {
+        "canonicalAaSizeMm": [
+          33.12,
+          17.46
+        ],
+        "logicalFrame": [
+          368,
+          194
+        ],
+        "tpFrontZMm": 5,
+        "nativePmmaRimZMm": 5.8,
+        "sourceRecessMm": 0.8,
+        "derivedGlassPocketClearanceMm": 0.05,
+        "cornerRadiusEstimateMm": 3,
+        "foamAdhesiveEstimated": true,
+        "missingFactoryOpticalAndMechanicalCalibration": true
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "amoled-lite-manufacturer-native-cad",
+        "amoled-lite-store-primary",
+        "amoled-lite-readme-primary",
+        "lilygo-t-display-amoled-lite-official-photo-0"
+      ],
+      "method": "厂家AA17.46×33.12经统一Z−90转换为横向33.12×17.46；原生TP/PMMA深度与准确型号照片比对。修正两源方角、PMMA玻璃及二极管内避让，补真实台阶与TP背面间胶层；25AA/3承托/128封边/4展开复位见冻结17/18。",
+      "uncertainty": "两源方角参照另外两原生R3角及实照补R3±.5；AA像素注册与R1.9±.3为照片估算，.05避让、.048封边和.92/.12胶层材料/厚度不作OEM制造认证。",
+      "notes": "去掉机外debug panel，真实TP/PMMA内承载LIVE。原商店RM67162与固定README/原理图SH8501冲突保留；当前SH8501、368×194、GPIO0/21与触控未实现状态不变，物理TP/CHSC5816未因软件未适配而删除。无光学/电气/完整工厂固件/实机通过结论。"
     }
   ],
   "revisions": [],
@@ -342,6 +429,92 @@
       "sha256": "3491b7a5cb1e27b96c6fd3d086f5cca75ba1b8a1fd19ab78cb096ac35bca2a6e",
       "bytes": 2762448,
       "archiveName": "3491b7a5cb1e27b96c6fd3d086f5cca75ba1b8a1fd19ab78cb096ac35bca2a6e.bin"
+    },
+    {
+      "id": "amoled-lite-board-dwg",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/dimensions/T-Display-AMOLED-Lite.DWG",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/dimensions/T-Display-AMOLED-Lite.DWG",
+      "sha256": "0aba9f3b60c53bc2cf0ac797b8b24cd9b3b8ea12c029668944d5ee689d114787",
+      "bytes": 98882,
+      "mediaType": "image/vnd.dwg",
+      "title": "amoled-lite-board-dwg",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "board.dwg",
+      "fetchedAt": "2026-12-01T16:58:14.648291Z"
+    },
+    {
+      "id": "amoled-lite-manufacturer-native-cad",
+      "url": "https://github.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/blob/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/dimensions/T-Display-AMOLED-Lite-PCB-3D.7z",
+      "sha256": "9bf2122663c0a3ed0c1cdb7d3664b5f7d918b307d876030135dec4df508b46de",
+      "bytes": 2033367,
+      "title": "amoled-lite-manufacturer-native-cad",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "native-pcb.7z",
+      "fetchedAt": "2026-12-01T16:58:15.644716Z"
+    },
+    {
+      "id": "amoled-lite-readme-primary",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/README.MD",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/README.MD",
+      "sha256": "ba6342e4853fa969f9e73bb2f1092aed45243481142698caf4338609e4c0cdd7",
+      "bytes": 28310,
+      "mediaType": "text/plain; charset=utf-8",
+      "title": "amoled-lite-readme-primary",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "amoled-lite-source-original-README.MD",
+      "fetchedAt": "2026-12-01T16:58:14.211822Z",
+      "notes": "原始README.MD下载内容与hash保持；实际留存原件备份名为amoled-lite-source-original-README.MD。归一化README是另一个明确派生副本，不替代本下载身份。"
+    },
+    {
+      "id": "amoled-lite-schematic",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/schematic/T-Display_AMOLED-Lite.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/schematic/T-Display_AMOLED-Lite.pdf",
+      "sha256": "3660881df7844a145b7f773fdb41f27679ddb1bce49a95d0122d8b9b014a01ca",
+      "bytes": 417259,
+      "mediaType": "application/octet-stream",
+      "title": "amoled-lite-schematic",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "schematic.pdf",
+      "fetchedAt": "2026-12-01T16:58:15.185388Z"
+    },
+    {
+      "id": "amoled-lite-store-image-0",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISPLAY_5_d6379981-9789-4858-867d-2780cc7258d9.jpg?v=1692691845",
+      "sha256": "40380dfae2e0ecbd5f718ff94b2df484aac317807209db13159fb68e31a343dc",
+      "bytes": 81823,
+      "mediaType": "image/jpeg",
+      "title": "amoled-lite-store-image-0",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "store-image-0.jpg",
+      "fetchedAt": "2026-12-01T16:59:42.113853Z"
+    },
+    {
+      "id": "amoled-lite-store-image-9",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display-AMOLED-Lite_600x600.jpg?v=1695089736",
+      "sha256": "12f0dff25e81cdc82e798d5b9cfe95a0d86c92f954d3edd0e16e63b488b67d50",
+      "bytes": 97160,
+      "mediaType": "image/jpeg",
+      "title": "amoled-lite-store-image-9",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "store-image-9.jpg",
+      "fetchedAt": "2026-12-01T16:59:47.738118Z"
+    },
+    {
+      "id": "amoled-lite-store-primary",
+      "url": "https://lilygo.cc/products/t-display-amoled-lite.js",
+      "sha256": "cf25e5a6e2c62d5770b683e0a405b288ed9a81ddbfddb638f50cebda31cdcba9",
+      "bytes": 9882,
+      "title": "amoled-lite-store-primary",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "store.json",
+      "fetchedAt": "2026-12-01T16:58:15.643706Z"
     }
   ],
   "assets": [
@@ -393,7 +566,7 @@
       "sourceIds": [
         "spark-product-catalog"
       ],
-      "notes": "已建立可检查的模型；来源、估算和缺失结构见 modelReview。调试占位的尺寸不代表实物尺寸。"
+      "notes": "原生板、实际TP/PMMA承载与7组视觉口位置已形成派生草稿证据，见facts；具体量产版次、隐蔽材料、针序/插合、制造与光学校准仍未知。"
     },
     {
       "id": "runtime",
@@ -435,11 +608,11 @@
       "type": "source-derived",
       "url": "./assets/lilygo-t-display-amoled-lite/model.json",
       "status": "partial",
-      "basis": "photo-derived",
-      "mode": "photo-derived",
-      "notes": "官方多视图照片轮廓粗模；厚度、绝对尺度及实体屏幕位置未标定。"
+      "basis": "manufacturer-native-board-and-qualified-display-carrier-reconstruction",
+      "mode": "source-derived",
+      "notes": "原生详细PCB及TP/PMMA真实承载重建，7组仅视觉接口锚点草稿；源穿插/方角按准确型号照片与CAD明确派生修正，胶层/封边/注册为估算。文件绑定与局限见合法facts，非制造或固件认证。"
     },
-    "mode": "photo-derived",
+    "mode": "source-derived",
     "sourceIds": [
       "official-store-shopify-1",
       "official-wiki-t-display-amoled-lite",
@@ -448,7 +621,14 @@
       "lilygo-t-display-amoled-lite-official-photo-2",
       "amoled-src-lilygo_amoled-cpp",
       "amoled-src-lilygo_amoled-h",
-      "amoled-src-initsequence-cpp"
+      "amoled-src-initsequence-cpp",
+      "amoled-lite-board-dwg",
+      "amoled-lite-manufacturer-native-cad",
+      "amoled-lite-readme-primary",
+      "amoled-lite-schematic",
+      "amoled-lite-store-image-0",
+      "amoled-lite-store-image-9",
+      "amoled-lite-store-primary"
     ],
     "displayHint": {
       "width": 368,
