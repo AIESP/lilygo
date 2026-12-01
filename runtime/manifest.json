@@ -2870,33 +2870,72 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3-pro-external/build-check.json",
-      "sha256": "b381301986d91f6bf92e7149b0c4ebea629fc7dd0cbfdd9a14adabded0afb60f",
-      "bytes": 878,
+      "sha256": "d09242645395253a311c267609fe28fbf8af2a958a74eed3cfee061ce107c3da",
+      "bytes": 2727,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-display-s3-pro-external/build-check.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "b381301986d91f6bf92e7149b0c4ebea629fc7dd0cbfdd9a14adabded0afb60f",
+        "bytes": 878,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3-pro-external/geometry.bin",
-      "sha256": "a3b651f7f37b880de6f3063f7bda7d0e598bc60d004a2c29823196d28dec646b",
-      "bytes": 67104,
+      "sha256": "54e3fd1ff4879c894ec65de8cee74f20a304871cfe4db8804c6f44832adb7a72",
+      "bytes": 4546296,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "objects/a3/a3b651f7f37b880de6f3063f7bda7d0e598bc60d004a2c29823196d28dec646b.bin"
-      }
+        "path": "objects/54/54e3fd1ff4879c894ec65de8cee74f20a304871cfe4db8804c6f44832adb7a72.bin"
+      },
+      "migrationSource": {
+        "sha256": "a3b651f7f37b880de6f3063f7bda7d0e598bc60d004a2c29823196d28dec646b",
+        "bytes": 67104,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3-pro-external/model.json",
-      "sha256": "98e96a849377da18e680852eaf5efbf3056b0fe0f9bacf2e551524b35805fb7d",
-      "bytes": 21223,
+      "sha256": "74f60d5a2da9b80d6125339cf66ef50ba58df4a50bc7ed902dc38dbc0f67adaf",
+      "bytes": 311298,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-display-s3-pro-external/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "98e96a849377da18e680852eaf5efbf3056b0fe0f9bacf2e551524b35805fb7d",
+        "bytes": 21223,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3-pro-external/reference-0.jpg",
@@ -2930,33 +2969,72 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3-pro-lr1121/build-check.json",
-      "sha256": "dc1fe9e0c3c47c952814552223b9a73c929ad43bd762a09123ecdf9dd1520232",
-      "bytes": 875,
+      "sha256": "627decbfd4d6b1cb0758fcd24879f4f07590f4f6233d1e032fda87fa1bec6833",
+      "bytes": 2733,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-display-s3-pro-lr1121/build-check.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "dc1fe9e0c3c47c952814552223b9a73c929ad43bd762a09123ecdf9dd1520232",
+        "bytes": 875,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3-pro-lr1121/geometry.bin",
-      "sha256": "2bf54a18bb34d016c24abc20e352bf1a4dfb37bcbedacd824472fe3ca46753f3",
-      "bytes": 66240,
+      "sha256": "bc12627ff4b6280f61f07708d0a000f4398649dd80c9949a83b30644e545abf4",
+      "bytes": 5970456,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "objects/2b/2bf54a18bb34d016c24abc20e352bf1a4dfb37bcbedacd824472fe3ca46753f3.bin"
-      }
+        "path": "objects/bc/bc12627ff4b6280f61f07708d0a000f4398649dd80c9949a83b30644e545abf4.bin"
+      },
+      "migrationSource": {
+        "sha256": "2bf54a18bb34d016c24abc20e352bf1a4dfb37bcbedacd824472fe3ca46753f3",
+        "bytes": 66240,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3-pro-lr1121/model.json",
-      "sha256": "1af5909aea1f7db4d093f930160d4bd310082ac22c5fc7777b2b39d8405c8d42",
-      "bytes": 23316,
+      "sha256": "b6bc4867a92a301609059ea2df521730ce3fc71621b77536e16c46b36f5e2820",
+      "bytes": 104148,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-display-s3-pro-lr1121/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "1af5909aea1f7db4d093f930160d4bd310082ac22c5fc7777b2b39d8405c8d42",
+        "bytes": 23316,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3-pro-lr1121/reference-0.jpg",
@@ -2990,33 +3068,72 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3-pro/build-check.json",
-      "sha256": "bb3ba9b13dd1f5ebbffeab8d7ebe6059d283a4611e743d21ca68f92944fa3a24",
-      "bytes": 869,
+      "sha256": "9a44531cae2eda66217c3465006219aaf616e702c142c6e3e9644678c5d84cf1",
+      "bytes": 2681,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-display-s3-pro/build-check.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "bb3ba9b13dd1f5ebbffeab8d7ebe6059d283a4611e743d21ca68f92944fa3a24",
+        "bytes": 869,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3-pro/geometry.bin",
-      "sha256": "c573aa690850d3d913b1c25b5f42c95d72897d9fe657766071845682e7ad6921",
-      "bytes": 66816,
+      "sha256": "67cc14a391c427fd85fb87c079fb266fcb1413e8ea86407a9bfc13ebea083964",
+      "bytes": 4379832,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "objects/c5/c573aa690850d3d913b1c25b5f42c95d72897d9fe657766071845682e7ad6921.bin"
-      }
+        "path": "objects/67/67cc14a391c427fd85fb87c079fb266fcb1413e8ea86407a9bfc13ebea083964.bin"
+      },
+      "migrationSource": {
+        "sha256": "c573aa690850d3d913b1c25b5f42c95d72897d9fe657766071845682e7ad6921",
+        "bytes": 66816,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3-pro/model.json",
-      "sha256": "582cecd2c85f2dcb28ee1c2e457594460e465c311ec37f63cbe017f1e47067d7",
-      "bytes": 22081,
+      "sha256": "8d6af378a8877ac759c098aa8f2432ca9ec7048e3b206f5c1740b6568c3760a3",
+      "bytes": 72545,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-display-s3-pro/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "582cecd2c85f2dcb28ee1c2e457594460e465c311ec37f63cbe017f1e47067d7",
+        "bytes": 22081,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3-pro/reference-0.jpg",
@@ -9105,33 +9222,102 @@
     },
     {
       "path": "web/platform/knowledge/lilygo-t-display-s3-pro-external.json",
-      "sha256": "253faed5525a7b768a981620471fe9581602b73c270536e0d3f91e74e025f1d0",
-      "bytes": 23798,
+      "sha256": "3c4d476890e1207ccd80e953cf0dc60c1c74055cf1820183ff1cea06469c6123",
+      "bytes": 32254,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "knowledge/lilygo-t-display-s3-pro-external.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "253faed5525a7b768a981620471fe9581602b73c270536e0d3f91e74e025f1d0",
+        "bytes": 23798,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        },
+        {
+          "kind": "round04-knowledge-utc-notation-correction",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/knowledge-utc-after.json",
+          "scope": "Normalize exact same UTC instants to existing Z contract, retaining fractional precision, source acquisition hashes/bytes and all facts"
+        },
+        {
+          "kind": "lilygo-source-archive-closure",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/knowledge-final-after.json",
+          "scope": "Source archival closure and separation of derived model facts from original manufacturer assets; runtime and physical acceptance unchanged"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/lilygo-t-display-s3-pro-lr1121.json",
-      "sha256": "e6c385d99b0647d69f235c7c5076e17fe444d4cb0ccbe2392ec109157db256e4",
-      "bytes": 27231,
+      "sha256": "a42399d2391cdbd14f4d664af38516a7fc42a3791252c599fb75ef81a65f6f64",
+      "bytes": 34534,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "knowledge/lilygo-t-display-s3-pro-lr1121.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "e6c385d99b0647d69f235c7c5076e17fe444d4cb0ccbe2392ec109157db256e4",
+        "bytes": 27231,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        },
+        {
+          "kind": "round04-knowledge-utc-notation-correction",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/knowledge-utc-after.json",
+          "scope": "Normalize exact same UTC instants to existing Z contract, retaining fractional precision, source acquisition hashes/bytes and all facts"
+        },
+        {
+          "kind": "lilygo-source-archive-closure",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/knowledge-final-after.json",
+          "scope": "Source archival closure and separation of derived model facts from original manufacturer assets; runtime and physical acceptance unchanged"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/lilygo-t-display-s3-pro.json",
-      "sha256": "f13fb235e57a916591f6514145eb5076b408c554d0e1cf30144d0a78d6e73108",
-      "bytes": 26521,
+      "sha256": "a54729198b07a738ee9dc56dc2aad88686089b5ecef090ff0639dace46ee5627",
+      "bytes": 32659,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "knowledge/lilygo-t-display-s3-pro.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "f13fb235e57a916591f6514145eb5076b408c554d0e1cf30144d0a78d6e73108",
+        "bytes": 26521,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-screen-and-assembly-repair-round04",
+          "sourceBaseCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/adoption.json",
+          "scope": "Source-bound visual/mechanical draft, exact SKU electrical facts with enforced reservations; no added firmware route, full mating or manufacturing certification"
+        },
+        {
+          "kind": "round04-knowledge-utc-notation-correction",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/knowledge-utc-after.json",
+          "scope": "Normalize exact same UTC instants to existing Z contract, retaining fractional precision, source acquisition hashes/bytes and all facts"
+        },
+        {
+          "kind": "lilygo-source-archive-closure",
+          "receipt": "docs/platform/evidence/ports-round04-20261202/knowledge-final-after.json",
+          "scope": "Source archival closure and separation of derived model facts from original manufacturer assets; runtime and physical acceptance unchanged"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/lilygo-t-display-s3.json",
@@ -10224,18 +10410,18 @@
     },
     {
       "path": "controllers/lilygo-t-display-s3-pro-external/index.json",
-      "sha256": "e13a12601714b5c8b5a04a7c3bc06445c62c6af958c2f765b6926444ec499a2f",
-      "bytes": 1330
+      "sha256": "42833e7702a502dae633d927a6a8b80a7e689cb40c3d50fb80fff0916181aa23",
+      "bytes": 4216
     },
     {
       "path": "controllers/lilygo-t-display-s3-pro-lr1121/index.json",
-      "sha256": "9a0f5d6de34051dc239d847d2487adec4877924f695dc860e2ac13a403332dd3",
-      "bytes": 1337
+      "sha256": "bf0587eda32cf60751ab1ea40cf5d0acb904811ab8b059ac36c31fd0c9242a2b",
+      "bytes": 5038
     },
     {
       "path": "controllers/lilygo-t-display-s3-pro/index.json",
-      "sha256": "ec8cb01dc234c450e70436660837e1dc181512376648976fed31a5cd9d13668c",
-      "bytes": 1348
+      "sha256": "ced11b6c3c6c67aaf46541f6c92fcc36d12ff4e68e73331c6b83a484de4a306a",
+      "bytes": 3239
     },
     {
       "path": "controllers/lilygo-t-display-s3/index.json",

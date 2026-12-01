@@ -1,207 +1,1125 @@
 {
   "id": "lilygo-t-display-s3-pro-lr1121",
   "dimensions": {
-    "width": 27.22323049001815,
-    "height": 60.0,
-    "depth": 3.266787658802178,
-    "basis": "photo projection normalized to 60 mm for debugging; absolute scale and depth uncalibrated"
+    "width": 52.98545,
+    "height": 110.6017,
+    "depth": 29,
+    "basis": "Actualnativecaseandhinge-axisregisteredrigidassembly; factory75×36×29body and111/52antennaouterestimatedagreement, ~1mmwidthrange retained."
   },
   "presentation": {
     "bodySizeMm": [
-      101.03573049001815,
-      80.0,
-      3.266787658802178
+      36.09772491455078,
+      75.52859497070312,
+      29
     ],
     "screen": {
       "sizeMm": [
-        20.8125,
-        45.0
+        25.51,
+        55.15
       ],
       "positionMm": [
-        32.01786524500908,
-        1,
-        0.72
+        0,
+        1.6304371643066407,
+        1.16
       ],
       "rotation": [
         0,
         0,
         0
       ],
-      "notes": "Separate live debug panel; physical display location has not been calibrated."
-    }
+      "sourceIds": [
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "s3-pro-panel-family-primary",
+        "lr1121-manufacturer-native-structure"
+      ],
+      "basis": "Actualnativefrontwindow andindependentST7796/222×480productphotos withfamilyAA, not oldwikiAMOLED. Exactpixelregistration/installedpanelpart unverified.",
+      "notes": "Livefront1.16/LCD1.15/cover1.3..1.9/nativeledge1/lip2. LCDbody rawY0 andAArawY1.78 areseparateestimates withnonintersectionevidence, no externaldebugpanel."
+    },
+    "buttons": [
+      {
+        "id": "boot",
+        "shape": "rectangle",
+        "sizeMm": [
+          3.0,
+          3.2
+        ],
+        "positionMm": [
+          -18.655,
+          -21.44956283569336,
+          -3.6
+        ],
+        "rotation": [
+          0,
+          -1.5707963267948966,
+          1.5707963267948966
+        ],
+        "sourceIds": [
+          "lr1121-manufacturer-native-structure",
+          "lr1121-description-image-2"
+        ],
+        "notes": "Nativeactualsidecapface andindependentpinmap; positionestimatewithin cap, existingruntimeGPIOonly."
+      },
+      {
+        "id": "button-2",
+        "shape": "rectangle",
+        "sizeMm": [
+          3.0,
+          3.2
+        ],
+        "positionMm": [
+          18.655,
+          -14.349562835693359,
+          -3.6
+        ],
+        "rotation": [
+          0,
+          1.5707963267948966,
+          1.5707963267948966
+        ],
+        "sourceIds": [
+          "lr1121-manufacturer-native-structure",
+          "lr1121-description-image-2"
+        ],
+        "notes": "Nativeactualsidecapface andindependentpinmap; positionestimatewithin cap, existingruntimeGPIOonly."
+      },
+      {
+        "id": "button-3",
+        "shape": "rectangle",
+        "sizeMm": [
+          3.0,
+          3.2
+        ],
+        "positionMm": [
+          18.655,
+          -21.44956283569336,
+          -3.6
+        ],
+        "rotation": [
+          0,
+          1.5707963267948966,
+          1.5707963267948966
+        ],
+        "sourceIds": [
+          "lr1121-manufacturer-native-structure",
+          "lr1121-description-image-2"
+        ],
+        "notes": "Nativeactualsidecapface andindependentpinmap; positionestimatewithin cap, existingruntimeGPIOonly."
+      }
+    ],
+    "inspectionGroups": [
+      {
+        "id": "rear-enclosure",
+        "parts": [
+          "native-rear-enclosure",
+          "rear-printed-source-photo",
+          "native-positive-x-antenna-body",
+          "native-positive-x-antenna-lid",
+          "native-negative-x-antenna-body",
+          "native-negative-x-antenna-lid",
+          "antenna-hinge-fastener--1",
+          "antenna-hinge-fastener-1",
+          "tripod-brass-insert"
+        ],
+        "offsetMm": [
+          40,
+          0,
+          -24
+        ],
+        "sourceIds": [
+          "lr1121-manufacturer-native-structure",
+          "lilygo-t-display-s3-pro-lr1121-official-photo-0"
+        ],
+        "notes": "Actualrearcasebearer andsourceaxis-registeredantennaassemblies/fasteners/tripod move together; observationoffsetnotcertifieddisassemblypath."
+      },
+      {
+        "id": "middle-frame",
+        "parts": [
+          "native-middle-frame",
+          "end-gpio-9p-visible-face",
+          "end-gpio-contact-0",
+          "end-gpio-contact-1",
+          "end-gpio-contact-2",
+          "end-gpio-contact-3",
+          "end-gpio-contact-4",
+          "end-gpio-contact-5",
+          "end-gpio-contact-6",
+          "end-gpio-contact-7",
+          "end-gpio-contact-8"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -12
+        ],
+        "sourceIds": [
+          "lr1121-manufacturer-native-structure"
+        ],
+        "notes": "Nativeprotectivecarrier retainedalltriangles; hiddenelectronics notsupplied."
+      },
+      {
+        "id": "cover",
+        "parts": [
+          "front-touch-cover-glass",
+          "cover-black-mask",
+          "front-glass-edge-gasket",
+          "cover-bearing-gasket",
+          "front-home-ring-mark"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          25
+        ],
+        "sourceIds": [
+          "lr1121-manufacturer-native-structure",
+          "lilygo-t-display-s3-pro-lr1121-official-photo-0"
+        ],
+        "notes": "Cover/tape/supportobserved together."
+      },
+      {
+        "id": "display",
+        "parts": [
+          "lcd-family-module",
+          "live-display",
+          "lcd-cover-edge-bond"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          12
+        ],
+        "sourceIds": [
+          "lr1121-manufacturer-native-structure",
+          "s3-pro-panel-family-primary"
+        ],
+        "notes": "Display/live relativepositions preserved."
+      },
+      {
+        "id": "main-board-and-bottom-sockets",
+        "parts": [
+          "pcb-main",
+          "pcb-service-pads-front",
+          "pcb-service-pads-back",
+          "usb-c-native",
+          "usb-c-tongue",
+          "usb-c-rear",
+          "qwiic-left-housing",
+          "qwiic-left-contact-0",
+          "qwiic-left-contact-1",
+          "qwiic-left-contact-2",
+          "qwiic-left-contact-3",
+          "qwiic-right-housing",
+          "qwiic-right-contact-0",
+          "qwiic-right-contact-1",
+          "qwiic-right-contact-2",
+          "qwiic-right-contact-3",
+          "micro-sd-front-shell"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -6
+        ],
+        "sourceIds": [
+          "lr1121-manufacturer-native-structure",
+          "s3-pro-board",
+          "lilygo-t-display-s3-pro-lr1121-official-photo-0"
+        ],
+        "notes": "Recoveredmainboard/bottomsocketfootprints shareobservationoffset. Exactcomponentmounts andbackplateinterconnect remainunverified."
+      }
+    ]
   },
   "derivedParts": [
     {
-      "id": "pcb-main",
-      "kind": "pcb-placeholder",
-      "basis": "unknown; display spacing only",
+      "id": "rear-printed-source-photo",
+      "kind": "photo-surface",
+      "texture": "reference-0.jpg",
       "sourceIds": [
-        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
-        "lilygo-t-display-s3-pro-lr1121-official-photo-1",
-        "lilygo-t-display-s3-pro-lr1121-official-photo-2"
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0"
       ],
-      "color": "#536066",
+      "basis": "Unchangedmanufacturerrearprintprojection ontoactualnativeflatback; nativecountersunk/throughholes clipped. Labelsnotnew runtimefunctions.",
       "geometry": {
-        "sizeMm": [
-          18.511796733212343,
-          40.800000000000004,
-          0.3
+        "outlineMm": [
+          [
+            15.193722171044495,
+            36.29500451892298
+          ],
+          [
+            16.71193713851104,
+            34.76699167212276
+          ],
+          [
+            16.713742808728227,
+            34.766338604064266
+          ],
+          [
+            16.713742808728227,
+            21.48211267804182
+          ],
+          [
+            16.712099194439833,
+            21.095088868236658
+          ],
+          [
+            17.265917609857546,
+            21.095088868236658
+          ],
+          [
+            17.271083131858017,
+            21.09685300640801
+          ],
+          [
+            17.27390526941861,
+            21.094123301670034
+          ],
+          [
+            17.27390526941861,
+            8.041194502145693
+          ],
+          [
+            17.273039161522718,
+            7.894474686220191
+          ],
+          [
+            17.27215767720355,
+            7.621583461761475
+          ],
+          [
+            17.271584870811903,
+            7.620112957965458
+          ],
+          [
+            17.270382461225566,
+            7.619274752132769
+          ],
+          [
+            17.21809977212269,
+            7.6014310037651835
+          ],
+          [
+            15.890313867261568,
+            7.212802807098745
+          ],
+          [
+            15.890313867261568,
+            -19.074038914250053
+          ],
+          [
+            15.890313867261568,
+            -20.184375624736788
+          ],
+          [
+            17.21809977212269,
+            -20.573002449230273
+          ],
+          [
+            17.27052404620782,
+            -20.590362471996517
+          ],
+          [
+            17.272166342406972,
+            -20.593154907226562
+          ],
+          [
+            17.272166342406972,
+            -29.301032011250744
+          ],
+          [
+            17.272166342406972,
+            -29.40456199645996
+          ],
+          [
+            17.26519442272609,
+            -29.430581628031863
+          ],
+          [
+            16.707550546814108,
+            -31.51350615552381
+          ],
+          [
+            16.68850285733356,
+            -31.53255382259389
+          ],
+          [
+            15.15895282081521,
+            -33.062107628988564
+          ],
+          [
+            15.132933200448544,
+            -33.06907957107992
+          ],
+          [
+            13.050000190734863,
+            -33.62673098674455
+          ],
+          [
+            8.631616545411163,
+            -33.62673098674455
+          ],
+          [
+            8.579085350036621,
+            -33.62672612101274
+          ],
+          [
+            8.576957254705837,
+            -33.625400266716596
+          ],
+          [
+            8.099717821610978,
+            -32.725744992381514
+          ],
+          [
+            8.09390638164413,
+            -32.71840037353897
+          ],
+          [
+            -7.617701847781266,
+            -32.71840037353897
+          ],
+          [
+            -8.093904454752659,
+            -32.718399240073396
+          ],
+          [
+            -8.562274298747283,
+            -33.60133424348815
+          ],
+          [
+            -8.57658457639765,
+            -33.625597925773555
+          ],
+          [
+            -8.579085350036621,
+            -33.62673098674455
+          ],
+          [
+            -12.997468995360322,
+            -33.62673098674455
+          ],
+          [
+            -13.050000190734863,
+            -33.62673098674455
+          ],
+          [
+            -13.07601981110153,
+            -33.61975904465319
+          ],
+          [
+            -15.15895282081521,
+            -33.062107628988564
+          ],
+          [
+            -15.17800051029576,
+            -33.04305996191849
+          ],
+          [
+            -16.707550546814108,
+            -31.51350615552381
+          ],
+          [
+            -16.71452246649499,
+            -31.487486523951908
+          ],
+          [
+            -17.272166342406972,
+            -29.40456199645996
+          ],
+          [
+            -17.272166342406972,
+            -20.69668489243578
+          ],
+          [
+            -17.27215767720355,
+            -20.593154907226562
+          ],
+          [
+            -17.271584870811903,
+            -20.59168441406364
+          ],
+          [
+            -17.270382461225566,
+            -20.590846197597855
+          ],
+          [
+            -17.21809977212269,
+            -20.573002449230273
+          ],
+          [
+            -15.890313867261568,
+            -20.184375624736788
+          ],
+          [
+            -15.890313867261568,
+            6.102466096612012
+          ],
+          [
+            -15.890313867261568,
+            7.212802807098745
+          ],
+          [
+            -17.21809977212269,
+            7.6014310037651835
+          ],
+          [
+            -17.27052404620782,
+            7.6187910190087855
+          ],
+          [
+            -17.272166342406972,
+            7.621583461761475
+          ],
+          [
+            -17.272166342406972,
+            20.934444135754525
+          ],
+          [
+            -17.2738777987143,
+            21.094114184486784
+          ],
+          [
+            -17.271074103086235,
+            21.09682620417756
+          ],
+          [
+            -16.72774082086808,
+            21.09682620417756
+          ],
+          [
+            -16.722123466624204,
+            21.096053376172758
+          ],
+          [
+            -16.712098984813807,
+            21.095089077862685
+          ],
+          [
+            -16.712098984813807,
+            34.618073657846665
+          ],
+          [
+            -16.713961644798157,
+            34.76635807158377
+          ],
+          [
+            -16.711959743831592,
+            34.76700210047024
+          ],
+          [
+            -16.692907218357572,
+            34.78628128222876
+          ],
+          [
+            -15.95242339820035,
+            35.729877556570415
+          ],
+          [
+            -14.703108060790893,
+            36.550082008909285
+          ],
+          [
+            -14.676934614956966,
+            36.55714309985098
+          ],
+          [
+            -13.050000190734863,
+            36.88760291877252
+          ],
+          [
+            -8.631616545411164,
+            36.88760291877252
+          ],
+          [
+            -8.579085350036621,
+            36.88759805288855
+          ],
+          [
+            -8.576957254705837,
+            36.88627219717716
+          ],
+          [
+            -8.099717821610978,
+            35.986616922842074
+          ],
+          [
+            -8.09390638164413,
+            35.97927237409255
+          ],
+          [
+            7.617701847781262,
+            35.97927237409255
+          ],
+          [
+            8.093904454752659,
+            35.979271240626986
+          ],
+          [
+            8.562274298747283,
+            36.86220624404174
+          ],
+          [
+            8.57658457639765,
+            36.88646987028718
+          ],
+          [
+            8.579085350036621,
+            36.88760291877252
+          ],
+          [
+            12.99746899536032,
+            36.88760291877252
+          ],
+          [
+            13.050000190734863,
+            36.88760291877252
+          ],
+          [
+            13.076173009075625,
+            36.880542186398344
+          ],
+          [
+            15.175271248472113,
+            36.31371112188165
+          ]
+        ],
+        "holesMm": [
+          [
+            [
+              9.477197122573852,
+              35.900467655181885
+            ],
+            [
+              9.478202016830444,
+              35.90118906402588
+            ],
+            [
+              10.705191877365111,
+              35.906166076660156
+            ],
+            [
+              10.706420094490051,
+              35.90616109466553
+            ],
+            [
+              11.710308504104614,
+              35.18547365951538
+            ],
+            [
+              11.71130341720581,
+              35.184749908447266
+            ],
+            [
+              12.000517964363098,
+              34.622530403137205
+            ],
+            [
+              12.099617107391357,
+              34.001615684509275
+            ],
+            [
+              12.100000381469727,
+              34.00043869018555
+            ],
+            [
+              11.717109577178956,
+              32.82461754989624
+            ],
+            [
+              11.717010378837585,
+              32.82399600982666
+            ],
+            [
+              11.716720874786377,
+              32.82343322753906
+            ],
+            [
+              10.722802686691285,
+              32.10040972137451
+            ],
+            [
+              10.721797793388367,
+              32.099688316345215
+            ],
+            [
+              9.494808885574342,
+              32.09471130371094
+            ],
+            [
+              9.493580667495728,
+              32.094716285705566
+            ],
+            [
+              8.489691305160523,
+              32.815399909973145
+            ],
+            [
+              8.488696393013,
+              32.81612365722656
+            ],
+            [
+              8.199481845855713,
+              33.37834316253662
+            ],
+            [
+              8.100383655548097,
+              33.99926169204712
+            ],
+            [
+              8.100000381469727,
+              34.00043869018555
+            ],
+            [
+              8.482891185760497,
+              35.17625601959229
+            ],
+            [
+              8.482990383148193,
+              35.17687755584717
+            ],
+            [
+              8.483279887199402,
+              35.177440338134765
+            ]
+          ],
+          [
+            [
+              -11.717109577178956,
+              35.17625601959229
+            ],
+            [
+              -11.717010378837585,
+              35.17687755584717
+            ],
+            [
+              -11.716720874786377,
+              35.177440338134765
+            ],
+            [
+              -10.722802686691285,
+              35.900467655181885
+            ],
+            [
+              -10.721797793388367,
+              35.90118906402588
+            ],
+            [
+              -9.494808885574342,
+              35.906166076660156
+            ],
+            [
+              -9.493580667495728,
+              35.90616109466553
+            ],
+            [
+              -8.489691305160523,
+              35.18547365951538
+            ],
+            [
+              -8.488696393013,
+              35.184749908447266
+            ],
+            [
+              -8.199481845855713,
+              34.622530403137205
+            ],
+            [
+              -8.100383655548097,
+              34.001615684509275
+            ],
+            [
+              -8.100000381469727,
+              34.00043869018555
+            ],
+            [
+              -8.482891185760497,
+              32.82461754989624
+            ],
+            [
+              -8.482990383148193,
+              32.82399600982666
+            ],
+            [
+              -8.483279887199402,
+              32.82343322753906
+            ],
+            [
+              -9.477197122573852,
+              32.10040972137451
+            ],
+            [
+              -9.478202016830444,
+              32.099688316345215
+            ],
+            [
+              -10.705191877365111,
+              32.09471130371094
+            ],
+            [
+              -10.706420094490051,
+              32.094716285705566
+            ],
+            [
+              -11.710308504104614,
+              32.815399909973145
+            ],
+            [
+              -11.71130341720581,
+              32.81612365722656
+            ],
+            [
+              -12.000517964363098,
+              33.37834316253662
+            ],
+            [
+              -12.099617107391357,
+              33.99926169204712
+            ],
+            [
+              -12.100000381469727,
+              34.00043869018555
+            ]
+          ],
+          [
+            [
+              16.617009998321535,
+              -31.326001703262328
+            ],
+            [
+              16.61710919570923,
+              -31.325380165100096
+            ],
+            [
+              17.0,
+              -30.14956283569336
+            ],
+            [
+              16.99961672592163,
+              -30.148385841369628
+            ],
+            [
+              16.90051853561401,
+              -29.527469217300414
+            ],
+            [
+              16.611303035736086,
+              -28.965249711990356
+            ],
+            [
+              16.61030812358856,
+              -28.96452596092224
+            ],
+            [
+              15.606419713973999,
+              -28.24384043121338
+            ],
+            [
+              15.605191495895385,
+              -28.24383544921875
+            ],
+            [
+              14.378201635360718,
+              -28.248812461853028
+            ],
+            [
+              14.377196741104125,
+              -28.249533868789673
+            ],
+            [
+              13.383279505729675,
+              -28.972561185836792
+            ],
+            [
+              13.382990001678467,
+              -28.97312396812439
+            ],
+            [
+              13.38289080429077,
+              -28.973745506286622
+            ],
+            [
+              13.0,
+              -30.14956283569336
+            ],
+            [
+              13.00038327407837,
+              -30.15073983001709
+            ],
+            [
+              13.099481464385986,
+              -30.771656454086305
+            ],
+            [
+              13.388696011543274,
+              -31.333875959396362
+            ],
+            [
+              13.389690923690797,
+              -31.334599710464477
+            ],
+            [
+              14.393580286026001,
+              -32.05528524017334
+            ],
+            [
+              14.394808504104615,
+              -32.05529022216797
+            ],
+            [
+              15.621798364639282,
+              -32.05031320953369
+            ],
+            [
+              15.6228032579422,
+              -32.04959180259705
+            ],
+            [
+              16.61672049331665,
+              -31.326564485549927
+            ]
+          ],
+          [
+            [
+              -13.099481464385986,
+              -29.527469217300414
+            ],
+            [
+              -13.388696011543274,
+              -28.965249711990356
+            ],
+            [
+              -13.389690923690797,
+              -28.96452596092224
+            ],
+            [
+              -14.393580286026001,
+              -28.24384043121338
+            ],
+            [
+              -14.394808504104615,
+              -28.24383544921875
+            ],
+            [
+              -15.621798364639282,
+              -28.248812461853028
+            ],
+            [
+              -15.6228032579422,
+              -28.249533868789673
+            ],
+            [
+              -16.61672049331665,
+              -28.972561185836792
+            ],
+            [
+              -16.617009998321535,
+              -28.97312396812439
+            ],
+            [
+              -16.61710919570923,
+              -28.973745506286622
+            ],
+            [
+              -17.0,
+              -30.14956283569336
+            ],
+            [
+              -16.99961672592163,
+              -30.15073983001709
+            ],
+            [
+              -16.90051853561401,
+              -30.771656454086305
+            ],
+            [
+              -16.611303035736086,
+              -31.333875959396362
+            ],
+            [
+              -16.61030812358856,
+              -31.334599710464477
+            ],
+            [
+              -15.606419713973999,
+              -32.05528524017334
+            ],
+            [
+              -15.605191495895385,
+              -32.05529022216797
+            ],
+            [
+              -14.378201635360718,
+              -32.05031320953369
+            ],
+            [
+              -14.377196741104125,
+              -32.04959180259705
+            ],
+            [
+              -13.383279505729675,
+              -31.326564485549927
+            ],
+            [
+              -13.382990001678467,
+              -31.326001703262328
+            ],
+            [
+              -13.38289080429077,
+              -31.325380165100096
+            ],
+            [
+              -13.0,
+              -30.14956283569336
+            ],
+            [
+              -13.00038327407837,
+              -30.148385841369628
+            ]
+          ],
+          [
+            [
+              -14.19775998969233,
+              32.600650787353516
+            ],
+            [
+              -14.197728628496016,
+              32.60066358227923
+            ],
+            [
+              -13.810959056115925,
+              32.761688040456455
+            ],
+            [
+              -13.810945881720112,
+              32.76171958308163
+            ],
+            [
+              -13.649999618530273,
+              33.15043640136719
+            ],
+            [
+              -13.650012599114849,
+              33.15046775202694
+            ],
+            [
+              -13.813361927770794,
+              33.54156474944083
+            ],
+            [
+              -13.813393121381914,
+              33.5415777366396
+            ],
+            [
+              -14.20224058251226,
+              33.700225830078125
+            ],
+            [
+              -14.202271943708574,
+              33.70021303484477
+            ],
+            [
+              -14.589041516088665,
+              33.53918476227792
+            ],
+            [
+              -14.589054690407568,
+              33.539153219652746
+            ],
+            [
+              -14.75,
+              33.15043640136719
+            ],
+            [
+              -14.749987019492334,
+              33.150405050707434
+            ],
+            [
+              -14.586638644433796,
+              32.759308053293545
+            ],
+            [
+              -14.586607450822676,
+              32.75929506640241
+            ]
+          ],
+          [
+            [
+              14.19775998969233,
+              33.700225830078125
+            ],
+            [
+              14.586607450822676,
+              33.5415777366396
+            ],
+            [
+              14.586638644433796,
+              33.54156474944083
+            ],
+            [
+              14.749987019492334,
+              33.15046775202694
+            ],
+            [
+              14.75,
+              33.15043640136719
+            ],
+            [
+              14.589054690407568,
+              32.76171958308163
+            ],
+            [
+              14.589041516088665,
+              32.761688040456455
+            ],
+            [
+              14.202271943708574,
+              32.60066358227923
+            ],
+            [
+              14.20224058251226,
+              32.600650787353516
+            ],
+            [
+              13.813393121381914,
+              32.75929506640241
+            ],
+            [
+              13.813361927770794,
+              32.759308053293545
+            ],
+            [
+              13.650012599114849,
+              33.150405050707434
+            ],
+            [
+              13.649999618530273,
+              33.15043640136719
+            ],
+            [
+              13.810945881720112,
+              33.539153219652746
+            ],
+            [
+              13.810959056115925,
+              33.53918476227792
+            ],
+            [
+              14.197728628496016,
+              33.70021303484477
+            ]
+          ]
         ],
         "centerMm": [
           0,
           0,
-          -1.833393829401089
+          -27.015
         ],
-        "labelSide": "back",
-        "labelSizeMm": [
-          14.972776769509984,
-          3.743194192377496
-        ]
-      },
-      "notes": "Replaceable UNKNOWN internal board, not a derived PCB outline or guessed components."
-    },
-    {
-      "id": "debug-panel-label",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
-        "lilygo-t-display-s3-pro-lr1121-official-photo-1",
-        "lilygo-t-display-s3-pro-lr1121-official-photo-2"
-      ],
-      "lines": [
-        "LIVE DEBUG"
-      ],
-      "color": "#bde5d8",
-      "geometry": {
-        "sizeMm": [
-          20.8125,
-          3.2
-        ],
-        "centerMm": [
-          32.01786524500908,
-          -24.5,
-          0.72
-        ]
-      }
-    },
-    {
-      "id": "debug-control-label:boot",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "pro-readme-md",
-        "pro-examples-factory-utilities-h",
-        "pro-lib-tft_espi-user_setups-setup214_lilygo_t_display_s3_pro-h",
-        "pro-lib-tft_espi-tft_drivers-st7796_rotation-h",
-        "pro-lib-sensorlib-src-touch-touchclasscst226-cpp",
-        "lr1121-readme",
-        "official-store-shopify-1",
-        "official-wiki-t-display-s3-pro-lr1121"
-      ],
-      "lines": [
-        "BOOT"
-      ],
-      "color": "#dcf1e9",
-      "geometry": {
-        "sizeMm": [
-          10.120000000000001,
-          3.2
-        ],
-        "centerMm": [
-          19.017865245009077,
-          -38.0,
-          0.67
-        ]
-      }
-    },
-    {
-      "id": "debug-control-label:button-2",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "pro-readme-md",
-        "pro-examples-factory-utilities-h",
-        "pro-lib-tft_espi-user_setups-setup214_lilygo_t_display_s3_pro-h",
-        "pro-lib-tft_espi-tft_drivers-st7796_rotation-h",
-        "pro-lib-sensorlib-src-touch-touchclasscst226-cpp",
-        "lr1121-readme",
-        "official-store-shopify-1",
-        "official-wiki-t-display-s3-pro-lr1121"
-      ],
-      "lines": [
-        "Button 2"
-      ],
-      "color": "#dcf1e9",
-      "geometry": {
-        "sizeMm": [
-          10.120000000000001,
-          3.2
-        ],
-        "centerMm": [
-          32.01786524500908,
-          -38.0,
-          0.67
-        ]
-      }
-    },
-    {
-      "id": "debug-control-label:button-3",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "pro-readme-md",
-        "pro-examples-factory-utilities-h",
-        "pro-lib-tft_espi-user_setups-setup214_lilygo_t_display_s3_pro-h",
-        "pro-lib-tft_espi-tft_drivers-st7796_rotation-h",
-        "pro-lib-sensorlib-src-touch-touchclasscst226-cpp",
-        "lr1121-readme",
-        "official-store-shopify-1",
-        "official-wiki-t-display-s3-pro-lr1121"
-      ],
-      "lines": [
-        "Button 3"
-      ],
-      "color": "#dcf1e9",
-      "geometry": {
-        "sizeMm": [
-          10.120000000000001,
-          3.2
-        ],
-        "centerMm": [
-          45.01786524500908,
-          -38.0,
-          0.67
-        ]
-      }
-    },
-    {
-      "id": "debug-control-label:heading",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "pro-readme-md",
-        "pro-examples-factory-utilities-h",
-        "pro-lib-tft_espi-user_setups-setup214_lilygo_t_display_s3_pro-h",
-        "pro-lib-tft_espi-tft_drivers-st7796_rotation-h",
-        "pro-lib-sensorlib-src-touch-touchclasscst226-cpp",
-        "lr1121-readme",
-        "official-store-shopify-1",
-        "official-wiki-t-display-s3-pro-lr1121"
-      ],
-      "lines": [
-        "DEBUG INPUT"
-      ],
-      "color": "#49656d",
-      "geometry": {
-        "sizeMm": [
-          39,
-          3
-        ],
-        "centerMm": [
-          32.01786524500908,
-          -34.0,
-          0.67
+        "side": "back",
+        "uvFromMm": [
+          -0.006440961601807627,
+          0,
+          0.713,
+          0,
+          0.006300614736654247,
+          0.3979423378066254
         ]
       }
     }
@@ -227,7 +1145,7 @@
     }
   ],
   "provenance": {
-    "kind": "photo-derived",
+    "kind": "manufacturer-native-stl-rigidly-registered-by-native-mating-axes-and-photos",
     "sources": [
       {
         "id": "official-store-shopify-1",
@@ -399,309 +1317,2130 @@
         "status": "fetched",
         "file": "reference-2.jpg",
         "kind": "manufacturer-photo"
+      },
+      {
+        "id": "lr1121-readme-primary",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Pro-MVSRLora/3457ffc0f9569858891d3692ce52f800947bd0c4/README.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Pro-MVSRLora/3457ffc0f9569858891d3692ce52f800947bd0c4/README.md",
+        "fetchedAt": "2026-12-01T15:59:28.616531+00:00",
+        "mediaType": "text/plain; charset=utf-8",
+        "bytes": 13771,
+        "sha256": "30f98356a84abba5520589b2c2cb5bddd1c58f5f67d988d435f00b93b3dce4dd"
+      },
+      {
+        "id": "lr1121-store-primary",
+        "url": "https://lilygo.cc/products/t-display-s3-pro-lr1121.js",
+        "resolvedUrl": "https://lilygo.cc/products/t-display-s3-pro-lr1121.js",
+        "fetchedAt": "2026-12-01T15:59:29.262159+00:00",
+        "mediaType": "text/javascript; charset=utf-8",
+        "bytes": 9258,
+        "sha256": "d3031c81ba82665f424db17725f3a27ae2268e96ab6d66b8bfef25cec3789683"
+      },
+      {
+        "id": "lr1121-store-image-0",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Diaplsy-S3-Pro-LR1121_1.jpg?v=1752658707",
+        "fetchedAt": "2026-12-01T15:59:40.189075+00:00",
+        "bytes": 49085,
+        "sha256": "468f215448e9e4b33d64a69697c8c04a4ac33b13442910ea6ead7412edcfd917"
+      },
+      {
+        "id": "lr1121-store-image-1",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Diaplsy-S3-Pro-LR1121_9.jpg?v=1752658707",
+        "fetchedAt": "2026-12-01T15:59:40.769744+00:00",
+        "bytes": 56151,
+        "sha256": "a6f304d1c27887db10c272c6a3810cd3d5d066692dbe061b12f2feb8c3b8baa4"
+      },
+      {
+        "id": "lr1121-store-image-2",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Diaplsy-S3-Pro-LR1121_7.jpg?v=1752658671",
+        "fetchedAt": "2026-12-01T15:59:41.348457+00:00",
+        "bytes": 45594,
+        "sha256": "004592abd47ef818bebdb69aef47a25fbdecbd58469ed0905efd2d0cab1e978f"
+      },
+      {
+        "id": "lr1121-store-image-3",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Diaplsy-S3-Pro-LR1121_8.jpg?v=1752658671",
+        "fetchedAt": "2026-12-01T15:59:41.981216+00:00",
+        "bytes": 60571,
+        "sha256": "62e4b0fc501af4b1ccabc43ed225c0e75182d7d22c74403b6b26ebbf5fd1b7d3"
+      },
+      {
+        "id": "lr1121-store-image-4",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Diaplsy-S3-Pro-LR1121_3.jpg?v=1752658575",
+        "fetchedAt": "2026-12-01T15:59:42.611583+00:00",
+        "bytes": 28209,
+        "sha256": "3f92d4d0c97515e8d1328a3e1c5bd10ac8c4ab1a645435d65a58f56b7f1fe232"
+      },
+      {
+        "id": "lr1121-backplate-schematic",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Pro-MVSRLora/3457ffc0f9569858891d3692ce52f800947bd0c4/project/T-Display-S3-Pro-MVSRLora_V1.0.pdf",
+        "fetchedAt": "2026-12-01T16:00:19.203906+00:00",
+        "bytes": 1180899,
+        "sha256": "a33469828c3d553874e617290b4652cce7d6157a976a2bb20d93bef65e2bba3e"
+      },
+      {
+        "id": "lr1121-description-image-0",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Diaplsy-S3-Pro_-LR1121_7.jpg?v=1752660107",
+        "fetchedAt": "2026-12-01T16:00:56.877992+00:00",
+        "bytes": 45594,
+        "sha256": "004592abd47ef818bebdb69aef47a25fbdecbd58469ed0905efd2d0cab1e978f"
+      },
+      {
+        "id": "lr1121-description-image-1",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/lilygo-t-diaplay-s3-pro_f062d293-cbb0-4e75-bc29-1941de3efa1f.png?v=1752659101",
+        "fetchedAt": "2026-12-01T16:00:57.586175+00:00",
+        "bytes": 125971,
+        "sha256": "9b157dc2d3e1d8579146632cd47ab181267577cb2c6a441500ee10d7e0532934"
+      },
+      {
+        "id": "lr1121-description-image-2",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Diaplsy_S3_Pro_LR1121_632a889d-9131-42ff-9ce4-a70907bc87bd.jpg?v=1794217190",
+        "fetchedAt": "2026-12-01T16:00:58.293620+00:00",
+        "bytes": 214720,
+        "sha256": "b99b8b58d739c69d2f34755451425d8a8f2eb7e5251568abd397eebbba4b836f"
+      },
+      {
+        "id": "lr1121-description-image-3",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Diaplsy-S3-Pro_-LR1121_6.jpg?v=1752659259",
+        "fetchedAt": "2026-12-01T16:00:58.715447+00:00",
+        "bytes": 53951,
+        "sha256": "10a9545be9b0e42a34dee28f54d8bbbd567297a50b078ec976135c698a4c0ab3"
+      },
+      {
+        "id": "lr1121-description-image-4",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISPLAY_ab850421-2e9d-467f-a222-6c81a353c088.jpg?v=1752659325",
+        "fetchedAt": "2026-12-01T16:00:59.212801+00:00",
+        "bytes": 73705,
+        "sha256": "cf311315b05cfaf8991c76c968eeefa651a7bc9841c77f47699cb9dea2c56fd0"
+      },
+      {
+        "id": "lr1121-manufacturer-native-structure",
+        "url": "https://github.com/Xinyuan-LilyGO/T-Display-S3-Pro-MVSRLora/blob/3457ffc0f9569858891d3692ce52f800947bd0c4/structure/H751-01-STL.7z",
+        "fetchedAt": "2026-12-01T16:01:30.201597+00:00",
+        "bytes": 195454,
+        "sha256": "f08cbca37f0c26965a021242e60127261d4ac7410b54e503d8be45cf1ce4b1bb",
+        "scope": "10STLsourceparts; verifyassembledorientation/relationshipbeforeuse",
+        "treeCommit": "3457ffc0f9569858891d3692ce52f800947bd0c4"
+      },
+      {
+        "id": "s3-pro-panel-family-primary",
+        "url": "https://www.lcdhc.cn/bar-display-screen-catalog",
+        "resolvedUrl": "https://www.lcdhc.cn/bar-display-screen-catalog",
+        "checkedAt": "2026-12-01T15:02:28.268632+00:00",
+        "stored": "Curated primary table row12 facts only; contact/footer omitted. Direct binary/source capture not claimed.",
+        "sourceType": "Primary display manufacturer family catalog, not exact LilyGO part certification",
+        "facts": {
+          "sizeLabelInch": 2.33,
+          "resolution": [
+            222,
+            480
+          ],
+          "activeMm": [
+            25.51,
+            55.15
+          ],
+          "outlineMm": [
+            30.3,
+            63.11,
+            2.1
+          ],
+          "controller": "ST7796",
+          "PpiFromHeight": 221.06980961015412
+        },
+        "retrieval": "Primary web reader read static table row12; direct byte download returnedHTTP403, preserved as negative. English HTML shell downloaded but lacks values.",
+        "englishShellOriginalHtmlSha256": "fd55708ffbe110adf04b7b9bcaeaa1e6bc8d92ba97839e34a5e8acd4d93ef804",
+        "englishShellOriginalHtmlBytes": 321222
+      },
+      {
+        "id": "official-wiki-t-display-s3-pro",
+        "status": "fetched",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t-display-series/t-display-s3-pro/index.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t-display-series/t-display-s3-pro/index.md",
+        "fetchedAt": "2026-11-22T06:43:03.273983Z",
+        "mediaType": "text/plain",
+        "bytes": 6543,
+        "sha256": "19d410c184ddce164f97589aecef0883325f4cc87fed84240f9e083210594831",
+        "commit": "4cee08b29a7fd174915da3dfbed5caac17328b61",
+        "gitBlobSha": "07b8211bc400d41ada39a0e94374f10e87f72a04",
+        "path": "en/products/t-display-series/t-display-s3-pro/index.md"
+      },
+      {
+        "id": "lilygo-t-display-s3-pro-official-photo-0",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K231_3.jpg?v=1694068667",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K231_3.jpg?v=1694068667",
+        "fetchedAt": "2026-11-22T06:58:32.011995+00:00",
+        "bytes": 52892,
+        "sha256": "5a0362adeda3bc513d80df950ed897f45e4aa070674e16babd981b7205f7401e",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "file": "reference-0.jpg",
+        "kind": "manufacturer-photo"
+      },
+      {
+        "id": "lilygo-t-display-s3-pro-official-photo-1",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K231_4.jpg?v=1694068667",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K231_4.jpg?v=1694068667",
+        "fetchedAt": "2026-11-22T06:58:32.076936+00:00",
+        "bytes": 51494,
+        "sha256": "2c0cb02b29a21a3a465c60631a5b128ad674bb8eb82a4dc7ab26a6f7fd468e18",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "file": "reference-1.jpg",
+        "kind": "manufacturer-photo"
+      },
+      {
+        "id": "lilygo-t-display-s3-pro-official-photo-2",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K231_1.jpg?v=1694068667",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K231_1.jpg?v=1694068667",
+        "fetchedAt": "2026-11-22T06:58:32.028716+00:00",
+        "bytes": 42095,
+        "sha256": "139ba7e341fcec211b93fdc53574dc884c9376aa96fd1c58083790e30e51c18e",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "file": "reference-2.jpg",
+        "kind": "manufacturer-photo"
+      },
+      {
+        "id": "s3-pro-readme",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Pro/bef8db74e847f1e89a10cb3877f3b3a8544857d6/README.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Pro/bef8db74e847f1e89a10cb3877f3b3a8544857d6/README.md",
+        "fetchedAt": "2026-12-01T14:52:14.051858+00:00",
+        "mediaType": "text/plain; charset=utf-8",
+        "bytes": 17536,
+        "sha256": "3ed3dac6cdc71b87fa05e714ff26f307a75cc7c540df56b00711912f5006283b",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage13/sources/readme.md"
+      },
+      {
+        "id": "s3-pro-board",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Pro/bef8db74e847f1e89a10cb3877f3b3a8544857d6/dimensions/T-Display-Pro-PCB.DWG",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Pro/bef8db74e847f1e89a10cb3877f3b3a8544857d6/dimensions/T-Display-Pro-PCB.DWG",
+        "fetchedAt": "2026-12-01T14:52:59.323514+00:00",
+        "mediaType": "image/vnd.dwg",
+        "bytes": 143264,
+        "sha256": "a3fc89b729b82003904f3e114d942601802159d3d426a191b4cf697822042f5b",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage13/sources/board.dwg"
+      },
+      {
+        "id": "s3-pro-hardware-dimensions",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K231_6.jpg?v=1694068688",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K231_6.jpg?v=1694068688",
+        "fetchedAt": "2026-12-01T14:54:01.672547+00:00",
+        "mediaType": "image/jpeg",
+        "bytes": 59839,
+        "sha256": "009e6e472d6ceb7f8fedda2be4ec1829feec3088f817ddd4c8d766b324320b53",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage13/sources/hardware-dimensions.jpg"
+      },
+      {
+        "id": "s3-pro-hardware-pinmap",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K231_9.jpg?v=1694065970",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K231_9.jpg?v=1694065970",
+        "fetchedAt": "2026-12-01T14:54:02.289804+00:00",
+        "mediaType": "image/jpeg",
+        "bytes": 36988,
+        "sha256": "4f358f4d2b91bb0fb4b3bea0726a03ddcad535e482d22a953513ebd6f4e64613",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage13/sources/hardware-pinmap.jpg"
+      },
+      {
+        "id": "lilygo-t-qt-pro-manufacturer-cad",
+        "productId": "lilygo-t-qt-pro",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/3D_file/T_QT_Pro.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/3D_file/T_QT_Pro.stp",
+        "repository": "Xinyuan-LilyGO/T-QT",
+        "repositoryPath": "3D_file/T_QT_Pro.stp",
+        "scope": "T-QT Pro assembly; not C6",
+        "fetchedAt": "2026-11-22T07:04:13.650959+00:00",
+        "bytes": 1202391,
+        "sha256": "628a593d4c508e09a1c0fc001afae97277dea1010c2c8539f63e15475ed6b37f",
+        "mediaType": "text/plain",
+        "status": "fetched",
+        "rawSha256": "628a593d4c508e09a1c0fc001afae97277dea1010c2c8539f63e15475ed6b37f",
+        "archiveSha256": "f7f7255019984a4617587b2d66c97223ba1a5943058959167ed5a0c41dcfccb3",
+        "sourceFormat": "STEP",
+        "sourceUnit": "mm",
+        "compression": "gzip",
+        "kind": "manufacturer-cad",
+        "storedSha256": "f7f7255019984a4617587b2d66c97223ba1a5943058959167ed5a0c41dcfccb3",
+        "hashScope": "sha256/bytes describe original fetched STEP; storedSha256 describes gzip artifact.",
+        "blobSha": "d66959337fbd1f42f2f3568368d21ef62e61a0b2",
+        "revisionType": "pinned-git-revision",
+        "revision": "230f0c0ea7677fdde29ca7a49a419dbf597e6b3e"
+      },
+      {
+        "id": "gct-usb4105-drawing",
+        "url": "https://gct.co/files/drawings/usb4105.pdf",
+        "resolvedUrl": "https://gct.co/files/drawings/usb4105.pdf",
+        "fetchedAt": "2026-12-01T16:37:52.532114+00:00",
+        "mediaType": "application/pdf",
+        "bytes": 164547,
+        "sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5"
       }
     ],
-    "license": "Generated debug geometry follows repository code license. Source documents and manufacturer photographs retain their original rights.",
+    "license": "OriginalmanufacturerSTL/photos retaintheirrights; reconstructionmetadata/scripts followrepositorylicense.",
     "sourcePolicy": "Official CAD candidates are recorded independently in the model source audit; an uncalibrated model is not silently substituted for another SKU."
   },
   "limitations": [
-    "依据官方多角度图片建立外轮廓粗模；这是照片投影的凸包，不是摄影测量或制造用 CAD。",
-    "侧壁厚度和绝对尺度尚未标定；画面以最长边 60 mm 归一化，不能当作实物尺寸。",
-    "未猜测内部元件、丝印、插针线序或连接器精确结构；背面 UNKNOWN 占位可替换。",
-    "有屏幕时，真实固件画面放在独立 LIVE DEBUG 面板；实体屏幕窗口尚未逐款校准。",
-    "原始照片仅作为来源，不将照片里的演示画面贴到实时屏幕。",
-    "标记 DEBUG INPUT 的按键是独立调试控件，不表示已核实的实物按键位置。"
+    "Stage15原STL布局不能视闭合装配。后舱与中框877.588mm³穿插、天线与后壳及滑块干涉已保留负面；本包依native孔轴/接合面/独立29mm图刚性复位，所有原三角保留。",
+    "后舱Z−4；天线转Y90后按native孔轴Y26.4747345/Z−18.3、raw孔轴X38.5/Y−27定位，X±8.6依据接合面间隙估算。立起外宽52.985对标52、长110.602对标111，保留约1mm估算范围，不改尺寸凑图。",
+    "底部小件按厂家滑动开关footprint/window中心X−8.75复位X−.7，源小件打印状态与端窗错位；不增加电源运行时动作。",
+    "原生front/middle约.008912mm³、键/中框各约.000095mm³源贴合离散残差仍保留并逐对报出，不声称全体积严格0。",
+    "LCD/玻璃/原生承载保持stage15真实装配，家族模块外形-AA偏置、实际料号/胶材/隐藏固定仍估算；不继承stage15全机械装配通过结论。",
+    "USB/双SH/TF/对端9孔依独立厂家端图/native窗口和家族DWG各footprint定位；各锚点承载为自身实体，局部绝对毫米/闭合identity，不借PCB忽略遮挡。Z/深度/接点针1仍未完整校准。",
+    "主板31.3×68.9/4mount/26孔按native四孔XY+1.75及原生相向承载面−4.7/−5.7恢复1mm板；之前1.2mm且Z−4.7..−3.5交叠21.084mm³负面保留。1mm来自机械夹持间隙，不是独立厂家板厚认证，具体板版/内部线路与器件仍未知。",
+    "TF仅前端金属口；顶9孔仅native22×1.5窗内可见前面/触点，完整隐藏笼体未造；USB前4mm借用同厂TQT原生中空/舌片并披露非本款原生件。",
+    "两侧天线金色圆件是紧固件而非外露RF插座；天线关节内馈线/同轴形式未认证，不建RF端口或映射螺钉。1/4脚架孔为机械视觉接口，螺纹节距/公差未认证。",
+    "主板已仅按2D外形/孔位恢复，背板PCB、2000mAh电池、喇叭、振子、RF模块与内部线缆仍无完整原生源；未知电路不补造。所有allowConnections:false，保留ST7796/CST226/GPIO0/12/16/TF卡数据及未实现传输，不称固件实机验证。"
   ],
-  "reviewViews": {
-    "front": {
-      "position": [
-        0,
-        0,
-        200
-      ],
-      "span": 121.24287658802177
-    },
-    "back": {
-      "position": [
-        0,
-        0,
-        -200
-      ],
-      "span": 121.24287658802177
-    },
-    "side": {
-      "position": [
-        200,
-        0,
-        0
-      ],
-      "span": 121.24287658802177
-    }
-  },
-  "debugPreview": {
-    "mode": "photo-derived",
-    "isPhysicalReplica": false,
-    "physicalDimensionsVerified": false,
-    "displayPlacement": "separate-native-orientation-debug-panel",
-    "reason": "Multi-view exterior source references exist; projection recovered, physical depth/scale/window placement uncalibrated.",
-    "controlPlacement": "Separate labeled debugging controls where physical locations are uncalibrated; official physical matches are preserved.",
-    "liveFramebuffer": true,
-    "physicalDisplay": true
-  },
-  "photoDerivation": {
-    "method": "largest connected studio-photo foreground, convex projected envelope; not photogrammetry",
-    "chosenSourceId": "lilygo-t-display-s3-pro-lr1121-official-photo-1",
-    "chosenView": 1,
-    "analysis": {
-      "imageSize": [
-        1000,
-        1000
-      ],
-      "analysisScale": 0.8,
-      "cropXYXY": null,
-      "background": "white",
-      "hull": [
-        [
-          456.0,
-          147.0
-        ],
-        [
-          681.0,
-          190.0
-        ],
-        [
-          668.0,
-          647.0
-        ],
-        [
-          657.0,
-          660.0
-        ],
-        [
-          571.0,
-          696.0
-        ],
-        [
-          524.0,
-          692.0
-        ],
-        [
-          462.0,
-          658.0
-        ],
-        [
-          453.0,
-          641.0
-        ],
-        [
-          432.0,
-          320.0
-        ],
-        [
-          448.0,
-          151.0
-        ]
-      ],
-      "bounds": [
-        432,
-        146,
-        250,
-        551
-      ],
-      "occupancy": 0.7008239564428312,
-      "color": [
-        93,
-        93,
-        92
-      ],
-      "screen": null,
-      "score": 0.7008239564428312
-    },
-    "manualViewSelection": null,
-    "modelMillimetresPerAnalysisPixel": 0.1088929219600726,
-    "scaleBasis": "debug layout only",
-    "thicknessBasis": "debug spacing only; not recovered from side views",
-    "algorithm": "tools/derive-lilygo-photo-envelopes.py",
-    "independentViews": [
-      {
-        "view": 0,
-        "bounds": [
-          90,
-          111,
-          280,
-          577
-        ],
-        "occupancy": 0.6115963109680614
-      },
-      {
-        "view": 1,
-        "bounds": [
-          432,
-          146,
-          250,
-          551
-        ],
-        "occupancy": 0.7008239564428312
-      },
-      {
-        "view": 2,
-        "bounds": [
-          109,
-          159,
-          582,
-          482
-        ],
-        "occupancy": 0.6912706221214584
-      }
-    ],
-    "multiViewStatus": "Additional manufacturer views retained for comparison; perspective, depth and hidden topology remain uncalibrated."
-  },
   "schemaVersion": "1",
   "unit": "mm",
   "strideFloats": 6,
   "binary": "geometry.bin",
   "parts": [
     {
-      "name": "photo-envelope",
-      "role": "envelope",
-      "color": "#5d5d5c",
-      "basis": "photo-projection",
+      "name": "native-rear-enclosure",
+      "role": "shell",
+      "color": "#202524",
       "sourceIds": [
-        "lilygo-t-display-s3-pro-lr1121-official-photo-1"
+        "lr1121-manufacturer-native-structure",
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-3",
+        "lr1121-description-image-2"
       ],
+      "basis": "OriginalnativeSTL triangles rigidlyretained; unitmm independentlymatched36×75manufacturerbodydimensions. Stage16corrective rigidtranslation[0.0, 0.0, -4.0] fromnativehingeaxis/matingplanes, alltrianglesretained; stage15layoutnotcertifiedassembly.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
       "byteOffset": 0,
-      "vertexCount": 120,
+      "vertexCount": 14328,
       "boundsMm": [
         [
-          -13.611615180969238,
-          -29.8911075592041,
-          -1.6333938837051392
+          -18.009733200073242,
+          -37.76429748535156,
+          -27.0
         ],
         [
-          13.50272274017334,
-          29.8911075592041,
-          1.6333938837051392
+          18.009733200073242,
+          37.62517166137695,
+          -9.899999618530273
         ]
       ]
     },
     {
-      "name": "debug-screen-frame",
-      "role": "component",
-      "color": "#20343d",
-      "basis": "debug-layout",
-      "byteOffset": 2880,
-      "vertexCount": 1056,
-      "boundsMm": [
-        [
-          20.111616134643555,
-          -26.5,
-          -0.699999988079071
-        ],
-        [
-          43.92411422729492,
-          26.5,
-          0.699999988079071
-        ]
-      ]
-    },
-    {
-      "name": "debug-control:boot",
-      "role": "component",
-      "color": "#24434c",
-      "controlId": "boot",
-      "basis": "separate debug control; not a physical part",
+      "name": "native-middle-frame",
+      "role": "shell",
+      "color": "#a0a49b",
       "sourceIds": [
-        "pro-readme-md",
-        "pro-examples-factory-utilities-h",
-        "pro-lib-tft_espi-user_setups-setup214_lilygo_t_display_s3_pro-h",
-        "pro-lib-tft_espi-tft_drivers-st7796_rotation-h",
-        "pro-lib-sensorlib-src-touch-touchclasscst226-cpp",
-        "lr1121-readme",
-        "official-store-shopify-1",
-        "official-wiki-t-display-s3-pro-lr1121"
+        "lr1121-manufacturer-native-structure",
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-3",
+        "lr1121-description-image-2"
       ],
-      "byteOffset": 28224,
+      "basis": "OriginalnativeSTL triangles rigidlyretained; unitmm independentlymatched36×75manufacturerbodydimensions.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 343872,
+      "vertexCount": 14742,
+      "boundsMm": [
+        [
+          -18.04886245727539,
+          -34.469642639160156,
+          -9.600000381469727
+        ],
+        [
+          18.04886245727539,
+          37.76429748535156,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "name": "native-front-display-frame",
+      "role": "shell",
+      "color": "#202524",
+      "sourceIds": [
+        "lr1121-manufacturer-native-structure",
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-3",
+        "lr1121-description-image-2"
+      ],
+      "basis": "OriginalnativeSTL triangles rigidlyretained; unitmm independentlymatched36×75manufacturerbodydimensions.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 697680,
+      "vertexCount": 8526,
+      "boundsMm": [
+        [
+          -18.04886245727539,
+          -34.50342559814453,
+          -5.699999809265137
+        ],
+        [
+          18.04886245727539,
+          37.76429748535156,
+          2.0
+        ]
+      ]
+    },
+    {
+      "name": "native-right-key-cap",
+      "role": "shell",
+      "color": "#202524",
+      "sourceIds": [
+        "lr1121-manufacturer-native-structure",
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-3",
+        "lr1121-description-image-2"
+      ],
+      "basis": "OriginalnativeSTL triangles rigidlyretained; unitmm independentlymatched36×75manufacturerbodydimensions.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 902304,
+      "vertexCount": 1140,
+      "boundsMm": [
+        [
+          16.399999618530273,
+          -23.77456283569336,
+          -5.900000095367432
+        ],
+        [
+          18.649999618530273,
+          -6.084955215454102,
+          -1.2999999523162842
+        ]
+      ]
+    },
+    {
+      "name": "native-left-key-cap",
+      "role": "shell",
+      "color": "#202524",
+      "sourceIds": [
+        "lr1121-manufacturer-native-structure",
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-3",
+        "lr1121-description-image-2"
+      ],
+      "basis": "OriginalnativeSTL triangles rigidlyretained; unitmm independentlymatched36×75manufacturerbodydimensions. Exportedleftcapmirrored acrosssourceZ isrigidlyrotatedRy180 onto oppositeXside; sourceframeleft/rightslot andindependentpinmap support pose.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 929664,
+      "vertexCount": 1920,
+      "boundsMm": [
+        [
+          -18.649999618530273,
+          -23.77456283569336,
+          -5.900000095367432
+        ],
+        [
+          -16.399999618530273,
+          -6.084955215454102,
+          -1.2999999523162842
+        ]
+      ]
+    },
+    {
+      "name": "native-small-bottom-part",
+      "role": "component",
+      "color": "#202524",
+      "sourceIds": [
+        "lr1121-manufacturer-native-structure",
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-3",
+        "lr1121-description-image-2"
+      ],
+      "basis": "OriginalnativeSTL triangles rigidlyretained; unitmm independentlymatched36×75manufacturerbodydimensions. Stage16corrective rigidtranslation[-0.7, 0.0, 0.0] fromnativehingeaxis/matingplanes, alltrianglesretained; stage15layoutnotcertifiedassembly.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 975744,
+      "vertexCount": 1530,
+      "boundsMm": [
+        [
+          -12.050000190734863,
+          -35.21909713745117,
+          -4.699999809265137
+        ],
+        [
+          -5.449999809265137,
+          -32.949562072753906,
+          -2.5
+        ]
+      ]
+    },
+    {
+      "name": "native-positive-x-antenna-body",
+      "role": "shell",
+      "color": "#202524",
+      "sourceIds": [
+        "lr1121-manufacturer-native-structure",
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-3",
+        "lr1121-description-image-2"
+      ],
+      "basis": "OriginalnativeSTL triangles rigidlyretained; unitmm independentlymatched36×75manufacturerbodydimensions. Sourceantennaexports are laidout atX38.5,Z±13, not assemblypositions. Ry+90 andphoto/dimensionestimatedtranslations reproduce upright111length/52width, hingeZestimate−14; exactmountclearances/rotationpath unverified. Stage16corrective rigidtranslation[0.5, -0.52526550292969, -4.3] fromnativehingeaxis/matingplanes, alltrianglesretained; stage15layoutnotcertifiedassembly.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 1012464,
+      "vertexCount": 3096,
+      "boundsMm": [
+        [
+          16.950000762939453,
+          21.6091251373291,
+          -24.049999237060547
+        ],
+        [
+          26.492725372314453,
+          72.83763885498047,
+          -12.550000190734863
+        ]
+      ]
+    },
+    {
+      "name": "native-positive-x-antenna-lid",
+      "role": "shell",
+      "color": "#202524",
+      "sourceIds": [
+        "lr1121-manufacturer-native-structure",
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-3",
+        "lr1121-description-image-2"
+      ],
+      "basis": "OriginalnativeSTL triangles rigidlyretained; unitmm independentlymatched36×75manufacturerbodydimensions. Sourceantennaexports are laidout atX38.5,Z±13, not assemblypositions. Ry+90 andphoto/dimensionestimatedtranslations reproduce upright111length/52width, hingeZestimate−14; exactmountclearances/rotationpath unverified. Stage16corrective rigidtranslation[0.5, -0.52526550292969, -4.3] fromnativehingeaxis/matingplanes, alltrianglesretained; stage15layoutnotcertifiedassembly.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 1086768,
+      "vertexCount": 960,
+      "boundsMm": [
+        [
+          20.544330596923828,
+          22.909317016601562,
+          -23.449817657470703
+        ],
+        [
+          26.4929141998291,
+          72.23825073242188,
+          -13.150181770324707
+        ]
+      ]
+    },
+    {
+      "name": "native-negative-x-antenna-body",
+      "role": "shell",
+      "color": "#202524",
+      "sourceIds": [
+        "lr1121-manufacturer-native-structure",
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-3",
+        "lr1121-description-image-2"
+      ],
+      "basis": "OriginalnativeSTL triangles rigidlyretained; unitmm independentlymatched36×75manufacturerbodydimensions. Sourceantennaexports are laidout atX38.5,Z±13, not assemblypositions. Ry+90 andphoto/dimensionestimatedtranslations reproduce upright111length/52width, hingeZestimate−14; exactmountclearances/rotationpath unverified. Stage16corrective rigidtranslation[-0.5, -0.52526550292969, -4.3] fromnativehingeaxis/matingplanes, alltrianglesretained; stage15layoutnotcertifiedassembly.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 1109808,
+      "vertexCount": 3048,
+      "boundsMm": [
+        [
+          -26.492725372314453,
+          21.60908317565918,
+          -24.049999237060547
+        ],
+        [
+          -16.950000762939453,
+          72.83763885498047,
+          -12.550000190734863
+        ]
+      ]
+    },
+    {
+      "name": "native-negative-x-antenna-lid",
+      "role": "shell",
+      "color": "#202524",
+      "sourceIds": [
+        "lr1121-manufacturer-native-structure",
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-3",
+        "lr1121-description-image-2"
+      ],
+      "basis": "OriginalnativeSTL triangles rigidlyretained; unitmm independentlymatched36×75manufacturerbodydimensions. Sourceantennaexports are laidout atX38.5,Z±13, not assemblypositions. Ry+90 andphoto/dimensionestimatedtranslations reproduce upright111length/52width, hingeZestimate−14; exactmountclearances/rotationpath unverified. Stage16corrective rigidtranslation[-0.5, -0.52526550292969, -4.3] fromnativehingeaxis/matingplanes, alltrianglesretained; stage15layoutnotcertifiedassembly.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 1182960,
+      "vertexCount": 960,
+      "boundsMm": [
+        [
+          -26.4929141998291,
+          22.9093074798584,
+          -23.449817657470703
+        ],
+        [
+          -20.544330596923828,
+          72.23825073242188,
+          -13.150181770324707
+        ]
+      ]
+    },
+    {
+      "name": "front-touch-cover-glass",
+      "role": "glass",
+      "color": "#b8c6c3",
+      "sourceIds": [
+        "lr1121-manufacturer-native-structure",
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "s3-pro-panel-family-primary"
+      ],
+      "basis": "Nativeactualcoverwindow intersection1.001/1.3/1.9 inset.04mm; coverback1.3/front1.9estimate, actualnative lip2.0 gives.1recess. Existing70.5mmfamilycover rejected.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 0.065
+      },
+      "byteOffset": 1206000,
+      "vertexCount": 180,
+      "boundsMm": [
+        [
+          -16.510051727294922,
+          -32.96461486816406,
+          1.2999999523162842
+        ],
+        [
+          16.510051727294922,
+          36.22549057006836,
+          1.899999976158142
+        ]
+      ]
+    },
+    {
+      "name": "cover-black-mask",
+      "role": "component",
+      "color": "#080e0d",
+      "sourceIds": [
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "s3-pro-panel-family-primary",
+        "lr1121-manufacturer-native-structure"
+      ],
+      "basis": "Actualwindow-bounded blackmask outside222×480familyAA; AAcentreY1.78raw follows nativefrontwindow/photo, exactinstalledmodulepixelregistration unknown",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 1210320,
+      "vertexCount": 240,
+      "boundsMm": [
+        [
+          -16.510051727294922,
+          -32.96461486816406,
+          1.284999966621399
+        ],
+        [
+          16.510051727294922,
+          36.22549057006836,
+          1.2999999523162842
+        ]
+      ]
+    },
+    {
+      "name": "lcd-family-module",
+      "role": "glass",
+      "color": "#111b1b",
+      "sourceIds": [
+        "s3-pro-panel-family-primary",
+        "lr1121-manufacturer-native-structure",
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0"
+      ],
+      "basis": "Familyoutline30.3×63.11×2.1estimate, rawbodycentreY0 while AArawY1.78. Actualnativecavity allows this asymmetricalregistration; exactinstalledpart/AA-to-outlineoffset remainunverified, not manufacturerExternalLCDCAD.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 1216080,
+      "vertexCount": 1188,
+      "boundsMm": [
+        [
+          -15.149999618530273,
+          -31.70456314086914,
+          -0.949999988079071
+        ],
+        [
+          15.149999618530273,
+          31.405437469482422,
+          1.149999976158142
+        ]
+      ]
+    },
+    {
+      "name": "cover-bearing-gasket",
+      "role": "component",
+      "color": "#111715",
+      "sourceIds": [
+        "lr1121-manufacturer-native-structure",
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0"
+      ],
+      "basis": "Estimated .3mm blackadhesive on actualnative Z1.0ledge, top1.3 carriescoverback. Actualmaterial unknown; entiregasket/nativemesh collision checked. Stage16adhesivetop1.285 supportsblackinkmask1.285..1.3/coverback1.3; inkthickness no longer overlapsadhesive.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 1244592,
+      "vertexCount": 1392,
+      "boundsMm": [
+        [
+          -16.510051727294922,
+          -32.96461486816406,
+          1.0
+        ],
+        [
+          16.510051727294922,
+          36.22549057006836,
+          1.284999966621399
+        ]
+      ]
+    },
+    {
+      "name": "lcd-cover-edge-bond",
+      "role": "component",
+      "color": "#111715",
+      "sourceIds": [
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-manufacturer-native-structure"
+      ],
+      "basis": "Estimated edgebond betweenLCDfront1.15 andmask1.285; supportsdisplayvia cover, noOCAoptics or materialclaim",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 1278000,
+      "vertexCount": 1248,
+      "boundsMm": [
+        [
+          -15.149999618530273,
+          -31.70456314086914,
+          1.149999976158142
+        ],
+        [
+          15.149999618530273,
+          31.405437469482422,
+          1.284999966621399
+        ]
+      ]
+    },
+    {
+      "name": "front-glass-edge-gasket",
+      "role": "component",
+      "color": "#101615",
+      "sourceIds": [
+        "lr1121-manufacturer-native-structure",
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0"
+      ],
+      "basis": "Opaque .04mm boundarytape fillsactualnativecover gap, not alteredcase; front1.32 doesnot crossAA",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 1307952,
       "vertexCount": 528,
       "boundsMm": [
         [
-          13.517865180969238,
-          -40.0,
-          -0.6499999761581421
+          -16.550050735473633,
+          -33.004615783691406,
+          1.2999999523162842
         ],
         [
-          24.517866134643555,
-          -36.0,
-          0.6499999761581421
+          16.550050735473633,
+          36.2654914855957,
+          1.3200000524520874
         ]
       ]
     },
     {
-      "name": "debug-control:button-2",
+      "name": "front-home-ring-mark",
       "role": "component",
-      "color": "#24434c",
-      "controlId": "button-2",
-      "basis": "separate debug control; not a physical part",
+      "color": "#bb752d",
       "sourceIds": [
-        "pro-readme-md",
-        "pro-examples-factory-utilities-h",
-        "pro-lib-tft_espi-user_setups-setup214_lilygo_t_display_s3_pro-h",
-        "pro-lib-tft_espi-tft_drivers-st7796_rotation-h",
-        "pro-lib-sensorlib-src-touch-touchclasscst226-cpp",
-        "lr1121-readme",
-        "official-store-shopify-1",
-        "official-wiki-t-display-s3-pro-lr1121"
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0"
       ],
-      "byteOffset": 40896,
-      "vertexCount": 528,
+      "basis": "Photographed orangefrontcircle only, noBOOT/homecontrolbinding Stage16corrective rigidtranslation[0.0, 0.0, 0.591] fromnativehingeaxis/matingplanes, alltrianglesretained; stage15layoutnotcertifiedassembly.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 1320624,
+      "vertexCount": 4608,
       "boundsMm": [
         [
-          26.517866134643555,
-          -40.0,
-          -0.6499999761581421
+          -1.5499999523162842,
+          -30.299562454223633,
+          1.900999903678894
         ],
         [
-          37.51786422729492,
-          -36.0,
-          0.6499999761581421
+          1.5499999523162842,
+          -27.199562072753906,
+          1.9160000085830688
         ]
       ]
     },
     {
-      "name": "debug-control:button-3",
-      "role": "component",
-      "color": "#24434c",
-      "controlId": "button-3",
-      "basis": "separate debug control; not a physical part",
+      "name": "pcb-main",
+      "role": "pcb",
+      "color": "#294c42",
       "sourceIds": [
-        "pro-readme-md",
-        "pro-examples-factory-utilities-h",
-        "pro-lib-tft_espi-user_setups-setup214_lilygo_t_display_s3_pro-h",
-        "pro-lib-tft_espi-tft_drivers-st7796_rotation-h",
-        "pro-lib-sensorlib-src-touch-touchclasscst226-cpp",
-        "lr1121-readme",
-        "official-store-shopify-1",
-        "official-wiki-t-display-s3-pro-lr1121"
+        "s3-pro-board",
+        "lr1121-manufacturer-native-structure",
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0"
       ],
-      "byteOffset": 53568,
-      "vertexCount": 528,
+      "basis": "RecoveredfamilyDWG31.3×68.9/4mount/26drillholes; rawY+1.75 tiesnative4mounts. NativefrontundersideZ−4.7 andmiddleupwardseatZ−5.7 give1.0mmboardenvelope; Manifoldtriangulationpreserves2Dprofilewithoutold12zeroareatriangles. Source2Dno traces; exactrevision/substratethicknessnotindependentlyfactorycertified.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 1431216,
+      "vertexCount": 41532,
       "boundsMm": [
         [
-          39.51786422729492,
-          -40.0,
-          -0.6499999761581421
+          -15.649999618530273,
+          -32.84956359863281,
+          -5.699999809265137
         ],
         [
-          50.51786422729492,
-          -36.0,
-          0.6499999761581421
+          15.649999618530273,
+          36.050437927246094,
+          -4.699999809265137
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pads-front",
+      "role": "component",
+      "color": "#b69b55",
+      "sourceIds": [
+        "s3-pro-board",
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0"
+      ],
+      "basis": "26sourceMultiLayerpads outer1.5/drill.8, .03thicksurfacefinishestimate only; no hiddenbarrel/currentroute invented.",
+      "material": {
+        "metalness": 0.75,
+        "roughness": 0.45,
+        "opacity": 1
+      },
+      "byteOffset": 2427984,
+      "vertexCount": 59904,
+      "boundsMm": [
+        [
+          -14.729113578796387,
+          -3.1795623302459717,
+          -4.699999809265137
+        ],
+        [
+          14.710488319396973,
+          28.800437927246094,
+          -4.670000076293945
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pads-back",
+      "role": "component",
+      "color": "#b69b55",
+      "sourceIds": [
+        "s3-pro-board",
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0"
+      ],
+      "basis": "26sourceMultiLayerpads outer1.5/drill.8, .03thicksurfacefinishestimate only; no hiddenbarrel/currentroute invented.",
+      "material": {
+        "metalness": 0.75,
+        "roughness": 0.45,
+        "opacity": 1
+      },
+      "byteOffset": 3865680,
+      "vertexCount": 59904,
+      "boundsMm": [
+        [
+          -14.729113578796387,
+          -3.1795623302459717,
+          -5.730000019073486
+        ],
+        [
+          14.710488319396973,
+          28.800437927246094,
+          -5.699999809265137
+        ]
+      ]
+    },
+    {
+      "name": "usb-c-native",
+      "role": "connector",
+      "color": "#b8beba",
+      "basis": "IndependentLRendfaceUSB andnativeframe/space constrainmouthZ−7.43 fromnativePCBcomponentsurface−5.7 minusGCTtopmountcentre1.73; rawDWGfrontY−1.5 mapsmouthY−34.0; exactfamilyDWGUSB4105centreX0. BorrowedTQTsourcerealhollowfront4mm asqualifiedgeometry. Disclosed T-QT manufacturerCAD front4mm reuse; true source9×3.26mouth fits S3Prophoto opening, exact S3Propart/rearfeet unknown",
+      "sourceIds": [
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "s3-pro-board",
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "gct-usb4105-drawing"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 5303376,
+      "vertexCount": 1437,
+      "boundsMm": [
+        [
+          -4.474998474121094,
+          -34.14956283569336,
+          -9.0600004196167
+        ],
+        [
+          4.475001335144043,
+          -30.14956283569336,
+          -5.800000190734863
+        ]
+      ]
+    },
+    {
+      "name": "usb-c-tongue",
+      "role": "connector",
+      "color": "#232c29",
+      "basis": "IndependentLRendfaceUSB andnativeframe/space constrainmouthZ−7.43 fromnativePCBcomponentsurface−5.7 minusGCTtopmountcentre1.73; rawDWGfrontY−1.5 mapsmouthY−34.0; exactfamilyDWGUSB4105centreX0. BorrowedTQTsourcerealhollowfront4mm asqualifiedgeometry. Disclosed T-QT manufacturerCAD front4mm reuse; true source9×3.26mouth fits S3Prophoto opening, exact S3Propart/rearfeet unknown",
+      "sourceIds": [
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "s3-pro-board",
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "gct-usb4105-drawing"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.4
+      },
+      "byteOffset": 5337864,
+      "vertexCount": 30,
+      "boundsMm": [
+        [
+          -3.1749985218048096,
+          -33.64956283569336,
+          -7.760000228881836
+        ],
+        [
+          3.175001621246338,
+          -30.14956283569336,
+          -7.099999904632568
+        ]
+      ]
+    },
+    {
+      "name": "usb-c-rear",
+      "role": "connector",
+      "color": "#232c29",
+      "basis": "IndependentLRendfaceUSB andnativeframe/space constrainmouthZ−7.43 fromnativePCBcomponentsurface−5.7 minusGCTtopmountcentre1.73; rawDWGfrontY−1.5 mapsmouthY−34.0; exactfamilyDWGUSB4105centreX0. BorrowedTQTsourcerealhollowfront4mm asqualifiedgeometry. Disclosed T-QT manufacturerCAD front4mm reuse; true source9×3.26mouth fits S3Prophoto opening, exact S3Propart/rearfeet unknown",
+      "sourceIds": [
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "s3-pro-board",
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "gct-usb4105-drawing"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.4
+      },
+      "byteOffset": 5338584,
+      "vertexCount": 216,
+      "boundsMm": [
+        [
+          -4.174998760223389,
+          -30.14956283569336,
+          -8.760000228881836
+        ],
+        [
+          4.175001621246338,
+          -30.14956283569336,
+          -6.099999904632568
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-left-housing",
+      "role": "connector",
+      "color": "#d8d8c7",
+      "sourceIds": [
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "s3-pro-board",
+        "s3-pro-readme"
+      ],
+      "basis": "ManufacturerSH1.0label plusnativePCBconnectorcentres; outer6.2×2.9/2.8deep estimated, mouth4.6×1.8 open",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 5343768,
+      "vertexCount": 1248,
+      "boundsMm": [
+        [
+          -12.619999885559082,
+          -34.14956283569336,
+          -8.600000381469727
+        ],
+        [
+          -6.420000076293945,
+          -31.349563598632812,
+          -5.699999809265137
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-left-contact-0",
+      "role": "connector",
+      "color": "#b69b5e",
+      "sourceIds": [
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "s3-pro-board",
+        "s3-pro-readme"
+      ],
+      "basis": "Visible1mmcontactpitch sourcefamily; pin1notcertified",
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.45,
+        "opacity": 1
+      },
+      "byteOffset": 5373720,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -11.140000343322754,
+          -33.949562072753906,
+          -8.0
+        ],
+        [
+          -10.899999618530273,
+          -32.84956359863281,
+          -7.0
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-left-contact-1",
+      "role": "connector",
+      "color": "#b69b5e",
+      "sourceIds": [
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "s3-pro-board",
+        "s3-pro-readme"
+      ],
+      "basis": "Visible1mmcontactpitch sourcefamily; pin1notcertified",
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.45,
+        "opacity": 1
+      },
+      "byteOffset": 5374584,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -10.140000343322754,
+          -33.949562072753906,
+          -8.0
+        ],
+        [
+          -9.899999618530273,
+          -32.84956359863281,
+          -7.0
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-left-contact-2",
+      "role": "connector",
+      "color": "#b69b5e",
+      "sourceIds": [
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "s3-pro-board",
+        "s3-pro-readme"
+      ],
+      "basis": "Visible1mmcontactpitch sourcefamily; pin1notcertified",
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.45,
+        "opacity": 1
+      },
+      "byteOffset": 5375448,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -9.140000343322754,
+          -33.949562072753906,
+          -8.0
+        ],
+        [
+          -8.899999618530273,
+          -32.84956359863281,
+          -7.0
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-left-contact-3",
+      "role": "connector",
+      "color": "#b69b5e",
+      "sourceIds": [
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "s3-pro-board",
+        "s3-pro-readme"
+      ],
+      "basis": "Visible1mmcontactpitch sourcefamily; pin1notcertified",
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.45,
+        "opacity": 1
+      },
+      "byteOffset": 5376312,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -8.140000343322754,
+          -33.949562072753906,
+          -8.0
+        ],
+        [
+          -7.900000095367432,
+          -32.84956359863281,
+          -7.0
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-right-housing",
+      "role": "connector",
+      "color": "#d8d8c7",
+      "sourceIds": [
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "s3-pro-board",
+        "s3-pro-readme"
+      ],
+      "basis": "ManufacturerSH1.0label plusnativePCBconnectorcentres; outer6.2×2.9/2.8deep estimated, mouth4.6×1.8 open",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 5377176,
+      "vertexCount": 1248,
+      "boundsMm": [
+        [
+          6.300000190734863,
+          -34.14956283569336,
+          -8.600000381469727
+        ],
+        [
+          12.5,
+          -31.349563598632812,
+          -5.699999809265137
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-right-contact-0",
+      "role": "connector",
+      "color": "#b69b5e",
+      "sourceIds": [
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "s3-pro-board",
+        "s3-pro-readme"
+      ],
+      "basis": "Visible1mmcontactpitch sourcefamily; pin1notcertified",
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.45,
+        "opacity": 1
+      },
+      "byteOffset": 5407128,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          7.78000020980835,
+          -33.949562072753906,
+          -8.0
+        ],
+        [
+          8.020000457763672,
+          -32.84956359863281,
+          -7.0
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-right-contact-1",
+      "role": "connector",
+      "color": "#b69b5e",
+      "sourceIds": [
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "s3-pro-board",
+        "s3-pro-readme"
+      ],
+      "basis": "Visible1mmcontactpitch sourcefamily; pin1notcertified",
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.45,
+        "opacity": 1
+      },
+      "byteOffset": 5407992,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          8.779999732971191,
+          -33.949562072753906,
+          -8.0
+        ],
+        [
+          9.020000457763672,
+          -32.84956359863281,
+          -7.0
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-right-contact-2",
+      "role": "connector",
+      "color": "#b69b5e",
+      "sourceIds": [
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "s3-pro-board",
+        "s3-pro-readme"
+      ],
+      "basis": "Visible1mmcontactpitch sourcefamily; pin1notcertified",
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.45,
+        "opacity": 1
+      },
+      "byteOffset": 5408856,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          9.779999732971191,
+          -33.949562072753906,
+          -8.0
+        ],
+        [
+          10.020000457763672,
+          -32.84956359863281,
+          -7.0
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-right-contact-3",
+      "role": "connector",
+      "color": "#b69b5e",
+      "sourceIds": [
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "s3-pro-board",
+        "s3-pro-readme"
+      ],
+      "basis": "Visible1mmcontactpitch sourcefamily; pin1notcertified",
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.45,
+        "opacity": 1
+      },
+      "byteOffset": 5409720,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          10.779999732971191,
+          -33.949562072753906,
+          -8.0
+        ],
+        [
+          11.020000457763672,
+          -32.84956359863281,
+          -7.0
+        ]
+      ]
+    },
+    {
+      "name": "micro-sd-front-shell",
+      "role": "connector",
+      "color": "#aeb2b0",
+      "sourceIds": [
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "s3-pro-board"
+      ],
+      "basis": "NativeendcutX−3.08..8.57 centre2.745, frontopeningZlimit−2.8; slot11.2×1.15 estimate insidecut. HiddenfullSDcage notsupplied.",
+      "material": {
+        "metalness": 0.75,
+        "roughness": 0.45,
+        "opacity": 1
+      },
+      "byteOffset": 5410584,
+      "vertexCount": 2400,
+      "boundsMm": [
+        [
+          -2.8550000190734863,
+          -34.14956283569336,
+          -3.9749999046325684
+        ],
+        [
+          8.345000267028809,
+          -32.64956283569336,
+          -2.825000047683716
+        ]
+      ]
+    },
+    {
+      "name": "end-gpio-9p-visible-face",
+      "role": "connector",
+      "color": "#191f1d",
+      "sourceIds": [
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "lr1121-description-image-3"
+      ],
+      "basis": "Actualnative22×1.5window; exactnativewindowprofileintersection37.0..37.6 inset.03 visiblefemale9pfront only. Hidden2.54body/cage notinvented.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 5468184,
+      "vertexCount": 672,
+      "boundsMm": [
+        [
+          -10.970000267028809,
+          36.85043716430664,
+          -7.269999980926514
+        ],
+        [
+          10.970000267028809,
+          37.450435638427734,
+          -5.830000400543213
+        ]
+      ]
+    },
+    {
+      "name": "end-gpio-contact-0",
+      "role": "connector",
+      "color": "#b69a55",
+      "sourceIds": [
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "lr1121-description-image-3"
+      ],
+      "basis": "Visiblefemalecontacttube inactualaperture, pitch2.54estimate/cavitydepth.6frontonly",
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.45,
+        "opacity": 1
+      },
+      "byteOffset": 5484312,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          9.800000190734863,
+          36.85043716430664,
+          -6.909999847412109
+        ],
+        [
+          10.520000457763672,
+          37.450435638427734,
+          -6.190000057220459
+        ]
+      ]
+    },
+    {
+      "name": "end-gpio-contact-1",
+      "role": "connector",
+      "color": "#b69a55",
+      "sourceIds": [
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "lr1121-description-image-3"
+      ],
+      "basis": "Visiblefemalecontacttube inactualaperture, pitch2.54estimate/cavitydepth.6frontonly",
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.45,
+        "opacity": 1
+      },
+      "byteOffset": 5486616,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          7.260000228881836,
+          36.85043716430664,
+          -6.909999847412109
+        ],
+        [
+          7.980000019073486,
+          37.450435638427734,
+          -6.190000057220459
+        ]
+      ]
+    },
+    {
+      "name": "end-gpio-contact-2",
+      "role": "connector",
+      "color": "#b69a55",
+      "sourceIds": [
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "lr1121-description-image-3"
+      ],
+      "basis": "Visiblefemalecontacttube inactualaperture, pitch2.54estimate/cavitydepth.6frontonly",
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.45,
+        "opacity": 1
+      },
+      "byteOffset": 5488920,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          4.71999979019165,
+          36.85043716430664,
+          -6.909999847412109
+        ],
+        [
+          5.440000057220459,
+          37.450435638427734,
+          -6.190000057220459
+        ]
+      ]
+    },
+    {
+      "name": "end-gpio-contact-3",
+      "role": "connector",
+      "color": "#b69a55",
+      "sourceIds": [
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "lr1121-description-image-3"
+      ],
+      "basis": "Visiblefemalecontacttube inactualaperture, pitch2.54estimate/cavitydepth.6frontonly",
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.45,
+        "opacity": 1
+      },
+      "byteOffset": 5491224,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          2.180000066757202,
+          36.85043716430664,
+          -6.909999847412109
+        ],
+        [
+          2.9000000953674316,
+          37.450435638427734,
+          -6.190000057220459
+        ]
+      ]
+    },
+    {
+      "name": "end-gpio-contact-4",
+      "role": "connector",
+      "color": "#b69a55",
+      "sourceIds": [
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "lr1121-description-image-3"
+      ],
+      "basis": "Visiblefemalecontacttube inactualaperture, pitch2.54estimate/cavitydepth.6frontonly",
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.45,
+        "opacity": 1
+      },
+      "byteOffset": 5493528,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          -0.36000001430511475,
+          36.85043716430664,
+          -6.909999847412109
+        ],
+        [
+          0.36000001430511475,
+          37.450435638427734,
+          -6.190000057220459
+        ]
+      ]
+    },
+    {
+      "name": "end-gpio-contact-5",
+      "role": "connector",
+      "color": "#b69a55",
+      "sourceIds": [
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "lr1121-description-image-3"
+      ],
+      "basis": "Visiblefemalecontacttube inactualaperture, pitch2.54estimate/cavitydepth.6frontonly",
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.45,
+        "opacity": 1
+      },
+      "byteOffset": 5495832,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          -2.9000000953674316,
+          36.85043716430664,
+          -6.909999847412109
+        ],
+        [
+          -2.180000066757202,
+          37.450435638427734,
+          -6.190000057220459
+        ]
+      ]
+    },
+    {
+      "name": "end-gpio-contact-6",
+      "role": "connector",
+      "color": "#b69a55",
+      "sourceIds": [
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "lr1121-description-image-3"
+      ],
+      "basis": "Visiblefemalecontacttube inactualaperture, pitch2.54estimate/cavitydepth.6frontonly",
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.45,
+        "opacity": 1
+      },
+      "byteOffset": 5498136,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          -5.440000057220459,
+          36.85043716430664,
+          -6.909999847412109
+        ],
+        [
+          -4.71999979019165,
+          37.450435638427734,
+          -6.190000057220459
+        ]
+      ]
+    },
+    {
+      "name": "end-gpio-contact-7",
+      "role": "connector",
+      "color": "#b69a55",
+      "sourceIds": [
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "lr1121-description-image-3"
+      ],
+      "basis": "Visiblefemalecontacttube inactualaperture, pitch2.54estimate/cavitydepth.6frontonly",
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.45,
+        "opacity": 1
+      },
+      "byteOffset": 5500440,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          -7.980000019073486,
+          36.85043716430664,
+          -6.909999847412109
+        ],
+        [
+          -7.260000228881836,
+          37.450435638427734,
+          -6.190000057220459
+        ]
+      ]
+    },
+    {
+      "name": "end-gpio-contact-8",
+      "role": "connector",
+      "color": "#b69a55",
+      "sourceIds": [
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "lr1121-description-image-3"
+      ],
+      "basis": "Visiblefemalecontacttube inactualaperture, pitch2.54estimate/cavitydepth.6frontonly",
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.45,
+        "opacity": 1
+      },
+      "byteOffset": 5502744,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          -10.520000457763672,
+          36.85043716430664,
+          -6.909999847412109
+        ],
+        [
+          -9.800000190734863,
+          37.450435638427734,
+          -6.190000057220459
+        ]
+      ]
+    },
+    {
+      "name": "tripod-brass-insert",
+      "role": "connector",
+      "color": "#ae843a",
+      "sourceIds": [
+        "lr1121-description-image-2",
+        "lr1121-description-image-3",
+        "lr1121-manufacturer-native-structure"
+      ],
+      "basis": "Manufacturer1/4nut andnativeR4axisX0/rawZ−14.3 correctedto−18.3; ODfollows30nativefacetedboresections−.04/ID5.4/3deep estimated; noTPIormatingcertification",
+      "material": {
+        "metalness": 0.85,
+        "roughness": 0.45,
+        "opacity": 1
+      },
+      "byteOffset": 5505048,
+      "vertexCount": 9912,
+      "boundsMm": [
+        [
+          -3.9585883617401123,
+          -37.84956359863281,
+          -22.25804328918457
+        ],
+        [
+          3.9585883617401123,
+          -34.84956359863281,
+          -14.341964721679688
+        ]
+      ]
+    },
+    {
+      "name": "antenna-hinge-fastener--1",
+      "role": "component",
+      "color": "#bd9b55",
+      "sourceIds": [
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure"
+      ],
+      "basis": "Photogoldhingefastener inactualnativecounterbore:frontsourceZ15.0/headback14.4 above sourcebearing14.2527, R1.85 andshaftR.85 estimates. NeverRFport.",
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.45,
+        "opacity": 1
+      },
+      "byteOffset": 5742936,
+      "vertexCount": 4740,
+      "boundsMm": [
+        [
+          -23.600000381469727,
+          24.47517204284668,
+          -20.149999618530273
+        ],
+        [
+          -16.600000381469727,
+          28.1751708984375,
+          -16.450000762939453
+        ]
+      ]
+    },
+    {
+      "name": "antenna-hinge-fastener-1",
+      "role": "component",
+      "color": "#bd9b55",
+      "sourceIds": [
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure"
+      ],
+      "basis": "Photogoldhingefastener inactualnativecounterbore:frontsourceZ15.0/headback14.4 above sourcebearing14.2527, R1.85 andshaftR.85 estimates. NeverRFport.",
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.45,
+        "opacity": 1
+      },
+      "byteOffset": 5856696,
+      "vertexCount": 4740,
+      "boundsMm": [
+        [
+          16.600000381469727,
+          24.47517204284668,
+          -20.149999618530273
+        ],
+        [
+          23.600000381469727,
+          28.1751708984375,
+          -16.450000762939453
         ]
       ]
     }
   ],
   "artifacts": {
-    "geometry.bin": "2bf54a18bb34d016c24abc20e352bf1a4dfb37bcbedacd824472fe3ca46753f3",
+    "geometry.bin": "bc12627ff4b6280f61f07708d0a000f4398649dd80c9949a83b30644e545abf4",
     "reference-0.jpg": "468f215448e9e4b33d64a69697c8c04a4ac33b13442910ea6ead7412edcfd917",
     "reference-1.jpg": "a6f304d1c27887db10c272c6a3810cd3d5d066692dbe061b12f2feb8c3b8baa4",
     "reference-2.jpg": "004592abd47ef818bebdb69aef47a25fbdecbd58469ed0905efd2d0cab1e978f"
-  }
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "usb-c-native",
+      "positionMm": [
+        0.0,
+        -34.14956283569336,
+        -7.43
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          0.0,
+          -34.14956283569336,
+          -7.43
+        ],
+        [
+          -2.0,
+          -34.14956283569336,
+          -7.43
+        ],
+        [
+          2.0,
+          -34.14956283569336,
+          -7.43
+        ],
+        [
+          0.0,
+          -34.14956283569336,
+          -6.83
+        ],
+        [
+          0.0,
+          -34.14956283569336,
+          -8.03
+        ],
+        [
+          -3.0,
+          -34.14956283569336,
+          -7.029999999999999
+        ],
+        [
+          3.0,
+          -34.14956283569336,
+          -7.029999999999999
+        ]
+      ],
+      "sourceIds": [
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "s3-pro-board",
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "gct-usb4105-drawing"
+      ],
+      "allowConnections": false,
+      "basis": "Nativeclosedcaseaperture andindependent endface; familyDWGUSB4105X0",
+      "notes": "USBOTGrole source; hollowfront sourceborrowednotexactinstalledLRconnector. Width8.95/height3.26 sourceCAD, mouthdepthestimated; no electricalpermission. Localtoassemblyidentity in closedpose; exactinstalledpart/depth/contactpin1/mating notcertified."
+    },
+    {
+      "id": "qwiic-left",
+      "type": "SH1.0-4P",
+      "parentPart": "qwiic-left-housing",
+      "positionMm": [
+        -9.52,
+        -34.14956283569336,
+        -7.15
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -9.52,
+          -34.14956283569336,
+          -7.15
+        ],
+        [
+          -11.02,
+          -34.14956283569336,
+          -7.15
+        ],
+        [
+          -8.02,
+          -34.14956283569336,
+          -7.15
+        ],
+        [
+          -11.32,
+          -34.14956283569336,
+          -7.65
+        ],
+        [
+          -7.72,
+          -34.14956283569336,
+          -7.65
+        ],
+        [
+          -9.52,
+          -34.14956283569336,
+          -6.550000000000001
+        ],
+        [
+          -9.52,
+          -34.14956283569336,
+          -7.75
+        ]
+      ],
+      "sourceIds": [
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "s3-pro-board",
+        "s3-pro-readme"
+      ],
+      "allowConnections": false,
+      "basis": "ExactLRendfaceQWIICandfamilyDWGXYconfirm two4pSHroles; mouthheightfromnativecasegap estimate",
+      "notes": "FrontfacingLEFT GPIO44/43. Fourvisiblecontact front, exactpinordinal/routing/matinguncertified. Localtoassemblyidentity in closedpose; exactinstalledpart/depth/contactpin1/mating notcertified."
+    },
+    {
+      "id": "qwiic-right",
+      "type": "SH1.0-4P",
+      "parentPart": "qwiic-right-housing",
+      "positionMm": [
+        9.4,
+        -34.14956283569336,
+        -7.15
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          9.4,
+          -34.14956283569336,
+          -7.15
+        ],
+        [
+          7.9,
+          -34.14956283569336,
+          -7.15
+        ],
+        [
+          10.9,
+          -34.14956283569336,
+          -7.15
+        ],
+        [
+          7.6000000000000005,
+          -34.14956283569336,
+          -7.65
+        ],
+        [
+          11.200000000000001,
+          -34.14956283569336,
+          -7.65
+        ],
+        [
+          9.4,
+          -34.14956283569336,
+          -6.550000000000001
+        ],
+        [
+          9.4,
+          -34.14956283569336,
+          -7.75
+        ]
+      ],
+      "sourceIds": [
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "s3-pro-board",
+        "s3-pro-readme"
+      ],
+      "allowConnections": false,
+      "basis": "ExactLRendfaceQWIICandfamilyDWGXYconfirm two4pSHroles; mouthheightfromnativecasegap estimate",
+      "notes": "FrontfacingRIGHT SCL6/SDA5. Fourvisiblecontact front, exactpinordinal/routing/matinguncertified. Localtoassemblyidentity in closedpose; exactinstalledpart/depth/contactpin1/mating notcertified."
+    },
+    {
+      "id": "micro-sd",
+      "type": "microSD",
+      "parentPart": "micro-sd-front-shell",
+      "positionMm": [
+        2.745,
+        -34.14956283569336,
+        -3.4
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          2.745,
+          -34.14956283569336,
+          -3.4
+        ],
+        [
+          -2.0549999999999997,
+          -34.14956283569336,
+          -3.4
+        ],
+        [
+          7.545,
+          -34.14956283569336,
+          -3.4
+        ],
+        [
+          0.2450000000000001,
+          -34.14956283569336,
+          -3.1799999999999997
+        ],
+        [
+          5.245,
+          -34.14956283569336,
+          -3.1799999999999997
+        ],
+        [
+          0.2450000000000001,
+          -34.14956283569336,
+          -3.62
+        ],
+        [
+          5.245,
+          -34.14956283569336,
+          -3.62
+        ]
+      ],
+      "sourceIds": [
+        "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "s3-pro-board"
+      ],
+      "allowConnections": false,
+      "basis": "RealTFendphoto andactualnativecutoutline; sourceDWGTF111centreX3.65 isfootprintorigin, not cardmouthcentre",
+      "notes": "Only visiblemetalfrontrebuilt; fullhiddenpushmechanism/cageunverified. PreserveSPI18/17/8/CS14/cardstate andunsupportedtransport. Localtoassemblyidentity in closedpose; exactinstalledpart/depth/contactpin1/mating notcertified."
+    },
+    {
+      "id": "end-gpio-9p",
+      "type": "GPIO-9P",
+      "parentPart": "end-gpio-9p-visible-face",
+      "positionMm": [
+        0,
+        37.45043716430664,
+        -6.55
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        -1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          10.16,
+          37.45043716430664,
+          -6.55
+        ],
+        [
+          7.62,
+          37.45043716430664,
+          -6.55
+        ],
+        [
+          5.08,
+          37.45043716430664,
+          -6.55
+        ],
+        [
+          2.54,
+          37.45043716430664,
+          -6.55
+        ],
+        [
+          0.0,
+          37.45043716430664,
+          -6.55
+        ],
+        [
+          -2.54,
+          37.45043716430664,
+          -6.55
+        ],
+        [
+          -5.08,
+          37.45043716430664,
+          -6.55
+        ],
+        [
+          -7.62,
+          37.45043716430664,
+          -6.55
+        ],
+        [
+          -10.16,
+          37.45043716430664,
+          -6.55
+        ]
+      ],
+      "sourceIds": [
+        "lr1121-description-image-2",
+        "lr1121-manufacturer-native-structure",
+        "lr1121-description-image-3"
+      ],
+      "allowConnections": false,
+      "basis": "Independentkitnine labels andactualnativeendwindow; carrierownfrontface, notignoredwholePCB",
+      "notes": "Screenfacingend-viewleft→right labels3V3/IO1/IO2/IO46/IO45/IO42/BAT/VBUS/GND; exactelectricalroute andstandardhousing unverified, no powerpermission. Localtoassemblyidentity in closedpose; exactinstalledpart/depth/contactpin1/mating notcertified."
+    },
+    {
+      "id": "tripod-1-4-inch",
+      "type": "mechanical-tripod-1-4-inch",
+      "parentPart": "tripod-brass-insert",
+      "positionMm": [
+        0,
+        -37.84956283569336,
+        -18.3
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          0.0,
+          -37.84956283569336,
+          -18.3
+        ],
+        [
+          1.0,
+          -37.84956283569336,
+          -18.3
+        ],
+        [
+          -1.0,
+          -37.84956283569336,
+          -18.3
+        ],
+        [
+          0.0,
+          -37.84956283569336,
+          -17.3
+        ],
+        [
+          0.0,
+          -37.84956283569336,
+          -19.3
+        ]
+      ],
+      "sourceIds": [
+        "lr1121-description-image-2",
+        "lr1121-description-image-3",
+        "lr1121-manufacturer-native-structure"
+      ],
+      "allowConnections": false,
+      "basis": "Nativecylindricalendboreaxis andindependentmanufacturer1/4nutphoto",
+      "notes": "Mechanicalmountvisualonly, not electricalinterface. Threadpitch/tolerance notcertified; no modeledfakehelix or physicalmatingpermission. Localtoassemblyidentity in closedpose; exactinstalledpart/depth/contactpin1/mating notcertified."
+    }
+  ],
+  "representationScope": "Correctednative10-partassembly+actualdisplay+6sourcevisiblemouthdrafts; RFjointsnotports; mainPCBshape/seatqualified butexactrevision/backplateelectronics/thread/pin1/depths remainunverified"
 }

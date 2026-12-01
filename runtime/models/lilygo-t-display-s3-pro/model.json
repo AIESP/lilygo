@@ -1,207 +1,226 @@
 {
   "id": "lilygo-t-display-s3-pro",
   "dimensions": {
-    "width": 29.523809523809522,
-    "height": 60.0,
-    "depth": 3.5428571428571427,
-    "basis": "photo projection normalized to 60 mm for debugging; absolute scale and depth uncalibrated"
+    "width": 35.7,
+    "height": 72.15,
+    "depth": 18.25,
+    "basis": "Estimated35.5case width plus.2sidecaps, exact32mmadvertisement discrepancy retained;72×18primarylabels, relief.25rear"
   },
   "presentation": {
     "bodySizeMm": [
-      103.33630952380952,
-      80.0,
-      3.5428571428571427
+      35.5,
+      72,
+      18
     ],
     "screen": {
       "sizeMm": [
-        20.8125,
-        45.0
+        25.51,
+        55.15
       ],
       "positionMm": [
-        33.16815476190476,
-        1,
-        0.72
+        0,
+        0,
+        8.26
       ],
       "rotation": [
         0,
         0,
         0
       ],
-      "notes": "Separate live debug panel; physical display location has not been calibrated."
-    }
-  },
-  "derivedParts": [
-    {
-      "id": "pcb-main",
-      "kind": "pcb-placeholder",
-      "basis": "unknown; display spacing only",
       "sourceIds": [
-        "lilygo-t-display-s3-pro-official-photo-0",
-        "lilygo-t-display-s3-pro-official-photo-1",
-        "lilygo-t-display-s3-pro-official-photo-2"
+        "s3-pro-panel-family-primary",
+        "s3-pro-readme",
+        "s3-pro-hardware-pinmap"
       ],
-      "color": "#536066",
-      "geometry": {
+      "basis": "Exact222×480/ST7796familyAA25.51×55.15 corroborates primaryPPI221; installedpart/pixel-to-mmregistration not independentlycertified",
+      "notes": "Physical LCDface.01ahead ofmodulefront8.25, coverback8.3 leaves.04gap, coverfront8.9 recessed.1fromlip9.0. No separate debug panel; primary source sampleUI is not firmware proof."
+    },
+    "buttons": [
+      {
+        "id": "boot",
+        "shape": "rectangle",
         "sizeMm": [
-          20.076190476190476,
-          40.800000000000004,
-          0.3
+          3.5,
+          3.2
         ],
-        "centerMm": [
-          0,
-          0,
-          -1.9714285714285713
+        "positionMm": [
+          -17.855,
+          -26.0,
+          -1.8
         ],
-        "labelSide": "back",
-        "labelSizeMm": [
-          16.238095238095237,
-          4.059523809523809
-        ]
+        "rotation": [
+          0,
+          -1.5707963267948966,
+          1.5707963267948966
+        ],
+        "sourceIds": [
+          "s3-pro-readme",
+          "s3-pro-hardware-pinmap"
+        ],
+        "notes": "Front-left lower half source dualcap, approximateY; existingGPIO0control only."
       },
-      "notes": "Replaceable UNKNOWN internal board, not a derived PCB outline or guessed components."
-    },
-    {
-      "id": "debug-panel-label",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "lilygo-t-display-s3-pro-official-photo-0",
-        "lilygo-t-display-s3-pro-official-photo-1",
-        "lilygo-t-display-s3-pro-official-photo-2"
-      ],
-      "lines": [
-        "LIVE DEBUG"
-      ],
-      "color": "#bde5d8",
-      "geometry": {
+      {
+        "id": "button-2",
+        "shape": "rectangle",
         "sizeMm": [
-          20.8125,
+          3.5,
           3.2
         ],
-        "centerMm": [
-          33.16815476190476,
-          -24.5,
-          0.72
-        ]
-      }
-    },
-    {
-      "id": "debug-control-label:boot",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "pro-readme-md",
-        "pro-examples-factory-utilities-h",
-        "pro-lib-tft_espi-user_setups-setup214_lilygo_t_display_s3_pro-h",
-        "pro-lib-tft_espi-tft_drivers-st7796_rotation-h",
-        "pro-lib-sensorlib-src-touch-touchclasscst226-cpp",
-        "official-store-shopify-1",
-        "official-wiki-t-display-s3-pro"
-      ],
-      "lines": [
-        "BOOT"
-      ],
-      "color": "#dcf1e9",
-      "geometry": {
+        "positionMm": [
+          17.855,
+          -10.8,
+          -1.8
+        ],
+        "rotation": [
+          0,
+          1.5707963267948966,
+          1.5707963267948966
+        ],
+        "sourceIds": [
+          "s3-pro-readme",
+          "s3-pro-hardware-pinmap"
+        ],
+        "notes": "Front-right upper part, sourceGPIO12."
+      },
+      {
+        "id": "button-3",
+        "shape": "rectangle",
         "sizeMm": [
-          10.120000000000001,
+          3.5,
           3.2
         ],
-        "centerMm": [
-          20.16815476190476,
-          -38.0,
-          0.67
-        ]
-      }
-    },
-    {
-      "id": "debug-control-label:button-2",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "pro-readme-md",
-        "pro-examples-factory-utilities-h",
-        "pro-lib-tft_espi-user_setups-setup214_lilygo_t_display_s3_pro-h",
-        "pro-lib-tft_espi-tft_drivers-st7796_rotation-h",
-        "pro-lib-sensorlib-src-touch-touchclasscst226-cpp",
-        "official-store-shopify-1",
-        "official-wiki-t-display-s3-pro"
-      ],
-      "lines": [
-        "Button 2"
-      ],
-      "color": "#dcf1e9",
-      "geometry": {
-        "sizeMm": [
-          10.120000000000001,
-          3.2
+        "positionMm": [
+          17.855,
+          -20.2,
+          -1.8
         ],
-        "centerMm": [
-          33.16815476190476,
-          -38.0,
-          0.67
-        ]
-      }
-    },
-    {
-      "id": "debug-control-label:button-3",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "pro-readme-md",
-        "pro-examples-factory-utilities-h",
-        "pro-lib-tft_espi-user_setups-setup214_lilygo_t_display_s3_pro-h",
-        "pro-lib-tft_espi-tft_drivers-st7796_rotation-h",
-        "pro-lib-sensorlib-src-touch-touchclasscst226-cpp",
-        "official-store-shopify-1",
-        "official-wiki-t-display-s3-pro"
-      ],
-      "lines": [
-        "Button 3"
-      ],
-      "color": "#dcf1e9",
-      "geometry": {
-        "sizeMm": [
-          10.120000000000001,
-          3.2
+        "rotation": [
+          0,
+          1.5707963267948966,
+          1.5707963267948966
         ],
-        "centerMm": [
-          46.16815476190476,
-          -38.0,
-          0.67
-        ]
-      }
-    },
-    {
-      "id": "debug-control-label:heading",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "pro-readme-md",
-        "pro-examples-factory-utilities-h",
-        "pro-lib-tft_espi-user_setups-setup214_lilygo_t_display_s3_pro-h",
-        "pro-lib-tft_espi-tft_drivers-st7796_rotation-h",
-        "pro-lib-sensorlib-src-touch-touchclasscst226-cpp",
-        "official-store-shopify-1",
-        "official-wiki-t-display-s3-pro"
-      ],
-      "lines": [
-        "DEBUG INPUT"
-      ],
-      "color": "#49656d",
-      "geometry": {
-        "sizeMm": [
-          39,
-          3
+        "sourceIds": [
+          "s3-pro-readme",
+          "s3-pro-hardware-pinmap"
         ],
-        "centerMm": [
-          33.16815476190476,
-          -34.0,
-          0.67
-        ]
+        "notes": "Front-right lower part, sourceGPIO16."
       }
-    }
-  ],
+    ],
+    "inspectionGroups": [
+      {
+        "id": "back-cover",
+        "parts": [
+          "rear-abs-cover",
+          "rear-chevron-0",
+          "rear-chevron-1",
+          "rear-chevron-2"
+        ],
+        "offsetMm": [
+          35,
+          0,
+          -24
+        ],
+        "sourceIds": [
+          "s3-pro-hardware-pinmap"
+        ],
+        "notes": "All backcoverpieces remain visible and move aside forobservation, no verified disassemblytrajectory."
+      },
+      {
+        "id": "display-cover",
+        "parts": [
+          "front-touch-cover-glass",
+          "cover-black-mask",
+          "front-home-ring-mark",
+          "front-glass-edge-gasket"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          28
+        ],
+        "sourceIds": [
+          "s3-pro-hardware-pinmap"
+        ],
+        "notes": "Estimated physical cover/mask separate, not hidden."
+      },
+      {
+        "id": "display-module",
+        "parts": [
+          "lcd-family-module",
+          "live-display"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          14
+        ],
+        "sourceIds": [
+          "s3-pro-panel-family-primary",
+          "s3-pro-hardware-pinmap"
+        ],
+        "notes": "Familymodule/live retain relative transform, native glass layers unverified."
+      },
+      {
+        "id": "pcb-and-sockets",
+        "parts": [
+          "pcb-main",
+          "pcb-service-pad-0",
+          "pcb-service-pad-1",
+          "pcb-service-pad-2",
+          "pcb-service-pad-3",
+          "pcb-service-pad-4",
+          "pcb-service-pad-5",
+          "pcb-service-pad-6",
+          "pcb-service-pad-7",
+          "pcb-service-pad-8",
+          "pcb-service-pad-9",
+          "pcb-service-pad-10",
+          "pcb-service-pad-11",
+          "pcb-service-pad-12",
+          "pcb-service-pad-13",
+          "pcb-service-pad-14",
+          "pcb-service-pad-15",
+          "pcb-service-pad-16",
+          "pcb-service-pad-17",
+          "pcb-service-pad-18",
+          "pcb-service-pad-19",
+          "pcb-service-pad-20",
+          "pcb-service-pad-21",
+          "pcb-service-pad-22",
+          "pcb-service-pad-23",
+          "pcb-service-pad-24",
+          "pcb-service-pad-25",
+          "usb-c-native",
+          "usb-c-tongue",
+          "usb-c-rear",
+          "qwiic-left-housing",
+          "qwiic-left-contact-0",
+          "qwiic-left-contact-1",
+          "qwiic-left-contact-2",
+          "qwiic-left-contact-3",
+          "qwiic-right-housing",
+          "qwiic-right-contact-0",
+          "qwiic-right-contact-1",
+          "qwiic-right-contact-2",
+          "qwiic-right-contact-3",
+          "micro-sd-mouth",
+          "battery-power-slider"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -12
+        ],
+        "sourceIds": [
+          "s3-pro-board",
+          "s3-pro-hardware-pinmap",
+          "s3-pro-readme"
+        ],
+        "notes": "Source board/pads and visible sockets remain one observing offset, exact hidden mount not certified."
+      }
+    ]
+  },
+  "derivedParts": [],
   "referencePhotos": [
     {
       "sourceId": "lilygo-t-display-s3-pro-official-photo-0",
@@ -223,7 +242,7 @@
     }
   ],
   "provenance": {
-    "kind": "photo-derived",
+    "kind": "manufacturer-2d-cad-and-photo-reconstruction",
     "sources": [
       {
         "id": "official-store-shopify-1",
@@ -377,314 +396,2203 @@
         "status": "fetched",
         "file": "reference-2.jpg",
         "kind": "manufacturer-photo"
+      },
+      {
+        "id": "s3-pro-readme",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Pro/bef8db74e847f1e89a10cb3877f3b3a8544857d6/README.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Pro/bef8db74e847f1e89a10cb3877f3b3a8544857d6/README.md",
+        "fetchedAt": "2026-12-01T14:52:14.051858+00:00",
+        "mediaType": "text/plain; charset=utf-8",
+        "bytes": 17536,
+        "sha256": "3ed3dac6cdc71b87fa05e714ff26f307a75cc7c540df56b00711912f5006283b",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage13/sources/readme.md"
+      },
+      {
+        "id": "s3-pro-board",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Pro/bef8db74e847f1e89a10cb3877f3b3a8544857d6/dimensions/T-Display-Pro-PCB.DWG",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Pro/bef8db74e847f1e89a10cb3877f3b3a8544857d6/dimensions/T-Display-Pro-PCB.DWG",
+        "fetchedAt": "2026-12-01T14:52:59.323514+00:00",
+        "mediaType": "image/vnd.dwg",
+        "bytes": 143264,
+        "sha256": "a3fc89b729b82003904f3e114d942601802159d3d426a191b4cf697822042f5b",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage13/sources/board.dwg"
+      },
+      {
+        "id": "s3-pro-hardware-dimensions",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K231_6.jpg?v=1694068688",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K231_6.jpg?v=1694068688",
+        "fetchedAt": "2026-12-01T14:54:01.672547+00:00",
+        "mediaType": "image/jpeg",
+        "bytes": 59839,
+        "sha256": "009e6e472d6ceb7f8fedda2be4ec1829feec3088f817ddd4c8d766b324320b53",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage13/sources/hardware-dimensions.jpg"
+      },
+      {
+        "id": "s3-pro-hardware-pinmap",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K231_9.jpg?v=1694065970",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K231_9.jpg?v=1694065970",
+        "fetchedAt": "2026-12-01T14:54:02.289804+00:00",
+        "mediaType": "image/jpeg",
+        "bytes": 36988,
+        "sha256": "4f358f4d2b91bb0fb4b3bea0726a03ddcad535e482d22a953513ebd6f4e64613",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage13/sources/hardware-pinmap.jpg"
+      },
+      {
+        "id": "s3-pro-panel-family-primary",
+        "url": "https://www.lcdhc.cn/bar-display-screen-catalog",
+        "resolvedUrl": "https://www.lcdhc.cn/bar-display-screen-catalog",
+        "checkedAt": "2026-12-01T15:02:28.268632+00:00",
+        "stored": "Curated primary table row12 facts only; contact/footer omitted. Direct binary/source capture not claimed.",
+        "sourceType": "Primary display manufacturer family catalog, not exact LilyGO part certification",
+        "facts": {
+          "sizeLabelInch": 2.33,
+          "resolution": [
+            222,
+            480
+          ],
+          "activeMm": [
+            25.51,
+            55.15
+          ],
+          "outlineMm": [
+            30.3,
+            63.11,
+            2.1
+          ],
+          "controller": "ST7796",
+          "PpiFromHeight": 221.06980961015412
+        },
+        "retrieval": "Primary web reader read static table row12; direct byte download returnedHTTP403, preserved as negative. English HTML shell downloaded but lacks values.",
+        "englishShellOriginalHtmlSha256": "fd55708ffbe110adf04b7b9bcaeaa1e6bc8d92ba97839e34a5e8acd4d93ef804",
+        "englishShellOriginalHtmlBytes": 321222
+      },
+      {
+        "id": "lilygo-t-qt-pro-manufacturer-cad",
+        "productId": "lilygo-t-qt-pro",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/3D_file/T_QT_Pro.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/3D_file/T_QT_Pro.stp",
+        "repository": "Xinyuan-LilyGO/T-QT",
+        "repositoryPath": "3D_file/T_QT_Pro.stp",
+        "scope": "T-QT Pro assembly; not C6",
+        "fetchedAt": "2026-11-22T07:04:13.650959+00:00",
+        "bytes": 1202391,
+        "sha256": "628a593d4c508e09a1c0fc001afae97277dea1010c2c8539f63e15475ed6b37f",
+        "mediaType": "text/plain",
+        "status": "fetched",
+        "rawSha256": "628a593d4c508e09a1c0fc001afae97277dea1010c2c8539f63e15475ed6b37f",
+        "archiveSha256": "f7f7255019984a4617587b2d66c97223ba1a5943058959167ed5a0c41dcfccb3",
+        "sourceFormat": "STEP",
+        "sourceUnit": "mm",
+        "compression": "gzip",
+        "kind": "manufacturer-cad",
+        "storedSha256": "f7f7255019984a4617587b2d66c97223ba1a5943058959167ed5a0c41dcfccb3",
+        "hashScope": "sha256/bytes describe original fetched STEP; storedSha256 describes gzip artifact.",
+        "blobSha": "d66959337fbd1f42f2f3568368d21ef62e61a0b2",
+        "revisionType": "pinned-git-revision",
+        "revision": "230f0c0ea7677fdde29ca7a49a419dbf597e6b3e"
       }
     ],
-    "license": "Generated debug geometry follows repository code license. Source documents and manufacturer photographs retain their original rights.",
+    "license": "Reconstruction geometry and scripts follow the repository license. Original manufacturer CAD, documents and photographs retain their original rights.",
     "sourcePolicy": "Official CAD candidates are recorded independently in the model source audit; an uncalibrated model is not silently substituted for another SKU."
   },
   "limitations": [
-    "依据官方多角度图片建立外轮廓粗模；这是照片投影的凸包，不是摄影测量或制造用 CAD。",
-    "侧壁厚度和绝对尺度尚未标定；画面以最长边 60 mm 归一化，不能当作实物尺寸。",
-    "未猜测内部元件、丝印、插针线序或连接器精确结构；背面 UNKNOWN 占位可替换。",
-    "有屏幕时，真实固件画面放在独立 LIVE DEBUG 面板；实体屏幕窗口尚未逐款校准。",
-    "原始照片仅作为来源，不将照片里的演示画面贴到实时屏幕。",
-    "标记 DEBUG INPUT 的按键是独立调试控件，不表示已核实的实物按键位置。"
+    "标准白壳无厂家STEP，官方所附社区F3D是大镜头相机后盖，不混成默认SKU。源主板R2007DWG经LibreDWG0.14恢复31.3×68.9毫米KeepOut轮廓/4孔及26HATCH焊盘；REGION等转换警告保留，不称完整原生3D或完整布局。",
+    "广告图72×32×18mm与同款照片/孔距不一致：源后盖孔距26.4mm配官方后照约278px孔距/376px壳宽给35.7mm，家族AA配正面照片给约35.0mm；采用35.5±.8mm宽估算，保留32mm来源范围/版次差异，不缩放PCB掩盖矛盾。",
+    "主显示尺寸采用独立面板厂家222×480/ST7796家族AA25.51×55.15/outline30.3×63.11×2.1，与LILYGO PPI221一致；实际模组料号、像素居中注册仍估计。照片触摸盖板33×70.5×.6，源无内部层图，所有高度/支撑台阶为估算。",
+    "显示LCD背6.15/前8.25，LIVE8.26，盖背8.3/前8.9，壳口沿9.0；四周黑遮罩补齐模组外圈，避免机外屏或未盖边缘。支撑台阶顶6.15，真实OEM支架/胶层/FPC未知，不认证制造公差。",
+    "PCB厚1.2/frontZ.8/back−.4及所有器件/固定/电池空间未知；只做源轮廓/孔/焊盘，不虚构线路与芯片。内部两13孔服务排用sourceHATCH孔径.8/外径1.5、2.54节距，闭壳遮挡留实际结果，不猜pin1/电气行序。",
+    "USB明确借用T-QT厂家前4mm中空CAD并保留舌片/后壁，非精确S3-Pro料号。两QWIIC按屏朝人LEFTGPIO44/43和RIGHTSCL6/SDA5独立定位，不猜A/B；针1与实际触点顺序待核，SH/MicroSD壳与深度为照片估算。",
+    "前面橙圈只作真实触摸标记，不误绑BOOT；已有BOOT/12/16实际侧键帽区域绑定保留，RESET/机械电源没有新造runtime动作。",
+    "对端22黑孔+横槽仅按实照重建开孔，尚无独立接口功能证据，不猜成GPIO或扬声器；相机POGO扩展、内部ACHL1.2电池座的位置和装配待源核，不猜外露。",
+    "旧营销pinmap与当前README存在LCD_CS/触摸GPIO等差异；本模型只用图形做外观依据，GPIO角色以现有catalog/固定驱动及明确README为准，不复制旧图未经核验的引脚值。",
+    "所有物理连接权限false。保留既有ST7796/CST226运行时、TF引脚/64MiB卡及该板未实现TF传输状态；夹具LIVE不认证固件样例UI。"
   ],
-  "reviewViews": {
-    "front": {
-      "position": [
-        0,
-        0,
-        200
-      ],
-      "span": 124.00357142857142
-    },
-    "back": {
-      "position": [
-        0,
-        0,
-        -200
-      ],
-      "span": 124.00357142857142
-    },
-    "side": {
-      "position": [
-        200,
-        0,
-        0
-      ],
-      "span": 124.00357142857142
-    }
-  },
-  "debugPreview": {
-    "mode": "photo-derived",
-    "isPhysicalReplica": false,
-    "physicalDimensionsVerified": false,
-    "displayPlacement": "separate-native-orientation-debug-panel",
-    "reason": "Multi-view exterior source references exist; projection recovered, physical depth/scale/window placement uncalibrated.",
-    "controlPlacement": "Separate labeled debugging controls where physical locations are uncalibrated; official physical matches are preserved.",
-    "liveFramebuffer": true,
-    "physicalDisplay": true
-  },
-  "photoDerivation": {
-    "method": "largest connected studio-photo foreground, convex projected envelope; not photogrammetry",
-    "chosenSourceId": "lilygo-t-display-s3-pro-official-photo-1",
-    "chosenView": 1,
-    "analysis": {
-      "imageSize": [
-        1000,
-        1000
-      ],
-      "analysisScale": 0.8,
-      "cropXYXY": null,
-      "background": "white",
-      "hull": [
-        [
-          82.0,
-          132.0
-        ],
-        [
-          262.0,
-          136.0
-        ],
-        [
-          357.0,
-          148.0
-        ],
-        [
-          371.0,
-          160.0
-        ],
-        [
-          371.0,
-          699.0
-        ],
-        [
-          364.0,
-          731.0
-        ],
-        [
-          344.0,
-          748.0
-        ],
-        [
-          256.0,
-          759.0
-        ],
-        [
-          115.0,
-          735.0
-        ],
-        [
-          82.0,
-          723.0
-        ],
-        [
-          72.0,
-          711.0
-        ],
-        [
-          64.0,
-          161.0
-        ]
-      ],
-      "bounds": [
-        64,
-        131,
-        310,
-        630
-      ],
-      "occupancy": 0.9461674347158218,
-      "color": [
-        34,
-        121,
-        173
-      ],
-      "screen": null,
-      "score": 0.9461674347158218
-    },
-    "manualViewSelection": null,
-    "modelMillimetresPerAnalysisPixel": 0.09523809523809523,
-    "scaleBasis": "debug layout only",
-    "thicknessBasis": "debug spacing only; not recovered from side views",
-    "algorithm": "tools/derive-lilygo-photo-envelopes.py",
-    "independentViews": [
-      {
-        "view": 0,
-        "bounds": [
-          79,
-          102,
-          296,
-          602
-        ],
-        "occupancy": 0.9768872901140343
-      },
-      {
-        "view": 1,
-        "bounds": [
-          64,
-          131,
-          310,
-          630
-        ],
-        "occupancy": 0.9461674347158218
-      },
-      {
-        "view": 2,
-        "bounds": [
-          252,
-          102,
-          296,
-          602
-        ],
-        "occupancy": 0.9769406033940917
-      }
-    ],
-    "multiViewStatus": "Additional manufacturer views retained for comparison; perspective, depth and hidden topology remain uncalibrated."
-  },
   "schemaVersion": "1",
   "unit": "mm",
   "strideFloats": 6,
   "binary": "geometry.bin",
   "parts": [
     {
-      "name": "photo-envelope",
-      "role": "envelope",
-      "color": "#2379aa",
-      "basis": "photo-projection",
+      "name": "front-side-abs-shell",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "shell",
+      "color": "#e2e1d8",
+      "basis": "Photo reconstruction,35.5×72×18outer estimate; real bottom apertures/sidebutton regions/opposite-end22holes retained. Advertised32mm width differs. Internal walls unknown.",
       "sourceIds": [
-        "lilygo-t-display-s3-pro-official-photo-1"
+        "s3-pro-hardware-pinmap",
+        "s3-pro-hardware-dimensions",
+        "s3-pro-board"
       ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
       "byteOffset": 0,
-      "vertexCount": 144,
+      "vertexCount": 39546,
       "boundsMm": [
         [
-          -14.7619047164917,
-          -29.809524536132812,
-          -1.7714285850524902
-        ],
-        [
-          14.476190567016602,
-          29.904762268066406,
-          1.7714285850524902
-        ]
-      ]
-    },
-    {
-      "name": "debug-screen-frame",
-      "role": "component",
-      "color": "#20343d",
-      "basis": "debug-layout",
-      "byteOffset": 3456,
-      "vertexCount": 1056,
-      "boundsMm": [
-        [
-          21.261905670166016,
-          -26.5,
-          -0.699999988079071
-        ],
-        [
-          45.074405670166016,
-          26.5,
-          0.699999988079071
-        ]
-      ]
-    },
-    {
-      "name": "debug-control:boot",
-      "role": "component",
-      "color": "#24434c",
-      "controlId": "boot",
-      "basis": "separate debug control; not a physical part",
-      "sourceIds": [
-        "pro-readme-md",
-        "pro-examples-factory-utilities-h",
-        "pro-lib-tft_espi-user_setups-setup214_lilygo_t_display_s3_pro-h",
-        "pro-lib-tft_espi-tft_drivers-st7796_rotation-h",
-        "pro-lib-sensorlib-src-touch-touchclasscst226-cpp",
-        "official-store-shopify-1",
-        "official-wiki-t-display-s3-pro"
-      ],
-      "byteOffset": 28800,
-      "vertexCount": 528,
-      "boundsMm": [
-        [
-          14.6681547164917,
-          -40.0,
-          -0.6499999761581421
-        ],
-        [
-          25.668155670166016,
+          -17.75,
           -36.0,
-          0.6499999761581421
+          -7.800000190734863
+        ],
+        [
+          17.75,
+          36.0,
+          9.0
         ]
       ]
     },
     {
-      "name": "debug-control:button-2",
-      "role": "component",
-      "color": "#24434c",
-      "controlId": "button-2",
-      "basis": "separate debug control; not a physical part",
+      "name": "rear-abs-cover",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "shell",
+      "color": "#e2e1d8",
+      "basis": "Photo-backed rear knockouts andslots, screwXYfrom26.4mmDWGspacing. Thickness1.2and precise slot widths estimates; no rear camera fitted bydefault.",
       "sourceIds": [
-        "pro-readme-md",
-        "pro-examples-factory-utilities-h",
-        "pro-lib-tft_espi-user_setups-setup214_lilygo_t_display_s3_pro-h",
-        "pro-lib-tft_espi-tft_drivers-st7796_rotation-h",
-        "pro-lib-sensorlib-src-touch-touchclasscst226-cpp",
-        "official-store-shopify-1",
-        "official-wiki-t-display-s3-pro"
+        "s3-pro-hardware-pinmap",
+        "s3-pro-board"
       ],
-      "byteOffset": 41472,
-      "vertexCount": 528,
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 949104,
+      "vertexCount": 13416,
       "boundsMm": [
         [
-          27.668155670166016,
-          -40.0,
-          -0.6499999761581421
+          -17.75,
+          -36.0,
+          -9.0
         ],
         [
-          38.668155670166016,
-          -36.0,
-          0.6499999761581421
+          17.75,
+          36.0,
+          -7.800000190734863
         ]
       ]
     },
     {
-      "name": "debug-control:button-3",
-      "role": "component",
-      "color": "#24434c",
-      "controlId": "button-3",
-      "basis": "separate debug control; not a physical part",
+      "name": "rear-chevron-0",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "shell",
+      "color": "#e2e1d8",
+      "basis": "Observed raised decorative ridge, approximate relief. Not an internal circuit or opening.",
       "sourceIds": [
-        "pro-readme-md",
-        "pro-examples-factory-utilities-h",
-        "pro-lib-tft_espi-user_setups-setup214_lilygo_t_display_s3_pro-h",
-        "pro-lib-tft_espi-tft_drivers-st7796_rotation-h",
-        "pro-lib-sensorlib-src-touch-touchclasscst226-cpp",
-        "official-store-shopify-1",
-        "official-wiki-t-display-s3-pro"
+        "s3-pro-hardware-pinmap"
       ],
-      "byteOffset": 54144,
-      "vertexCount": 528,
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 1271088,
+      "vertexCount": 804,
       "boundsMm": [
         [
-          40.668155670166016,
-          -40.0,
-          -0.6499999761581421
+          -5.399907112121582,
+          6.400092601776123,
+          -9.25
         ],
         [
-          51.668155670166016,
-          -36.0,
-          0.6499999761581421
+          5.399907112121582,
+          11.565261840820312,
+          -9.0
+        ]
+      ]
+    },
+    {
+      "name": "rear-chevron-1",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "shell",
+      "color": "#e2e1d8",
+      "basis": "Observed raised decorative ridge, approximate relief. Not an internal circuit or opening.",
+      "sourceIds": [
+        "s3-pro-hardware-pinmap"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 1290384,
+      "vertexCount": 804,
+      "boundsMm": [
+        [
+          -5.399907112121582,
+          1.4000927209854126,
+          -9.25
+        ],
+        [
+          5.399907112121582,
+          6.565261363983154,
+          -9.0
+        ]
+      ]
+    },
+    {
+      "name": "rear-chevron-2",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "shell",
+      "color": "#e2e1d8",
+      "basis": "Observed raised decorative ridge, approximate relief. Not an internal circuit or opening.",
+      "sourceIds": [
+        "s3-pro-hardware-pinmap"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 1309680,
+      "vertexCount": 804,
+      "boundsMm": [
+        [
+          -5.399907112121582,
+          -3.599907159805298,
+          -9.25
+        ],
+        [
+          5.399907112121582,
+          1.5652613639831543,
+          -9.0
+        ]
+      ]
+    },
+    {
+      "name": "left-dual-cap",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "shell",
+      "color": "#d7d8d0",
+      "basis": "One visible elongated cap for two source-labelled side controls; envelope/hinge/hidden contacts unknown",
+      "sourceIds": [
+        "s3-pro-hardware-pinmap",
+        "s3-pro-readme"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 1328976,
+      "vertexCount": 1164,
+      "boundsMm": [
+        [
+          -17.850000381469727,
+          -28.799999237060547,
+          -3.5999999046325684
+        ],
+        [
+          -16.649999618530273,
+          -14.199999809265137,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "right-dual-cap",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "shell",
+      "color": "#d7d8d0",
+      "basis": "One visible elongated cap for two source-labelled side controls; envelope/hinge/hidden contacts unknown",
+      "sourceIds": [
+        "s3-pro-hardware-pinmap",
+        "s3-pro-readme"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 1356912,
+      "vertexCount": 1164,
+      "boundsMm": [
+        [
+          16.649999618530273,
+          -22.799999237060547,
+          -3.5999999046325684
+        ],
+        [
+          17.850000381469727,
+          -8.199999809265137,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "display-support-ledge",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#c9cbc1",
+      "basis": "Estimated four-edge ABSsupport, top6.15mm supports familymoduleback6.15; internal OEMseat not supplied byCAD",
+      "sourceIds": [
+        "s3-pro-hardware-pinmap",
+        "s3-pro-board",
+        "s3-pro-panel-family-primary"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 1384848,
+      "vertexCount": 2400,
+      "boundsMm": [
+        [
+          -16.549999237060547,
+          -34.75,
+          5.75
+        ],
+        [
+          16.549999237060547,
+          34.75,
+          6.150000095367432
+        ]
+      ]
+    },
+    {
+      "name": "lcd-family-module",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "glass",
+      "color": "#111b1b",
+      "basis": "Primary panel family222×480/ST7796outline30.3×63.11×2.1; exact installed panel manufacturer/part unknown",
+      "sourceIds": [
+        "s3-pro-panel-family-primary",
+        "s3-pro-readme"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 1442448,
+      "vertexCount": 1188,
+      "boundsMm": [
+        [
+          -15.149999618530273,
+          -31.55500030517578,
+          6.150000095367432
+        ],
+        [
+          15.149999618530273,
+          31.55500030517578,
+          8.25
+        ]
+      ]
+    },
+    {
+      "name": "front-touch-cover-glass",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "glass",
+      "color": "#c6d1d0",
+      "basis": "Photographed separate cover,33×70.5×.6estimate; front8.9 is.1recessed from shelllip9.0",
+      "sourceIds": [
+        "s3-pro-hardware-pinmap",
+        "s3-pro-panel-family-primary"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 0.065
+      },
+      "byteOffset": 1470960,
+      "vertexCount": 1188,
+      "boundsMm": [
+        [
+          -16.5,
+          -35.25,
+          8.300000190734863
+        ],
+        [
+          16.5,
+          35.25,
+          8.899999618530273
+        ]
+      ]
+    },
+    {
+      "name": "cover-black-mask",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#070d0e",
+      "basis": "Photo-backed black surround outside family AA, exact printed mask registration estimated",
+      "sourceIds": [
+        "s3-pro-hardware-pinmap",
+        "s3-pro-panel-family-primary"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 1499472,
+      "vertexCount": 1248,
+      "boundsMm": [
+        [
+          -16.5,
+          -35.25,
+          8.28499984741211
+        ],
+        [
+          16.5,
+          35.25,
+          8.300000190734863
+        ]
+      ]
+    },
+    {
+      "name": "front-glass-edge-gasket",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#101816",
+      "basis": "Estimated opaque perimeter gasket fills .1mm cover-to-case clearance; no light leak, actual material/backing unverified",
+      "sourceIds": [
+        "s3-pro-hardware-pinmap"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 1529424,
+      "vertexCount": 2400,
+      "boundsMm": [
+        [
+          -16.600000381469727,
+          -35.349998474121094,
+          8.25
+        ],
+        [
+          16.600000381469727,
+          35.349998474121094,
+          8.399999618530273
+        ]
+      ]
+    },
+    {
+      "name": "front-home-ring-mark",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b45d22",
+      "basis": "Visible orange touch marking only; not mapped toBOOT or an unsupported extra control",
+      "sourceIds": [
+        "s3-pro-hardware-pinmap"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 1587024,
+      "vertexCount": 4608,
+      "boundsMm": [
+        [
+          -1.75,
+          -32.150001525878906,
+          8.303000450134277
+        ],
+        [
+          1.75,
+          -28.649999618530273,
+          8.307000160217285
+        ]
+      ]
+    },
+    {
+      "name": "pcb-main",
+      "discardedGeneratedZeroAreaTriangles": 12,
+      "role": "pcb",
+      "color": "#294c42",
+      "basis": "Exact recovered DWG31.3×68.9outline/4mount holes/26serviceholes, .001arc flatten/.0001endpoint snap. Thickness/stack estimated; routing/components remain unknown",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 1697616,
+      "vertexCount": 41496,
+      "boundsMm": [
+        [
+          -15.649999618530273,
+          -34.45000076293945,
+          -0.4000000059604645
+        ],
+        [
+          15.649999618530273,
+          34.45000076293945,
+          0.800000011920929
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-0",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 2693520,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          13.210488319396973,
+          -4.779999256134033,
+          -0.4300000071525574
+        ],
+        [
+          14.710488319396973,
+          -3.2799994945526123,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-1",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 2748816,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          13.210488319396973,
+          -2.239999532699585,
+          -0.4300000071525574
+        ],
+        [
+          14.710488319396973,
+          -0.7399994730949402,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-2",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 2804112,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          13.210488319396973,
+          0.30000051856040955,
+          -0.4300000071525574
+        ],
+        [
+          14.710488319396973,
+          1.800000548362732,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-3",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 2859408,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          13.210488319396973,
+          2.840000629425049,
+          -0.4300000071525574
+        ],
+        [
+          14.710488319396973,
+          4.340000629425049,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-4",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 2914704,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          13.210488319396973,
+          5.380000591278076,
+          -0.4300000071525574
+        ],
+        [
+          14.710488319396973,
+          6.880000591278076,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-5",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 2970000,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          13.210488319396973,
+          7.9200005531311035,
+          -0.4300000071525574
+        ],
+        [
+          14.710488319396973,
+          9.420000076293945,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-6",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 3025296,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          13.210488319396973,
+          10.460000991821289,
+          -0.4300000071525574
+        ],
+        [
+          14.710488319396973,
+          11.960000991821289,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-7",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 3080592,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          13.210488319396973,
+          13.000000953674316,
+          -0.4300000071525574
+        ],
+        [
+          14.710488319396973,
+          14.500000953674316,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-8",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 3135888,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          13.210488319396973,
+          15.540000915527344,
+          -0.4300000071525574
+        ],
+        [
+          14.710488319396973,
+          17.040000915527344,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-9",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 3191184,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          13.210488319396973,
+          18.079999923706055,
+          -0.4300000071525574
+        ],
+        [
+          14.710488319396973,
+          19.579999923706055,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-10",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 3246480,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          13.210488319396973,
+          20.6200008392334,
+          -0.4300000071525574
+        ],
+        [
+          14.710488319396973,
+          22.1200008392334,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-11",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 3301776,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          13.210488319396973,
+          23.15999984741211,
+          -0.4300000071525574
+        ],
+        [
+          14.710488319396973,
+          24.65999984741211,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-12",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 3357072,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          13.210488319396973,
+          25.700000762939453,
+          -0.4300000071525574
+        ],
+        [
+          14.710488319396973,
+          27.200000762939453,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-13",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 3412368,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          -14.729113578796387,
+          -4.779999256134033,
+          -0.4300000071525574
+        ],
+        [
+          -13.229113578796387,
+          -3.2799994945526123,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-14",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 3467664,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          -14.729113578796387,
+          -2.239999532699585,
+          -0.4300000071525574
+        ],
+        [
+          -13.229113578796387,
+          -0.7399994730949402,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-15",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 3522960,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          -14.729113578796387,
+          0.30000051856040955,
+          -0.4300000071525574
+        ],
+        [
+          -13.229113578796387,
+          1.800000548362732,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-16",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 3578256,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          -14.729113578796387,
+          2.840000629425049,
+          -0.4300000071525574
+        ],
+        [
+          -13.229113578796387,
+          4.340000629425049,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-17",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 3633552,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          -14.729113578796387,
+          5.380000591278076,
+          -0.4300000071525574
+        ],
+        [
+          -13.229113578796387,
+          6.880000591278076,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-18",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 3688848,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          -14.729113578796387,
+          7.9200005531311035,
+          -0.4300000071525574
+        ],
+        [
+          -13.229113578796387,
+          9.420000076293945,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-19",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 3744144,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          -14.729113578796387,
+          10.460000991821289,
+          -0.4300000071525574
+        ],
+        [
+          -13.229113578796387,
+          11.960000991821289,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-20",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 3799440,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          -14.729113578796387,
+          13.000000953674316,
+          -0.4300000071525574
+        ],
+        [
+          -13.229113578796387,
+          14.500000953674316,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-21",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 3854736,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          -14.729113578796387,
+          15.540000915527344,
+          -0.4300000071525574
+        ],
+        [
+          -13.229113578796387,
+          17.040000915527344,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-22",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 3910032,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          -14.729113578796387,
+          18.079999923706055,
+          -0.4300000071525574
+        ],
+        [
+          -13.229113578796387,
+          19.579999923706055,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-23",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 3965328,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          -14.729113578796387,
+          20.6200008392334,
+          -0.4300000071525574
+        ],
+        [
+          -13.229113578796387,
+          22.1200008392334,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-24",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 4020624,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          -14.729113578796387,
+          23.15999984741211,
+          -0.4300000071525574
+        ],
+        [
+          -13.229113578796387,
+          24.65999984741211,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "pcb-service-pad-25",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "component",
+      "color": "#b79c58",
+      "basis": "Exact DWG MultiLayer1.5mm/PadHole.8mm recovered; plated finish/thickness estimate",
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 4075920,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          -14.729113578796387,
+          25.700000762939453,
+          -0.4300000071525574
+        ],
+        [
+          -13.229113578796387,
+          27.200000762939453,
+          0.8299999833106995
+        ]
+      ]
+    },
+    {
+      "name": "usb-c-native",
+      "role": "connector",
+      "color": "#b8beba",
+      "basis": "Disclosed T-QT manufacturerCAD front4mm reuse; true source9×3.26mouth fits S3Prophoto opening, exact S3Propart/rearfeet unknown",
+      "sourceIds": [
+        "s3-pro-board",
+        "s3-pro-hardware-pinmap",
+        "lilygo-t-qt-pro-manufacturer-cad"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.4
+      },
+      "byteOffset": 4131216,
+      "vertexCount": 1437,
+      "boundsMm": [
+        [
+          -4.474998474121094,
+          -35.75,
+          -3.7300000190734863
+        ],
+        [
+          4.475001335144043,
+          -31.75,
+          -0.47000011801719666
+        ]
+      ]
+    },
+    {
+      "name": "usb-c-tongue",
+      "role": "connector",
+      "color": "#232c29",
+      "basis": "Disclosed T-QT manufacturerCAD front4mm reuse; true source9×3.26mouth fits S3Prophoto opening, exact S3Propart/rearfeet unknown",
+      "sourceIds": [
+        "s3-pro-board",
+        "s3-pro-hardware-pinmap",
+        "lilygo-t-qt-pro-manufacturer-cad"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.4
+      },
+      "byteOffset": 4165704,
+      "vertexCount": 30,
+      "boundsMm": [
+        [
+          -3.1749985218048096,
+          -35.25,
+          -2.430000066757202
+        ],
+        [
+          3.175001621246338,
+          -31.75,
+          -1.7700001001358032
+        ]
+      ]
+    },
+    {
+      "name": "usb-c-rear",
+      "role": "connector",
+      "color": "#232c29",
+      "basis": "Disclosed T-QT manufacturerCAD front4mm reuse; true source9×3.26mouth fits S3Prophoto opening, exact S3Propart/rearfeet unknown",
+      "sourceIds": [
+        "s3-pro-board",
+        "s3-pro-hardware-pinmap",
+        "lilygo-t-qt-pro-manufacturer-cad"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.4
+      },
+      "byteOffset": 4166424,
+      "vertexCount": 216,
+      "boundsMm": [
+        [
+          -4.174998760223389,
+          -31.75,
+          -3.430000066757202
+        ],
+        [
+          4.175001621246338,
+          -31.75,
+          -0.7700000405311584
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-left-housing",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "connector",
+      "color": "#d3cfbd",
+      "basis": "Two photographed4pQWIICs; source rear DWG pinlabels independently set front-left/right. Size/depth estimate",
+      "sourceIds": [
+        "s3-pro-board",
+        "s3-pro-hardware-pinmap",
+        "s3-pro-readme"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 4171608,
+      "vertexCount": 2400,
+      "boundsMm": [
+        [
+          -12.600000381469727,
+          -35.75,
+          -3.4000000953674316
+        ],
+        [
+          -6.400000095367432,
+          -32.25,
+          -0.5
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-left-contact-0",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "connector",
+      "color": "#b89f5d",
+      "basis": "Four pitch1mm visible strips estimate; front pin1order unclosed",
+      "sourceIds": [
+        "s3-pro-board",
+        "s3-pro-hardware-pinmap",
+        "s3-pro-readme"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 4229208,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -11.119999885559082,
+          -35.150001525878906,
+          -2.5999999046325684
+        ],
+        [
+          -10.880000114440918,
+          -33.349998474121094,
+          -2.1700000762939453
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-left-contact-1",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "connector",
+      "color": "#b89f5d",
+      "basis": "Four pitch1mm visible strips estimate; front pin1order unclosed",
+      "sourceIds": [
+        "s3-pro-board",
+        "s3-pro-hardware-pinmap",
+        "s3-pro-readme"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 4230072,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -10.119999885559082,
+          -35.150001525878906,
+          -2.5999999046325684
+        ],
+        [
+          -9.880000114440918,
+          -33.349998474121094,
+          -2.1700000762939453
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-left-contact-2",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "connector",
+      "color": "#b89f5d",
+      "basis": "Four pitch1mm visible strips estimate; front pin1order unclosed",
+      "sourceIds": [
+        "s3-pro-board",
+        "s3-pro-hardware-pinmap",
+        "s3-pro-readme"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 4230936,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -9.119999885559082,
+          -35.150001525878906,
+          -2.5999999046325684
+        ],
+        [
+          -8.880000114440918,
+          -33.349998474121094,
+          -2.1700000762939453
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-left-contact-3",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "connector",
+      "color": "#b89f5d",
+      "basis": "Four pitch1mm visible strips estimate; front pin1order unclosed",
+      "sourceIds": [
+        "s3-pro-board",
+        "s3-pro-hardware-pinmap",
+        "s3-pro-readme"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 4231800,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -8.119999885559082,
+          -35.150001525878906,
+          -2.5999999046325684
+        ],
+        [
+          -7.880000114440918,
+          -33.349998474121094,
+          -2.1700000762939453
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-right-housing",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "connector",
+      "color": "#d3cfbd",
+      "basis": "Two photographed4pQWIICs; source rear DWG pinlabels independently set front-left/right. Size/depth estimate",
+      "sourceIds": [
+        "s3-pro-board",
+        "s3-pro-hardware-pinmap",
+        "s3-pro-readme"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 4232664,
+      "vertexCount": 2400,
+      "boundsMm": [
+        [
+          6.300000190734863,
+          -35.75,
+          -3.4000000953674316
+        ],
+        [
+          12.5,
+          -32.25,
+          -0.5
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-right-contact-0",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "connector",
+      "color": "#b89f5d",
+      "basis": "Four pitch1mm visible strips estimate; front pin1order unclosed",
+      "sourceIds": [
+        "s3-pro-board",
+        "s3-pro-hardware-pinmap",
+        "s3-pro-readme"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 4290264,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          7.78000020980835,
+          -35.150001525878906,
+          -2.5999999046325684
+        ],
+        [
+          8.020000457763672,
+          -33.349998474121094,
+          -2.1700000762939453
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-right-contact-1",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "connector",
+      "color": "#b89f5d",
+      "basis": "Four pitch1mm visible strips estimate; front pin1order unclosed",
+      "sourceIds": [
+        "s3-pro-board",
+        "s3-pro-hardware-pinmap",
+        "s3-pro-readme"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 4291128,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          8.779999732971191,
+          -35.150001525878906,
+          -2.5999999046325684
+        ],
+        [
+          9.020000457763672,
+          -33.349998474121094,
+          -2.1700000762939453
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-right-contact-2",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "connector",
+      "color": "#b89f5d",
+      "basis": "Four pitch1mm visible strips estimate; front pin1order unclosed",
+      "sourceIds": [
+        "s3-pro-board",
+        "s3-pro-hardware-pinmap",
+        "s3-pro-readme"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 4291992,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          9.779999732971191,
+          -35.150001525878906,
+          -2.5999999046325684
+        ],
+        [
+          10.020000457763672,
+          -33.349998474121094,
+          -2.1700000762939453
+        ]
+      ]
+    },
+    {
+      "name": "qwiic-right-contact-3",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "connector",
+      "color": "#b89f5d",
+      "basis": "Four pitch1mm visible strips estimate; front pin1order unclosed",
+      "sourceIds": [
+        "s3-pro-board",
+        "s3-pro-hardware-pinmap",
+        "s3-pro-readme"
+      ],
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 4292856,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          10.779999732971191,
+          -35.150001525878906,
+          -2.5999999046325684
+        ],
+        [
+          11.020000457763672,
+          -33.349998474121094,
+          -2.1700000762939453
+        ]
+      ]
+    },
+    {
+      "name": "micro-sd-mouth",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "connector",
+      "color": "#b9bfb9",
+      "basis": "Actual photographed upper TFslot, width/height/depth estimate, no complete hidden cage",
+      "sourceIds": [
+        "s3-pro-hardware-pinmap",
+        "s3-pro-readme"
+      ],
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.35,
+        "opacity": 1
+      },
+      "byteOffset": 4293720,
+      "vertexCount": 2400,
+      "boundsMm": [
+        [
+          -3.700000047683716,
+          -35.75,
+          2.424999952316284
+        ],
+        [
+          8.5,
+          -32.95000076293945,
+          3.7750000953674316
+        ]
+      ]
+    },
+    {
+      "name": "battery-power-slider",
+      "discardedGeneratedZeroAreaTriangles": 0,
+      "role": "connector",
+      "color": "#c7c9c0",
+      "basis": "Photo battery-only mechanical switch, unbound to unsupported runtime action",
+      "sourceIds": [
+        "s3-pro-hardware-pinmap",
+        "s3-pro-readme"
+      ],
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65,
+        "opacity": 1
+      },
+      "byteOffset": 4351320,
+      "vertexCount": 1188,
+      "boundsMm": [
+        [
+          -10.699999809265137,
+          -36.150001525878906,
+          2.4000000953674316
+        ],
+        [
+          -6.300000190734863,
+          -35.25,
+          3.799999952316284
         ]
       ]
     }
   ],
   "artifacts": {
-    "geometry.bin": "c573aa690850d3d913b1c25b5f42c95d72897d9fe657766071845682e7ad6921",
+    "geometry.bin": "67cc14a391c427fd85fb87c079fb266fcb1413e8ea86407a9bfc13ebea083964",
     "reference-0.jpg": "5a0362adeda3bc513d80df950ed897f45e4aa070674e16babd981b7205f7401e",
     "reference-1.jpg": "2c0cb02b29a21a3a465c60631a5b128ad674bb8eb82a4dc7ab26a6f7fd468e18",
     "reference-2.jpg": "139ba7e341fcec211b93fdc53574dc884c9376aa96fd1c58083790e30e51c18e"
-  }
+  },
+  "connectorAnchors": [
+    {
+      "id": "service-row-negative-x",
+      "type": "plated-through-hole-13-2.54mm",
+      "parentPart": "pcb-main",
+      "positionMm": [
+        -13.979113199999999,
+        11.210000520000003,
+        -0.43
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -13.979113199999995,
+          -4.029999479999997,
+          -0.43
+        ],
+        [
+          -13.979113199999999,
+          -1.4899994799999945,
+          -0.43
+        ],
+        [
+          -13.979113199999999,
+          1.0500005200000047,
+          -0.43
+        ],
+        [
+          -13.979113199999999,
+          3.590000520000004,
+          -0.43
+        ],
+        [
+          -13.979113199999999,
+          6.130000520000003,
+          -0.43
+        ],
+        [
+          -13.979113199999999,
+          8.670000520000002,
+          -0.43
+        ],
+        [
+          -13.979113199999999,
+          11.210000520000001,
+          -0.43
+        ],
+        [
+          -13.979113199999999,
+          13.75000052,
+          -0.43
+        ],
+        [
+          -13.979113199999999,
+          16.290000520000007,
+          -0.43
+        ],
+        [
+          -13.979113200000002,
+          18.830000520000006,
+          -0.43
+        ],
+        [
+          -13.979113200000002,
+          21.370000520000005,
+          -0.43
+        ],
+        [
+          -13.979113200000002,
+          23.910000520000004,
+          -0.43
+        ],
+        [
+          -13.979113200000002,
+          26.450000520000003,
+          -0.43
+        ]
+      ],
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "allowConnections": false,
+      "basis": "Explicit DWG virtual INSERT HATCH PadHole/MultiLayer,13holes .8mm/1.5pad at2.54pitch; source backview orientation independentlymatches LEFTGPIO44/43 andRIGHTSDA/SCL",
+      "notes": "Internal service pad row, source board canonical local-to-assemblyidentity. No guessed ordinal/pin1/electrical routing; closed case visibility must remain actual."
+    },
+    {
+      "id": "service-row-positive-x",
+      "type": "plated-through-hole-13-2.54mm",
+      "parentPart": "pcb-main",
+      "positionMm": [
+        13.960488020000005,
+        11.210000520000003,
+        -0.43
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          13.960488020000005,
+          -4.029999479999997,
+          -0.43
+        ],
+        [
+          13.960488020000005,
+          -1.4899994799999945,
+          -0.43
+        ],
+        [
+          13.960488020000005,
+          1.0500005200000047,
+          -0.43
+        ],
+        [
+          13.960488020000003,
+          3.590000520000004,
+          -0.43
+        ],
+        [
+          13.960488020000003,
+          6.130000520000003,
+          -0.43
+        ],
+        [
+          13.960488020000003,
+          8.670000520000002,
+          -0.43
+        ],
+        [
+          13.960488020000003,
+          11.210000520000001,
+          -0.43
+        ],
+        [
+          13.960488020000001,
+          13.75000052,
+          -0.43
+        ],
+        [
+          13.960488020000001,
+          16.290000520000007,
+          -0.43
+        ],
+        [
+          13.960488020000001,
+          18.830000520000006,
+          -0.43
+        ],
+        [
+          13.96048802,
+          21.370000520000005,
+          -0.43
+        ],
+        [
+          13.96048802,
+          23.910000520000004,
+          -0.43
+        ],
+        [
+          13.96048802,
+          26.450000520000003,
+          -0.43
+        ]
+      ],
+      "sourceIds": [
+        "s3-pro-board"
+      ],
+      "allowConnections": false,
+      "basis": "Explicit DWG virtual INSERT HATCH PadHole/MultiLayer,13holes .8mm/1.5pad at2.54pitch; source backview orientation independentlymatches LEFTGPIO44/43 andRIGHTSDA/SCL",
+      "notes": "Internal service pad row, source board canonical local-to-assemblyidentity. No guessed ordinal/pin1/electrical routing; closed case visibility must remain actual."
+    },
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "usb-c-native",
+      "positionMm": [
+        0,
+        -35.75,
+        -2.1
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          0.0,
+          -35.75,
+          -2.1
+        ],
+        [
+          -3.4,
+          -35.75,
+          -2.9000000000000004
+        ],
+        [
+          -3.4,
+          -35.75,
+          -1.3
+        ],
+        [
+          0.0,
+          -35.75,
+          -2.9000000000000004
+        ],
+        [
+          0.0,
+          -35.75,
+          -1.3
+        ],
+        [
+          3.4,
+          -35.75,
+          -2.9000000000000004
+        ],
+        [
+          3.4,
+          -35.75,
+          -1.3
+        ]
+      ],
+      "sourceIds": [
+        "s3-pro-board",
+        "s3-pro-hardware-pinmap",
+        "s3-pro-readme",
+        "lilygo-t-qt-pro-manufacturer-cad"
+      ],
+      "allowConnections": false,
+      "basis": "DWG USBfootprint and official bottomphoto, disclosed cross-product front4mm hollowCAD",
+      "notes": "Actual USB-C input/output/OTG role documented; no electrical/mating/extra firmware permission. MouthZ−2.1 and case-depth approximate. Carrier mesh local-to-assembly identity in canonical millimetres; exact hidden mount/pin1/mating unverified."
+    },
+    {
+      "id": "qwiic-left",
+      "type": "SH1.0-4P",
+      "parentPart": "qwiic-left-housing",
+      "positionMm": [
+        -9.5,
+        -35.75,
+        -1.95
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -9.5,
+          -35.75,
+          -1.95
+        ],
+        [
+          -11.5,
+          -35.75,
+          -2.55
+        ],
+        [
+          -11.5,
+          -35.75,
+          -1.35
+        ],
+        [
+          -9.5,
+          -35.75,
+          -2.55
+        ],
+        [
+          -9.5,
+          -35.75,
+          -1.35
+        ],
+        [
+          -7.5,
+          -35.75,
+          -2.55
+        ],
+        [
+          -7.5,
+          -35.75,
+          -1.35
+        ]
+      ],
+      "sourceIds": [
+        "s3-pro-board",
+        "s3-pro-hardware-pinmap",
+        "s3-pro-readme"
+      ],
+      "allowConnections": false,
+      "basis": "Explicit front-facing LEFT/RIGHT primaryREADME plus independentlymatching DWGSDA/SCL andGPIO44/43footprints",
+      "notes": "Screen-facing LEFT:GPIO44/43,3V3/GND, UART/I2C/GPIOroles perprimaryREADME. Do not rename arbitraryportA/B or assume Grove connector compatibility. Carrier mesh local-to-assembly identity in canonical millimetres; exact hidden mount/pin1/mating unverified."
+    },
+    {
+      "id": "qwiic-right",
+      "type": "SH1.0-4P",
+      "parentPart": "qwiic-right-housing",
+      "positionMm": [
+        9.4,
+        -35.75,
+        -1.95
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          9.4,
+          -35.75,
+          -1.95
+        ],
+        [
+          7.4,
+          -35.75,
+          -2.55
+        ],
+        [
+          7.4,
+          -35.75,
+          -1.35
+        ],
+        [
+          9.4,
+          -35.75,
+          -2.55
+        ],
+        [
+          9.4,
+          -35.75,
+          -1.35
+        ],
+        [
+          11.4,
+          -35.75,
+          -2.55
+        ],
+        [
+          11.4,
+          -35.75,
+          -1.35
+        ]
+      ],
+      "sourceIds": [
+        "s3-pro-board",
+        "s3-pro-hardware-pinmap",
+        "s3-pro-readme"
+      ],
+      "allowConnections": false,
+      "basis": "Explicit front-facing LEFT/RIGHT primaryREADME plus independentlymatching DWGSDA/SCL andGPIO44/43footprints",
+      "notes": "Screen-facing RIGHT:SCL6/SDA5,3V3/GND I2Conly perprimaryREADME. Do not rename arbitraryportA/B or assume Grove connector compatibility. Carrier mesh local-to-assembly identity in canonical millimetres; exact hidden mount/pin1/mating unverified."
+    },
+    {
+      "id": "micro-sd",
+      "type": "microSD",
+      "parentPart": "micro-sd-mouth",
+      "positionMm": [
+        2.4,
+        -35.75,
+        3.1
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          2.4,
+          -35.75,
+          3.1
+        ],
+        [
+          -2.6,
+          -35.75,
+          2.85
+        ],
+        [
+          -2.6,
+          -35.75,
+          3.35
+        ],
+        [
+          2.4,
+          -35.75,
+          2.85
+        ],
+        [
+          2.4,
+          -35.75,
+          3.35
+        ],
+        [
+          7.4,
+          -35.75,
+          2.85
+        ],
+        [
+          7.4,
+          -35.75,
+          3.35
+        ]
+      ],
+      "sourceIds": [
+        "s3-pro-hardware-pinmap",
+        "s3-pro-readme"
+      ],
+      "allowConnections": false,
+      "basis": "Independent manufacturer six-view photograph confirms TFslit aboveUSB; exact boardmount unseen",
+      "notes": "Keep existing SDpins/64MiBFAT32/cardcontent and runtimeunsupported status, no transport implementation claim. Carrier mesh local-to-assembly identity in canonical millimetres; exact hidden mount/pin1/mating unverified."
+    }
+  ],
+  "representationScope": "Standard white ABS case reconstructed from exact-SKU manufacturer photos, source PCB2D contours and qualified familyLCD; hidden circuitry/mounts and conflicting width remain unknown"
 }

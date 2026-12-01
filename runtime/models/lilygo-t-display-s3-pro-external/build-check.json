@@ -1,28 +1,71 @@
 {
   "productId": "lilygo-t-display-s3-pro-external",
-  "modelSha256": "98e96a849377da18e680852eaf5efbf3056b0fe0f9bacf2e551524b35805fb7d",
-  "geometrySha256": "a3b651f7f37b880de6f3063f7bda7d0e598bc60d004a2c29823196d28dec646b",
-  "storedGeometrySha256": "a3b651f7f37b880de6f3063f7bda7d0e598bc60d004a2c29823196d28dec646b",
-  "storedGeometryBytes": 67104,
-  "expandedGeometryBytes": 67104,
+  "modelSha256": "74f60d5a2da9b80d6125339cf66ef50ba58df4a50bc7ed902dc38dbc0f67adaf",
+  "geometrySha256": "54e3fd1ff4879c894ec65de8cee74f20a304871cfe4db8804c6f44832adb7a72",
+  "storedGeometrySha256": "54e3fd1ff4879c894ec65de8cee74f20a304871cfe4db8804c6f44832adb7a72",
+  "storedGeometryBytes": 4546296,
+  "expandedGeometryBytes": 4546296,
   "binaryCompression": "none",
-  "mode": "photo-derived",
-  "partCount": 5,
-  "triangleCount": 932,
-  "maxFloat32ExportErrorMm": 1.9022924035994038e-06,
+  "mode": "manufacturer-photo-and-qualified-family2d-cad",
+  "partCount": 114,
+  "triangleCount": 63143,
   "geometryBoundsMm": [
     [
-      -15.253377914428711,
-      -40.0,
-      -1.830405354499817
+      -17.850000381469727,
+      -36.150001525878906,
+      -6.730000019073486
     ],
     [
-      52.159629821777344,
-      29.898649215698242,
-      1.830405354499817
+      17.850000381469727,
+      36.29999923706055,
+      6.0
     ]
   ],
   "exportPassed": true,
   "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
-  "runtimeValidation": false
+  "runtimeValidation": false,
+  "finiteCoordinates": true,
+  "finiteBounds": true,
+  "partByteRangesCoverBinaryExactly": true,
+  "maxStoredNormalLengthError": 5.960464477539063e-08,
+  "currentCheckScope": "Exact current model/binary bytes, finite stored vertices/normals, per-part byte ranges and stored geometry bounds only. Source export error, analytic solids, assembly/fit, electrical routes and firmware not revalidated by this rebind.",
+  "historicalBuildChecks": [
+    {
+      "fileSha256": "b381301986d91f6bf92e7149b0c4ebea629fc7dd0cbfdd9a14adabded0afb60f",
+      "record": {
+        "productId": "lilygo-t-display-s3-pro-external",
+        "modelSha256": "98e96a849377da18e680852eaf5efbf3056b0fe0f9bacf2e551524b35805fb7d",
+        "geometrySha256": "a3b651f7f37b880de6f3063f7bda7d0e598bc60d004a2c29823196d28dec646b",
+        "storedGeometrySha256": "a3b651f7f37b880de6f3063f7bda7d0e598bc60d004a2c29823196d28dec646b",
+        "storedGeometryBytes": 67104,
+        "expandedGeometryBytes": 67104,
+        "binaryCompression": "none",
+        "mode": "photo-derived",
+        "partCount": 5,
+        "triangleCount": 932,
+        "maxFloat32ExportErrorMm": 1.9022924035994038e-06,
+        "geometryBoundsMm": [
+          [
+            -15.253377914428711,
+            -40.0,
+            -1.830405354499817
+          ],
+          [
+            52.159629821777344,
+            29.898649215698242,
+            1.830405354499817
+          ]
+        ],
+        "exportPassed": true,
+        "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
+        "runtimeValidation": false
+      }
+    }
+  ],
+  "rebindEvidence": {
+    "basis": "round04-final-frozen-model-byte-recalculation",
+    "beforeMainCommit": "68e307f0e624999fc4bfb01936916418e274ce46",
+    "reboundAt": "2026-12-01T17:50:53.803198+00:00",
+    "oldMaxFloat32ErrorNotCarriedToCurrent": true
+  }
 }

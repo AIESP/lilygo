@@ -8,7 +8,7 @@
   "summarySourceIds": [
     "spark-product-catalog"
   ],
-  "updatedAt": "2026-11-22T09:33:51Z",
+  "updatedAt": "2026-12-01T17:50:53.803198Z",
   "hardwareRevision": "source-defined board; see selected scope",
   "identity": {
     "manufacturer": "LILYGO",
@@ -381,6 +381,101 @@
       "bytes": 13771,
       "mediaType": "text/plain; charset=utf-8",
       "gitBlobSha": "d9004f7adf9f35c8ba91d73f0fb18916ae9c71a7"
+    },
+    {
+      "id": "gct-usb4105-drawing",
+      "url": "https://gct.co/files/drawings/usb4105.pdf",
+      "resolvedUrl": "https://gct.co/files/drawings/usb4105.pdf",
+      "fetchedAt": "2026-12-01T16:37:52.532114Z",
+      "sha256": "fb331fbabee8392ed2937ed757c1610cb0f174b84625147c0b580a18eea8c0e5",
+      "bytes": 164547,
+      "mediaType": "application/pdf",
+      "title": "Model reconstruction source · gct-usb4105-drawing",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "archiveName": "gct-usb4105.pdf"
+    },
+    {
+      "id": "lilygo-t-qt-pro-manufacturer-cad",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/3D_file/T_QT_Pro.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/3D_file/T_QT_Pro.stp",
+      "fetchedAt": "2026-11-22T07:04:13.650959Z",
+      "sha256": "628a593d4c508e09a1c0fc001afae97277dea1010c2c8539f63e15475ed6b37f",
+      "bytes": 1202391,
+      "mediaType": "text/plain",
+      "revision": "230f0c0ea7677fdde29ca7a49a419dbf597e6b3e",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "title": "Model reconstruction source · lilygo-t-qt-pro-manufacturer-cad",
+      "archiveName": "T_QT_Pro.stp"
+    },
+    {
+      "id": "lr1121-description-image-2",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Diaplsy_S3_Pro_LR1121_632a889d-9131-42ff-9ce4-a70907bc87bd.jpg?v=1794217190",
+      "fetchedAt": "2026-12-01T16:00:58.293620Z",
+      "sha256": "b99b8b58d739c69d2f34755451425d8a8f2eb7e5251568abd397eebbba4b836f",
+      "bytes": 214720,
+      "title": "Model reconstruction source · lr1121-description-image-2",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "archiveName": "description-image-2.jpg"
+    },
+    {
+      "id": "lr1121-description-image-3",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Diaplsy-S3-Pro_-LR1121_6.jpg?v=1752659259",
+      "fetchedAt": "2026-12-01T16:00:58.715447Z",
+      "sha256": "10a9545be9b0e42a34dee28f54d8bbbd567297a50b078ec976135c698a4c0ab3",
+      "bytes": 53951,
+      "title": "Model reconstruction source · lr1121-description-image-3",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "archiveName": "description-image-3.jpg"
+    },
+    {
+      "id": "lr1121-manufacturer-native-structure",
+      "url": "https://github.com/Xinyuan-LilyGO/T-Display-S3-Pro-MVSRLora/blob/3457ffc0f9569858891d3692ce52f800947bd0c4/structure/H751-01-STL.7z",
+      "fetchedAt": "2026-12-01T16:01:30.201597Z",
+      "sha256": "f08cbca37f0c26965a021242e60127261d4ac7410b54e503d8be45cf1ce4b1bb",
+      "bytes": 195454,
+      "title": "Model reconstruction source · lr1121-manufacturer-native-structure",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "archiveName": "native-structure.7z"
+    },
+    {
+      "id": "s3-pro-board",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Pro/bef8db74e847f1e89a10cb3877f3b3a8544857d6/dimensions/T-Display-Pro-PCB.DWG",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Pro/bef8db74e847f1e89a10cb3877f3b3a8544857d6/dimensions/T-Display-Pro-PCB.DWG",
+      "fetchedAt": "2026-12-01T14:52:59.323514Z",
+      "sha256": "a3fc89b729b82003904f3e114d942601802159d3d426a191b4cf697822042f5b",
+      "bytes": 143264,
+      "mediaType": "image/vnd.dwg",
+      "title": "Model reconstruction source · s3-pro-board",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "archiveName": "board.dwg"
+    },
+    {
+      "id": "s3-pro-panel-family-primary",
+      "url": "https://www.lcdhc.cn/bar-display-screen-catalog",
+      "resolvedUrl": "https://www.lcdhc.cn/bar-display-screen-catalog",
+      "checkedAt": "2026-12-01T15:02:28.268632+00:00",
+      "title": "Model reconstruction source · s3-pro-panel-family-primary",
+      "kind": "manufacturer-source",
+      "status": "linked"
+    },
+    {
+      "id": "s3-pro-readme",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Pro/bef8db74e847f1e89a10cb3877f3b3a8544857d6/README.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Pro/bef8db74e847f1e89a10cb3877f3b3a8544857d6/README.md",
+      "fetchedAt": "2026-12-01T14:52:14.051858Z",
+      "sha256": "3ed3dac6cdc71b87fa05e714ff26f307a75cc7c540df56b00711912f5006283b",
+      "bytes": 17536,
+      "mediaType": "text/plain; charset=utf-8",
+      "title": "Model reconstruction source · s3-pro-readme",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "archiveName": "readme.md"
     }
   ],
   "assets": [
@@ -477,11 +572,14 @@
       "type": "source-derived",
       "url": "./assets/lilygo-t-display-s3-pro-lr1121/model.json",
       "status": "partial",
-      "basis": "photo-derived",
-      "mode": "photo-derived",
-      "notes": "官方多视图照片轮廓粗模；厚度、绝对尺度及实体屏幕位置未标定。"
+      "basis": "manufacturer-native-stl-rigidly-registered-by-native-mating-axes-and-photos",
+      "mode": "source-derived",
+      "notes": "原生10件按孔轴/接合面刚性重装，主板承载/屏幕/6组可见接口草稿。原生微小接触残差和USB局部借用明确；板厚来自夹持面而非制造认证，背板/电池/RF内部缺件仍在队列。",
+      "sha256": "b6bc4867a92a301609059ea2df521730ce3fc71621b77536e16c46b36f5e2820",
+      "binary": "geometry.bin",
+      "geometrySha256": "bc12627ff4b6280f61f07708d0a000f4398649dd80c9949a83b30644e545abf4"
     },
-    "mode": "photo-derived",
+    "mode": "source-derived",
     "sourceIds": [
       "official-store-shopify-1",
       "official-wiki-t-display-s3-pro-lr1121",
@@ -493,7 +591,15 @@
       "pro-lib-tft_espi-user_setups-setup214_lilygo_t_display_s3_pro-h",
       "pro-lib-tft_espi-tft_drivers-st7796_rotation-h",
       "pro-lib-sensorlib-src-touch-touchclasscst226-cpp",
-      "lr1121-readme"
+      "lr1121-readme",
+      "gct-usb4105-drawing",
+      "lilygo-t-qt-pro-manufacturer-cad",
+      "lr1121-description-image-2",
+      "lr1121-description-image-3",
+      "lr1121-manufacturer-native-structure",
+      "s3-pro-board",
+      "s3-pro-panel-family-primary",
+      "s3-pro-readme"
     ],
     "displayHint": {
       "width": 222,
@@ -511,7 +617,53 @@
       "basis": "exact selected BSP/controller native orientation",
       "physicalSizeMm": null,
       "implemented": true
-    }
+    },
+    "historicalReviews": [
+      {
+        "beforeKnowledgeFileSha256": "e6c385d99b0647d69f235c7c5076e17fe444d4cb0ccbe2392ec109157db256e4",
+        "review": {
+          "model": {
+            "type": "source-derived",
+            "url": "./assets/lilygo-t-display-s3-pro-lr1121/model.json",
+            "status": "partial",
+            "basis": "photo-derived",
+            "mode": "photo-derived",
+            "notes": "官方多视图照片轮廓粗模；厚度、绝对尺度及实体屏幕位置未标定。"
+          },
+          "mode": "photo-derived",
+          "sourceIds": [
+            "official-store-shopify-1",
+            "official-wiki-t-display-s3-pro-lr1121",
+            "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+            "lilygo-t-display-s3-pro-lr1121-official-photo-1",
+            "lilygo-t-display-s3-pro-lr1121-official-photo-2",
+            "pro-readme-md",
+            "pro-examples-factory-utilities-h",
+            "pro-lib-tft_espi-user_setups-setup214_lilygo_t_display_s3_pro-h",
+            "pro-lib-tft_espi-tft_drivers-st7796_rotation-h",
+            "pro-lib-sensorlib-src-touch-touchclasscst226-cpp",
+            "lr1121-readme"
+          ],
+          "displayHint": {
+            "width": 222,
+            "height": 480,
+            "sourceIds": [
+              "pro-readme-md",
+              "pro-examples-factory-utilities-h",
+              "pro-lib-tft_espi-user_setups-setup214_lilygo_t_display_s3_pro-h",
+              "pro-lib-tft_espi-tft_drivers-st7796_rotation-h",
+              "pro-lib-sensorlib-src-touch-touchclasscst226-cpp",
+              "lr1121-readme",
+              "official-store-shopify-1",
+              "official-wiki-t-display-s3-pro-lr1121"
+            ],
+            "basis": "exact selected BSP/controller native orientation",
+            "physicalSizeMm": null,
+            "implemented": true
+          }
+        }
+      }
+    ]
   },
   "runtimeSupport": {
     "board": "lilygo-t-display-s3-pro-lr1121",

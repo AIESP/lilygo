@@ -31,6 +31,84 @@
       "title": "LILYGO Spark 固定提交产品目录",
       "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
       "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "lilygo-t-display-s3-pro-lr1121-official-photo-0",
+      "title": "Manufacturer primary source · lilygo-t-display-s3-pro-lr1121-official-photo-0",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Diaplsy-S3-Pro-LR1121_1.jpg?v=1752658707",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "lr1121-description-image-2",
+      "title": "Manufacturer primary source · lr1121-description-image-2",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Diaplsy_S3_Pro_LR1121_632a889d-9131-42ff-9ce4-a70907bc87bd.jpg?v=1794217190",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "lr1121-description-image-3",
+      "title": "Manufacturer primary source · lr1121-description-image-3",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Diaplsy-S3-Pro_-LR1121_6.jpg?v=1752659259",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "lr1121-manufacturer-native-structure",
+      "title": "Manufacturer primary source · lr1121-manufacturer-native-structure",
+      "url": "https://github.com/Xinyuan-LilyGO/T-Display-S3-Pro-MVSRLora/blob/3457ffc0f9569858891d3692ce52f800947bd0c4/structure/H751-01-STL.7z",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "lr1121-readme-primary",
+      "title": "Manufacturer primary source · lr1121-readme-primary",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Pro-MVSRLora/3457ffc0f9569858891d3692ce52f800947bd0c4/README.md",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "lr1121-store-primary",
+      "title": "Manufacturer primary source · lr1121-store-primary",
+      "url": "https://lilygo.cc/products/t-display-s3-pro-lr1121.js",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "s3-pro-panel-family-primary",
+      "title": "Manufacturer primary source · s3-pro-panel-family-primary",
+      "url": "https://www.lcdhc.cn/bar-display-screen-catalog",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "gct-usb4105-drawing",
+      "title": "Manufacturer primary source · gct-usb4105-drawing",
+      "url": "https://gct.co/files/drawings/usb4105.pdf",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "lilygo-t-qt-pro-manufacturer-cad",
+      "title": "Manufacturer primary source · lilygo-t-qt-pro-manufacturer-cad",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/3D_file/T_QT_Pro.stp",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "lr1121-backplate-schematic",
+      "title": "Manufacturer primary source · lr1121-backplate-schematic",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Pro-MVSRLora/3457ffc0f9569858891d3692ce52f800947bd0c4/project/T-Display-S3-Pro-MVSRLora_V1.0.pdf",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "s3-pro-board",
+      "title": "Manufacturer primary source · s3-pro-board",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Pro/bef8db74e847f1e89a10cb3877f3b3a8544857d6/dimensions/T-Display-Pro-PCB.DWG",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "s3-pro-main-schematic",
+      "title": "Manufacturer primary source · s3-pro-main-schematic",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Pro/bef8db74e847f1e89a10cb3877f3b3a8544857d6/schematic/T-Display-Pro.pdf",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "s3-pro-readme",
+      "title": "Manufacturer primary source · s3-pro-readme",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Pro/bef8db74e847f1e89a10cb3877f3b3a8544857d6/README.md",
+      "checkedAt": "2026-12-01"
     }
   ],
   "model": {

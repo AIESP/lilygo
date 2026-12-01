@@ -2449,18 +2449,18 @@
     },
     {
       "path": "controllers/lilygo-t-display-s3-pro-external/index.json",
-      "sha256": "e13a12601714b5c8b5a04a7c3bc06445c62c6af958c2f765b6926444ec499a2f",
-      "bytes": 1330
+      "sha256": "42833e7702a502dae633d927a6a8b80a7e689cb40c3d50fb80fff0916181aa23",
+      "bytes": 4216
     },
     {
       "path": "controllers/lilygo-t-display-s3-pro-lr1121/index.json",
-      "sha256": "9a0f5d6de34051dc239d847d2487adec4877924f695dc860e2ac13a403332dd3",
-      "bytes": 1337
+      "sha256": "bf0587eda32cf60751ab1ea40cf5d0acb904811ab8b059ac36c31fd0c9242a2b",
+      "bytes": 5038
     },
     {
       "path": "controllers/lilygo-t-display-s3-pro/index.json",
-      "sha256": "ec8cb01dc234c450e70436660837e1dc181512376648976fed31a5cd9d13668c",
-      "bytes": 1348
+      "sha256": "ced11b6c3c6c67aaf46541f6c92fcc36d12ff4e68e73331c6b83a484de4a306a",
+      "bytes": 3239
     },
     {
       "path": "controllers/lilygo-t-display-s3/index.json",
