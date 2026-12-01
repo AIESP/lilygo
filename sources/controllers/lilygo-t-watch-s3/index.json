@@ -41,6 +41,24 @@
       "title": "官方原理图",
       "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO_TWatch_Library/t-watch-s3/schematic/T_WATCH_S3.pdf",
       "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "lilygo-t-watch-s3-official-photo-0",
+      "title": "LILYGO source · lilygo-t-watch-s3-official-photo-0",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-Watch-S3_1.jpg?v=1685513964",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "lilygo-t-watch-s3-official-photo-2",
+      "title": "LILYGO source · lilygo-t-watch-s3-official-photo-2",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/Q200-1000-SY_2146b910-6820-44e1-866c-10be602f0af8.jpg?v=1685513964",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "t-watch-s3-t-watch-s3-hardware-md",
+      "title": "LILYGO source · t-watch-s3-t-watch-s3-hardware-md",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGoLib/9116bf41ca551d75a42d16cab391fe254f21ab2c/docs/hardware/lilygo-t-watch-s3.md",
+      "checkedAt": "2026-12-01"
     }
   ],
   "model": {

@@ -1,28 +1,29 @@
 {
   "productId": "lilygo-t-watch-s3",
-  "modelSha256": "6463715badfa1978ae4a84f51e6b4ee7e604630bc265a6384e8629c90c5b43dd",
-  "geometrySha256": "1beabfd4ece66482c36a56fbc177d7c032ed28d37d5fcf442e68c752d7979767",
-  "storedGeometrySha256": "1beabfd4ece66482c36a56fbc177d7c032ed28d37d5fcf442e68c752d7979767",
-  "storedGeometryBytes": 28224,
-  "expandedGeometryBytes": 28224,
-  "binaryCompression": "none",
-  "mode": "photo-derived",
-  "partCount": 2,
-  "triangleCount": 392,
-  "maxFloat32ExportErrorMm": 3.571539750168995e-06,
+  "modelSha256": "f158347a6fab53349b200d257fdc17743fb170f5635ec2b0ee5cf0ba2161dca1",
+  "geometrySha256": "db886d285a7e9a0d2283e4cab80f74e733fbd916a23c5e378708622f4eaa2d65",
+  "storedGeometrySha256": "db886d285a7e9a0d2283e4cab80f74e733fbd916a23c5e378708622f4eaa2d65",
+  "storedGeometryBytes": 230688,
+  "expandedGeometryBytes": 230688,
+  "binaryCompression": null,
+  "mode": "source-bound-model-repair",
+  "partCount": 11,
+  "triangleCount": 3204,
   "geometryBoundsMm": [
     [
-      -18.522266387939453,
-      -29.878541946411133,
-      -2.251821756362915
+      -20.0,
+      -36.9947624206543,
+      -60.099998474121094
     ],
     [
-      73.26518249511719,
-      30.0,
-      2.251821756362915
+      21.649999618530273,
+      36.9947624206543,
+      6.5
     ]
   ],
   "exportPassed": true,
-  "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
-  "runtimeValidation": false
+  "finiteScalars": 57672,
+  "physicalValidation": "Source CAD/photo limits remain explicit; finite byte export does not certify fit.",
+  "runtimeValidation": false,
+  "historicalBuildCheckSha256": "5bd7ea49b4364f34b2518f67efa3c12e2f94a7cbb9ab6791933a3229084e67f4"
 }

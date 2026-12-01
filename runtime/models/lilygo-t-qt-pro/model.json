@@ -84,7 +84,9 @@
           "qwiic-native",
           "antenna-native",
           "button-boot-native",
-          "button-user-native"
+          "button-user-native",
+          "usb-c-tongue",
+          "usb-c-rear"
         ],
         "offsetMm": [
           0,
@@ -399,7 +401,9 @@
     "独立 LIVE DEBUG 面板仅提供原生比例的实时调试画面，不代表未校准的实体屏幕位置。",
     "供应商 CAD 文件与商品实物的版本差异仍需逐款核验；无制造精度或整机支持保证。",
     "标记 DEBUG INPUT 的按键是独立调试控件，不表示已核实的实物按键位置。",
-    "本次端口为有来源的坐标草稿；未完成全部外露焊盘的逐口坐标、针序、插合与运行验证。"
+    "本次端口为有来源的坐标草稿；未完成全部外露焊盘的逐口坐标、针序、插合与运行验证。",
+    "厂家USB原CAD已有4mm内腔和0.5mm退距舌片，原单色材质使内部难以分辨；本次保留全部原始三角面与19个锚点，仅分离金属套、舌片和后壁材质。实物插合与针序仍未验证。",
+    "两电池焊盘观察点从原柱轴Z−0.4移到原生外表面Z−0.6，未移动CAD或改变法向/孔位/连接许可；源柱厚0.2mm曾真实挡住旧观察点，不通过忽略PCB载体来消除遮挡。"
   ],
   "reviewViews": {
     "front": {
@@ -475,30 +479,6 @@
   "binary": "geometry.bin",
   "parts": [
     {
-      "name": "usb-c-native",
-      "role": "connector",
-      "color": "#aeb7ba",
-      "sourceFile": "manufacturer-source.step.gz",
-      "sourceComponents": [
-        0
-      ],
-      "basis": "manufacturer-cad",
-      "byteOffset": 0,
-      "vertexCount": 1704,
-      "boundsMm": [
-        [
-          -4.292108535766602,
-          -16.399999618530273,
-          0.6000000238418579
-        ],
-        [
-          4.657891273498535,
-          -8.801689147949219,
-          3.859999895095825
-        ]
-      ]
-    },
-    {
       "name": "qwiic-native",
       "role": "connector",
       "color": "#dddac9",
@@ -507,7 +487,7 @@
         0
       ],
       "basis": "manufacturer-cad",
-      "byteOffset": 40896,
+      "byteOffset": 0,
       "vertexCount": 261,
       "boundsMm": [
         [
@@ -531,7 +511,7 @@
         0
       ],
       "basis": "manufacturer-cad",
-      "byteOffset": 47160,
+      "byteOffset": 6264,
       "vertexCount": 1566,
       "boundsMm": [
         [
@@ -555,7 +535,7 @@
         0
       ],
       "basis": "manufacturer-cad",
-      "byteOffset": 84744,
+      "byteOffset": 43848,
       "vertexCount": 588,
       "boundsMm": [
         [
@@ -579,7 +559,7 @@
         0
       ],
       "basis": "manufacturer-cad",
-      "byteOffset": 98856,
+      "byteOffset": 57960,
       "vertexCount": 588,
       "boundsMm": [
         [
@@ -603,7 +583,7 @@
         0
       ],
       "basis": "manufacturer-cad",
-      "byteOffset": 112968,
+      "byteOffset": 72072,
       "vertexCount": 17601,
       "boundsMm": [
         [
@@ -627,7 +607,7 @@
         1
       ],
       "sourceFile": "manufacturer-source.step.gz",
-      "byteOffset": 535392,
+      "byteOffset": 494496,
       "vertexCount": 1644,
       "boundsMm": [
         [
@@ -651,7 +631,7 @@
         2
       ],
       "sourceFile": "manufacturer-source.step.gz",
-      "byteOffset": 574848,
+      "byteOffset": 533952,
       "vertexCount": 84,
       "boundsMm": [
         [
@@ -665,6 +645,180 @@
           5.199999809265137
         ]
       ]
+    },
+    {
+      "name": "usb-c-native",
+      "role": "connector",
+      "color": "#aeb8bc",
+      "basis": "native manufacturer cavity retained; shell/tongue/rear split by independent source face bounds",
+      "sourceFile": "manufacturer-source.step.gz",
+      "sourceComponents": [
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "t-qt-specifications.jpg"
+      ],
+      "sourceCavity": {
+        "sourceModelSha256": "c7bd8fda9d69e4d6021670960c46b697853cfd0b345a31c0ef989451bfaae7c7",
+        "depthMm": 4.0,
+        "tongueRecessMm": 0.5,
+        "sourceFaces": {
+          "cavity": [
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34
+          ],
+          "tongue": [
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        "geometryStatus": "exact source triangles unchanged"
+      },
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.32
+      },
+      "byteOffset": 535968,
+      "vertexCount": 1458,
+      "boundsMm": [
+        [
+          -4.292108535766602,
+          -16.399999618530273,
+          0.6000000238418579
+        ],
+        [
+          4.657891273498535,
+          -8.801689147949219,
+          3.859999895095825
+        ]
+      ]
+    },
+    {
+      "name": "usb-c-tongue",
+      "role": "connector",
+      "color": "#1e2728",
+      "basis": "native manufacturer cavity retained; shell/tongue/rear split by independent source face bounds",
+      "sourceFile": "manufacturer-source.step.gz",
+      "sourceComponents": [
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "t-qt-specifications.jpg"
+      ],
+      "sourceCavity": {
+        "sourceModelSha256": "c7bd8fda9d69e4d6021670960c46b697853cfd0b345a31c0ef989451bfaae7c7",
+        "depthMm": 4.0,
+        "tongueRecessMm": 0.5,
+        "sourceFaces": {
+          "cavity": [
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34
+          ],
+          "tongue": [
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        "geometryStatus": "exact source triangles unchanged"
+      },
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 570960,
+      "vertexCount": 30,
+      "boundsMm": [
+        [
+          -2.9921085834503174,
+          -15.899999618530273,
+          1.899999976158142
+        ],
+        [
+          3.35789155960083,
+          -12.399999618530273,
+          2.559999942779541
+        ]
+      ]
+    },
+    {
+      "name": "usb-c-rear",
+      "role": "connector",
+      "color": "#0c1111",
+      "basis": "native manufacturer cavity retained; shell/tongue/rear split by independent source face bounds",
+      "sourceFile": "manufacturer-source.step.gz",
+      "sourceComponents": [
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-qt-pro-manufacturer-cad",
+        "t-qt-specifications.jpg"
+      ],
+      "sourceCavity": {
+        "sourceModelSha256": "c7bd8fda9d69e4d6021670960c46b697853cfd0b345a31c0ef989451bfaae7c7",
+        "depthMm": 4.0,
+        "tongueRecessMm": 0.5,
+        "sourceFaces": {
+          "cavity": [
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34
+          ],
+          "tongue": [
+            35,
+            36,
+            37,
+            38,
+            39
+          ]
+        },
+        "geometryStatus": "exact source triangles unchanged"
+      },
+      "material": {
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 571680,
+      "vertexCount": 216,
+      "boundsMm": [
+        [
+          -3.9921085834503174,
+          -12.399999618530273,
+          0.8999999761581421
+        ],
+        [
+          4.35789155960083,
+          -12.399999618530273,
+          3.559999942779541
+        ]
+      ]
     }
   ],
   "artifacts": {
@@ -673,7 +827,7 @@
     "reference-2.jpg": "1dd5c0b3778d9fec5ed80fa97db51312dd07fedd6d8d0480fdb2640fa3088f2f",
     "manufacturer-source.step.gz": "f7f7255019984a4617587b2d66c97223ba1a5943058959167ed5a0c41dcfccb3",
     "SOURCE-LICENSE.txt": "50ccab4158478096cd982dbdf5b117c32f52f755122d6dcb659cf5c713568405",
-    "geometry.bin": "9215d099f1da39659c6735a7b48b729fb4cc3538b00d1842ecfc11fb43f0cc8b"
+    "geometry.bin": "af710f3fac2438a9ff6e242f6e631b5ec162ae3ab0dba1664799ca9e568c04e9"
   },
   "omittedComponents": [
     {
@@ -1151,7 +1305,7 @@
       "positionMm": [
         8.0321085,
         -12.155,
-        -0.4
+        -0.6
       ],
       "normal": [
         0,
@@ -1168,8 +1322,8 @@
         "t-qt-pinmap.jpg"
       ],
       "allowConnections": false,
-      "basis": "manufacturer-cad-and-exact-product-photograph",
-      "notes": "Official battery solder-pad region; exact source cylinder axis. Positive/negative identity not promoted until independent pin-order inspection."
+      "basis": "manufacturer-cad-observable-solder-pad-outer-face",
+      "notes": "Native solid0 face314: planar exposed solder-pad capZ−0.600mm, outward−Z. Cylinder face312 axis startsZ−0.400mm inside the0.2mm copper pad and is not an observable endpoint. X/Y, normal/tangent, actual CAD/binary geometry and parent identity are unchanged. Battery polarity/pin identity and physical soldering/electrical/firmware unverified."
     },
     {
       "id": "battery-pad-2",
@@ -1178,7 +1332,7 @@
       "positionMm": [
         6.8881085,
         -14.11,
-        -0.4
+        -0.6
       ],
       "normal": [
         0,
@@ -1195,8 +1349,24 @@
         "t-qt-pinmap.jpg"
       ],
       "allowConnections": false,
-      "basis": "manufacturer-cad-and-exact-product-photograph",
-      "notes": "Official battery solder-pad region; exact source cylinder axis. Positive/negative identity not promoted until independent pin-order inspection."
+      "basis": "manufacturer-cad-observable-solder-pad-outer-face",
+      "notes": "Native solid0 face315: planar exposed solder-pad capZ−0.600mm, outward−Z. Cylinder face316 axis startsZ−0.400mm inside the0.2mm copper pad and is not an observable endpoint. X/Y, normal/tangent, actual CAD/binary geometry and parent identity are unchanged. Battery polarity/pin identity and physical soldering/electrical/firmware unverified."
     }
-  ]
+  ],
+  "calibrationEvidence": {
+    "batteryPadOuterSurface": {
+      "sourceFileSha256": "f7f7255019984a4617587b2d66c97223ba1a5943058959167ed5a0c41dcfccb3",
+      "sourceFaces": [
+        314,
+        315
+      ],
+      "beforeZMm": -0.4,
+      "afterZMm": -0.6,
+      "geometryChanged": false,
+      "outwardNormalsChanged": false,
+      "parentTransform": "identity in canonical model mm",
+      "allOtherAnchorFramesUnchanged": true,
+      "physicalPolarityOrConnectionPermissionChanged": false
+    }
+  }
 }

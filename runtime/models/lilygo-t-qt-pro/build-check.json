@@ -1,13 +1,13 @@
 {
   "productId": "lilygo-t-qt-pro",
-  "modelSha256": "c7bd8fda9d69e4d6021670960c46b697853cfd0b345a31c0ef989451bfaae7c7",
-  "geometrySha256": "9215d099f1da39659c6735a7b48b729fb4cc3538b00d1842ecfc11fb43f0cc8b",
-  "storedGeometrySha256": "9215d099f1da39659c6735a7b48b729fb4cc3538b00d1842ecfc11fb43f0cc8b",
+  "modelSha256": "ede940c6298d2ee8c34d34ad01001e2e7eb8029204783c68596563553d550499",
+  "geometrySha256": "af710f3fac2438a9ff6e242f6e631b5ec162ae3ab0dba1664799ca9e568c04e9",
+  "storedGeometrySha256": "af710f3fac2438a9ff6e242f6e631b5ec162ae3ab0dba1664799ca9e568c04e9",
   "storedGeometryBytes": 576864,
   "expandedGeometryBytes": 576864,
   "binaryCompression": null,
   "mode": "source-bound-model-repair",
-  "partCount": 8,
+  "partCount": 10,
   "triangleCount": 8012,
   "geometryBoundsMm": [
     [
@@ -23,7 +23,7 @@
   ],
   "exportPassed": true,
   "finiteScalars": 144216,
-  "physicalValidation": "CAD/photo evidence and limits are in the model and source review. This byte/finite export receipt does not certify fit.",
+  "physicalValidation": "Rebound export identity only; source CAD seat/cap and finite-eye/closed-cover limits are separate stage06/07 evidence, not manufacturing fit certification.",
   "runtimeValidation": false,
-  "historicalBuildCheckSha256": "6c993013b60a6e16101f673e02226244fc4bbc2d71fd74ec8ce7b22ece2cc301"
+  "historicalBuildCheckSha256": "2907de87e5ec57be7ccf03c25195fe43f47ff1471e47128f1b28cdebf088bee7"
 }

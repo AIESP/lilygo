@@ -3368,32 +3368,141 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-embed/build-check.json",
-      "sha256": "1a1d1f0b44113635d7b51a9c0858ab4e8b23b4bb74a2f4724511315edf50cf98",
-      "bytes": 842,
+      "sha256": "fda05b7c33fb2bc6dc36f648030fee33a77bd94804bb90fd9f4d69a2a5d3a243",
+      "bytes": 1006,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-embed/build-check.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "1a1d1f0b44113635d7b51a9c0858ab4e8b23b4bb74a2f4724511315edf50cf98",
+        "bytes": 842,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round02-source-bound-visual-repair",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201/round02-adoption.json",
+          "sha256": "c286e1938a188e5cd064c5e8029146cb8924e554baff390e99ec9e7445afc1e3",
+          "scope": "Explicit estimated service-port reconstruction or rebound export receipt; no mating/firmware certification"
+        },
+        {
+          "kind": "rebound-export-identity-after-source-frame-correction",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201/round02-adoption.json",
+          "scope": "Actual final asset hashes and finite binary export only; no inferred calibration or firmware support"
+        }
+      ]
     },
     {
-      "path": "web/platform/assets/lilygo-t-embed/geometry.bin.gz",
-      "sha256": "2f8284330a6e3d6700234726fdd50a4f799424fccd1bbebd3525749bbd397b67",
-      "bytes": 1273336,
+      "path": "web/platform/assets/lilygo-t-embed/geometry.bin",
+      "addedAfterImport": true,
+      "sha256": "1958450808c4ede815b004ba98e23f3d447ba8206294db88daa35806347437ac",
+      "bytes": 5392368,
       "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round02",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201-stage02/round02-adoption.json",
+          "sha256": "eaf3fa411b956a3faa8d9c2c43cf14e29d8c23f9d666e3575c01724c2ba6888d",
+          "scope": "Manufacturer/photo reconstruction and observational frames only; internal/revision/mating uncertainties retained"
+        },
+        {
+          "kind": "source-cad-seat-or-cap-surface-correction",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201/round02-adoption.json",
+          "sourceStage": 6,
+          "scope": "Source position/rigid carrier correction; real closed covers retained; no mating or firmware certification"
+        }
+      ],
       "storage": {
         "module": "lilygo-runtime",
-        "path": "objects/2f/2f8284330a6e3d6700234726fdd50a4f799424fccd1bbebd3525749bbd397b67.bin.gz"
+        "path": "objects/19/1958450808c4ede815b004ba98e23f3d447ba8206294db88daa35806347437ac.bin"
       }
     },
     {
       "path": "web/platform/assets/lilygo-t-embed/model.json",
-      "sha256": "85b20929a7b2f35123eb0a10f2c7d7b9f209ad58f9a77e608a4ef1590ccb9bca",
-      "bytes": 40406,
+      "sha256": "6e9a8d8061aeb19caddee060133da6d6920314cae2b0f6093614b88e58ce2340",
+      "bytes": 117592,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-embed/model.json"
+      },
+      "migrationSource": {
+        "sha256": "85b20929a7b2f35123eb0a10f2c7d7b9f209ad58f9a77e608a4ef1590ccb9bca",
+        "bytes": 40406,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round02",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201-stage02/round02-adoption.json",
+          "sha256": "f8d2442488b17773edab4488620893ce667871f9ea045942ac0d7a47380ea911",
+          "scope": "Manufacturer/photo reconstruction and observational frames only; internal/revision/mating uncertainties retained"
+        },
+        {
+          "kind": "source-cad-seat-or-cap-surface-correction",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201/round02-adoption.json",
+          "sourceStage": 6,
+          "scope": "Source position/rigid carrier correction; real closed covers retained; no mating or firmware certification"
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-embed/pcb-back-masked.png",
+      "addedAfterImport": true,
+      "sha256": "d719d16d00114a51a46ae9c08dea8f65e669fa91db59ff03dc0cb2c361398ee0",
+      "bytes": 397916,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round02",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201-stage02/round02-adoption.json",
+          "sha256": "d719d16d00114a51a46ae9c08dea8f65e669fa91db59ff03dc0cb2c361398ee0",
+          "scope": "Manufacturer/photo reconstruction and observational frames only; internal/revision/mating uncertainties retained"
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/d7/d719d16d00114a51a46ae9c08dea8f65e669fa91db59ff03dc0cb2c361398ee0.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-embed/pcb-controller-top.png",
+      "addedAfterImport": true,
+      "sha256": "9eab90b569efac9145ce8a6cbf5ec8b3fd410101aa2da5309d2389a11e3fb9ab",
+      "bytes": 7145,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round02",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201-stage02/round02-adoption.json",
+          "sha256": "9eab90b569efac9145ce8a6cbf5ec8b3fd410101aa2da5309d2389a11e3fb9ab",
+          "scope": "Manufacturer/photo reconstruction and observational frames only; internal/revision/mating uncertainties retained"
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/9e/9eab90b569efac9145ce8a6cbf5ec8b3fd410101aa2da5309d2389a11e3fb9ab.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-embed/pcb-esp32-shield-top.png",
+      "addedAfterImport": true,
+      "sha256": "889d5c599bcc53329250005d9c9350e978c845177134fde4235e19fe83f56937",
+      "bytes": 21737,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round02",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201-stage02/round02-adoption.json",
+          "sha256": "889d5c599bcc53329250005d9c9350e978c845177134fde4235e19fe83f56937",
+          "scope": "Manufacturer/photo reconstruction and observational frames only; internal/revision/mating uncertainties retained"
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/88/889d5c599bcc53329250005d9c9350e978c845177134fde4235e19fe83f56937.png"
       }
     },
     {
@@ -5028,8 +5137,8 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-qt-pro/build-check.json",
-      "sha256": "ffa1dc24ad2c8537a4b96b088dd42976ae2ed03d2a8ea2c36813176160e33030",
-      "bytes": 1019,
+      "sha256": "a1ffd9641c6280640ef7f57e1a077ec2af979906e212529b1ec11682111db519",
+      "bytes": 1056,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
@@ -5045,13 +5154,24 @@
           "kind": "export-receipt-rebinding",
           "receipt": "docs/platform/evidence/ports-lilygo-20261201/adoption.json",
           "originalSha256": "6c993013b60a6e16101f673e02226244fc4bbc2d71fd74ec8ce7b22ece2cc301"
+        },
+        {
+          "kind": "round02-source-bound-visual-repair",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201/round02-adoption.json",
+          "sha256": "2907de87e5ec57be7ccf03c25195fe43f47ff1471e47128f1b28cdebf088bee7",
+          "scope": "Explicit estimated service-port reconstruction or rebound export receipt; no mating/firmware certification"
+        },
+        {
+          "kind": "rebound-export-identity-after-source-frame-correction",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201/round02-adoption.json",
+          "scope": "Actual final asset hashes and finite binary export only; no inferred calibration or firmware support"
         }
       ]
     },
     {
       "path": "web/platform/assets/lilygo-t-qt-pro/geometry.bin",
       "addedAfterImport": true,
-      "sha256": "9215d099f1da39659c6735a7b48b729fb4cc3538b00d1842ecfc11fb43f0cc8b",
+      "sha256": "af710f3fac2438a9ff6e242f6e631b5ec162ae3ab0dba1664799ca9e568c04e9",
       "bytes": 576864,
       "mode": 420,
       "updateProvenance": [
@@ -5060,17 +5180,23 @@
           "receipt": "docs/platform/evidence/ports-lilygo-20261201/adoption.json",
           "payloadSha256": "9215d099f1da39659c6735a7b48b729fb4cc3538b00d1842ecfc11fb43f0cc8b",
           "scope": "Source CAD/photo model repair and visual anchor; physical mating and firmware not certified"
+        },
+        {
+          "kind": "source-bound-port-and-screen-repair-round02",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201-stage02/round02-adoption.json",
+          "sha256": "af710f3fac2438a9ff6e242f6e631b5ec162ae3ab0dba1664799ca9e568c04e9",
+          "scope": "Manufacturer/photo reconstruction and observational frames only; internal/revision/mating uncertainties retained"
         }
       ],
       "storage": {
         "module": "lilygo-runtime",
-        "path": "objects/92/9215d099f1da39659c6735a7b48b729fb4cc3538b00d1842ecfc11fb43f0cc8b.bin"
+        "path": "objects/af/af710f3fac2438a9ff6e242f6e631b5ec162ae3ab0dba1664799ca9e568c04e9.bin"
       }
     },
     {
       "path": "web/platform/assets/lilygo-t-qt-pro/model.json",
-      "sha256": "c7bd8fda9d69e4d6021670960c46b697853cfd0b345a31c0ef989451bfaae7c7",
-      "bytes": 37857,
+      "sha256": "ede940c6298d2ee8c34d34ad01001e2e7eb8029204783c68596563553d550499",
+      "bytes": 42846,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
@@ -5087,6 +5213,18 @@
           "receipt": "docs/platform/evidence/ports-lilygo-20261201/adoption.json",
           "payloadSha256": "c7bd8fda9d69e4d6021670960c46b697853cfd0b345a31c0ef989451bfaae7c7",
           "scope": "Source CAD/photo model repair and visual anchor; physical mating and firmware not certified"
+        },
+        {
+          "kind": "source-bound-port-and-screen-repair-round02",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201-stage02/round02-adoption.json",
+          "sha256": "e7f075bde68984ee0498aec4b1762272a4c588296cfe2275de333ff44880526f",
+          "scope": "Manufacturer/photo reconstruction and observational frames only; internal/revision/mating uncertainties retained"
+        },
+        {
+          "kind": "source-cad-seat-or-cap-surface-correction",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201/round02-adoption.json",
+          "sourceStage": 7,
+          "scope": "Source position/rigid carrier correction; real closed covers retained; no mating or firmware certification"
         }
       ]
     },
@@ -6512,32 +6650,124 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-watch-2021/build-check.json",
-      "sha256": "fd93f3e63a56f6ee183343b69afb11cf887d56708dd50fe1f578f0e3b71d31da",
-      "bytes": 888,
+      "sha256": "cfcd2abbefb5be3f067b8a88f4d93a7d75903c7f84d9f8914ac7130a3bdbcc93",
+      "bytes": 972,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-watch-2021/build-check.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "fd93f3e63a56f6ee183343b69afb11cf887d56708dd50fe1f578f0e3b71d31da",
+        "bytes": 888,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round02-source-bound-visual-repair",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201/round02-adoption.json",
+          "sha256": "cfcd2abbefb5be3f067b8a88f4d93a7d75903c7f84d9f8914ac7130a3bdbcc93",
+          "scope": "Explicit estimated service-port reconstruction or rebound export receipt; no mating/firmware certification"
+        }
+      ]
     },
     {
-      "path": "web/platform/assets/lilygo-t-watch-2021/geometry.bin.gz",
-      "sha256": "926df6e914d593b7394e3fde2535ebd649ccd6ff052e0a9b1562973d7941c279",
-      "bytes": 487318,
+      "path": "web/platform/assets/lilygo-t-watch-2021/geometry.bin",
+      "addedAfterImport": true,
+      "sha256": "cebf12565250345e51c1e87605679e3e57d5821f2a6b248f3d2b18a4a3efe267",
+      "bytes": 462816,
       "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round02",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201-stage04/round02-adoption.json",
+          "sha256": "cebf12565250345e51c1e87605679e3e57d5821f2a6b248f3d2b18a4a3efe267",
+          "scope": "Manufacturer/photo reconstruction and observational frames only; internal/revision/mating uncertainties retained"
+        }
+      ],
       "storage": {
         "module": "lilygo-runtime",
-        "path": "objects/92/926df6e914d593b7394e3fde2535ebd649ccd6ff052e0a9b1562973d7941c279.bin.gz"
+        "path": "objects/ce/cebf12565250345e51c1e87605679e3e57d5821f2a6b248f3d2b18a4a3efe267.bin"
       }
     },
     {
       "path": "web/platform/assets/lilygo-t-watch-2021/model.json",
-      "sha256": "bcc57711c54da8bfc05840c35ff8e0815d6ad69b81792f25a79547e1ff800b4e",
-      "bytes": 28964,
+      "sha256": "b991cf717dd176c3b62e5963b24050ed165fd0d00cc91458091535af563c5d60",
+      "bytes": 73146,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-watch-2021/model.json"
+      },
+      "migrationSource": {
+        "sha256": "bcc57711c54da8bfc05840c35ff8e0815d6ad69b81792f25a79547e1ff800b4e",
+        "bytes": 28964,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round02",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201-stage04/round02-adoption.json",
+          "sha256": "b991cf717dd176c3b62e5963b24050ed165fd0d00cc91458091535af563c5d60",
+          "scope": "Manufacturer/photo reconstruction and observational frames only; internal/revision/mating uncertainties retained"
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-watch-2021/pcb-back-masked.png",
+      "addedAfterImport": true,
+      "sha256": "bf662d253a77fbcedc3d8cf80c8e3e7d74e9d6ac7231efd113e9a74d219a6274",
+      "bytes": 281027,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round02",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201-stage04/round02-adoption.json",
+          "sha256": "bf662d253a77fbcedc3d8cf80c8e3e7d74e9d6ac7231efd113e9a74d219a6274",
+          "scope": "Manufacturer/photo reconstruction and observational frames only; internal/revision/mating uncertainties retained"
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/bf/bf662d253a77fbcedc3d8cf80c8e3e7d74e9d6ac7231efd113e9a74d219a6274.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-watch-2021/pcb-controller-top.png",
+      "addedAfterImport": true,
+      "sha256": "5f746db715b35b066aede5bf1616d22e6c6a2adbf24f0978fc43a6d4468a5c72",
+      "bytes": 3862,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round02",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201-stage04/round02-adoption.json",
+          "sha256": "5f746db715b35b066aede5bf1616d22e6c6a2adbf24f0978fc43a6d4468a5c72",
+          "scope": "Manufacturer/photo reconstruction and observational frames only; internal/revision/mating uncertainties retained"
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/5f/5f746db715b35b066aede5bf1616d22e6c6a2adbf24f0978fc43a6d4468a5c72.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-watch-2021/pcb-shield-top.png",
+      "addedAfterImport": true,
+      "sha256": "5b528a6a544c9e1dc64d9bfb0fd00df8037c5e0048d422bfdf6b3807ec67671c",
+      "bytes": 35775,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round02",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201-stage04/round02-adoption.json",
+          "sha256": "5b528a6a544c9e1dc64d9bfb0fd00df8037c5e0048d422bfdf6b3807ec67671c",
+          "scope": "Manufacturer/photo reconstruction and observational frames only; internal/revision/mating uncertainties retained"
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/5b/5b528a6a544c9e1dc64d9bfb0fd00df8037c5e0048d422bfdf6b3807ec67671c.png"
       }
     },
     {
@@ -6632,33 +6862,72 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-watch-s3/build-check.json",
-      "sha256": "5bd7ea49b4364f34b2518f67efa3c12e2f94a7cbb9ab6791933a3229084e67f4",
-      "bytes": 861,
+      "sha256": "008fb412c26cf1666f73659bad35f9da770964bc2c9bc32f97f5d0c9b4c1fef6",
+      "bytes": 953,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-watch-s3/build-check.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "5bd7ea49b4364f34b2518f67efa3c12e2f94a7cbb9ab6791933a3229084e67f4",
+        "bytes": 861,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round02-source-bound-visual-repair",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201/round02-adoption.json",
+          "sha256": "008fb412c26cf1666f73659bad35f9da770964bc2c9bc32f97f5d0c9b4c1fef6",
+          "scope": "Explicit estimated service-port reconstruction or rebound export receipt; no mating/firmware certification"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-watch-s3/geometry.bin",
-      "sha256": "1beabfd4ece66482c36a56fbc177d7c032ed28d37d5fcf442e68c752d7979767",
-      "bytes": 28224,
+      "sha256": "db886d285a7e9a0d2283e4cab80f74e733fbd916a23c5e378708622f4eaa2d65",
+      "bytes": 230688,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "objects/1b/1beabfd4ece66482c36a56fbc177d7c032ed28d37d5fcf442e68c752d7979767.bin"
-      }
+        "path": "objects/db/db886d285a7e9a0d2283e4cab80f74e733fbd916a23c5e378708622f4eaa2d65.bin"
+      },
+      "migrationSource": {
+        "sha256": "1beabfd4ece66482c36a56fbc177d7c032ed28d37d5fcf442e68c752d7979767",
+        "bytes": 28224,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round02",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201-stage03/round02-adoption.json",
+          "sha256": "db886d285a7e9a0d2283e4cab80f74e733fbd916a23c5e378708622f4eaa2d65",
+          "scope": "Manufacturer/photo reconstruction and observational frames only; internal/revision/mating uncertainties retained"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-watch-s3/model.json",
-      "sha256": "6463715badfa1978ae4a84f51e6b4ee7e604630bc265a6384e8629c90c5b43dd",
-      "bytes": 25731,
+      "sha256": "f158347a6fab53349b200d257fdc17743fb170f5635ec2b0ee5cf0ba2161dca1",
+      "bytes": 40420,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-watch-s3/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "6463715badfa1978ae4a84f51e6b4ee7e604630bc265a6384e8629c90c5b43dd",
+        "bytes": 25731,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "source-bound-port-and-screen-repair-round02",
+          "receipt": "docs/platform/evidence/ports-lilygo-20261201-stage03/round02-adoption.json",
+          "sha256": "f158347a6fab53349b200d257fdc17743fb170f5635ec2b0ee5cf0ba2161dca1",
+          "scope": "Manufacturer/photo reconstruction and observational frames only; internal/revision/mating uncertainties retained"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-watch-s3/reference-0.jpg",
@@ -9715,8 +9984,8 @@
     },
     {
       "path": "controllers/lilygo-t-embed/index.json",
-      "sha256": "a93070dfeeefa1d6d84de48e2cd0a4a12f39b725c20d80f597f844e214d9824e",
-      "bytes": 1335
+      "sha256": "8de5bc328035b8d8454ed58c4fa5dee599023faa8b5c4d3a3a21141e604cfb1b",
+      "bytes": 4143
     },
     {
       "path": "controllers/lilygo-t-encoder-esp32/index.json",
@@ -9955,8 +10224,8 @@
     },
     {
       "path": "controllers/lilygo-t-watch-2021/index.json",
-      "sha256": "848432ac4e49bf761719aa3584cef93a5c4a30a029c1b2176adae240e9557075",
-      "bytes": 1348
+      "sha256": "8db4b66cbb523886ae0dfeef10dfd1e3e01f37b8de872a21a3e96498fea8dc7e",
+      "bytes": 2243
     },
     {
       "path": "controllers/lilygo-t-watch-s3-plus/index.json",
@@ -9965,8 +10234,8 @@
     },
     {
       "path": "controllers/lilygo-t-watch-s3/index.json",
-      "sha256": "be8f2384b1965ba8ad24dcdd78c044442d91bbfc9507fe4f29cdfd0aa9f24f7e",
-      "bytes": 1693
+      "sha256": "6dae8291b17e7f0eac5d65ee737e96a9c148aa464a99902beb02cd4af52981c0",
+      "bytes": 2583
     },
     {
       "path": "controllers/lilygo-t-watch-ultra/index.json",

@@ -33,6 +33,24 @@
       "title": "LILYGO Spark 固定提交产品目录",
       "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
       "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "lilygo-t-qt-pro-manufacturer-cad",
+      "title": "LILYGO T-QT USB mechanical reference (disclosed cross-product reuse)",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/3D_file/T_QT_Pro.stp",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "lilygo-t-watch-2021-official-photo-1",
+      "title": "LILYGO source · lilygo-t-watch-2021-official-photo-1",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/products/Lilygo-T-Watch-2021_20.jpg?v=1662349102",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "t-watch-2021-pinmap-v11-jpg",
+      "title": "LILYGO source · t-watch-2021-pinmap-v11-jpg",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Watch-2021/d18ff632c817f4f95f42eb7f2f631a8c28b75294/image/T-WATCH2021-V1.1-en.jpg",
+      "checkedAt": "2026-12-01"
     }
   ],
   "model": {

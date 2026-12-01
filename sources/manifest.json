@@ -853,6 +853,16 @@
       }
     },
     {
+      "path": "web/platform/assets/lilygo-t-embed/geometry.bin.gz",
+      "sha256": "2f8284330a6e3d6700234726fdd50a4f799424fccd1bbebd3525749bbd397b67",
+      "bytes": 1273336,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/2f/2f8284330a6e3d6700234726fdd50a4f799424fccd1bbebd3525749bbd397b67.bin.gz"
+      }
+    },
+    {
       "path": "web/platform/assets/lilygo-t-embed/manufacturer-source.step.gz",
       "sha256": "d29d8014b5b61c9895cd7ab51eea694a3ea6a28e3da380e7e66ac132a0c766b9",
       "bytes": 533360,
@@ -1763,6 +1773,16 @@
       }
     },
     {
+      "path": "web/platform/assets/lilygo-t-watch-2021/geometry.bin.gz",
+      "sha256": "926df6e914d593b7394e3fde2535ebd649ccd6ff052e0a9b1562973d7941c279",
+      "bytes": 487318,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/92/926df6e914d593b7394e3fde2535ebd649ccd6ff052e0a9b1562973d7941c279.bin.gz"
+      }
+    },
+    {
       "path": "web/platform/assets/lilygo-t-watch-2021/manufacturer-source.step.gz",
       "sha256": "267232d21b2284fe224e62b0e96ce39536d07a2b8c00ae43ae867f5ef398ce91",
       "bytes": 314818,
@@ -2437,8 +2457,8 @@
     },
     {
       "path": "controllers/lilygo-t-embed/index.json",
-      "sha256": "a93070dfeeefa1d6d84de48e2cd0a4a12f39b725c20d80f597f844e214d9824e",
-      "bytes": 1335
+      "sha256": "8de5bc328035b8d8454ed58c4fa5dee599023faa8b5c4d3a3a21141e604cfb1b",
+      "bytes": 4143
     },
     {
       "path": "controllers/lilygo-t-encoder-esp32/index.json",
@@ -2677,8 +2697,8 @@
     },
     {
       "path": "controllers/lilygo-t-watch-2021/index.json",
-      "sha256": "848432ac4e49bf761719aa3584cef93a5c4a30a029c1b2176adae240e9557075",
-      "bytes": 1348
+      "sha256": "8db4b66cbb523886ae0dfeef10dfd1e3e01f37b8de872a21a3e96498fea8dc7e",
+      "bytes": 2243
     },
     {
       "path": "controllers/lilygo-t-watch-s3-plus/index.json",
@@ -2687,8 +2707,8 @@
     },
     {
       "path": "controllers/lilygo-t-watch-s3/index.json",
-      "sha256": "be8f2384b1965ba8ad24dcdd78c044442d91bbfc9507fe4f29cdfd0aa9f24f7e",
-      "bytes": 1693
+      "sha256": "6dae8291b17e7f0eac5d65ee737e96a9c148aa464a99902beb02cd4af52981c0",
+      "bytes": 2583
     },
     {
       "path": "controllers/lilygo-t-watch-ultra/index.json",

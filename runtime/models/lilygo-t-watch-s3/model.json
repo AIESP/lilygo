@@ -1,87 +1,136 @@
 {
   "id": "lilygo-t-watch-s3",
   "dimensions": {
-    "width": 37.530364372469634,
-    "height": 60.0,
-    "depth": 4.503643724696356,
-    "basis": "photo projection normalized to 60 mm for debugging; absolute scale and depth uncalibrated"
+    "width": 41.65,
+    "height": 47.45,
+    "depth": 13.0,
+    "basis": "Draft40×47.45×13mm case per official dimension picture plus photo-estimated crown; band excluded; conflicting wiki dimensions preserved"
   },
   "presentation": {
     "bodySizeMm": [
-      94.53036437246963,
-      60.0,
-      5.003643724696356
+      41.65,
+      72,
+      65
     ],
     "screen": {
       "sizeMm": [
-        45.0,
-        45.0
+        27.659188852892992,
+        27.659188852892992
       ],
       "positionMm": [
-        49.26518218623482,
-        1,
-        0.72
+        0,
+        0.5,
+        6.49
       ],
       "rotation": [
         0,
         0,
         0
       ],
-      "notes": "Separate live debug panel; physical display location has not been calibrated."
-    }
+      "sourceIds": [
+        "t-watch-s3-3-jpg",
+        "lilygo-t-watch-s3-official-photo-0",
+        "t-watch-s3-t-watch-s3-hardware-md"
+      ],
+      "basis": "nominal1.54in square active area; photo alignment in physically seated glass",
+      "notes": "Glass front6.48/live6.49/bezel top6.50mm; glass nominal34.73×42.36 covers34×41.6 opening. Depth/thickness estimates, no manufacturing-fit claim."
+    },
+    "inspectionGroups": [
+      {
+        "id": "display",
+        "parts": [
+          "front-bezel",
+          "display-glass",
+          "live-display"
+        ],
+        "offsetMm": [
+          0,
+          15,
+          20
+        ],
+        "sourceIds": [
+          "t-watch-s3-3-jpg",
+          "lilygo-t-watch-s3-official-photo-0"
+        ],
+        "notes": "Viewing separation only; exact dismantling sequence unknown."
+      },
+      {
+        "id": "interior",
+        "parts": [
+          "pcb-main",
+          "micro-usb-shell",
+          "micro-usb-tongue"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          5
+        ],
+        "sourceIds": [
+          "lilygo-t-watch-s3-official-photo-0",
+          "t-watch-s3-t-watch-s3-hardware-md"
+        ],
+        "notes": "Unknown replaceable main-board spacing; mouth stays on its PCB carrier."
+      },
+      {
+        "id": "rear",
+        "parts": [
+          "rear-cover",
+          "wrist-band",
+          "band-fastener-head"
+        ],
+        "offsetMm": [
+          0,
+          -18,
+          -20
+        ],
+        "sourceIds": [
+          "lilygo-t-watch-s3-official-photo-2"
+        ],
+        "notes": "Rear cover and band separate for inspection; invisible attachment hardware omitted."
+      },
+      {
+        "id": "usb-cover",
+        "parts": [
+          "usb-port-cover"
+        ],
+        "offsetMm": [
+          12,
+          0,
+          0
+        ],
+        "sourceIds": [
+          "lilygo-t-watch-s3-official-photo-2"
+        ],
+        "notes": "Cover moves outward to inspect estimated mouth; this is not hinge kinematics."
+      }
+    ]
   },
   "derivedParts": [
     {
       "id": "pcb-main",
       "kind": "pcb-placeholder",
-      "basis": "unknown; display spacing only",
+      "color": "#28312f",
+      "basis": "replaceable interior UNKNOWN spacing only; exact PCB outline/thickness/side unknown",
       "sourceIds": [
         "lilygo-t-watch-s3-official-photo-0",
-        "lilygo-t-watch-s3-official-photo-1",
-        "lilygo-t-watch-s3-official-photo-2"
+        "t-watch-s3-t-watch-s3-hardware-md"
       ],
-      "color": "#536066",
       "geometry": {
         "sizeMm": [
-          25.520647773279354,
-          40.800000000000004,
-          0.3
+          29,
+          34,
+          0.8
         ],
         "centerMm": [
           0,
           0,
-          -2.451821862348178
+          0
         ],
-        "labelSide": "back",
+        "labelSide": "both",
         "labelSizeMm": [
-          20.6417004048583,
-          5.160425101214575
-        ]
-      },
-      "notes": "Replaceable UNKNOWN internal board, not a derived PCB outline or guessed components."
-    },
-    {
-      "id": "debug-panel-label",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "lilygo-t-watch-s3-official-photo-0",
-        "lilygo-t-watch-s3-official-photo-1",
-        "lilygo-t-watch-s3-official-photo-2"
-      ],
-      "lines": [
-        "LIVE DEBUG"
-      ],
-      "color": "#bde5d8",
-      "geometry": {
-        "sizeMm": [
-          45.0,
-          3.2
-        ],
-        "centerMm": [
-          49.26518218623482,
-          -24.5,
-          0.72
+          24,
+          7
         ]
       }
     }
@@ -441,214 +490,489 @@
         "status": "fetched",
         "file": "reference-2.jpg",
         "kind": "manufacturer-photo"
+      },
+      {
+        "id": "t-watch-s3-manufacturer-tree",
+        "url": "https://api.github.com/repos/Xinyuan-LilyGO/TTGO_TWatch_Library/git/trees/9884d62113cd2f7aa77cd179c346b9017eb08301?recursive=1",
+        "resolvedUrl": "https://api.github.com/repos/Xinyuan-LilyGO/TTGO_TWatch_Library/git/trees/9884d62113cd2f7aa77cd179c346b9017eb08301?recursive=1",
+        "mediaType": "application/json; charset=utf-8",
+        "status": "fetched",
+        "fetchedAt": "2026-12-01T11:02:17.661567+00:00",
+        "bytes": 176780,
+        "sha256": "b8e7d46a69c7af262ca5b04739cfff7605204c67db0249c49c02f10e8da4f026",
+        "commit": "9884d62113cd2f7aa77cd179c346b9017eb08301",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage03/sources/t-watch-s3-manufacturer-tree.json"
+      },
+      {
+        "id": "t-watch-s3-BackCover.stp",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO_TWatch_Library/9884d62113cd2f7aa77cd179c346b9017eb08301/shell/BackCover.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO_TWatch_Library/9884d62113cd2f7aa77cd179c346b9017eb08301/shell/BackCover.stp",
+        "mediaType": "text/plain; charset=utf-8",
+        "status": "fetched",
+        "fetchedAt": "2026-12-01T11:02:20.065371+00:00",
+        "bytes": 1622019,
+        "sha256": "ccffa2ea2de4b8e664fd33540099f36f2b644da7bc0c99f9e8d2be7ade987df0",
+        "commit": "9884d62113cd2f7aa77cd179c346b9017eb08301",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage03/sources/t-watch-s3-BackCover.stp"
+      },
+      {
+        "id": "t-watch-s3-BackCover1.stp",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO_TWatch_Library/9884d62113cd2f7aa77cd179c346b9017eb08301/shell/BackCover1.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO_TWatch_Library/9884d62113cd2f7aa77cd179c346b9017eb08301/shell/BackCover1.stp",
+        "mediaType": "text/plain; charset=utf-8",
+        "status": "fetched",
+        "fetchedAt": "2026-12-01T11:02:20.752988+00:00",
+        "bytes": 769382,
+        "sha256": "06130ebe470abe871373c28ecc272135c0ac3ca67469bd5d39b887d6b23b3635",
+        "commit": "9884d62113cd2f7aa77cd179c346b9017eb08301",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage03/sources/t-watch-s3-BackCover1.stp"
+      },
+      {
+        "id": "t-watch-s3-backcover-jpg",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO_TWatch_Library/9884d62113cd2f7aa77cd179c346b9017eb08301/shell/BackCover.jpg",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO_TWatch_Library/9884d62113cd2f7aa77cd179c346b9017eb08301/shell/BackCover.jpg",
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-01T11:25:48.101067+00:00",
+        "bytes": 39533,
+        "sha256": "6586ce911327fc177f5e7327575f39c58165d7342bd37162d6f29bb149ac5f86",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage03/sources/t-watch-s3-BackCover.jpg"
+      },
+      {
+        "id": "t-watch-s3-backcover1-jpg",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO_TWatch_Library/9884d62113cd2f7aa77cd179c346b9017eb08301/shell/BackCover1.jpg",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO_TWatch_Library/9884d62113cd2f7aa77cd179c346b9017eb08301/shell/BackCover1.jpg",
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-01T11:25:48.601543+00:00",
+        "bytes": 23008,
+        "sha256": "6ba1cb264331ad4b0c0f71c983fde99819ff9539f090f8e8ad458d734ecbce86",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage03/sources/t-watch-s3-BackCover1.jpg"
+      },
+      {
+        "id": "t-watch-s3-readme-md",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO_TWatch_Library/9884d62113cd2f7aa77cd179c346b9017eb08301/shell/README.MD",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO_TWatch_Library/9884d62113cd2f7aa77cd179c346b9017eb08301/shell/README.MD",
+        "mediaType": "text/plain; charset=utf-8",
+        "fetchedAt": "2026-12-01T11:25:48.987287+00:00",
+        "bytes": 64,
+        "sha256": "8c433b2c5259349f43dd3237dc5d51a1b031240bea12e6cc3dd16c43f0604bc0",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage03/sources/t-watch-s3-README.MD"
+      },
+      {
+        "id": "t-watch-s3-t-watch-s3-hardware-md",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGoLib/9116bf41ca551d75a42d16cab391fe254f21ab2c/docs/hardware/lilygo-t-watch-s3.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGoLib/9116bf41ca551d75a42d16cab391fe254f21ab2c/docs/hardware/lilygo-t-watch-s3.md",
+        "mediaType": "text/plain; charset=utf-8",
+        "fetchedAt": "2026-12-01T11:25:49.459399+00:00",
+        "bytes": 9476,
+        "sha256": "2c33d432f2f7e7ee53379e951dbb7561738ec4c5230585e09853f47ac03920b8",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage03/sources/t-watch-s3-t-watch-s3-hardware.md"
+      },
+      {
+        "id": "t-watch-s3-info-jpg",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/public/products/t-watch-series/t-watch-s3/index/image/t-watch-s3-info.jpg",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/public/products/t-watch-series/t-watch-s3/index/image/t-watch-s3-info.jpg",
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-01T11:31:48.396379+00:00",
+        "bytes": 404489,
+        "sha256": "f96aa67bf8c9379e8125392d03a4a6272d73b4cb0331300f05022fc53a36cd3b",
+        "commit": "4cee08b29a7fd174915da3dfbed5caac17328b61",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage03/sources/t-watch-s3-info.jpg"
+      },
+      {
+        "id": "t-watch-s3-pinout-jpg",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/public/products/t-watch-series/t-watch-s3/index/image/t-watch-s3-pinout.jpg",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/public/products/t-watch-series/t-watch-s3/index/image/t-watch-s3-pinout.jpg",
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-01T11:31:48.400184+00:00",
+        "bytes": 1324804,
+        "sha256": "227008928a513701bba6446a3f6378f454cc4f990d65c80fbfcd0bc3d9ccbc3b",
+        "commit": "4cee08b29a7fd174915da3dfbed5caac17328b61",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage03/sources/t-watch-s3-pinout.jpg"
+      },
+      {
+        "id": "t-watch-s3-3-jpg",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/public/products/t-watch-series/t-watch-s3/index/image/t-watch-s3-3.jpg",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/public/products/t-watch-series/t-watch-s3/index/image/t-watch-s3-3.jpg",
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-01T11:31:48.404133+00:00",
+        "bytes": 217882,
+        "sha256": "06fdb4d991a780b73f7e86777f9167c3b2d8b4bf424f324dc6934acb8ebc7063",
+        "commit": "4cee08b29a7fd174915da3dfbed5caac17328b61",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage03/sources/t-watch-s3-3.jpg"
+      },
+      {
+        "id": "t-watch-s3-wiki-md",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t-watch-series/t-watch-s3/index.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t-watch-series/t-watch-s3/index.md",
+        "mediaType": "text/plain",
+        "fetchedAt": "2026-12-01T11:31:48.404541+00:00",
+        "bytes": 6652,
+        "sha256": "30ff7b0efd2a28fe843ca4f033862e25086475d74a00645b14ed317e673c344c",
+        "commit": "4cee08b29a7fd174915da3dfbed5caac17328b61",
+        "evidencePath": "docs/platform/evidence/ports-lilygo-20261201-stage03/sources/t-watch-s3-wiki.md"
       }
     ],
-    "license": "Generated debug geometry follows repository code license. Source documents and manufacturer photographs retain their original rights.",
+    "license": "Parametric reconstruction follows repository code license; manufacturer photos/CAD retain their source rights.",
     "sourcePolicy": "Official CAD candidates are recorded independently in the model source audit; an uncalibrated model is not silently substituted for another SKU."
   },
   "limitations": [
-    "依据官方多角度图片建立外轮廓粗模；这是照片投影的凸包，不是摄影测量或制造用 CAD。",
-    "侧壁厚度和绝对尺度尚未标定；画面以最长边 60 mm 归一化，不能当作实物尺寸。",
-    "未猜测内部元件、丝印、插针线序或连接器精确结构；背面 UNKNOWN 占位可替换。",
-    "有屏幕时，真实固件画面放在独立 LIVE DEBUG 面板；实体屏幕窗口尚未逐款校准。",
-    "原始照片仅作为来源，不将照片里的演示画面贴到实时屏幕。"
+    "S3标尺寸图片47.45×40×13mm、玻璃34.73×42.36mm，与wiki51.5×42×20mm范围/版次未统一；本草稿采用明确标注图片，未宣称制造尺寸认证。",
+    "厂家两份BackCover CAD只有后盖，未标明确S3版本且未包含照片中的侧冠键/USB开口；仅保留候选证据，不移植不明内部结构。",
+    "外壳圆角、壁厚、玻璃厚度/装配深度、电源冠键及USB口位置是照片估算；实时屏幕已移回实体玻璃，±1.5mm位置估算不代表制造公差。",
+    "USB为Micro-USB，侧盖板闭合时遮挡插口；展开只是审阅布局，没有认证开盖运动、实物插合、针序、电气或固件。",
+    "主PCB仅UNKNOWN可替换占位；电池、内部芯片、隐藏螺柱/走线没有资料不补造。",
+    "表带闭环姿态、厚度和曲率由侧照估算，未重建隐藏扣合与所有孔，未声称272mm平铺总长已经验证。"
   ],
-  "reviewViews": {
-    "front": {
-      "position": [
-        0,
-        0,
-        200
-      ],
-      "span": 113.43643724696356
-    },
-    "back": {
-      "position": [
-        0,
-        0,
-        -200
-      ],
-      "span": 113.43643724696356
-    },
-    "side": {
-      "position": [
-        200,
-        0,
-        0
-      ],
-      "span": 113.43643724696356
-    }
-  },
-  "debugPreview": {
-    "mode": "photo-derived",
-    "isPhysicalReplica": false,
-    "physicalDimensionsVerified": false,
-    "displayPlacement": "separate-native-orientation-debug-panel",
-    "reason": "Multi-view exterior source references exist; projection recovered, physical depth/scale/window placement uncalibrated.",
-    "liveFramebuffer": true,
-    "physicalDisplay": true
-  },
-  "photoDerivation": {
-    "method": "largest connected studio-photo foreground, convex projected envelope; not photogrammetry",
-    "chosenSourceId": "lilygo-t-watch-s3-official-photo-1",
-    "chosenView": 1,
-    "analysis": {
-      "imageSize": [
-        1000,
-        1000
-      ],
-      "analysisScale": 0.8,
-      "cropXYXY": null,
-      "background": "white",
-      "hull": [
-        [
-          659.0,
-          101.0
-        ],
-        [
-          729.0,
-          200.0
-        ],
-        [
-          749.0,
-          259.0
-        ],
-        [
-          734.0,
-          486.0
-        ],
-        [
-          663.0,
-          593.0
-        ],
-        [
-          519.0,
-          594.0
-        ],
-        [
-          454.0,
-          508.0
-        ],
-        [
-          443.0,
-          484.0
-        ],
-        [
-          444.0,
-          209.0
-        ],
-        [
-          514.0,
-          102.0
-        ]
-      ],
-      "bounds": [
-        441,
-        101,
-        309,
-        494
-      ],
-      "occupancy": 0.819120710663889,
-      "color": [
-        42,
-        46,
-        49
-      ],
-      "screen": null,
-      "score": 0.819120710663889
-    },
-    "manualViewSelection": null,
-    "modelMillimetresPerAnalysisPixel": 0.1214574898785425,
-    "scaleBasis": "debug layout only",
-    "thicknessBasis": "debug spacing only; not recovered from side views",
-    "algorithm": "tools/derive-lilygo-photo-envelopes.py",
-    "independentViews": [
-      {
-        "view": 0,
-        "bounds": [
-          207,
-          86,
-          386,
-          633
-        ],
-        "occupancy": 0.7979581563244358
-      },
-      {
-        "view": 1,
-        "bounds": [
-          441,
-          101,
-          309,
-          494
-        ],
-        "occupancy": 0.819120710663889
-      },
-      {
-        "view": 2,
-        "bounds": [
-          205,
-          171,
-          387,
-          459
-        ],
-        "occupancy": 0.8333305185410369
-      }
-    ],
-    "multiViewStatus": "Additional manufacturer views retained for comparison; perspective, depth and hidden topology remain uncalibrated."
-  },
   "schemaVersion": "1",
   "unit": "mm",
   "strideFloats": 6,
   "binary": "geometry.bin",
   "parts": [
     {
-      "name": "photo-envelope",
-      "role": "envelope",
-      "color": "#2a2e31",
-      "basis": "photo-projection",
+      "name": "case-side-frame",
+      "role": "shell",
+      "color": "#9ca3a2",
+      "material": {
+        "metalness": 0.78,
+        "roughness": 0.3
+      },
+      "basis": "Official 40×47.45×13mm dimension image; wall/radii and side-port location are photo estimates",
       "sourceIds": [
-        "lilygo-t-watch-s3-official-photo-1"
+        "t-watch-s3-3-jpg",
+        "lilygo-t-watch-s3-official-photo-0"
       ],
       "byteOffset": 0,
-      "vertexCount": 120,
+      "vertexCount": 1512,
       "boundsMm": [
         [
-          -18.522266387939453,
-          -29.878541946411133,
-          -2.251821756362915
+          -20.0,
+          -23.725000381469727,
+          -5.0
         ],
         [
-          18.64372444152832,
-          30.0,
-          2.251821756362915
+          20.0,
+          23.725000381469727,
+          4.800000190734863
         ]
       ]
     },
     {
-      "name": "debug-screen-frame",
-      "role": "component",
-      "color": "#20343d",
-      "basis": "debug-layout",
-      "byteOffset": 2880,
-      "vertexCount": 1056,
+      "name": "case-port-side",
+      "role": "shell",
+      "color": "#9ca3a2",
+      "material": {
+        "metalness": 0.78,
+        "roughness": 0.3
+      },
+      "basis": "Estimated side opening behind removable photograph-visible USB cover; aperture dimensions not a manufacturer connector drawing",
+      "sourceIds": [
+        "t-watch-s3-3-jpg",
+        "lilygo-t-watch-s3-official-photo-0"
+      ],
+      "byteOffset": 36288,
+      "vertexCount": 96,
       "boundsMm": [
         [
-          25.265182495117188,
-          -26.5,
-          -0.699999988079071
+          18.5,
+          -18.225000381469727,
+          -5.0
         ],
         [
-          73.26518249511719,
-          26.5,
-          0.699999988079071
+          20.0,
+          18.225000381469727,
+          4.800000190734863
+        ]
+      ]
+    },
+    {
+      "name": "front-bezel",
+      "role": "shell",
+      "color": "#b8bfbb",
+      "material": {
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "basis": "Official glass area and exterior photograph; seated cover surrounds the active area",
+      "sourceIds": [
+        "t-watch-s3-3-jpg",
+        "lilygo-t-watch-s3-official-photo-0"
+      ],
+      "byteOffset": 38592,
+      "vertexCount": 1536,
+      "boundsMm": [
+        [
+          -20.0,
+          -23.725000381469727,
+          4.800000190734863
+        ],
+        [
+          20.0,
+          23.725000381469727,
+          6.5
+        ]
+      ]
+    },
+    {
+      "name": "rear-cover",
+      "role": "shell",
+      "color": "#202525",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65
+      },
+      "basis": "Photo-derived closed rear cover; unseen internals/fastener layout not invented",
+      "sourceIds": [
+        "t-watch-s3-3-jpg",
+        "lilygo-t-watch-s3-official-photo-0"
+      ],
+      "byteOffset": 75456,
+      "vertexCount": 756,
+      "boundsMm": [
+        [
+          -19.700000762939453,
+          -23.424999237060547,
+          -6.5
+        ],
+        [
+          19.700000762939453,
+          23.424999237060547,
+          -5.0
+        ]
+      ]
+    },
+    {
+      "name": "display-glass",
+      "role": "glass",
+      "color": "#080e12",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65
+      },
+      "basis": "Official annotated glass34.73×42.36; thickness/depth estimated; frontZ6.48",
+      "sourceIds": [
+        "t-watch-s3-3-jpg",
+        "lilygo-t-watch-s3-official-photo-0"
+      ],
+      "byteOffset": 93600,
+      "vertexCount": 756,
+      "boundsMm": [
+        [
+          -17.364999771118164,
+          -21.18000030517578,
+          6.079999923706055
+        ],
+        [
+          17.364999771118164,
+          21.18000030517578,
+          6.480000019073486
+        ]
+      ]
+    },
+    {
+      "name": "power-crown",
+      "role": "component",
+      "color": "#a1aaa6",
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.3
+      },
+      "basis": "Photograph-visible crown, manufacturer identifies PWR button; size/placement estimated",
+      "sourceIds": [
+        "lilygo-t-watch-s3-official-photo-0",
+        "lilygo-t-watch-s3-official-photo-2",
+        "t-watch-s3-t-watch-s3-hardware-md"
+      ],
+      "byteOffset": 111744,
+      "vertexCount": 576,
+      "boundsMm": [
+        [
+          19.850000381469727,
+          9.350000381469727,
+          -0.6499999761581421
+        ],
+        [
+          21.649999618530273,
+          13.649999618530273,
+          3.6500000953674316
+        ]
+      ]
+    },
+    {
+      "name": "micro-usb-shell",
+      "role": "connector",
+      "color": "#aeb8bb",
+      "material": {
+        "metalness": 0.85,
+        "roughness": 0.3
+      },
+      "basis": "Micro-USB type confirmed by manufacturer; hollow mechanical envelope/photo location estimate, no pin or mating certification",
+      "sourceIds": [
+        "lilygo-t-watch-s3-official-photo-0",
+        "lilygo-t-watch-s3-official-photo-2",
+        "t-watch-s3-t-watch-s3-hardware-md"
+      ],
+      "byteOffset": 125568,
+      "vertexCount": 144,
+      "boundsMm": [
+        [
+          15.300000190734863,
+          -3.8499999046325684,
+          -1.399999976158142
+        ],
+        [
+          19.799999237060547,
+          3.8499999046325684,
+          1.399999976158142
+        ]
+      ]
+    },
+    {
+      "name": "micro-usb-tongue",
+      "role": "connector",
+      "color": "#192224",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65
+      },
+      "basis": "Micro-USB type confirmed by manufacturer; hollow mechanical envelope/photo location estimate, no pin or mating certification",
+      "sourceIds": [
+        "lilygo-t-watch-s3-official-photo-0",
+        "lilygo-t-watch-s3-official-photo-2",
+        "t-watch-s3-t-watch-s3-hardware-md"
+      ],
+      "byteOffset": 129024,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          15.449999809265137,
+          -2.8499999046325684,
+          0.02500000037252903
+        ],
+        [
+          19.149999618530273,
+          2.8499999046325684,
+          0.574999988079071
+        ]
+      ]
+    },
+    {
+      "name": "usb-port-cover",
+      "role": "component",
+      "color": "#b7bfbb",
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.3
+      },
+      "basis": "Visible side cover from official angled photo; viewing separation is not a verified hinge/assembly motion",
+      "sourceIds": [
+        "lilygo-t-watch-s3-official-photo-0",
+        "lilygo-t-watch-s3-official-photo-2"
+      ],
+      "byteOffset": 129888,
+      "vertexCount": 756,
+      "boundsMm": [
+        [
+          20.049999237060547,
+          -5.599999904632568,
+          -1.850000023841858
+        ],
+        [
+          20.649999618530273,
+          5.599999904632568,
+          1.4500000476837158
+        ]
+      ]
+    },
+    {
+      "name": "wrist-band",
+      "role": "component",
+      "color": "#171c1b",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.65
+      },
+      "basis": "Official angled photo closed-loop pose;20mm width/2mm thickness and curvature estimates, hidden strap overlap/holes/272mm flat length not reconstructed",
+      "sourceIds": [
+        "lilygo-t-watch-s3-official-photo-2",
+        "t-watch-s3-3-jpg"
+      ],
+      "byteOffset": 148032,
+      "vertexCount": 2868,
+      "boundsMm": [
+        [
+          -11.0,
+          -36.9947624206543,
+          -59.49368667602539
+        ],
+        [
+          11.0,
+          36.9947624206543,
+          -5.6074748039245605
+        ]
+      ]
+    },
+    {
+      "name": "band-fastener-head",
+      "role": "component",
+      "color": "#a8afac",
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.3
+      },
+      "basis": "Visible circular metal fastener from official angled photo;7mm diameter and position in estimated closed pose, hidden mechanism omitted",
+      "sourceIds": [
+        "lilygo-t-watch-s3-official-photo-2"
+      ],
+      "byteOffset": 216864,
+      "vertexCount": 576,
+      "boundsMm": [
+        [
+          -3.5,
+          -3.5,
+          -60.099998474121094
+        ],
+        [
+          3.5,
+          3.5,
+          -59.400001525878906
         ]
       ]
     }
   ],
   "artifacts": {
-    "geometry.bin": "1beabfd4ece66482c36a56fbc177d7c032ed28d37d5fcf442e68c752d7979767",
+    "geometry.bin": "db886d285a7e9a0d2283e4cab80f74e733fbd916a23c5e378708622f4eaa2d65",
     "reference-0.jpg": "e35fc41524b6b21e6db5596be3dfee03edaece5739a8fd367995632402fca53f",
     "reference-1.jpg": "304dd5e64511b8a2cc848852f43cc077040016cdb95a4dc57674dcc21f4db06c",
     "reference-2.jpg": "11935f224956d70184f699bece61e9e089d9fcca607d8a24673354090cf8867c"
-  }
+  },
+  "connectorAnchors": [
+    {
+      "id": "micro-usb",
+      "type": "Micro-USB",
+      "parentPart": "pcb-main",
+      "positionMm": [
+        19.8,
+        0,
+        0
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-watch-s3-official-photo-0",
+        "lilygo-t-watch-s3-official-photo-2",
+        "t-watch-s3-t-watch-s3-hardware-md"
+      ],
+      "allowConnections": false,
+      "basis": "manufacturer type plus official side photographs; estimated mouth behind side cover",
+      "notes": "Carrier local-to-assembly identity; PCB placement and connectorXY/Z estimated ±1.5mm, exact mouth/insertion and closed-cover accessibility unknown."
+    }
+  ]
 }

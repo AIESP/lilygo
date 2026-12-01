@@ -32,6 +32,66 @@
       "title": "LILYGO Spark 固定提交产品目录",
       "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
       "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "lilygo-t-embed-manufacturer-cad",
+      "title": "LILYGO source · lilygo-t-embed-manufacturer-cad",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed/17867865b2d157a3a40ebe88e6ad3f0ba113aafd/Shell_file/t-embed_normal-full-shell.stp",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "lilygo-t-embed-official-photo-0",
+      "title": "LILYGO source · lilygo-t-embed-official-photo-0",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/products/T-Embed-K167-LILYGO_11.jpg?v=1665647325",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "lilygo-t-qt-pro-manufacturer-cad",
+      "title": "LILYGO source · lilygo-t-qt-pro-manufacturer-cad",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-QT/230f0c0ea7677fdde29ca7a49a419dbf597e6b3e/3D_file/T_QT_Pro.stp",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "t-embed-schematic",
+      "title": "LILYGO source · t-embed-schematic",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed/17867865b2d157a3a40ebe88e6ad3f0ba113aafd/schematic/schematic.pdf",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "t-embed-detail-jpg",
+      "title": "LILYGO T-Embed manufacturer photo · t-embed-detail-jpg",
+      "url": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/LILYGO-T-EMBED_4.jpg?v=1666945257",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "t-embed-pinmap-jpg",
+      "title": "LILYGO T-Embed manufacturer photo · t-embed-pinmap-jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Embed_1.jpg?v=1678699944",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "t-embed-white-box-jpg",
+      "title": "LILYGO T-Embed manufacturer photo · t-embed-white-box-jpg",
+      "url": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/LILYGO-T-EMBED_1.jpg?v=1666945346",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "t-embed-black-shell-jpg",
+      "title": "LILYGO T-Embed manufacturer photo · t-embed-black-shell-jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-EMBED-WITH-BLACK-SHELL-LILYGO_4_854182bb-759b-4e5f-85fe-1abc20e8c63f.jpg?v=1681868820",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "t-embed-only-kit-jpg",
+      "title": "LILYGO T-Embed manufacturer photo · t-embed-only-kit-jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-EMBED_5_b3199344-6887-488a-b1b8-7f05e44ee42f.jpg?v=1719994032",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "t-embed-shell-kit-jpg",
+      "title": "LILYGO T-Embed manufacturer photo · t-embed-shell-kit-jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K209-LILYGO.jpg?v=1682044897",
+      "checkedAt": "2026-12-01"
     }
   ],
   "model": {
