@@ -31,6 +31,54 @@
       "title": "LILYGO Spark 固定提交产品目录",
       "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
       "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "amoled-lite-board-dwg",
+      "title": "Manufacturer primary source · amoled-lite-board-dwg",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/dimensions/T-Display-AMOLED-Lite.DWG",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "amoled-lite-manufacturer-native-cad",
+      "title": "Manufacturer primary source · amoled-lite-manufacturer-native-cad",
+      "url": "https://github.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/blob/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/dimensions/T-Display-AMOLED-Lite-PCB-3D.7z",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "amoled-lite-readme-primary",
+      "title": "Manufacturer primary source · amoled-lite-readme-primary",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/README.MD",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "amoled-lite-schematic",
+      "title": "Manufacturer primary source · amoled-lite-schematic",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/schematic/T-Display_AMOLED-Lite.pdf",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "amoled-lite-store-image-0",
+      "title": "Manufacturer primary source · amoled-lite-store-image-0",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISPLAY_5_d6379981-9789-4858-867d-2780cc7258d9.jpg?v=1692691845",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "amoled-lite-store-primary",
+      "title": "Manufacturer primary source · amoled-lite-store-primary",
+      "url": "https://lilygo.cc/products/t-display-amoled-lite.js",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "lilygo-t-display-amoled-lite-official-photo-0",
+      "title": "Manufacturer primary source · lilygo-t-display-amoled-lite-official-photo-0",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISPLAY_5_d6379981-9789-4858-867d-2780cc7258d9.jpg?v=1692691845",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "amoled-lite-store-image-9",
+      "title": "Manufacturer primary source · amoled-lite-store-image-9",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display-AMOLED-Lite_600x600.jpg?v=1695089736",
+      "checkedAt": "2026-12-01"
     }
   ],
   "model": {

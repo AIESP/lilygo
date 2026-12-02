@@ -1,0 +1,90 @@
+{
+  "productId": "lilygo-ttgo-t-display",
+  "modelSha256": "e4e82668242cc4054b6d29bcd06ea4d07e6bec5e25e54fc02efa21b4e390be29",
+  "geometrySha256": "8550d4feefd5470647c9fed3c634679be6e4fbc98464622de20a013d32e1372a",
+  "storedGeometrySha256": "88c14692bf3227f220dbf81b4a742f296e76e8625991a910e3eec0714d2e6c9d",
+  "storedGeometryBytes": 4162766,
+  "expandedGeometryBytes": 20020680,
+  "binaryCompression": "gzip",
+  "mode": "manufacturer-native-board-plus-photo-qualified-display-and-buttons",
+  "partCount": 42,
+  "triangleCount": 278065,
+  "geometryBoundsMm": [
+    [
+      -27.099578857421875,
+      -13.622797012329102,
+      -4.387500286102295
+    ],
+    [
+      25.74250030517578,
+      12.59599494934082,
+      3.2874948978424072
+    ]
+  ],
+  "finiteCoordinates": true,
+  "finiteBounds": true,
+  "partByteRangesCoverBinaryExactly": true,
+  "maxStoredNormalLengthError": 5.960464477539063e-08,
+  "exportPassed": true,
+  "runtimeValidation": false,
+  "historicalBaselineCheckState": "absent in pinned material manifest and actual target asset directory",
+  "currentCheckScope": "Exact frozen21→two-copper-material metadata and binary byte/range/finite binding only. Geometry invariance independently reversed; original dd8 raster/AA/port receipts remain historical and are not re-signed as current e4e raster. GPU before/after still pending.",
+  "physicalValidation": "Not implied by byte/range/finite verification; draft source and browser results carry their explicit estimates and unresolved limits.",
+  "bindingEvidence": {
+    "beforeMainCommit": "507eaff0abb22a9c450703c942b023629214e49a",
+    "baseStage21KnowledgeTarSha256": "ec8c30a1ae5bee7cb47808e36af132f57c902eb65bdc591a3ae99343a4951bf0",
+    "stage21TarSha256": "6e223f0d3b7e20ec02b212cf8b0fc30e425b83d68e2c66e01e406861230986e3",
+    "copperBiasPacketSha256": "3c96fe9537843ba0a7ae642aa80225a840a78cc3b40517444fb0f7fe08fcb275",
+    "manufacturerFactorySha256": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036",
+    "reboundAt": "2026-12-01T23:33:53.170036Z",
+    "previousBuildCheckSha256": "acbd2d165a64391eb1d1249e6aca728745f0b3f6853ab768748e0c09266f5532",
+    "geometryHistoricalNumericFieldsRecalculatedEqual": true,
+    "newGpuRasterValidation": false
+  },
+  "manufacturerFactorySha256": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036",
+  "historicalBuildChecks": [
+    {
+      "fileSha256": "acbd2d165a64391eb1d1249e6aca728745f0b3f6853ab768748e0c09266f5532",
+      "record": {
+        "productId": "lilygo-ttgo-t-display",
+        "modelSha256": "dd8b312a68cb1d1d2afbe8271f1675f1a25f08794759b6923f83299a10863e44",
+        "geometrySha256": "8550d4feefd5470647c9fed3c634679be6e4fbc98464622de20a013d32e1372a",
+        "storedGeometrySha256": "88c14692bf3227f220dbf81b4a742f296e76e8625991a910e3eec0714d2e6c9d",
+        "storedGeometryBytes": 4162766,
+        "expandedGeometryBytes": 20020680,
+        "binaryCompression": "gzip",
+        "mode": "manufacturer-native-board-plus-photo-qualified-display-and-buttons",
+        "partCount": 42,
+        "triangleCount": 278065,
+        "geometryBoundsMm": [
+          [
+            -27.099578857421875,
+            -13.622797012329102,
+            -4.387500286102295
+          ],
+          [
+            25.74250030517578,
+            12.59599494934082,
+            3.2874948978424072
+          ]
+        ],
+        "finiteCoordinates": true,
+        "finiteBounds": true,
+        "partByteRangesCoverBinaryExactly": true,
+        "maxStoredNormalLengthError": 5.960464477539063e-08,
+        "exportPassed": true,
+        "runtimeValidation": false,
+        "historicalBaselineCheckState": "absent in pinned material manifest and actual target asset directory",
+        "currentCheckScope": "New exact byte/range/finite stored geometry check from immutable21 only; no invented historical check, Float32 export-precision, manufacturing, optical/electrical or firmware claim.",
+        "physicalValidation": "Not implied by byte/range/finite verification; draft source and browser results carry their explicit estimates and unresolved limits.",
+        "bindingEvidence": {
+          "beforeMainCommit": "507eaff0abb22a9c450703c942b023629214e49a",
+          "stage21TarSha256": "6e223f0d3b7e20ec02b212cf8b0fc30e425b83d68e2c66e01e406861230986e3",
+          "stage21PlanSha256": "3105c822e96fb92d9a55b47ca647d7c2a393e4e52e3acb022669e53123b36c68",
+          "checkedAt": "2026-12-01T22:59:44.276136Z",
+          "beforeModelSha256": "c00cc7d24b15d7e9e45d31fd41e3ff3d5a65a4f182209ff3bc2bb172b22ee29c"
+        }
+      }
+    }
+  ]
+}

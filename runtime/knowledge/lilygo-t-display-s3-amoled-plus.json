@@ -8,7 +8,7 @@
   "summarySourceIds": [
     "spark-product-catalog"
   ],
-  "updatedAt": "2026-11-23T03:32:35Z",
+  "updatedAt": "2026-12-02T00:14:15Z",
   "hardwareRevision": "source-defined board; see selected scope",
   "identity": {
     "manufacturer": "LILYGO",
@@ -152,6 +152,288 @@
         "official-factory-bin"
       ],
       "notes": "厂家固件表明确列出 AMOLED Lite、原版 T-Display-S3 AMOLED、AMOLED Plus 和 T4-S3 共用同一份出厂测试镜像。"
+    },
+    {
+      "id": "derived-model-stage20-binding",
+      "label": "原生Plus板与最终派生模型绑定",
+      "value": {
+        "modelSha256": "a0a7c210441edca0aae62508822c53cd712c86a24ec2e593a710c4cb93538c78",
+        "storedBinary": "geometry.bin.gz",
+        "storedBinarySha256": "3a6eb65826a7432447a2b4afd659fc429d85c8a614cddd81c961012dde481715",
+        "expandedBinarySha256": "1d223ffc046e4f87fd5e4f2664d8805905cae3009c08fe81b2e6cb85c43e9a61",
+        "partCount": 61,
+        "triangleCount": 535768,
+        "nativeBoardEntities": 464,
+        "removableReferenceCardEntitiesNotFitted": 17,
+        "manufacturerNativeCadPromotedToCurrentProductionRevision": false,
+        "rendererFactorySha256": "0aba5ebdcb3c6883e5786bfd722b4940e60c8ecdd09ef0c2b053166791b3b6a5",
+        "rendererFactoryCodeCommit": "4622791d97632a27669e03e0d666aed4aa3182d1",
+        "supersededProjectSnapshot": {
+          "knowledgeSha256": "69e5c456c8dfb5ab961252b35e615a8f2337f9b48123971c8efb1c8b0b726eb1",
+          "buildCheckSha256": "28ad652a11bda488243ccae8a976f0b04c6242177c44d4357eadda13b4547d7c",
+          "modelSha256": "bb1984ca0aac8555bba575c1a679bcfcbf5e98e9cd24a277054ac3aa3c8ca5f1",
+          "rendererFactorySha256": "adf53a846bf7980ed9c9e0f81ff9caa7f4ef4cb4ab9f7b7259b390b96a6a293b",
+          "originalCoplanarNegativeSha256": "f37eadd0c05be0d406c5306ab836f0a1ad5f60ec7a28044c6fc09479080f6664"
+        }
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-dxf",
+        "amoled-plus-description-1",
+        "amoled-plus-description-2",
+        "amoled-191-family-shell-reference"
+      ],
+      "method": "从不可变19→20派生资产独立重算SHA、有限值、部件范围/包围盒/计数。464板载原生实体保持同一Ry180刚性变换；25金属顶罩按准确SKU照片切6观察槽，删除.842746mm³严格子集。文件hash是本地派生产物，不替代厂家下载身份。 当前Plus20+bias独立after仅给4个原生铜面part.material加入polygonOffset(-1,-2)；model/factory绑定以项目证据为准。几何gzip/解码字节、全部坐标/法线、锚点/载体/屏幕/检查分组保持同一SHA或逐字段等价，原始数值经当前实际pack独立复核。",
+      "notes": "17个原生可拆microSD参考卡实体不计作已插实物卡。源卡与24座体1.392809mm³交叠保留，不挖真实接触件强行适配。原始assets/下载记录不变，工厂版次/插合/制造不认证。 当前rendererFactory是尚未采用的独立4622791d候选，不指向厂家出厂固件；未来合并optics/contact后若工厂SHA变化，须再次绑定。"
+    },
+    {
+      "id": "derived-visual-ports-stage20",
+      "label": "真实母座/端口载体与闭合遮挡",
+      "value": {
+        "anchorIds": [
+          "usb-c",
+          "i2c-sh4",
+          "uart-sh4",
+          "battery-1-25-2p",
+          "antenna-micro-coax",
+          "micro-sd",
+          "lcd-fpc33-internal",
+          "gpio-header-low-x-14p",
+          "gpio-header-high-x-14p",
+          "sd-service-low-x-2p",
+          "sd-service-high-x-2p"
+        ],
+        "anchorCount": 11,
+        "externalCatalogCandidates": 10,
+        "unpromotedInternalAnchors": [
+          "lcd-fpc33-internal"
+        ],
+        "allAllowConnections": false,
+        "physicalRegistryPromotions": 0,
+        "openFemaleEntries": 28,
+        "nativePthHolesKeptOpen": 32,
+        "finiteFrames": 132,
+        "actualCarrierConsumerMappings": 44,
+        "sourceOnlyFalseClearCount": 0,
+        "closedBlockedGroups": [
+          "antenna-micro-coax",
+          "lcd-fpc33-internal"
+        ],
+        "expandedAll11Clear": true,
+        "pin1MatingOrFirmwareCertified": false
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-dxf",
+        "amoled-plus-schematic-fixed",
+        "amoled-plus-store-header-confirmation",
+        "amoled-plus-description-1",
+        "amoled-plus-gallery-3"
+      ],
+      "method": "原厂回复确认两排GPIO母座，按原生XY/2.54节距与照片长槽/两端金色触片补28真实入口，不把裸孔或散装公针当默认外口。原USB/双SH、电池前柱、IPEX环及TF前唇独立来源面定位；32铜孔保持开口。实际loader有限画幅与旋转展开消费检查绑定最终资产。",
+      "uncertainty": "母座宽2.3、高3.5±.5、入口轮廓/触片深度与表面材质是照片估算。CN1 UART43/44、CN2 I2C3/2均DC3V3，物理触点序号未证实；SD服务两对与逻辑CN4/5未映射，IPEX具体系列/插合未知。",
+      "notes": "历史原20快照（model bb1984ca0aac8555bba575c1a679bcfcbf5e98e9cd24a277054ac3aa3c8ca5f1，KB 69e5c456c8dfb5ab961252b35e615a8f2337f9b48123971c8efb1c8b0b726eb1）曾记录：IPEX原装插头/同轴占用、玻璃下内部FPC闭合阻挡保持。FPC插入轴未知，normal/tangent/mouthsamples省略，不升外部口。视觉锚点不增加走线、连接许可、SD传输、RF或固件能力。零厚度铜视觉面贴真实PCB平面，近景存在共面Z-fighting；未移真实坐标/删除PCB，通用材质bias待单独实现，不虚报全视觉完成。 当前状态由derived-coplanar-copper-bias-plus20明确取代其中“待材质修复”的项目状态：固定视角下共面覆盖已通过独立材质bias改善。原负例保留，全部孔、closed阻挡、未知针序与禁连边界不变；不称全光学/制造完成。"
+    },
+    {
+      "id": "derived-display-case-stage19-20",
+      "label": "真实显示承载与准确SKU外壳开窗修复",
+      "value": {
+        "canonicalAaSizeMm": [
+          19.8,
+          44.2
+        ],
+        "logicalFrame": [
+          240,
+          536
+        ],
+        "glassFrontZMm": 5.0000024,
+        "liveZMm": 4.1337224,
+        "caseFrontZMm": 6.0137224,
+        "sourceFamilyRecessMm": 1.01372,
+        "actualSHWindowCount": 2,
+        "shWindowRemovedCaseMm3": 8.650048910651776,
+        "sourceNormalApertureSamplesClear": 198,
+        "sourceNormalApertureSampleCount": 198,
+        "opticalMechanicalManufacturingCertified": false
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-official-store",
+        "amoled-plus-description-1",
+        "amoled-plus-description-2",
+        "amoled-plus-gallery-3",
+        "amoled-191-family-shell-reference"
+      ],
+      "method": "准确SKU照片/59.5×32×12尺寸校核同系列壳，保留真实Plus板。旧借壳SH最低一行各11/99通口点被挡已拒绝，沿原生口外廓局部向壳外贯通2窗，不动原生端口/anchor/normal；独立CAD严格子集和198点前后栅格留存。最终25AA/128封边/2屏支撑+12原生承载+6亮边非空射线、4旋转展开复位均绑定20资产。",
+      "uncertainty": "同系列壳并非准确Plus厂商壳CAD；隐藏玻璃/胶层/边缝、天线/屏蔽、AA注册与窗口.1±.1mm间隙为明确估算。原生源型下陷1.01372mm保留，非精密制造或光学校准。",
+      "notes": "真实屏承载无机外debug panel。借壳挡真通口已实际削窗，不以partial标签代替可见修复。原生PCB丝印/走线外观未完整重建，不编造不可见线路器件；厂家商店/旧wiki尺寸和选装LoRa描述差异保留，不能推断所有当前量产版一致。"
+    },
+    {
+      "id": "derived-coplanar-copper-bias-plus20",
+      "label": "Plus20原生共面铜视觉面的独立材质修复与当前绑定",
+      "value": {
+        "currentModelSha256": "a0a7c210441edca0aae62508822c53cd712c86a24ec2e593a710c4cb93538c78",
+        "rendererFactorySha256": "0aba5ebdcb3c6883e5786bfd722b4940e60c8ecdd09ef0c2b053166791b3b6a5",
+        "rendererFactoryCodeCommit": "4622791d97632a27669e03e0d666aed4aa3182d1",
+        "storedGeometrySha256": "3a6eb65826a7432447a2b4afd659fc429d85c8a614cddd81c961012dde481715",
+        "expandedGeometrySha256": "1d223ffc046e4f87fd5e4f2664d8805905cae3009c08fe81b2e6cb85c43e9a61",
+        "actualPartIds": [
+          "gpio-native-pads-high-x",
+          "gpio-native-pads-low-x",
+          "sd-service-pads-high-x",
+          "sd-service-pads-low-x"
+        ],
+        "logicalPadCount": 32,
+        "polygonOffset": {
+          "factor": -1,
+          "units": -2
+        },
+        "metadataOnlyChange": true,
+        "geometryAnchorsCarriersInspectionUnchanged": true,
+        "realPairedWebGLFrames": 30,
+        "graphicsBackend": "ANGLE Metal reported",
+        "webglVersion": 2,
+        "depthBits": 24,
+        "unstableServiceAnnulusPixelsBefore": [
+          1957,
+          1273
+        ],
+        "unstableServiceAnnulusPixelsAfter": [
+          5,
+          4
+        ],
+        "holeCentrePixelsUnchanged": 399,
+        "defaultRasterChangedPixels": 0,
+        "defaultRasterComparedPixels": 2304000,
+        "all61SourcePartsKeptVisible": true,
+        "actual32DrillsAnd28EntriesAnd6TfSlotsUnchanged": true,
+        "full132FiniteFramesAnd44CarrierMappingsExact": true,
+        "closedBlockedGroups": [
+          "antenna-micro-coax",
+          "lcd-fpc33-internal"
+        ],
+        "physicalRegistryPromotions": 0,
+        "newFirmwareOrRuntimePermission": false,
+        "supersededProjectSnapshot": {
+          "knowledgeSha256": "69e5c456c8dfb5ab961252b35e615a8f2337f9b48123971c8efb1c8b0b726eb1",
+          "buildCheckSha256": "28ad652a11bda488243ccae8a976f0b04c6242177c44d4357eadda13b4547d7c",
+          "modelSha256": "bb1984ca0aac8555bba575c1a679bcfcbf5e98e9cd24a277054ac3aa3c8ca5f1",
+          "rendererFactorySha256": "adf53a846bf7980ed9c9e0f81ff9caa7f4ef4cb4ab9f7b7259b390b96a6a293b",
+          "originalCoplanarNegativeSha256": "f37eadd0c05be0d406c5306ab836f0a1ad5f60ec7a28044c6fc09479080f6664"
+        },
+        "projectEvidence": {
+          "kind": "project-derived-local-evidence-not-http-fetch",
+          "codeCommit": "4622791d97632a27669e03e0d666aed4aa3182d1",
+          "evidenceCommit": "ea8ba81e8b6880f489b0993fd6adb4767784ddc1",
+          "status": "private candidate, not adopted",
+          "files": [
+            {
+              "path": "docs/platform/evidence/native-surface-bias-20261202/manifest.json",
+              "sha256": "4ee5552a63f567e1605b30e6dbcb3ebf133685ddbbc8d831d326cfe13d6ff2c3"
+            },
+            {
+              "path": "docs/platform/evidence/native-surface-bias-20261202/source-bound-after.json",
+              "sha256": "779f4e8e7e990794ccb2a389404bd77a2a0bc277f70a2a7c57d0dfe551f3b676"
+            },
+            {
+              "path": "docs/platform/evidence/native-surface-bias-20261202/validation.json",
+              "sha256": "3efc86d92ddcd25e6c26812071a181eb2ef8abd17dc4c4add3a0308f29780e83"
+            },
+            {
+              "path": "docs/platform/evidence/native-surface-bias-20261202/gpu-analysis.json",
+              "sha256": "55e0a18cf20f82621fba4c1fcaf80ee5ff710a7eb94f17e2326de0385f7c2622"
+            },
+            {
+              "path": "docs/platform/evidence/native-surface-bias-20261202/gpu-default-equivalence.json",
+              "sha256": "3982c2ec09932453b81df49489ddcdb81da1e7609be4e174bfd752e3f4f62c1f"
+            },
+            {
+              "path": "docs/platform/evidence/native-surface-bias-20261202/lily-full-regression-equivalence.json",
+              "sha256": "bd93b21ed23a501278a9f75ff272bb579f1427f4e37686268b89087737512078"
+            },
+            {
+              "path": "docs/platform/evidence/native-surface-bias-20261202/source20-coplanar-negative.json",
+              "sha256": "f37eadd0c05be0d406c5306ab836f0a1ad5f60ec7a28044c6fc09479080f6664"
+            }
+          ]
+        }
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-dxf",
+        "amoled-plus-description-1"
+      ],
+      "method": "以已实抓原生CAD/DXF/准确SKU照片作为底层几何来源；本条GPU结果来自项目本地派生检查，不是厂家声明或新HTTP抓取。相同3近景/同相机/同61mesh，5组配对微扰共30帧；原白名单实际拒扩展字段。源码4622791d仅增加有界原生材质光栅深度偏移，40项Node、默认5模型405射线及冻结20完整屏幕/载体/孔/端口夹具重跑通过。数字/截图/源码均由projectEvidence给出本地Git对象与SHA。",
+      "uncertainty": "仅证固定ANGLE Metal/WebGL2、24bit深度与所测视角；金色覆盖阈值是共面归属稳定性的代理，仍余5/4边缘变动，不保证所有GPU/姿态无闪烁。光学校准、玻璃/胶层/AA注册、物理铜厚、孔/触点制造公差、针序与插合仍未知；raster bias不移动真实几何或改变射线交互。",
+      "notes": "原20 coplanar negative和原KB包保持独立历史，不删除其失败结果。当前模型仅4part材质改动，32逻辑pad不是32parts。默认材质未声明偏移时画面零差；不增加供电、RF、SD传输或固件支持。"
+    },
+    {
+      "id": "derived-plus20-composed-renderer-binding",
+      "label": "Plus20材质候选与组合渲染器的来源绑定及历史验收边界",
+      "value": {
+        "currentModelSha256": "a0a7c210441edca0aae62508822c53cd712c86a24ec2e593a710c4cb93538c78",
+        "rendererFactorySha256": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036",
+        "sceneViewSha256": "af949f2cfb2151c1be05c586cbfa210a1f6d0adfc7a10096feebe8306253a917",
+        "storedGeometrySha256": "3a6eb65826a7432447a2b4afd659fc429d85c8a614cddd81c961012dde481715",
+        "expandedGeometrySha256": "1d223ffc046e4f87fd5e4f2664d8805905cae3009c08fe81b2e6cb85c43e9a61",
+        "priorKnowledgeSha256": "b3be5b8d22bfe65c7f852cd1a7ea36bbe3338c0a0cd79f7b02dde1c1fb79ee14",
+        "priorBuildCheckSha256": "60582003f465d3e049926e85dde38a679dfe6260f4348de8b7f311e11409151b",
+        "priorStandaloneFactorySha256": "0aba5ebdcb3c6883e5786bfd722b4940e60c8ecdd09ef0c2b053166791b3b6a5",
+        "historicalStandalonePairedFrames": 30,
+        "historicalGpuResultReusedAsHistoricalOnly": true,
+        "initialLimitedUiProof": {
+          "path": "inputs/limited-ui-proof.json",
+          "sha256": "faf54520c80e5ace7c10ccef926428540fbacef692d2ccaed7af303c7e9341a9"
+        },
+        "initialLimitedUiSceneSha256": "cb3cd560b2cf2fcaa1f7e7eccc3a65d25b2263ba7b8830a3f76eff5dfded3619",
+        "initialPlusAaSamples": 25,
+        "initialOptedCopperParts": 4,
+        "initialDrillsOpen": 32,
+        "finalSceneAndHudGpuPending": true,
+        "geometryAnchorsCarriersInspectionChanged": false,
+        "newSourceFetches": 0,
+        "newRuntimeOrElectricalPermissions": false,
+        "projectEvidence": {
+          "kind": "project-derived-local-composition-not-http-fetch",
+          "status": "private after-to-after candidate; not release acceptance",
+          "sourceSnapshot": [
+            {
+              "path": "web/platform/assets/lilygo-t-display-s3-amoled-plus/model.json",
+              "bytes": 117873,
+              "sha256": "a0a7c210441edca0aae62508822c53cd712c86a24ec2e593a710c4cb93538c78"
+            },
+            {
+              "path": "web/platform/manufacturer-model.js",
+              "bytes": 41647,
+              "sha256": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036"
+            },
+            {
+              "path": "web/platform/scene-view.js",
+              "bytes": 62570,
+              "sha256": "af949f2cfb2151c1be05c586cbfa210a1f6d0adfc7a10096feebe8306253a917"
+            }
+          ],
+          "limitedUiProof": {
+            "path": "inputs/limited-ui-proof.json",
+            "sha256": "faf54520c80e5ace7c10ccef926428540fbacef692d2ccaed7af303c7e9341a9"
+          },
+          "newHttpFetches": 0,
+          "newGpuRuns": 0
+        }
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-dxf",
+        "amoled-plus-description-1"
+      ],
+      "method": "以已有实抓Plus原生CAD、DXF和准确SKU照片为几何来源。此次仅对项目知识与buildcheck作after-to-after组合绑定：独立读取当前model/factory/SceneView与现有geometry，核SHA及实际解包字节；不重建几何、不新抓来源、不新跑GPU。项目派生证据与厂家事实分开。此前0aba的30帧pairedGPU结果保持原记录；root初始e424有限UI仅支持当时cb3 SceneView与Plus25个AA采样、4个bias面和32孔，不能当作最终af949/HUD全量GPU通过。",
+      "uncertainty": "本条只证明冻结来源与项目组合绑定。当前finalScene/HUD完整GPU仍待复核，既有0aba近景改进不外推到所有设备、GPU或姿态。原照片估算、制造公差、光学层厚/AA注册、针序/插合和运行支持未知边界全部保留。",
+      "notes": "原20 coplanar negative、B3/6058整个buildcheck与旧GPU记录均保留。32逻辑pad仍只对应4真实part；没有增加电气、供电、SD、RF或固件执行权限。"
     }
   ],
   "revisions": [],
@@ -349,6 +631,117 @@
       "sha256": "3491b7a5cb1e27b96c6fd3d086f5cca75ba1b8a1fd19ab78cb096ac35bca2a6e",
       "bytes": 2762448,
       "archiveName": "3491b7a5cb1e27b96c6fd3d086f5cca75ba1b8a1fd19ab78cb096ac35bca2a6e.bin"
+    },
+    {
+      "id": "amoled-191-family-shell-reference",
+      "url": "https://github.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/blob/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/shell/T-Display-S3-AMOLED.zip",
+      "sha256": "6c8693478d20cb650c586f0362c0bfc58713d4b5d2f866040a826445ff42c0b6",
+      "bytes": 486416,
+      "title": "Official family1.91 shell archive, Plus correspondence not established",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "amoled-191-family-shell.zip",
+      "fetchedAt": "2026-12-01T18:38:19.504577Z",
+      "notes": "同系列外壳参考，不能冒称准确Plus出厂壳CAD；实际Plus板、照片/尺寸与派生改造另有事实记录。"
+    },
+    {
+      "id": "amoled-plus-description-1",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display-AMOLED-Plus_1.jpg?v=1791256913",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display-AMOLED-Plus_1.jpg?v=1791256913",
+      "sha256": "54ba4f9b185fc675ce65a93bde88ab2f946f12680305e193308340b15a6dbd07",
+      "bytes": 453502,
+      "mediaType": "image/jpeg",
+      "title": "AMOLED Plus manufacturer description-1",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "description-1.jpg",
+      "fetchedAt": "2026-12-01T18:29:40.997275Z"
+    },
+    {
+      "id": "amoled-plus-description-2",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/H745_08.jpg?v=1730344795",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/H745_08.jpg?v=1730344795",
+      "sha256": "a759de409185d09ec45e1a533329c430fa8f10fc14fc5fff2f8c605021931b9f",
+      "bytes": 31339,
+      "mediaType": "image/jpeg",
+      "title": "AMOLED Plus manufacturer description-2",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "description-2.jpg",
+      "fetchedAt": "2026-12-01T18:29:41.116954Z"
+    },
+    {
+      "id": "amoled-plus-dxf",
+      "url": "https://github.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/blob/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/dimensions/T-Display-S3-AMOLED-Plus.DXF",
+      "sha256": "876abf04e0214f8be2cc098bf2d3763cbc5005420b576f8ce175605169b57eb2",
+      "bytes": 1092556,
+      "title": "Official AMOLED Plus dimensions/T-Display-S3-AMOLED-Plus.DXF",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "board-and-assembly.dxf",
+      "fetchedAt": "2026-12-01T18:22:49.366687Z"
+    },
+    {
+      "id": "amoled-plus-gallery-3",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display-AMOLEDPlus-LILYGO_3.png?v=1730343231",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display-AMOLEDPlus-LILYGO_3.png?v=1730343231",
+      "sha256": "31d0461fa54203f0cb3d480ea0c048565f75f59cf6a4038f6baae0a1ee194e0f",
+      "bytes": 159964,
+      "mediaType": "image/png",
+      "title": "AMOLED Plus manufacturer gallery-3",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "gallery-3.png",
+      "fetchedAt": "2026-12-01T18:29:40.649248Z"
+    },
+    {
+      "id": "amoled-plus-native-cad",
+      "url": "https://github.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/blob/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/dimensions/T-Display-S3-AMOLED-Plus.7z",
+      "sha256": "31cf1648857363b9c57db33cf49e20f72046240a57c34936b62338dac07cce71",
+      "bytes": 2897619,
+      "title": "Official AMOLED Plus dimensions/T-Display-S3-AMOLED-Plus.7z",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "native-plus.7z",
+      "fetchedAt": "2026-12-01T18:22:48.070484Z"
+    },
+    {
+      "id": "amoled-plus-official-store",
+      "url": "https://lilygo.cc/products/t-display-s3-amoled-plus.js",
+      "resolvedUrl": "https://lilygo.cc/products/t-display-s3-amoled-plus.js",
+      "sha256": "075878bd7fe458f277238e8c60026c137b64ce7d734211857e70a5b4391b8591",
+      "bytes": 9873,
+      "mediaType": "text/javascript; charset=utf-8",
+      "title": "Official AMOLED Plus product storefront",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "official-store.json",
+      "fetchedAt": "2026-12-01T18:28:17.760053Z"
+    },
+    {
+      "id": "amoled-plus-schematic-fixed",
+      "url": "https://github.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/blob/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/schematic/T-Display-S3-AMOLED-Plus.pdf",
+      "sha256": "ec4a97b697dd14413c88ea98d9bedaf601fa98ef24d88c9b0d7bf3fd0c2d046f",
+      "bytes": 468313,
+      "title": "Official Plus schematic at fixed series revision",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "plus-schematic.pdf",
+      "fetchedAt": "2026-12-01T19:48:54.903225Z"
+    },
+    {
+      "id": "amoled-plus-store-header-confirmation",
+      "url": "https://lilygo.cc/products/t-display-s3-amoled-plus",
+      "resolvedUrl": "https://lilygo.cc/products/t-display-s3-amoled-plus",
+      "sha256": "3e69a350a6e984be8dfa4c2d9891056e99f32bf8aba9afe89ca010d857a9ae9f",
+      "bytes": 565072,
+      "mediaType": "text/html; charset=utf-8",
+      "title": "Official product page manufacturer reply confirms two rows female GPIO headers",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "official-store-page.html",
+      "fetchedAt": "2026-12-01T19:56:15.063879Z",
+      "notes": "原厂页面完整HTML留作私有原件，含无关用户评论；公开仅18词厂家母座确认句及URL/hash恢复方法，不复制客户信息。"
     }
   ],
   "assets": [
@@ -400,7 +793,7 @@
       "sourceIds": [
         "spark-product-catalog"
       ],
-      "notes": "已建立可检查的模型；来源、估算和缺失结构见 modelReview。调试占位的尺寸不代表实物尺寸。"
+      "notes": "实际Plus板/屏承载与真实口窗/母座已有来源草稿，见派生facts。原20/bb1984ca快照中待修的铜面共面覆盖，已由derived-coplanar-copper-bias-plus20在固定视角改善，历史负例不删除。具体量产版次、隐蔽材料、针序插合、孔/触点公差及玻璃/胶层/AA光学校准仍未知；并非制造尺寸或全视觉认证。"
     },
     {
       "id": "runtime",
@@ -442,11 +835,11 @@
       "type": "source-derived",
       "url": "./assets/lilygo-t-display-s3-amoled-plus/model.json",
       "status": "partial",
-      "basis": "photo-derived",
-      "mode": "photo-derived",
-      "notes": "官方多视图照片轮廓粗模；厚度、绝对尺度及实体屏幕位置未标定。"
+      "basis": "manufacturer-native-board-plus-photo-qualified-case-stock-port-reconstruction",
+      "mode": "source-derived",
+      "notes": "原生464板载实体/实际屏承载，借壳SH口窗已局部修复、28母座重建、11仅视觉锚点。原20共面铜闪烁负例保留为历史；当前4part材质bias在项目固定GPU视角改善，见derived-coplanar-copper-bias-plus20。照片估算、原卡负面、孔/制造针序/插合及残余光学校准未知，不认证全视觉或出厂固件完成。"
     },
-    "mode": "photo-derived",
+    "mode": "source-derived",
     "sourceIds": [
       "official-store-shopify-1",
       "official-wiki-t-display-s3-amoled-plus",
@@ -456,7 +849,16 @@
       "amoled-src-lilygo_amoled-cpp",
       "amoled-src-lilygo_amoled-h",
       "amoled-src-initsequence-cpp",
-      "bar-lib-sensorlib-src-touch-touchclasscst816-cpp"
+      "bar-lib-sensorlib-src-touch-touchclasscst816-cpp",
+      "amoled-191-family-shell-reference",
+      "amoled-plus-description-1",
+      "amoled-plus-description-2",
+      "amoled-plus-dxf",
+      "amoled-plus-gallery-3",
+      "amoled-plus-native-cad",
+      "amoled-plus-official-store",
+      "amoled-plus-schematic-fixed",
+      "amoled-plus-store-header-confirmation"
     ],
     "displayHint": {
       "width": 240,
@@ -472,6 +874,160 @@
       "basis": "exact selected BSP/controller native orientation",
       "physicalSizeMm": null,
       "implemented": true
+    },
+    "projectRendererBinding": {
+      "modelSha256": "a0a7c210441edca0aae62508822c53cd712c86a24ec2e593a710c4cb93538c78",
+      "rendererFactorySha256": "0aba5ebdcb3c6883e5786bfd722b4940e60c8ecdd09ef0c2b053166791b3b6a5",
+      "codeCommit": "4622791d97632a27669e03e0d666aed4aa3182d1",
+      "scope": "standalone private Plus20+bias after; not combined optics/contact or central release",
+      "supersedes": {
+        "knowledgeSha256": "69e5c456c8dfb5ab961252b35e615a8f2337f9b48123971c8efb1c8b0b726eb1",
+        "buildCheckSha256": "28ad652a11bda488243ccae8a976f0b04c6242177c44d4357eadda13b4547d7c",
+        "modelSha256": "bb1984ca0aac8555bba575c1a679bcfcbf5e98e9cd24a277054ac3aa3c8ca5f1",
+        "rendererFactorySha256": "adf53a846bf7980ed9c9e0f81ff9caa7f4ef4cb4ab9f7b7259b390b96a6a293b",
+        "originalCoplanarNegativeSha256": "f37eadd0c05be0d406c5306ab836f0a1ad5f60ec7a28044c6fc09479080f6664"
+      },
+      "projectEvidence": {
+        "kind": "project-derived-local-evidence-not-http-fetch",
+        "codeCommit": "4622791d97632a27669e03e0d666aed4aa3182d1",
+        "evidenceCommit": "ea8ba81e8b6880f489b0993fd6adb4767784ddc1",
+        "status": "private candidate, not adopted",
+        "files": [
+          {
+            "path": "docs/platform/evidence/native-surface-bias-20261202/manifest.json",
+            "sha256": "4ee5552a63f567e1605b30e6dbcb3ebf133685ddbbc8d831d326cfe13d6ff2c3"
+          },
+          {
+            "path": "docs/platform/evidence/native-surface-bias-20261202/source-bound-after.json",
+            "sha256": "779f4e8e7e990794ccb2a389404bd77a2a0bc277f70a2a7c57d0dfe551f3b676"
+          },
+          {
+            "path": "docs/platform/evidence/native-surface-bias-20261202/validation.json",
+            "sha256": "3efc86d92ddcd25e6c26812071a181eb2ef8abd17dc4c4add3a0308f29780e83"
+          },
+          {
+            "path": "docs/platform/evidence/native-surface-bias-20261202/gpu-analysis.json",
+            "sha256": "55e0a18cf20f82621fba4c1fcaf80ee5ff710a7eb94f17e2326de0385f7c2622"
+          },
+          {
+            "path": "docs/platform/evidence/native-surface-bias-20261202/gpu-default-equivalence.json",
+            "sha256": "3982c2ec09932453b81df49489ddcdb81da1e7609be4e174bfd752e3f4f62c1f"
+          },
+          {
+            "path": "docs/platform/evidence/native-surface-bias-20261202/lily-full-regression-equivalence.json",
+            "sha256": "bd93b21ed23a501278a9f75ff272bb579f1427f4e37686268b89087737512078"
+          },
+          {
+            "path": "docs/platform/evidence/native-surface-bias-20261202/source20-coplanar-negative.json",
+            "sha256": "f37eadd0c05be0d406c5306ab836f0a1ad5f60ec7a28044c6fc09479080f6664"
+          }
+        ]
+      }
+    },
+    "current": {
+      "status": "source-bound-current-composition-gpu-pending",
+      "modelSha256": "a0a7c210441edca0aae62508822c53cd712c86a24ec2e593a710c4cb93538c78",
+      "rendererFactorySha256": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036",
+      "sceneViewSha256": "af949f2cfb2151c1be05c586cbfa210a1f6d0adfc7a10096feebe8306253a917",
+      "rendererFactoryCodeCommit": null,
+      "codeRevisionScope": "Exact source snapshot hashes; combined source is not assigned a fabricated Git commit.",
+      "prior": {
+        "knowledgeSha256": "b3be5b8d22bfe65c7f852cd1a7ea36bbe3338c0a0cd79f7b02dde1c1fb79ee14",
+        "buildCheckSha256": "60582003f465d3e049926e85dde38a679dfe6260f4348de8b7f311e11409151b",
+        "rendererFactoryBinding": {
+          "modelSha256": "a0a7c210441edca0aae62508822c53cd712c86a24ec2e593a710c4cb93538c78",
+          "rendererFactorySha256": "0aba5ebdcb3c6883e5786bfd722b4940e60c8ecdd09ef0c2b053166791b3b6a5",
+          "codeCommit": "4622791d97632a27669e03e0d666aed4aa3182d1",
+          "scope": "standalone private Plus20+bias after; not combined optics/contact or central release",
+          "supersedes": {
+            "knowledgeSha256": "69e5c456c8dfb5ab961252b35e615a8f2337f9b48123971c8efb1c8b0b726eb1",
+            "buildCheckSha256": "28ad652a11bda488243ccae8a976f0b04c6242177c44d4357eadda13b4547d7c",
+            "modelSha256": "bb1984ca0aac8555bba575c1a679bcfcbf5e98e9cd24a277054ac3aa3c8ca5f1",
+            "rendererFactorySha256": "adf53a846bf7980ed9c9e0f81ff9caa7f4ef4cb4ab9f7b7259b390b96a6a293b",
+            "originalCoplanarNegativeSha256": "f37eadd0c05be0d406c5306ab836f0a1ad5f60ec7a28044c6fc09479080f6664"
+          },
+          "projectEvidence": {
+            "kind": "project-derived-local-evidence-not-http-fetch",
+            "codeCommit": "4622791d97632a27669e03e0d666aed4aa3182d1",
+            "evidenceCommit": "ea8ba81e8b6880f489b0993fd6adb4767784ddc1",
+            "status": "private candidate, not adopted",
+            "files": [
+              {
+                "path": "docs/platform/evidence/native-surface-bias-20261202/manifest.json",
+                "sha256": "4ee5552a63f567e1605b30e6dbcb3ebf133685ddbbc8d831d326cfe13d6ff2c3"
+              },
+              {
+                "path": "docs/platform/evidence/native-surface-bias-20261202/source-bound-after.json",
+                "sha256": "779f4e8e7e990794ccb2a389404bd77a2a0bc277f70a2a7c57d0dfe551f3b676"
+              },
+              {
+                "path": "docs/platform/evidence/native-surface-bias-20261202/validation.json",
+                "sha256": "3efc86d92ddcd25e6c26812071a181eb2ef8abd17dc4c4add3a0308f29780e83"
+              },
+              {
+                "path": "docs/platform/evidence/native-surface-bias-20261202/gpu-analysis.json",
+                "sha256": "55e0a18cf20f82621fba4c1fcaf80ee5ff710a7eb94f17e2326de0385f7c2622"
+              },
+              {
+                "path": "docs/platform/evidence/native-surface-bias-20261202/gpu-default-equivalence.json",
+                "sha256": "3982c2ec09932453b81df49489ddcdb81da1e7609be4e174bfd752e3f4f62c1f"
+              },
+              {
+                "path": "docs/platform/evidence/native-surface-bias-20261202/lily-full-regression-equivalence.json",
+                "sha256": "bd93b21ed23a501278a9f75ff272bb579f1427f4e37686268b89087737512078"
+              },
+              {
+                "path": "docs/platform/evidence/native-surface-bias-20261202/source20-coplanar-negative.json",
+                "sha256": "f37eadd0c05be0d406c5306ab836f0a1ad5f60ec7a28044c6fc09479080f6664"
+              }
+            ]
+          }
+        }
+      },
+      "projectEvidence": {
+        "kind": "project-derived-local-composition-not-http-fetch",
+        "status": "private after-to-after candidate; not release acceptance",
+        "sourceSnapshot": [
+          {
+            "path": "web/platform/assets/lilygo-t-display-s3-amoled-plus/model.json",
+            "bytes": 117873,
+            "sha256": "a0a7c210441edca0aae62508822c53cd712c86a24ec2e593a710c4cb93538c78"
+          },
+          {
+            "path": "web/platform/manufacturer-model.js",
+            "bytes": 41647,
+            "sha256": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036"
+          },
+          {
+            "path": "web/platform/scene-view.js",
+            "bytes": 62570,
+            "sha256": "af949f2cfb2151c1be05c586cbfa210a1f6d0adfc7a10096feebe8306253a917"
+          }
+        ],
+        "limitedUiProof": {
+          "path": "inputs/limited-ui-proof.json",
+          "sha256": "faf54520c80e5ace7c10ccef926428540fbacef692d2ccaed7af303c7e9341a9"
+        },
+        "newHttpFetches": 0,
+        "newGpuRuns": 0
+      },
+      "geometryStoredSha256": "3a6eb65826a7432447a2b4afd659fc429d85c8a614cddd81c961012dde481715",
+      "geometryExpandedSha256": "1d223ffc046e4f87fd5e4f2664d8805905cae3009c08fe81b2e6cb85c43e9a61",
+      "gpuEvidenceScope": {
+        "historicalStandaloneFactorySha256": "0aba5ebdcb3c6883e5786bfd722b4940e60c8ecdd09ef0c2b053166791b3b6a5",
+        "historicalStandalonePairedFrames": 30,
+        "historicalStandaloneResultNotResigned": true,
+        "initialCombinedFactorySha256": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036",
+        "initialCombinedSceneViewSha256": "cb3cd560b2cf2fcaa1f7e7eccc3a65d25b2263ba7b8830a3f76eff5dfded3619",
+        "plusOpaqueSamples": 25,
+        "optedCopperParts": 4,
+        "nativeAndCopperDrillsOpen": 32,
+        "sourcePartsVisible": 61,
+        "finalSceneViewSha256": "af949f2cfb2151c1be05c586cbfa210a1f6d0adfc7a10096feebe8306253a917",
+        "finalSceneGpuAcceptance": "PENDING",
+        "finalHudGpuAcceptance": "PENDING"
+      },
+      "limitations": "Current e424 factory and af949 SceneView binding is a source snapshot, not a fresh full GPU acceptance. The old 0aba paired30-frame material result remains historical. Existing limited initial e424 UI proof used a different cb3 SceneView and supports only its measured Plus25 AA samples,4 opted copper parts and32 drills. Manufacturing dimensions, optical stack, hole/mating tolerances, pin1/electrical and firmware/runtime permissions remain unchanged or unknown."
     }
   },
   "runtimeSupport": {

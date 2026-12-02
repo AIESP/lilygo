@@ -683,6 +683,16 @@
       }
     },
     {
+      "path": "web/platform/assets/lilygo-t-display-s3-amoled-plus/geometry.bin",
+      "sha256": "ea180d000d986762421fe36b54e5cf43ba3df3a0195ef1df47927b86a2f18b01",
+      "bytes": 41760,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/ea/ea180d000d986762421fe36b54e5cf43ba3df3a0195ef1df47927b86a2f18b01.bin"
+      }
+    },
+    {
       "path": "web/platform/assets/lilygo-t-display-s3-amoled-plus/model-plan.json",
       "sha256": "1168470d36c1d8360c040c36cb06cdbe2123105270e10831a7a6587f3b1c0661",
       "bytes": 19138,
@@ -2203,6 +2213,16 @@
       }
     },
     {
+      "path": "web/platform/assets/lilygo-ttgo-t-display/geometry.bin",
+      "sha256": "8172b33dfeaa2fc25e072831519924d336a265b1132fa1af4a8edc3db72467ea",
+      "bytes": 20972376,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/81/8172b33dfeaa2fc25e072831519924d336a265b1132fa1af4a8edc3db72467ea.bin"
+      }
+    },
+    {
       "path": "web/platform/assets/lilygo-ttgo-t-display/model-plan.json",
       "sha256": "8b8aa8d0d1c6e17494c82f6862b62cfdea08f881052802484bf13a84cb5dbffd",
       "bytes": 12799,
@@ -2419,8 +2439,8 @@
     },
     {
       "path": "controllers/lilygo-t-display-amoled-lite/index.json",
-      "sha256": "f6671672f30bdb2a306e6bec2ef5cb1fa624764d2a5ae467ccdb3d812bf310ed",
-      "bytes": 1394
+      "sha256": "0f4a57911b478dff76b89a640c9be5c73463679f7805a5c9bbe79edd646def8a",
+      "bytes": 3826
     },
     {
       "path": "controllers/lilygo-t-display-bar/index.json",

@@ -1,147 +1,184 @@
 {
   "id": "lilygo-t-display-s3-amoled-plus",
   "dimensions": {
-    "width": 32.872841444270016,
-    "height": 60.00000000000001,
-    "depth": 3.9447409733124017,
-    "basis": "photo projection normalized to 60 mm for debugging; absolute scale and depth uncalibrated"
+    "width": 32.400001525878906,
+    "height": 59.601932525634766,
+    "depth": 12.0,
+    "basis": "Actual Plus detailed PCB plus family-derived case independently qualified to exact SKU photo32×59.5×12; source width including keys32.4 and length59.602 retained, no uniform scaling. Rear depth extension is explicit estimate."
   },
   "presentation": {
     "bodySizeMm": [
-      80.0220951756133,
-      80.0,
-      3.9447409733124017
+      32.4,
+      59.6023,
+      12
     ],
     "screen": {
       "sizeMm": [
-        20.149253731343283,
-        45.0
+        19.8,
+        44.2
       ],
+      "cornerRadiusMm": 0.8,
       "positionMm": [
-        34.51104758780665,
-        1,
-        0.72
+        -0.005674587911000728,
+        2.242500367016003,
+        4.1337224
       ],
       "rotation": [
         0,
         0,
         0
       ],
-      "notes": "Separate live debug panel; physical display location has not been calibrated."
-    }
-  },
-  "derivedParts": [
-    {
-      "id": "pcb-main",
-      "kind": "pcb-placeholder",
-      "basis": "unknown; display spacing only",
       "sourceIds": [
-        "lilygo-t-display-s3-amoled-plus-official-photo-0",
-        "lilygo-t-display-s3-amoled-plus-official-photo-1",
-        "lilygo-t-display-s3-amoled-plus-official-photo-2"
+        "amoled-plus-official-store",
+        "amoled-plus-description-1",
+        "amoled-191-family-shell-reference"
       ],
-      "color": "#536066",
-      "geometry": {
-        "sizeMm": [
-          22.353532182103613,
-          40.800000000000004,
-          0.3
+      "basis": "AA19.8×44.2 from exact Plus store,240×536 ratio. Native family module front floor rawZ−4.1237224; LIVE .01 toward front. Cover front−5.0000024 and glassback−4.3000024, not an external debug panel.",
+      "notes": "AA XY±.4 and rounded cornerR.8±.3 photo estimates; native family case front6.0137 and glassfront5 gives1.0137mm recess, exact Plus bezel tolerances unknown."
+    },
+    "inspectionGroups": [
+      {
+        "id": "board",
+        "parts": [
+          "pcb-main",
+          "antenna-native-socket",
+          "native-misc-cccccc",
+          "native-misc-b8860b",
+          "native-misc-d3d3d3",
+          "native-misc-292929",
+          "rear-native-metal-can",
+          "rtc-backup-native-tab-22",
+          "native-misc-c9bea1",
+          "rtc-backup-native-tab-23",
+          "native-misc-804000",
+          "sd-native-body",
+          "sd-native-photo-floor",
+          "sd-native-shell",
+          "native-misc-918c82",
+          "native-misc-e6c8af",
+          "native-misc-c4c4c4",
+          "lcd-fpc33-native",
+          "native-misc-cad1ee",
+          "native-misc-404040",
+          "native-misc-babdb3",
+          "native-misc-a59e96",
+          "sh-native-left-raw",
+          "sh-native-right-raw",
+          "battery-native",
+          "native-misc-000000",
+          "usb-native-contacts",
+          "usb-native-shell",
+          "native-misc-f2c22e",
+          "native-misc-4c4c4c",
+          "boot-native-switch",
+          "reset-native-switch",
+          "rear-observed-metal-roof",
+          "rear-estimated-metal-wall-bearing",
+          "pcb-display-estimated-bearing",
+          "gpio-header14-low-x-body",
+          "gpio-header14-low-x-contact-tips",
+          "gpio-header14-high-x-body",
+          "gpio-header14-high-x-contact-tips",
+          "gpio-native-pads-low-x",
+          "sd-service-pads-low-x",
+          "sd-service-pads-high-x",
+          "gpio-native-pads-high-x"
         ],
-        "centerMm": [
+        "offsetMm": [
           0,
           0,
-          -2.172370486656201
+          -15
         ],
-        "labelSide": "back",
-        "labelSizeMm": [
-          18.08006279434851,
-          4.520015698587128
-        ]
+        "sourceIds": [
+          "amoled-plus-native-cad",
+          "amoled-plus-description-1"
+        ],
+        "notes": "Actual PCB, soldered stock socket bodies/contacts/pads and metal canopy remain one rigid observation assembly; attachment details remain estimates."
       },
-      "notes": "Replaceable UNKNOWN internal board, not a derived PCB outline or guessed components."
-    },
-    {
-      "id": "debug-panel-label",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "lilygo-t-display-s3-amoled-plus-official-photo-0",
-        "lilygo-t-display-s3-amoled-plus-official-photo-1",
-        "lilygo-t-display-s3-amoled-plus-official-photo-2"
-      ],
-      "lines": [
-        "LIVE DEBUG"
-      ],
-      "color": "#bde5d8",
-      "geometry": {
-        "sizeMm": [
-          20.149253731343283,
-          3.2
+      {
+        "id": "display",
+        "parts": [
+          "display-module-qualified",
+          "display-cover-glass",
+          "display-opaque-mask",
+          "display-edge-gasket",
+          "display-case-bearing",
+          "display-glass-bearing",
+          "front-printed-ring",
+          "live-display"
         ],
-        "centerMm": [
-          34.51104758780665,
-          -24.5,
-          0.72
-        ]
-      }
-    },
-    {
-      "id": "debug-control-label:boot",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "amoled-src-lilygo_amoled-cpp",
-        "amoled-src-lilygo_amoled-h",
-        "amoled-src-initsequence-cpp",
-        "official-store-shopify-1",
-        "official-wiki-t-display-s3-amoled-plus",
-        "bar-lib-sensorlib-src-touch-touchclasscst816-cpp"
-      ],
-      "lines": [
-        "BOOT"
-      ],
-      "color": "#dcf1e9",
-      "geometry": {
-        "sizeMm": [
-          10.120000000000001,
-          3.2
+        "offsetMm": [
+          0,
+          0,
+          12
         ],
-        "centerMm": [
-          34.51104758780665,
-          -38.0,
-          0.67
-        ]
-      }
-    },
-    {
-      "id": "debug-control-label:heading",
-      "kind": "printed-marking",
-      "basis": "debug-layout",
-      "sourceIds": [
-        "amoled-src-lilygo_amoled-cpp",
-        "amoled-src-lilygo_amoled-h",
-        "amoled-src-initsequence-cpp",
-        "official-store-shopify-1",
-        "official-wiki-t-display-s3-amoled-plus",
-        "bar-lib-sensorlib-src-touch-touchclasscst816-cpp"
-      ],
-      "lines": [
-        "DEBUG INPUT"
-      ],
-      "color": "#49656d",
-      "geometry": {
-        "sizeMm": [
-          20,
-          3
+        "sourceIds": [
+          "amoled-191-family-shell-reference",
+          "amoled-plus-description-1"
         ],
-        "centerMm": [
-          34.51104758780665,
-          -34.0,
-          0.67
-        ]
+        "notes": "Estimated cover/AA/module/bearing remain rigid; not a certified real disassembly path."
+      },
+      {
+        "id": "rear",
+        "parts": [
+          "case-rear-qualified",
+          "case-metal-insert-1",
+          "case-metal-insert-2",
+          "case-metal-insert-3"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -30
+        ],
+        "sourceIds": [
+          "amoled-191-family-shell-reference",
+          "amoled-plus-description-1",
+          "amoled-plus-description-2"
+        ],
+        "notes": "Qualified rear and three observed inserts remain rigid."
+      },
+      {
+        "id": "front",
+        "parts": [
+          "case-front-qualified",
+          "boot-key-qualified",
+          "reset-key-qualified"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          24
+        ],
+        "sourceIds": [
+          "amoled-191-family-shell-reference",
+          "amoled-plus-description-1"
+        ],
+        "notes": "Keys retained with external case as observation assembly; actual switch travel not simulated."
+      },
+      {
+        "id": "antenna",
+        "parts": [
+          "rear-observed-fpc-antenna",
+          "rear-estimated-antenna-bearing",
+          "rear-observed-ipex-plug",
+          "rear-observed-coax"
+        ],
+        "offsetMm": [
+          15,
+          0,
+          -30
+        ],
+        "sourceIds": [
+          "amoled-plus-store-header-confirmation",
+          "amoled-plus-description-1",
+          "amoled-plus-native-cad"
+        ],
+        "notes": "Stock FPC/coax/plug/adhesive stay rigid as a single observing assembly. Offset peels it from board to reveal actually occupied IPEX and partly covered service pads; closed case remains unchanged. Not a certified real disassembly/cable bending path."
       }
-    }
-  ],
+    ]
+  },
+  "derivedParts": [],
   "referencePhotos": [
     {
       "sourceId": "lilygo-t-display-s3-amoled-plus-official-photo-0",
@@ -163,7 +200,7 @@
     }
   ],
   "provenance": {
-    "kind": "photo-derived",
+    "kind": "manufacturer-native-board-plus-photo-qualified-case-and-stock-port-reconstruction",
     "sources": [
       {
         "id": "official-store-shopify-1",
@@ -299,272 +336,3783 @@
         "status": "fetched",
         "file": "reference-2.png",
         "kind": "manufacturer-photo"
+      },
+      {
+        "id": "amoled-plus-native-cad",
+        "archiveName": "native-plus.7z",
+        "url": "https://github.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/blob/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/dimensions/T-Display-S3-AMOLED-Plus.7z",
+        "fetchedAt": "2026-12-01T18:22:48.070484Z",
+        "sha256": "31cf1648857363b9c57db33cf49e20f72046240a57c34936b62338dac07cce71",
+        "bytes": 2897619,
+        "status": "fetched",
+        "kind": "manufacturer-cad",
+        "title": "Official AMOLED Plus dimensions/T-Display-S3-AMOLED-Plus.7z",
+        "revision": "1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4",
+        "captureMethod": "Pinned public Git object via git show; no fabricated HTTP Content-Type or redirect receipt",
+        "gitBlobSha": "927b474abe5d84e838fddb1f7580d8b485ab8383"
+      },
+      {
+        "id": "amoled-plus-dxf",
+        "archiveName": "board-and-assembly.dxf",
+        "url": "https://github.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/blob/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/dimensions/T-Display-S3-AMOLED-Plus.DXF",
+        "fetchedAt": "2026-12-01T18:22:49.366687Z",
+        "sha256": "876abf04e0214f8be2cc098bf2d3763cbc5005420b576f8ce175605169b57eb2",
+        "bytes": 1092556,
+        "status": "fetched",
+        "kind": "manufacturer-cad",
+        "title": "Official AMOLED Plus dimensions/T-Display-S3-AMOLED-Plus.DXF",
+        "revision": "1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4",
+        "captureMethod": "Pinned public Git object via git show; no fabricated HTTP Content-Type or redirect receipt",
+        "gitBlobSha": "8d0433386225280516cb219f56062940147700bf"
+      },
+      {
+        "id": "amoled-plus-official-wiki-fixed",
+        "title": "Official AMOLED Plus product documentation fixed revision",
+        "archiveName": "official-wiki.md",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t-display-series/t-display-s3-amoled-plus/index.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t-display-series/t-display-s3-amoled-plus/index.md",
+        "fetchedAt": "2026-12-01T18:26:25.383769Z",
+        "sha256": "83c1d8b93317702212c5453c7d3536368c7699afbfc03b06a8d4dc17123a747a",
+        "bytes": 5721,
+        "mediaType": "text/plain; charset=utf-8",
+        "kind": "official-product-document",
+        "status": "fetched",
+        "revision": "4cee08b29a7fd174915da3dfbed5caac17328b61"
+      },
+      {
+        "id": "amoled-plus-official-store",
+        "title": "Official AMOLED Plus product storefront",
+        "archiveName": "official-store.json",
+        "url": "https://lilygo.cc/products/t-display-s3-amoled-plus.js",
+        "resolvedUrl": "https://lilygo.cc/products/t-display-s3-amoled-plus.js",
+        "fetchedAt": "2026-12-01T18:28:17.760053Z",
+        "sha256": "075878bd7fe458f277238e8c60026c137b64ce7d734211857e70a5b4391b8591",
+        "bytes": 9873,
+        "mediaType": "text/javascript; charset=utf-8",
+        "kind": "official-product-document",
+        "status": "fetched"
+      },
+      {
+        "id": "amoled-plus-gallery-3",
+        "title": "AMOLED Plus manufacturer gallery-3",
+        "archiveName": "gallery-3.png",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display-AMOLEDPlus-LILYGO_3.png?v=1730343231",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display-AMOLEDPlus-LILYGO_3.png?v=1730343231",
+        "fetchedAt": "2026-12-01T18:29:40.649248Z",
+        "sha256": "31d0461fa54203f0cb3d480ea0c048565f75f59cf6a4038f6baae0a1ee194e0f",
+        "bytes": 159964,
+        "mediaType": "image/png",
+        "kind": "manufacturer-photo",
+        "status": "fetched"
+      },
+      {
+        "id": "amoled-plus-gallery-4",
+        "title": "AMOLED Plus manufacturer gallery-4",
+        "archiveName": "gallery-4.png",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display-AMOLEDPlus-LILYGO_5.png?v=1730343231",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display-AMOLEDPlus-LILYGO_5.png?v=1730343231",
+        "fetchedAt": "2026-12-01T18:29:40.658092Z",
+        "sha256": "d6b22377a0086bd8524b347d856eee77754d9b8259fc0e2b6b9ab05bae57108f",
+        "bytes": 236751,
+        "mediaType": "image/png",
+        "kind": "manufacturer-photo",
+        "status": "fetched"
+      },
+      {
+        "id": "amoled-plus-description-0",
+        "title": "AMOLED Plus manufacturer description-0",
+        "archiveName": "description-0.png",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGOT-DISPLAY-PLUS.png?v=1730344561",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGOT-DISPLAY-PLUS.png?v=1730344561",
+        "fetchedAt": "2026-12-01T18:29:40.487200Z",
+        "sha256": "724bc0d68e0951a0eab5246788d5c73a29fcc734e4e4baded8b0783fe8c63ef5",
+        "bytes": 61440,
+        "mediaType": "image/png",
+        "kind": "manufacturer-photo",
+        "status": "fetched"
+      },
+      {
+        "id": "amoled-plus-description-1",
+        "title": "AMOLED Plus manufacturer description-1",
+        "archiveName": "description-1.jpg",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display-AMOLED-Plus_1.jpg?v=1791256913",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display-AMOLED-Plus_1.jpg?v=1791256913",
+        "fetchedAt": "2026-12-01T18:29:40.997275Z",
+        "sha256": "54ba4f9b185fc675ce65a93bde88ab2f946f12680305e193308340b15a6dbd07",
+        "bytes": 453502,
+        "mediaType": "image/jpeg",
+        "kind": "manufacturer-photo",
+        "status": "fetched"
+      },
+      {
+        "id": "amoled-plus-description-2",
+        "title": "AMOLED Plus manufacturer description-2",
+        "archiveName": "description-2.jpg",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/H745_08.jpg?v=1730344795",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/H745_08.jpg?v=1730344795",
+        "fetchedAt": "2026-12-01T18:29:41.116954Z",
+        "sha256": "a759de409185d09ec45e1a533329c430fa8f10fc14fc5fff2f8c605021931b9f",
+        "bytes": 31339,
+        "mediaType": "image/jpeg",
+        "kind": "manufacturer-photo",
+        "status": "fetched"
+      },
+      {
+        "id": "amoled-plus-description-3",
+        "title": "AMOLED Plus manufacturer description-3",
+        "archiveName": "description-3.jpg",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/H745_14.jpg?v=1730344784",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/H745_14.jpg?v=1730344784",
+        "fetchedAt": "2026-12-01T18:29:41.339338Z",
+        "sha256": "af3ee54194e353f003f38ff22eef7a8caef88d3f132120a0094b9ea50fa91779",
+        "bytes": 75772,
+        "mediaType": "image/jpeg",
+        "kind": "manufacturer-photo",
+        "status": "fetched"
+      },
+      {
+        "id": "amoled-191-family-shell-reference",
+        "title": "Official family1.91 shell archive, Plus correspondence not established",
+        "archiveName": "amoled-191-family-shell.zip",
+        "url": "https://github.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/blob/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/shell/T-Display-S3-AMOLED.zip",
+        "fetchedAt": "2026-12-01T18:38:19.504577Z",
+        "sha256": "6c8693478d20cb650c586f0362c0bfc58713d4b5d2f866040a826445ff42c0b6",
+        "bytes": 486416,
+        "status": "fetched",
+        "kind": "manufacturer-cad",
+        "revision": "1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4",
+        "captureMethod": "Pinned Git blob; family reference only, do not equate with Plus factory case."
+      },
+      {
+        "id": "amoled-plus-schematic-fixed",
+        "title": "Official Plus schematic at fixed series revision",
+        "url": "https://github.com/Xinyuan-LilyGO/LilyGo-AMOLED-Series/blob/1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4/schematic/T-Display-S3-AMOLED-Plus.pdf",
+        "archiveName": "plus-schematic.pdf",
+        "fetchedAt": "2026-12-01T19:48:54.903225Z",
+        "sha256": "ec4a97b697dd14413c88ea98d9bedaf601fa98ef24d88c9b0d7bf3fd0c2d046f",
+        "bytes": 468313,
+        "status": "fetched",
+        "revision": "1f2f3fb67c646e1f8c5184a1640a4f1acc27d6f4",
+        "captureMethod": "Pinned public Git blob retained byte-exact"
+      },
+      {
+        "id": "amoled-plus-store-header-confirmation",
+        "title": "Official product page manufacturer reply confirms two rows female GPIO headers",
+        "url": "https://lilygo.cc/products/t-display-s3-amoled-plus",
+        "resolvedUrl": "https://lilygo.cc/products/t-display-s3-amoled-plus",
+        "fetchedAt": "2026-12-01T19:56:15.063879Z",
+        "archiveName": "official-store-page.html",
+        "sha256": "3e69a350a6e984be8dfa4c2d9891056e99f32bf8aba9afe89ca010d857a9ae9f",
+        "bytes": 565072,
+        "status": "fetched",
+        "kind": "manufacturer-product-and-reply",
+        "mediaType": "text/html; charset=utf-8",
+        "privacy": "Private original contains unrelated public customer reviews; public evidence must use manufacturer-only derived excerpt plus original hash, never duplicate raw page."
       }
     ],
     "license": "Generated debug geometry follows repository code license. Source documents and manufacturer photographs retain their original rights.",
-    "sourcePolicy": "Official CAD candidates are recorded independently in the model source audit; an uncalibrated model is not silently substituted for another SKU."
+    "sourcePolicy": "Official CAD candidates are recorded independently in the model source audit; an uncalibrated model is not silently substituted for another SKU.",
+    "previousFrozenModelSha256": "4243b2679312e6d4f6ed44a02c80158d6e74aa5436c6411c0bfdc79eafce0a73"
   },
   "limitations": [
-    "依据官方多角度图片建立外轮廓粗模；这是照片投影的凸包，不是摄影测量或制造用 CAD。",
-    "侧壁厚度和绝对尺度尚未标定；画面以最长边 60 mm 归一化，不能当作实物尺寸。",
-    "未猜测内部元件、丝印、插针线序或连接器精确结构；背面 UNKNOWN 占位可替换。",
-    "有屏幕时，真实固件画面放在独立 LIVE DEBUG 面板；实体屏幕窗口尚未逐款校准。",
-    "原始照片仅作为来源，不将照片里的演示画面贴到实时屏幕。",
-    "标记 DEBUG INPUT 的按键是独立调试控件，不表示已核实的实物按键位置。"
+    "实际Plus详细板级CAD保留464个非插拔卡参考零件的全部有效三角，原始481实体包括17个可拆microSD参考卡实体；不能把默认虚拟卡当作实物已插卡证明。PCB原生CAD为依据，具体制造版次、电路和导出颜色不作认证。",
+    "外壳来自明确标识的同系列1.91参考CAD，并非厂家Plus整机CAD。15处内部干涉按实际新主板局部+.05mm避让；前模组包含的旧板体已裁掉，实际PCB不动。未分类上部件压住TF座已拒绝。",
+    "官网尺寸图59.5×32×12与旧Wiki60×32×12及2×13标注不同；实际板与高清针脚图为每侧14孔。保留来源差异，不增加未证实的LoRa。原外廓含键宽32.4、长59.602，后盖3.9以上按截面桥接抬高.9863以满足12厚度，具体OEM模具未知。",
+    "AA19.8×44.2来自准确Plus商店；当前240×536 RM67162行为不变。玻璃.7、封边.04、胶层.1及XY/圆角注册均为估算。源LCD底面含底缺口与双钻孔，并非完整盖板；已以实际壳窗轮廓补完整圆角玻璃并按盖板及封边外廓+.002重建内口避让。源外沿到盖板1.0137下陷保留并需实照对照，不声称精密装配认证。",
+    "照片可见金属罩、外接FPC/短同轴和3个金属嵌件为显式补件估算，隐藏屏蔽侧壁/天线铜走线/嵌件螺纹和真实插合未证实；第四上角裸孔不补虚构第四嵌件。",
+    "橙色正面圆圈是印刷图案，不冒充BOOT。BOOT源实体/外键按实照方位绑定既有GPIO0；Reset实体保留但未新增运行时动作。",
+    "厂家明确两排GPIO母座；原生PCB仅孔，已补两排14P真实开放母座，XY/2.54节距来自DXF，宽2.3与高3.5±.5为实照相对电池壳顶估算。内部焊脚/保持件、精密插合与针序仍未认证，未把成套散装公针当作默认焊上。",
+    "源TF顶罩缺6实拍槽已仅局部切金属25，删除.842746mm³且是原实体严格子集，24本体几何不动。槽下源Z.6面仅作颜色估算，不冒充已知触点顶高/材质。源未插卡态座体与参考卡1.392809mm³交叠仍保留，不盲挖接点或认证卡插合。",
+    "实际USB/双SH已有中空口与舌片，电池以+rawY前柱确认直角口，IPEX保留实拍插头占用；内部33P FPC只定位真实latch载体，未证实插入轴，不写normal或冒充外露口。11视觉锚点全部allowConnections=false，不等于插合、电气、路由或固件认证。"
   ],
-  "reviewViews": {
-    "front": {
-      "position": [
-        0,
-        0,
-        200
-      ],
-      "span": 96.02651421073595
-    },
-    "back": {
-      "position": [
-        0,
-        0,
-        -200
-      ],
-      "span": 96.02651421073595
-    },
-    "side": {
-      "position": [
-        200,
-        0,
-        0
-      ],
-      "span": 96.02651421073595
-    }
-  },
-  "debugPreview": {
-    "mode": "photo-derived",
-    "isPhysicalReplica": false,
-    "physicalDimensionsVerified": false,
-    "displayPlacement": "separate-native-orientation-debug-panel",
-    "reason": "Multi-view exterior source references exist; projection recovered, physical depth/scale/window placement uncalibrated.",
-    "controlPlacement": "Separate labeled debugging controls where physical locations are uncalibrated; official physical matches are preserved.",
-    "liveFramebuffer": true,
-    "physicalDisplay": true
-  },
-  "photoDerivation": {
-    "method": "largest connected studio-photo foreground, convex projected envelope; not photogrammetry",
-    "chosenSourceId": "lilygo-t-display-s3-amoled-plus-official-photo-0",
-    "chosenView": 0,
-    "analysis": {
-      "imageSize": [
-        390,
-        710
-      ],
-      "analysisScale": 1,
-      "cropXYXY": [
-        80,
-        140,
-        470,
-        850
-      ],
-      "background": "black",
-      "hull": [
-        [
-          329.0,
-          46.0
-        ],
-        [
-          357.0,
-          71.0
-        ],
-        [
-          366.0,
-          111.0
-        ],
-        [
-          377.0,
-          559.0
-        ],
-        [
-          361.0,
-          636.0
-        ],
-        [
-          340.0,
-          665.0
-        ],
-        [
-          308.0,
-          677.0
-        ],
-        [
-          79.0,
-          673.0
-        ],
-        [
-          44.0,
-          637.0
-        ],
-        [
-          29.0,
-          558.0
-        ],
-        [
-          46.0,
-          79.0
-        ],
-        [
-          64.0,
-          54.0
-        ],
-        [
-          91.0,
-          41.0
-        ]
-      ],
-      "bounds": [
-        29,
-        41,
-        349,
-        637
-      ],
-      "occupancy": 0.9158123906384242,
-      "color": [
-        27,
-        27,
-        28
-      ],
-      "screen": null,
-      "score": 0.9158123906384242
-    },
-    "manualViewSelection": {
-      "view": 0,
-      "cropXYXY": [
-        80,
-        140,
-        470,
-        850
-      ],
-      "background": "black",
-      "reason": "Front handset on black studio backdrop; background is not product geometry."
-    },
-    "modelMillimetresPerAnalysisPixel": 0.09419152276295134,
-    "scaleBasis": "debug layout only",
-    "thicknessBasis": "debug spacing only; not recovered from side views",
-    "algorithm": "tools/derive-lilygo-photo-envelopes.py",
-    "independentViews": [
-      {
-        "view": 0,
-        "bounds": [
-          29,
-          41,
-          349,
-          637
-        ],
-        "occupancy": 0.9158123906384242
-      },
-      {
-        "view": 1,
-        "bounds": [
-          12,
-          12,
-          776,
-          776
-        ],
-        "occupancy": 0.997404413327665
-      },
-      {
-        "view": 2,
-        "bounds": [
-          12,
-          12,
-          776,
-          776
-        ],
-        "occupancy": 0.997404413327665
-      }
-    ],
-    "multiViewStatus": "Additional manufacturer views retained for comparison; perspective, depth and hidden topology remain uncalibrated."
-  },
   "schemaVersion": "1",
   "unit": "mm",
   "strideFloats": 6,
-  "binary": "geometry.bin",
+  "binary": "geometry.bin.gz",
   "parts": [
     {
-      "name": "photo-envelope",
-      "role": "envelope",
-      "color": "#232323",
-      "basis": "photo-projection",
+      "name": "pcb-main",
+      "role": "pcb",
+      "color": "#121918",
       "sourceIds": [
-        "lilygo-t-display-s3-amoled-plus-official-photo-0"
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
       ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
       "byteOffset": 0,
+      "vertexCount": 34860,
+      "boundsMm": [
+        [
+          -12.744999885559082,
+          -26.93549919128418,
+          0.0
+        ],
+        [
+          12.744999885559082,
+          26.93549919128418,
+          1.903681755065918
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        0
+      ]
+    },
+    {
+      "name": "antenna-native-socket",
+      "role": "connector",
+      "color": "#c4aa65",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 836640,
+      "vertexCount": 22188,
+      "boundsMm": [
+        [
+          -6.509196758270264,
+          22.645845413208008,
+          -1.25
+        ],
+        [
+          -3.0393481254577637,
+          26.115694046020508,
+          0.009999999776482582
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        1
+      ]
+    },
+    {
+      "name": "native-misc-cccccc",
+      "role": "component",
+      "color": "#cccccc",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 1369152,
+      "vertexCount": 354168,
+      "boundsMm": [
+        [
+          -9.411913871765137,
+          -19.534381866455078,
+          -0.5
+        ],
+        [
+          9.17271900177002,
+          25.356821060180664,
+          2.4036808013916016
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        2,
+        3,
+        6,
+        7,
+        10,
+        11,
+        14,
+        15,
+        18,
+        19,
+        44,
+        45,
+        47,
+        48,
+        52,
+        53,
+        56,
+        57,
+        64,
+        65,
+        83,
+        84,
+        86,
+        87,
+        104,
+        105,
+        126,
+        127,
+        129,
+        130,
+        133,
+        134,
+        137,
+        138,
+        163,
+        164,
+        166,
+        167,
+        169,
+        170,
+        172,
+        173,
+        175,
+        176,
+        178,
+        179,
+        183,
+        184,
+        187,
+        188,
+        191,
+        192,
+        195,
+        196,
+        199,
+        200,
+        203,
+        204,
+        207,
+        208,
+        218,
+        219,
+        221,
+        222,
+        224,
+        225,
+        227,
+        228,
+        235,
+        236,
+        248,
+        249,
+        251,
+        252,
+        254,
+        255,
+        257,
+        258,
+        260,
+        261,
+        268,
+        269,
+        276,
+        277,
+        279,
+        280,
+        282,
+        283,
+        285,
+        286,
+        288,
+        289,
+        327,
+        328,
+        346,
+        347,
+        350,
+        351,
+        411,
+        412,
+        415,
+        416,
+        419,
+        420,
+        423,
+        424,
+        427,
+        428,
+        431,
+        432,
+        435,
+        436,
+        439,
+        440,
+        443,
+        444,
+        449,
+        450,
+        452,
+        453,
+        455,
+        456,
+        458,
+        459,
+        461,
+        462,
+        469,
+        470,
+        472,
+        473,
+        475,
+        476,
+        478,
+        479
+      ]
+    },
+    {
+      "name": "native-misc-b8860b",
+      "role": "component",
+      "color": "#b8860b",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 9869184,
+      "vertexCount": 30552,
+      "boundsMm": [
+        [
+          -8.396082878112793,
+          -16.718978881835938,
+          -0.5
+        ],
+        [
+          9.17271900177002,
+          25.106821060180664,
+          2.4036808013916016
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        4,
+        49,
+        85,
+        88,
+        131,
+        165,
+        168,
+        171,
+        174,
+        177,
+        180,
+        220,
+        223,
+        226,
+        229,
+        237,
+        250,
+        253,
+        256,
+        259,
+        262,
+        270,
+        278,
+        281,
+        284,
+        287,
+        290,
+        329,
+        348,
+        451,
+        454,
+        457,
+        460,
+        463,
+        471,
+        474,
+        477,
+        480
+      ]
+    },
+    {
+      "name": "native-misc-d3d3d3",
+      "role": "component",
+      "color": "#d3d3d3",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 10602432,
+      "vertexCount": 1044,
+      "boundsMm": [
+        [
+          -9.411913871765137,
+          -19.49938201904297,
+          -0.3149999976158142
+        ],
+        [
+          8.86791706085205,
+          21.764345169067383,
+          2.2186808586120605
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        5,
+        9,
+        13,
+        17,
+        43,
+        51,
+        55,
+        63,
+        103,
+        125,
+        132,
+        136,
+        182,
+        186,
+        190,
+        194,
+        198,
+        202,
+        206,
+        349,
+        410,
+        414,
+        418,
+        422,
+        426,
+        430,
+        434,
+        438,
+        442
+      ]
+    },
+    {
+      "name": "native-misc-292929",
+      "role": "component",
+      "color": "#292929",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 10627488,
+      "vertexCount": 1044,
+      "boundsMm": [
+        [
+          -9.411913871765137,
+          -19.284381866455078,
+          -0.3499999940395355
+        ],
+        [
+          8.86791706085205,
+          21.764345169067383,
+          2.253680944442749
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        8,
+        12,
+        16,
+        20,
+        46,
+        54,
+        58,
+        66,
+        106,
+        128,
+        135,
+        139,
+        185,
+        189,
+        193,
+        197,
+        201,
+        205,
+        209,
+        352,
+        413,
+        417,
+        421,
+        425,
+        429,
+        433,
+        437,
+        441,
+        445
+      ]
+    },
+    {
+      "name": "rear-native-metal-can",
+      "role": "metal",
+      "color": "#b9c2bd",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 10652544,
+      "vertexCount": 8052,
+      "boundsMm": [
+        [
+          -9.991551399230957,
+          -4.499997615814209,
+          -1.5
+        ],
+        [
+          -5.1915507316589355,
+          0.3000015914440155,
+          -0.10000000894069672
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        21
+      ]
+    },
+    {
+      "name": "rtc-backup-native-tab-22",
+      "role": "metal",
+      "color": "#b9c2bd",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Exact original native component geometry split to semantic carrier. RTC backup MS412FE cell solder-tab silver appearance corroborated by exact-SKU photo/schematic; polarity and exact metal not certified.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 10845792,
+      "vertexCount": 60,
+      "boundsMm": [
+        [
+          -8.59154987335205,
+          -3.0999979972839355,
+          -0.10000000894069672
+        ],
+        [
+          -7.091550350189209,
+          2.500002384185791,
+          -1.1920922027286451e-08
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        22
+      ]
+    },
+    {
+      "name": "native-misc-c9bea1",
+      "role": "component",
+      "color": "#c9bea1",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 10847232,
+      "vertexCount": 141096,
+      "boundsMm": [
+        [
+          -4.47188138961792,
+          -21.857778549194336,
+          -1.5
+        ],
+        [
+          12.338068962097168,
+          11.442495346069336,
+          2.9515469074249268
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        59,
+        60,
+        61,
+        67,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        140,
+        181,
+        214,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319,
+        320,
+        321,
+        322,
+        323,
+        324,
+        325,
+        326,
+        345,
+        359
+      ]
+    },
+    {
+      "name": "rtc-backup-native-tab-23",
+      "role": "metal",
+      "color": "#b9c2bd",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Exact original native component geometry split to semantic carrier. RTC backup MS412FE cell solder-tab silver appearance corroborated by exact-SKU photo/schematic; polarity and exact metal not certified.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 14233536,
+      "vertexCount": 7554,
+      "boundsMm": [
+        [
+          -8.09154987335205,
+          -3.0999979972839355,
+          -1.6100000143051147
+        ],
+        [
+          -6.591550350189209,
+          2.500002384185791,
+          -1.1920932685427488e-08
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        23
+      ]
+    },
+    {
+      "name": "native-misc-804000",
+      "role": "component",
+      "color": "#804000",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 14414832,
+      "vertexCount": 48996,
+      "boundsMm": [
+        [
+          -4.899999141693115,
+          -13.967501640319824,
+          -1.0999999046325684
+        ],
+        [
+          4.203200817108154,
+          5.632700443267822,
+          2.4136807918548584
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        62,
+        89,
+        210,
+        211,
+        212,
+        217,
+        291
+      ]
+    },
+    {
+      "name": "sd-native-body",
+      "role": "connector",
+      "color": "#aeb6b1",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Original native holder24 all geometry retained, excluding independently selected visible floor faces now in separate appearance group; exact metal/plastic/contact identity unresolved.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 15590736,
+      "vertexCount": 32874,
+      "boundsMm": [
+        [
+          -6.596177577972412,
+          6.25390100479126,
+          -2.570000410079956
+        ],
+        [
+          4.803822040557861,
+          11.553899765014648,
+          0.04999982938170433
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        24
+      ]
+    },
+    {
+      "name": "sd-native-photo-floor",
+      "role": "component",
+      "color": "#b5a36c",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual native floor faces visible under six photo-derived roof slots, photo gold-colour appearance estimate only. These Z.6 source surfaces are not falsely certified as pin-tip height, contact identity or plating composition.",
+      "material": {
+        "metalness": 0.25,
+        "roughness": 0.6,
+        "opacity": 1
+      },
+      "byteOffset": 16379712,
+      "vertexCount": 108,
+      "boundsMm": [
+        [
+          -5.296178340911865,
+          7.833902835845947,
+          -0.6000003814697266
+        ],
+        [
+          2.903822422027588,
+          11.123903274536133,
+          -0.6000002026557922
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        24
+      ],
+      "sourceFaces": [
+        106,
+        190,
+        397,
+        448,
+        571,
+        628
+      ]
+    },
+    {
+      "name": "sd-native-shell",
+      "role": "connector",
+      "color": "#aeb6b1",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual source metal25 with six same-SKU photo inspection slots cut onlyZ2.5..2.9. Derived valid BRep strictly subsets original; original front mouth rim retained. .6×1.3 slot dimensions and Y35.8 remain explicit photo estimates.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 16382304,
+      "vertexCount": 12912,
+      "boundsMm": [
+        [
+          -6.596177577972412,
+          6.053900241851807,
+          -2.8000004291534424
+        ],
+        [
+          4.803822040557861,
+          11.553899765014648,
+          0.049999773502349854
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        25
+      ]
+    },
+    {
+      "name": "native-misc-918c82",
+      "role": "component",
+      "color": "#918c82",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 16692192,
+      "vertexCount": 26976,
+      "boundsMm": [
+        [
+          -1.9137681722640991,
+          12.971956253051758,
+          -0.800000011920929
+        ],
+        [
+          5.086231708526611,
+          19.971956253051758,
+          1.2649024904501225e-16
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        50
+      ]
+    },
+    {
+      "name": "native-misc-e6c8af",
+      "role": "component",
+      "color": "#e6c8af",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 17339616,
+      "vertexCount": 564,
+      "boundsMm": [
+        [
+          1.4293619394302368,
+          2.841066837310791,
+          -0.019999999552965164
+        ],
+        [
+          2.5478358268737793,
+          4.759159564971924,
+          0.0
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        68,
+        69
+      ]
+    },
+    {
+      "name": "native-misc-c4c4c4",
+      "role": "component",
+      "color": "#c4c4c4",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 17353152,
+      "vertexCount": 20532,
+      "boundsMm": [
+        [
+          -5.3495917320251465,
+          -17.953052520751953,
+          -0.6990829706192017
+        ],
+        [
+          8.777936935424805,
+          3.6303963661193848,
+          2.553680896759033
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        107,
+        108,
+        311,
+        312,
+        313,
+        360,
+        361
+      ]
+    },
+    {
+      "name": "lcd-fpc33-native",
+      "role": "connector",
+      "color": "#b5bace",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Exact original native component geometry split to semantic carrier. Actual33P FPC housing/latch; cable insertion axis unprovided, no mating normal invented.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 17845920,
+      "vertexCount": 61932,
+      "boundsMm": [
+        [
+          -5.981555461883545,
+          -4.348817348480225,
+          1.903680682182312
+        ],
+        [
+          5.518445014953613,
+          -0.9988170266151428,
+          3.6036808490753174
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        446
+      ]
+    },
+    {
+      "name": "native-misc-cad1ee",
+      "role": "component",
+      "color": "#cad1ee",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 19332288,
+      "vertexCount": 35412,
+      "boundsMm": [
+        [
+          -5.849589824676514,
+          -22.107778549194336,
+          -1.1990829706192017
+        ],
+        [
+          11.938068389892578,
+          3.224092960357666,
+          2.9505491256713867
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        109,
+        215,
+        216,
+        310
+      ]
+    },
+    {
+      "name": "native-misc-404040",
+      "role": "component",
+      "color": "#404040",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 20182176,
+      "vertexCount": 32268,
+      "boundsMm": [
+        [
+          -6.5910773277282715,
+          -18.551647186279297,
+          1.8866807222366333
+        ],
+        [
+          -2.741076946258545,
+          -16.851646423339844,
+          3.3366808891296387
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        110
+      ]
+    },
+    {
+      "name": "native-misc-babdb3",
+      "role": "component",
+      "color": "#babdb3",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 20956608,
+      "vertexCount": 262230,
+      "boundsMm": [
+        [
+          -7.403001308441162,
+          -16.335500717163086,
+          -0.8999999761581421
+        ],
+        [
+          5.2587995529174805,
+          26.382497787475586,
+          2.7086808681488037
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        230,
+        231,
+        232,
+        233,
+        234,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        263,
+        264,
+        265,
+        266,
+        267,
+        271,
+        272,
+        273,
+        274,
+        275,
+        400,
+        401,
+        402,
+        403,
+        404,
+        405,
+        406,
+        407,
+        408,
+        409,
+        464,
+        465,
+        466,
+        467,
+        468
+      ]
+    },
+    {
+      "name": "native-misc-a59e96",
+      "role": "component",
+      "color": "#a59e96",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 27250128,
+      "vertexCount": 1884,
+      "boundsMm": [
+        [
+          -3.462001323699951,
+          -22.117778778076172,
+          -1.5
+        ],
+        [
+          11.848068237304688,
+          -16.069507598876953,
+          4.7683716530855236e-08
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        213,
+        294,
+        295
+      ]
+    },
+    {
+      "name": "sh-native-left-raw",
+      "role": "connector",
+      "color": "#929c99",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation. Exact-SKU rear/oblique photo corroborates grey housing appearance; material composition/optical finish not certified.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 27295344,
+      "vertexCount": 16572,
+      "boundsMm": [
+        [
+          5.539381504058838,
+          -27.943368911743164,
+          -3.150118589401245
+        ],
+        [
+          11.640381813049316,
+          -22.723609924316406,
+          0.04988143965601921
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        292
+      ]
+    },
+    {
+      "name": "sh-native-right-raw",
+      "role": "connector",
+      "color": "#929c99",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation. Exact-SKU rear/oblique photo corroborates grey housing appearance; material composition/optical finish not certified.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 27693072,
+      "vertexCount": 16572,
+      "boundsMm": [
+        [
+          -11.560616493225098,
+          -28.043367385864258,
+          -3.150118589401245
+        ],
+        [
+          -5.4596171379089355,
+          -22.8236083984375,
+          0.04988143965601921
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        293
+      ]
+    },
+    {
+      "name": "battery-native",
+      "role": "connector",
+      "color": "#eee8dc",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 28090800,
+      "vertexCount": 5400,
+      "boundsMm": [
+        [
+          -3.462001323699951,
+          -19.91950798034668,
+          -3.5
+        ],
+        [
+          3.787998676300049,
+          -14.66950798034668,
+          4.7683716530855236e-08
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        296
+      ]
+    },
+    {
+      "name": "native-misc-000000",
+      "role": "component",
+      "color": "#000000",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 28220400,
+      "vertexCount": 28236,
+      "boundsMm": [
+        [
+          -0.9083980321884155,
+          -27.212114334106445,
+          -3.141995429992676
+        ],
+        [
+          8.163483619689941,
+          -14.556087493896484,
+          2.8546810150146484
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        332,
+        333,
+        334,
+        335,
+        336,
+        337,
+        338,
+        339,
+        340,
+        341,
+        342,
+        343,
+        344,
+        387,
+        388,
+        389,
+        390,
+        391,
+        392,
+        393,
+        394,
+        395,
+        396,
+        397,
+        398,
+        399
+      ]
+    },
+    {
+      "name": "usb-native-contacts",
+      "role": "connector",
+      "color": "#dfd4af",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 28898064,
+      "vertexCount": 2124,
+      "boundsMm": [
+        [
+          -4.10699987411499,
+          -27.30550765991211,
+          -0.7999990582466125
+        ],
+        [
+          4.2330002784729,
+          -20.405506134033203,
+          1.960000991821289
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        330
+      ]
+    },
+    {
+      "name": "usb-native-shell",
+      "role": "connector",
+      "color": "#b5bfba",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 28949040,
+      "vertexCount": 16428,
+      "boundsMm": [
+        [
+          -5.707000255584717,
+          -27.605506896972656,
+          -0.8999996185302734
+        ],
+        [
+          5.833000183105469,
+          -21.105506896972656,
+          2.2600009441375732
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        331
+      ]
+    },
+    {
+      "name": "native-misc-f2c22e",
+      "role": "component",
+      "color": "#f2c22e",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 29343312,
+      "vertexCount": 4032,
+      "boundsMm": [
+        [
+          5.202936172485352,
+          -15.032405853271484,
+          1.903680682182312
+        ],
+        [
+          7.822936058044434,
+          -12.132406234741211,
+          2.8536808490753174
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        353,
+        354,
+        356,
+        357,
+        358,
+        362,
+        363,
+        364,
+        365,
+        366,
+        367,
+        368,
+        369,
+        370,
+        371,
+        372,
+        373,
+        374,
+        375,
+        376,
+        377,
+        378,
+        379,
+        380,
+        381,
+        382,
+        383,
+        384,
+        385,
+        386
+      ]
+    },
+    {
+      "name": "native-misc-4c4c4c",
+      "role": "component",
+      "color": "#4c4c4c",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 29440080,
       "vertexCount": 156,
       "boundsMm": [
         [
-          -16.436420440673828,
-          -29.90580940246582,
-          -1.9723705053329468
+          4.241440296173096,
+          -13.732406616210938,
+          2.303680658340454
         ],
         [
-          16.34222984313965,
-          30.0,
-          1.9723705053329468
+          8.784432411193848,
+          -12.932405471801758,
+          3.3536808490753174
         ]
-      ]
-    },
-    {
-      "name": "debug-screen-frame",
-      "role": "component",
-      "color": "#20343d",
-      "basis": "debug-layout",
-      "byteOffset": 3744,
-      "vertexCount": 1056,
-      "boundsMm": [
-        [
-          22.936420440673828,
-          -26.5,
-          -0.699999988079071
-        ],
-        [
-          46.08567428588867,
-          26.5,
-          0.699999988079071
-        ]
-      ]
-    },
-    {
-      "name": "debug-control:boot",
-      "role": "component",
-      "color": "#24434c",
-      "controlId": "boot",
-      "basis": "separate debug control; not a physical part",
-      "sourceIds": [
-        "amoled-src-lilygo_amoled-cpp",
-        "amoled-src-lilygo_amoled-h",
-        "amoled-src-initsequence-cpp",
-        "official-store-shopify-1",
-        "official-wiki-t-display-s3-amoled-plus",
-        "bar-lib-sensorlib-src-touch-touchclasscst816-cpp"
       ],
-      "byteOffset": 29088,
-      "vertexCount": 528,
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        355
+      ]
+    },
+    {
+      "name": "boot-native-switch",
+      "role": "component",
+      "color": "#aaa99b",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 29443824,
+      "vertexCount": 19650,
       "boundsMm": [
         [
-          29.01104736328125,
-          -40.0,
-          -0.6499999761581421
+          -13.7820463180542,
+          -19.069461822509766,
+          1.6036806106567383
         ],
         [
-          40.01104736328125,
-          -36.0,
-          0.6499999761581421
+          -9.48204517364502,
+          -14.419462203979492,
+          3.9036808013916016
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        447
+      ]
+    },
+    {
+      "name": "reset-native-switch",
+      "role": "component",
+      "color": "#aaa99b",
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Actual Plus PCB native triangles, common rigid Ry180 and XY recenter only; source colors/photo package adjustments are appearance hints, not optical or electrical validation.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 29915424,
+      "vertexCount": 19650,
+      "boundsMm": [
+        [
+          9.608047485351562,
+          -19.095542907714844,
+          1.6036806106567383
+        ],
+        [
+          13.908047676086426,
+          -14.44554328918457,
+          3.9036808013916016
+        ]
+      ],
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        448
+      ]
+    },
+    {
+      "name": "case-front-qualified",
+      "role": "shell",
+      "color": "#202626",
+      "sourceIds": [
+        "amoled-191-family-shell-reference",
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Family mechanical reference, not exact Plus native case: local hidden Plus-component AABB+.05 clearances; combined reference module rear clipped at −2.00368174 to reject duplicate PCB. Original external planes retained. See qualified-family-cad-checks. Two actual Plus SH outlet windows extended through external wall per native mouth envelope+.1 estimated clearance; independent fixed-normal aperture negative and CAD strictsubset repair recorded.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 30387024,
+      "vertexCount": 21174,
+      "boundsMm": [
+        [
+          -15.235833168029785,
+          -29.584501266479492,
+          -3.799999952316284
+        ],
+        [
+          15.224483489990234,
+          29.96565818786621,
+          6.0137224197387695
+        ]
+      ]
+    },
+    {
+      "name": "reset-key-qualified",
+      "role": "component",
+      "color": "#202626",
+      "sourceIds": [
+        "amoled-191-family-shell-reference",
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Family mechanical reference, not exact Plus native case: local hidden Plus-component AABB+.05 clearances; combined reference module rear clipped at −2.00368174 to reject duplicate PCB. Original external planes retained. See qualified-family-cad-checks.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 30895200,
+      "vertexCount": 1860,
+      "boundsMm": [
+        [
+          13.344325065612793,
+          -19.170543670654297,
+          -0.7762781381607056
+        ],
+        [
+          16.194324493408203,
+          -11.07054328918457,
+          3.0237221717834473
+        ]
+      ]
+    },
+    {
+      "name": "boot-key-qualified",
+      "role": "component",
+      "color": "#202626",
+      "sourceIds": [
+        "amoled-191-family-shell-reference",
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Family mechanical reference, not exact Plus native case: local hidden Plus-component AABB+.05 clearances; combined reference module rear clipped at −2.00368174 to reject duplicate PCB. Original external planes retained. See qualified-family-cad-checks.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 30939840,
+      "vertexCount": 1860,
+      "boundsMm": [
+        [
+          -16.20567512512207,
+          -19.170543670654297,
+          -0.7762781381607056
+        ],
+        [
+          -13.355673789978027,
+          -11.07054328918457,
+          3.0237221717834473
+        ]
+      ],
+      "controlId": "boot"
+    },
+    {
+      "name": "display-module-qualified",
+      "role": "component",
+      "color": "#090e0c",
+      "sourceIds": [
+        "amoled-191-family-shell-reference",
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Family mechanical reference, not exact Plus native case: local hidden Plus-component AABB+.05 clearances; combined reference module rear clipped at −2.00368174 to reject duplicate PCB. Original external planes retained. See qualified-family-cad-checks.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 30984480,
+      "vertexCount": 4632,
+      "boundsMm": [
+        [
+          -13.244999885559082,
+          -26.918498992919922,
+          2.0036816596984863
+        ],
+        [
+          13.262787818908691,
+          27.43549919128418,
+          5.000002384185791
+        ]
+      ]
+    },
+    {
+      "name": "case-rear-qualified",
+      "role": "shell",
+      "color": "#272c2a",
+      "sourceIds": [
+        "amoled-191-family-shell-reference",
+        "amoled-plus-description-2",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Family rear-derived variant: lower interfaces≤3.8 unchanged, split3.9, actual cross-section prism and rigid upper cap+.9862775 produce dimension-photo12mm total. Exact Plus molding unknown; no whole-device scaling.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 31095648,
+      "vertexCount": 206256,
+      "boundsMm": [
+        [
+          -15.287604331970215,
+          -28.92838478088379,
+          -5.9862775802612305
+        ],
+        [
+          15.27625560760498,
+          30.017431259155273,
+          4.300000190734863
+        ]
+      ]
+    },
+    {
+      "name": "display-cover-glass",
+      "role": "glass",
+      "color": "#18241d",
+      "sourceIds": [
+        "amoled-191-family-shell-reference",
+        "amoled-plus-description-1",
+        "amoled-plus-official-store"
+      ],
+      "basis": "Estimated .7mm complete transparent cover from actual family case seat inner aperture inset.04; same-SKU photo confirms complete rounded front glass. Incomplete LCD-floor-only cover rejected. Cover front−5.0000024; OEM glass thickness/lamination not supplied.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 0.16
+      },
+      "byteOffset": 36045792,
+      "vertexCount": 804,
+      "boundsMm": [
+        [
+          -12.313560485839844,
+          -26.59238624572754,
+          4.300002574920654
+        ],
+        [
+          12.30221176147461,
+          26.94338607788086,
+          5.000002384185791
+        ]
+      ]
+    },
+    {
+      "name": "display-opaque-mask",
+      "role": "component",
+      "color": "#080d0a",
+      "sourceIds": [
+        "amoled-191-family-shell-reference",
+        "amoled-plus-description-1",
+        "amoled-plus-official-store"
+      ],
+      "basis": "Opaque front cover mask around independently specified19.8×44.2 AA; AA centreY29.1±.4, cornerR.8±.3 inferred from same-SKU front photo. Orange ring is printed marking, not a physical GPIO key.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 36065088,
+      "vertexCount": 2016,
+      "boundsMm": [
+        [
+          -12.313560485839844,
+          -26.59238624572754,
+          5.000002384185791
+        ],
+        [
+          12.30221176147461,
+          26.94338607788086,
+          5.008002281188965
+        ]
+      ]
+    },
+    {
+      "name": "display-edge-gasket",
+      "role": "component",
+      "color": "#111713",
+      "sourceIds": [
+        "amoled-191-family-shell-reference",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Estimated opaque .04 edge band inside actual source case aperture, covering the clearance beside complete glass; OEM seal material unknown.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 36113472,
+      "vertexCount": 1632,
+      "boundsMm": [
+        [
+          -12.353560447692871,
+          -26.632387161254883,
+          4.300002574920654
+        ],
+        [
+          12.342211723327637,
+          26.98338508605957,
+          5.000002384185791
+        ]
+      ]
+    },
+    {
+      "name": "display-glass-bearing",
+      "role": "component",
+      "color": "#0d1510",
+      "sourceIds": [
+        "amoled-191-family-shell-reference",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Estimated opaque perimeter adhesive from actual LCD floor−4.1237224 to glassback−4.3000024, footprint intersects floor and complete cover and stays outside AA+.3; OEM lamination unknown.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 36152640,
+      "vertexCount": 7380,
+      "boundsMm": [
+        [
+          -11.255675315856934,
+          -26.534908294677734,
+          4.123722553253174
+        ],
+        [
+          11.244325637817383,
+          25.985498428344727,
+          4.300002574920654
+        ]
+      ]
+    },
+    {
+      "name": "display-case-bearing",
+      "role": "component",
+      "color": "#0d1510",
+      "sourceIds": [
+        "amoled-191-family-shell-reference",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Estimated adhesive between actual family front-case seat−5.1 and module-front rim−5.0000024; footprint is intersection of real source face0/3 and module face3/15, inset.025. Not a factory adhesive specification.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 36329760,
+      "vertexCount": 1956,
+      "boundsMm": [
+        [
+          -13.220000267028809,
+          -26.89349937438965,
+          5.000002384185791
+        ],
+        [
+          13.237787246704102,
+          27.410499572753906,
+          5.099987983703613
+        ]
+      ]
+    },
+    {
+      "name": "front-printed-ring",
+      "role": "marking",
+      "color": "#cfa039",
+      "sourceIds": [
+        "amoled-plus-description-1"
+      ],
+      "basis": "Same-SKU front photo orange printed circle at bottom of black glass; R1.78/linewidth.17 placement estimate. This marking has no controlId.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 36376704,
+      "vertexCount": 4608,
+      "boundsMm": [
+        [
+          -1.7856745719909668,
+          -25.1875,
+          5.008002281188965
+        ],
+        [
+          1.7743253707885742,
+          -21.627500534057617,
+          5.010002613067627
+        ]
+      ]
+    },
+    {
+      "name": "rear-observed-metal-roof",
+      "role": "metal",
+      "color": "#b9c1bb",
+      "sourceIds": [
+        "amoled-plus-description-1",
+        "amoled-plus-gallery-3",
+        "amoled-plus-native-cad"
+      ],
+      "basis": "Same-SKU rear photo silver canopy over native ESP package50;17.5×8.05 footprint estimated relative to actual SD holder, topZ1.6/thickness.2 estimated. Exact shielding wall topology, material and RF properties unresolved.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 36487296,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -8.73699951171875,
+          12.142499923706055,
+          -1.600000023841858
+        ],
+        [
+          8.76300048828125,
+          20.192501068115234,
+          -1.399999976158142
+        ]
+      ]
+    },
+    {
+      "name": "rear-estimated-metal-wall-bearing",
+      "role": "metal",
+      "color": "#a9b2ad",
+      "sourceIds": [
+        "amoled-plus-description-1",
+        "amoled-plus-native-cad"
+      ],
+      "basis": "Estimated hollow sheet-wall support from actual PCB backZ0 to observed canopy roofZ1.4, .15 wall thickness. Native-component footprint+.03 notches preserve actual source board, exact solder tabs/walls unresolved.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 36488160,
+      "vertexCount": 96,
+      "boundsMm": [
+        [
+          -8.73699951171875,
+          12.142499923706055,
+          -1.399999976158142
+        ],
+        [
+          8.76300048828125,
+          20.192501068115234,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "rear-observed-fpc-antenna",
+      "role": "component",
+      "color": "#101613",
+      "sourceIds": [
+        "amoled-plus-description-1",
+        "amoled-plus-gallery-3",
+        "amoled-plus-native-cad"
+      ],
+      "basis": "Observed black FPC antenna area above silver cover,11.5×5.5×.15 photo estimate. Raised on estimated .85 edge adhesive to clear actual native components461–468 up to.805; PCB-flat candidate rejected. No invented copper routing or RF validation.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 36490464,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -2.736999750137329,
+          20.292499542236328,
+          -1.0
+        ],
+        [
+          8.76300048828125,
+          25.792499542236328,
+          -0.8500000238418579
+        ]
+      ]
+    },
+    {
+      "name": "rear-estimated-antenna-bearing",
+      "role": "component",
+      "color": "#151b16",
+      "sourceIds": [
+        "amoled-plus-description-1",
+        "amoled-plus-native-cad"
+      ],
+      "basis": "Estimated two .5-wide adhesive bearing strips from real PCB backZ0 to antenna underside.85; exact OEM attachment unknown. Native source components beneath the film retained, not hidden or moved.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 36491328,
+      "vertexCount": 72,
+      "boundsMm": [
+        [
+          -2.736999750137329,
+          20.292499542236328,
+          -0.8500000238418579
+        ],
+        [
+          8.76300048828125,
+          25.792499542236328,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "rear-observed-ipex-plug",
+      "role": "metal",
+      "color": "#c2b89b",
+      "sourceIds": [
+        "amoled-plus-description-1",
+        "amoled-plus-native-cad"
+      ],
+      "basis": "Observed removable coax plug on actual native IPEX socket1 topZ1.25; approximate2.7×2.5×.8 envelope, mating part number/inner engagement unknown, no connection permission.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 36493056,
+      "vertexCount": 1188,
+      "boundsMm": [
+        [
+          -6.136999607086182,
+          23.042499542236328,
+          -2.049999952316284
+        ],
+        [
+          -3.436999797821045,
+          25.542499542236328,
+          -1.25
+        ]
+      ]
+    },
+    {
+      "name": "rear-observed-coax",
+      "role": "component",
+      "color": "#101513",
+      "sourceIds": [
+        "amoled-plus-description-1",
+        "amoled-plus-gallery-3"
+      ],
+      "basis": "Observed short loop joining IPEX and FPC; path/height and .5mm diameter are photo-space estimates. Path does not certify RF cable length or electrical mating.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 36521568,
+      "vertexCount": 23040,
+      "boundsMm": [
+        [
+          -9.788081169128418,
+          3.5217347145080566,
+          -3.664349317550659
+        ],
+        [
+          9.731400489807129,
+          23.93283462524414,
+          -1.0014842748641968
+        ]
+      ]
+    },
+    {
+      "name": "pcb-display-estimated-bearing",
+      "role": "component",
+      "color": "#111813",
+      "sourceIds": [
+        "amoled-191-family-shell-reference",
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Estimated .1 adhesive layer between actual native PCB front and qualified module rear; actual source plane-profile intersection inset.1 excludes real drill holes and module component pockets. OEM fasteners/adhesive method unresolved, not factory bearing certification.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 37074528,
+      "vertexCount": 5388,
+      "boundsMm": [
+        [
+          -12.645000457763672,
+          -26.818500518798828,
+          1.903681755065918
+        ],
+        [
+          12.645000457763672,
+          26.835498809814453,
+          2.0036816596984863
+        ]
+      ]
+    },
+    {
+      "name": "case-metal-insert-1",
+      "role": "metal",
+      "color": "#b69a57",
+      "sourceIds": [
+        "amoled-191-family-shell-reference",
+        "amoled-plus-description-1",
+        "amoled-plus-gallery-3"
+      ],
+      "basis": "Three actual source rear1mm-radius cavities corroborated by three visible gold inserts in same-SKU rear photo. Smooth annular insert R.97/inner.55, length to raised rear flatZ4.8+delta estimated; thread pitch and internal fastening unknown. Fourth upper corner stays bare.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 37203840,
+      "vertexCount": 4608,
+      "boundsMm": [
+        [
+          7.829677581787109,
+          -18.702476501464844,
+          -5.7862772941589355
+        ],
+        [
+          9.76967716217041,
+          -16.762475967407227,
+          -2.799999952316284
+        ]
+      ]
+    },
+    {
+      "name": "case-metal-insert-2",
+      "role": "metal",
+      "color": "#b69a57",
+      "sourceIds": [
+        "amoled-191-family-shell-reference",
+        "amoled-plus-description-1",
+        "amoled-plus-gallery-3"
+      ],
+      "basis": "Three actual source rear1mm-radius cavities corroborated by three visible gold inserts in same-SKU rear photo. Smooth annular insert R.97/inner.55, length to raised rear flatZ4.8+delta estimated; thread pitch and internal fastening unknown. Fourth upper corner stays bare.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 37314432,
+      "vertexCount": 4608,
+      "boundsMm": [
+        [
+          -9.612369537353516,
+          -18.75252342224121,
+          -5.7862772941589355
+        ],
+        [
+          -7.672369480133057,
+          -16.812522888183594,
+          -2.799999952316284
+        ]
+      ]
+    },
+    {
+      "name": "case-metal-insert-3",
+      "role": "metal",
+      "color": "#b69a57",
+      "sourceIds": [
+        "amoled-191-family-shell-reference",
+        "amoled-plus-description-1",
+        "amoled-plus-gallery-3"
+      ],
+      "basis": "Three actual source rear1mm-radius cavities corroborated by three visible gold inserts in same-SKU rear photo. Smooth annular insert R.97/inner.55, length to raised rear flatZ4.8+delta estimated; thread pitch and internal fastening unknown. Fourth upper corner stays bare.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.5,
+        "opacity": 1
+      },
+      "byteOffset": 37425024,
+      "vertexCount": 4608,
+      "boundsMm": [
+        [
+          -10.248010635375977,
+          24.645723342895508,
+          -5.7862772941589355
+        ],
+        [
+          -8.308011054992676,
+          26.585723876953125,
+          -2.799999952316284
+        ]
+      ]
+    },
+    {
+      "name": "gpio-header14-low-x-body",
+      "role": "connector",
+      "color": "#151b18",
+      "sourceIds": [
+        "amoled-plus-store-header-confirmation",
+        "amoled-plus-description-1",
+        "amoled-plus-gallery-3",
+        "amoled-plus-dxf",
+        "amoled-plus-native-cad"
+      ],
+      "basis": "Confirmed stock female header row; native2.54 pitch/XY, estimated2.3 width/3.5±.5 body height from photo relative to actual battery housing top. Actual solder-tail/retention geometry unprovided; no loose male strip treated as fitted.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.55,
+        "opacity": 1
+      },
+      "byteOffset": 37535616,
+      "vertexCount": 2220,
+      "boundsMm": [
+        [
+          10.324339866638184,
+          -12.204500198364258,
+          -3.5
+        ],
+        [
+          12.624340057373047,
+          23.355501174926758,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "gpio-header14-low-x-contact-tips",
+      "role": "connector",
+      "color": "#bba25f",
+      "sourceIds": [
+        "amoled-plus-store-header-confirmation",
+        "amoled-plus-description-1",
+        "amoled-plus-gallery-3",
+        "amoled-plus-dxf",
+        "amoled-plus-native-cad"
+      ],
+      "basis": "28 confirmed stock female receptacles: source pitch/positions, actual photo long slots with side relief and two end contacts. Estimated .75x1.55 main opening/1.05 central relief, contact topZ3.2 below body3.5. No four-sided gold frame. Contact tips touch plastic endwalls; exact alloy/plating/spring/mating geometry unknown.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.55,
+        "opacity": 1
+      },
+      "byteOffset": 37588896,
+      "vertexCount": 1008,
+      "boundsMm": [
+        [
+          11.124340057373047,
+          -11.709500312805176,
+          -3.200000047683716
+        ],
+        [
+          11.824339866638184,
+          22.860498428344727,
+          -3.0999999046325684
+        ]
+      ]
+    },
+    {
+      "name": "gpio-header14-high-x-body",
+      "role": "connector",
+      "color": "#151b18",
+      "sourceIds": [
+        "amoled-plus-store-header-confirmation",
+        "amoled-plus-description-1",
+        "amoled-plus-gallery-3",
+        "amoled-plus-dxf",
+        "amoled-plus-native-cad"
+      ],
+      "basis": "Confirmed stock female header row; native2.54 pitch/XY, estimated2.3 width/3.5±.5 body height from photo relative to actual battery housing top. Actual solder-tail/retention geometry unprovided; no loose male strip treated as fitted.",
+      "material": {
+        "metalness": 0,
+        "roughness": 0.55,
+        "opacity": 1
+      },
+      "byteOffset": 37613088,
+      "vertexCount": 2220,
+      "boundsMm": [
+        [
+          -12.535658836364746,
+          -12.204500198364258,
+          -3.5
+        ],
+        [
+          -10.2356595993042,
+          23.355501174926758,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "gpio-header14-high-x-contact-tips",
+      "role": "connector",
+      "color": "#bba25f",
+      "sourceIds": [
+        "amoled-plus-store-header-confirmation",
+        "amoled-plus-description-1",
+        "amoled-plus-gallery-3",
+        "amoled-plus-dxf",
+        "amoled-plus-native-cad"
+      ],
+      "basis": "28 confirmed stock female receptacles: source pitch/positions, actual photo long slots with side relief and two end contacts. Estimated .75x1.55 main opening/1.05 central relief, contact topZ3.2 below body3.5. No four-sided gold frame. Contact tips touch plastic endwalls; exact alloy/plating/spring/mating geometry unknown.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.55,
+        "opacity": 1
+      },
+      "byteOffset": 37666368,
+      "vertexCount": 1008,
+      "boundsMm": [
+        [
+          -11.7356595993042,
+          -11.709500312805176,
+          -3.200000047683716
+        ],
+        [
+          -11.035658836364746,
+          22.860498428344727,
+          -3.0999999046325684
+        ]
+      ]
+    },
+    {
+      "name": "gpio-native-pads-low-x",
+      "role": "connector",
+      "color": "#b59b56",
+      "sourceIds": [
+        "amoled-plus-dxf",
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Exact DXF MultiLayer annular/square pad outlines on actual source PCB front/back planes, drillR.5 stays open. Two-face zero-thickness appearance; copper thickness unknown. Main28 pads lie under confirmed female sockets and are not outward mouth carriers; the4 SD service pads remain actual bare-pad carriers.",
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.55,
+        "opacity": 1
+      ,
+        "polygonOffset": {"factor": -1, "units": -2}},
+      "byteOffset": 37690560,
+      "vertexCount": 16128,
+      "boundsMm": [
+        [
+          10.674344062805176,
+          -11.7344970703125,
+          0.0
+        ],
+        [
+          12.274340629577637,
+          22.885499954223633,
+          1.903681755065918
+        ]
+      ]
+    },
+    {
+      "name": "sd-service-pads-low-x",
+      "role": "connector",
+      "color": "#b59b56",
+      "sourceIds": [
+        "amoled-plus-dxf",
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Exact DXF MultiLayer annular/square pad outlines on actual source PCB front/back planes, drillR.5 stays open. Two-face zero-thickness appearance; copper thickness unknown. Main28 pads lie under confirmed female sockets and are not outward mouth carriers; the4 SD service pads remain actual bare-pad carriers.",
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.55,
+        "opacity": 1
+      ,
+        "polygonOffset": {"factor": -1, "units": -2}},
+      "byteOffset": 38077632,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          6.243201732635498,
+          3.505502939224243,
+          0.0
+        ],
+        [
+          7.843198776245117,
+          7.6454997062683105,
+          1.903681755065918
+        ]
+      ]
+    },
+    {
+      "name": "sd-service-pads-high-x",
+      "role": "connector",
+      "color": "#b59b56",
+      "sourceIds": [
+        "amoled-plus-dxf",
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Exact DXF MultiLayer annular/square pad outlines on actual source PCB front/back planes, drillR.5 stays open. Two-face zero-thickness appearance; copper thickness unknown. Main28 pads lie under confirmed female sockets and are not outward mouth carriers; the4 SD service pads remain actual bare-pad carriers.",
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.55,
+        "opacity": 1
+      ,
+        "polygonOffset": {"factor": -1, "units": -2}},
+      "byteOffset": 38132928,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          -9.098398208618164,
+          3.505502939224243,
+          0.0
+        ],
+        [
+          -7.498401165008545,
+          7.6454997062683105,
+          1.903681755065918
+        ]
+      ]
+    },
+    {
+      "name": "gpio-native-pads-high-x",
+      "role": "connector",
+      "color": "#b59b56",
+      "sourceIds": [
+        "amoled-plus-dxf",
+        "amoled-plus-native-cad",
+        "amoled-plus-description-1"
+      ],
+      "basis": "Exact DXF MultiLayer annular/square pad outlines on actual source PCB front/back planes, drillR.5 stays open. Two-face zero-thickness appearance; copper thickness unknown. Main28 pads lie under confirmed female sockets and are not outward mouth carriers; the4 SD service pads remain actual bare-pad carriers.",
+      "material": {
+        "metalness": 0.7,
+        "roughness": 0.55,
+        "opacity": 1
+      ,
+        "polygonOffset": {"factor": -1, "units": -2}},
+      "byteOffset": 38188224,
+      "vertexCount": 16128,
+      "boundsMm": [
+        [
+          -12.185656547546387,
+          -11.7344970703125,
+          0.0
+        ],
+        [
+          -10.585659980773926,
+          22.885499954223633,
+          1.903681755065918
         ]
       ]
     }
   ],
   "artifacts": {
-    "geometry.bin": "ea180d000d986762421fe36b54e5cf43ba3df3a0195ef1df47927b86a2f18b01",
     "reference-0.png": "9806c3637b949e4fdad83f43ca33066e346a429da78545873efd479c9e70079b",
     "reference-1.png": "85fd1482f5a7bdd8df6af371fa94bebdd3915d07e5909a9730b08da9ba649fad",
-    "reference-2.png": "38a2205a1f7ae637c725c69ff8077b49d2c281ebc90bfab9e3d749ba7c98e206"
-  }
+    "reference-2.png": "38a2205a1f7ae637c725c69ff8077b49d2c281ebc90bfab9e3d749ba7c98e206",
+    "geometry.bin.gz": "3a6eb65826a7432447a2b4afd659fc429d85c8a614cddd81c961012dde481715"
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "usb-native-shell",
+      "positionMm": [
+        0.06299999048383853,
+        -27.605506785408515,
+        0.6800003920446405
+      ],
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-dxf",
+        "amoled-plus-description-1",
+        "amoled-plus-schematic-fixed"
+      ],
+      "allowConnections": false,
+      "basis": "Actual native CAD lip faces[12] and source DXF/photo; source coordinates rigidly Ry180 and recentered, no scale or camera fitting.",
+      "notes": "Actual source carrier/front-lip visual location only. Independent source frames and local-to-closed-assembly identity recorded; pin1, exact production revision and insertion/mating remain unverified.",
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "tangent": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          1.136333084649058,
+          -27.605506990104512,
+          2.060000419616699
+        ],
+        [
+          -4.243707084113149,
+          -27.605506274848775,
+          -0.02232646755874157
+        ],
+        [
+          4.214831924981089,
+          -27.605507109313802,
+          -0.3217483162879944
+        ],
+        [
+          -1.0103334421453756,
+          -27.605506632476644,
+          -0.6999996304512024
+        ],
+        [
+          3.684586144036265,
+          -27.60550722852309,
+          2.0862371921539307
+        ],
+        [
+          -3.2288793558416646,
+          -27.605506632476644,
+          2.1564691066741943
+        ],
+        [
+          1.136333084649058,
+          -27.605506751685933,
+          -0.7999996542930603
+        ],
+        [
+          -1.0103334421453756,
+          -27.605506870895223,
+          2.1600005626678467
+        ],
+        [
+          -4.267415427619008,
+          -27.60550645366271,
+          1.3041634559631348
+        ],
+        [
+          -3.197841071539907,
+          -27.605506394058065,
+          -0.7979932427406311
+        ],
+        [
+          4.429468727654429,
+          -27.605507168918447,
+          1.0818796157836914
+        ],
+        [
+          3.354878998345347,
+          -27.605506930499867,
+          -0.7964684367179871
+        ],
+        [
+          -3.8537096018133443,
+          -27.605506632476644,
+          1.9233204126358032
+        ],
+        [
+          -3.828748130255727,
+          -27.605506274848775,
+          -0.581831693649292
+        ],
+        [
+          4.331474876946421,
+          -27.605507168918447,
+          0.31896162033081055
+        ],
+        [
+          4.214831924981089,
+          -27.60550722852309,
+          1.6817489862442017
+        ],
+        [
+          -4.307000541144399,
+          -27.605506394058065,
+          0.5700003504753113
+        ],
+        [
+          3.8046222692193705,
+          -27.605506990104512,
+          -0.5600405335426331
+        ],
+        [
+          3.323839760369273,
+          -27.60550722852309,
+          2.157994031906128
+        ],
+        [
+          -4.011531257086782,
+          -27.605506513267354,
+          1.6183098554611206
+        ],
+        [
+          -4.088832282477407,
+          -27.605506274848775,
+          -0.3217483162879944
+        ],
+        [
+          -3.5293268198309224,
+          -27.605506274848775,
+          -0.7367056012153625
+        ],
+        [
+          3.9241519933404643,
+          -27.60550722852309,
+          1.840173363685608
+        ],
+        [
+          -3.5295595163641256,
+          -27.605506632476644,
+          1.990543007850647
+        ]
+      ]
+    },
+    {
+      "id": "i2c-sh4",
+      "type": "SH1.0-4P",
+      "parentPart": "sh-native-left-raw",
+      "positionMm": [
+        8.590381599015208,
+        -27.943368307254612,
+        -1.53786363210691
+      ],
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-dxf",
+        "amoled-plus-description-1",
+        "amoled-plus-schematic-fixed"
+      ],
+      "allowConnections": false,
+      "basis": "Actual native CAD lip faces[35] and source DXF/photo; source coordinates rigidly Ry180 and recentered, no scale or camera fitting.",
+      "notes": "Actual source carrier/front-lip visual location only. Independent source frames and local-to-closed-assembly identity recorded; pin1, exact production revision and insertion/mating remain unverified.",
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "tangent": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          9.423714972084971,
+          -27.943368349223928,
+          -3.0167853832244873
+        ],
+        [
+          5.907048321312876,
+          -27.94336787238677,
+          -0.26678523421287537
+        ],
+        [
+          11.27371475750825,
+          -27.943368706851796,
+          -0.26678523421287537
+        ],
+        [
+          5.823715305870982,
+          -27.94336787238677,
+          -2.7501184940338135
+        ],
+        [
+          11.440381503647776,
+          -27.943368826061086,
+          -2.283452033996582
+        ],
+        [
+          9.423714972084971,
+          -27.943368468433217,
+          -0.11678522825241089
+        ],
+        [
+          7.573715305870982,
+          -27.94336811080535,
+          -2.8834517002105713
+        ],
+        [
+          7.757048225945445,
+          -27.94336811080535,
+          -0.2834518849849701
+        ],
+        [
+          5.6403814321222026,
+          -27.94336775317748,
+          -1.5834518671035767
+        ],
+        [
+          11.173714852875682,
+          -27.943368706851796,
+          -1.000118613243103
+        ],
+        [
+          6.007048225945445,
+          -27.94336787238677,
+          -1.000118613243103
+        ],
+        [
+          11.540381408280345,
+          -27.943368826061086,
+          -1.5834518671035767
+        ],
+        [
+          5.740381813591929,
+          -27.94336787238677,
+          -2.283452033996582
+        ],
+        [
+          11.357048130578013,
+          -27.943368826061086,
+          -2.7501184940338135
+        ],
+        [
+          11.357048130578013,
+          -27.943368826061086,
+          -0.6334518790245056
+        ],
+        [
+          5.823715305870982,
+          -27.94336787238677,
+          -0.6334518790245056
+        ],
+        [
+          11.173714852875682,
+          -27.943368706851796,
+          -2.4834518432617188
+        ],
+        [
+          6.007048225945445,
+          -27.94336787238677,
+          -2.4834518432617188
+        ],
+        [
+          9.423714972084971,
+          -27.943368468433217,
+          -0.26678523421287537
+        ],
+        [
+          7.757048225945445,
+          -27.94336811080535,
+          -0.18345189094543457
+        ]
+      ]
+    },
+    {
+      "id": "uart-sh4",
+      "type": "SH1.0-4P",
+      "parentPart": "sh-native-right-raw",
+      "positionMm": [
+        -8.509616279059438,
+        -28.043366781375717,
+        -1.5378636315230088
+      ],
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-dxf",
+        "amoled-plus-description-1",
+        "amoled-plus-schematic-fixed"
+      ],
+      "allowConnections": false,
+      "basis": "Actual native CAD lip faces[35] and source DXF/photo; source coordinates rigidly Ry180 and recentered, no scale or camera fitting.",
+      "notes": "Actual source carrier/front-lip visual location only. Independent source frames and local-to-closed-assembly identity recorded; pin1, exact production revision and insertion/mating remain unverified.",
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "tangent": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -7.676282309943227,
+          -28.04336682334502,
+          -3.0167853832244873
+        ],
+        [
+          -11.192950629645376,
+          -28.043366346507863,
+          -0.26678523421287537
+        ],
+        [
+          -5.826283835822133,
+          -28.04336718097289,
+          -0.26678523421287537
+        ],
+        [
+          -11.276284598761587,
+          -28.043366346507863,
+          -2.7501184940338135
+        ],
+        [
+          -5.6596158975897115,
+          -28.04336730018218,
+          -2.283452033996582
+        ],
+        [
+          -7.676282309943227,
+          -28.04336694255431,
+          -0.11678522825241089
+        ],
+        [
+          -9.526284598761587,
+          -28.043366584926442,
+          -2.8834517002105713
+        ],
+        [
+          -9.342950248175649,
+          -28.043366584926442,
+          -0.2834518849849701
+        ],
+        [
+          -11.459618949347524,
+          -28.043366227298574,
+          -1.5834518671035767
+        ],
+        [
+          -5.926282309943227,
+          -28.04336718097289,
+          -1.000118613243103
+        ],
+        [
+          -11.092950248175649,
+          -28.043366346507863,
+          -1.000118613243103
+        ],
+        [
+          -5.559617423468618,
+          -28.04336730018218,
+          -1.5834518671035767
+        ],
+        [
+          -5.7429498667059224,
+          -28.04336730018218,
+          -2.7501184940338135
+        ],
+        [
+          -11.359616660529165,
+          -28.043366346507863,
+          -2.283452033996582
+        ],
+        [
+          -5.7429498667059224,
+          -28.04336730018218,
+          -0.6334518790245056
+        ],
+        [
+          -11.276284598761587,
+          -28.043366346507863,
+          -0.6334518790245056
+        ],
+        [
+          -11.092950248175649,
+          -28.043366346507863,
+          -2.4834518432617188
+        ],
+        [
+          -5.926282309943227,
+          -28.04336718097289,
+          -2.4834518432617188
+        ],
+        [
+          -7.676282309943227,
+          -28.04336694255431,
+          -0.26678523421287537
+        ],
+        [
+          -9.342950248175649,
+          -28.043366584926442,
+          -0.18345189094543457
+        ]
+      ]
+    },
+    {
+      "id": "battery-1-25-2p",
+      "type": "battery-1.25-2P",
+      "parentPart": "battery-native",
+      "positionMm": [
+        0.16299877221009318,
+        -14.669507537036733,
+        -1.5749999284744263
+      ],
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-dxf",
+        "amoled-plus-description-1",
+        "amoled-plus-schematic-fixed"
+      ],
+      "allowConnections": false,
+      "basis": "Actual native CAD lip faces[4, 9] and source DXF/photo; source coordinates rigidly Ry180 and recentered, no scale or camera fitting.",
+      "notes": "Actual source carrier/front-lip visual location only. Independent source frames and local-to-closed-assembly identity recorded; pin1, exact production revision and insertion/mating remain unverified. Right-angle mouth is+rawY from actual two front prongs4/9 and contact tips91/117, not housing topZ3.5. DEALON1.25-2PWB/schematic1.25-2PS; exact JST-GH part identity not certified.",
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "tangent": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -1.845335387640981,
+          -14.669507537036733,
+          -1.8499999046325684
+        ],
+        [
+          2.0879989629449565,
+          -14.669507537036733,
+          -0.16666662693023682
+        ],
+        [
+          2.054666138237925,
+          -14.669507537036733,
+          -2.8333332538604736
+        ],
+        [
+          -1.76200141852477,
+          -14.669507537036733,
+          -0.16666662693023682
+        ],
+        [
+          2.1713329320611674,
+          -14.669507537036733,
+          -1.4499999284744263
+        ],
+        [
+          -1.7286676401434224,
+          -14.669507537036733,
+          -2.8333332538604736
+        ],
+        [
+          -1.7286676401434224,
+          -14.669507537036733,
+          -1.2333332300186157
+        ],
+        [
+          2.054666138237925,
+          -14.669507537036733,
+          -2.2166664600372314
+        ]
+      ]
+    },
+    {
+      "id": "antenna-micro-coax",
+      "type": "micro-coax",
+      "parentPart": "antenna-native-socket",
+      "positionMm": [
+        -4.774272228077413,
+        24.380771210032602,
+        -1.25
+      ],
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-dxf",
+        "amoled-plus-description-1",
+        "amoled-plus-schematic-fixed"
+      ],
+      "allowConnections": false,
+      "basis": "Actual native CAD lip faces[35] and source DXF/photo; source coordinates rigidly Ry180 and recentered, no scale or camera fitting.",
+      "notes": "Actual source carrier/front-lip visual location only. Independent source frames and local-to-closed-assembly identity recorded; pin1, exact production revision and insertion/mating remain unverified. Supplied external FPC coax plug physically occupies this annulus. Closed views must retain that real blocker; observational antenna peel exposes native socket only. No newly simulated Wi-Fi/LoRa/RF route.",
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "tangent": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -5.584393882208852,
+          23.98205038532655,
+          -1.25
+        ],
+        [
+          -3.952123069220571,
+          24.754061188549205,
+          -1.25
+        ],
+        [
+          -5.172992133551626,
+          25.190897431224986,
+          -1.25
+        ],
+        [
+          -4.400983237677602,
+          23.558618988842174,
+          -1.25
+        ],
+        [
+          -3.92896976416686,
+          24.063379731029674,
+          -1.25
+        ],
+        [
+          -5.629052543097524,
+          24.6716751717035,
+          -1.25
+        ],
+        [
+          -4.456879996710805,
+          25.226072754711314,
+          -1.25
+        ],
+        [
+          -5.091664695197133,
+          23.53546377643983,
+          -1.25
+        ],
+        [
+          -5.675311469489126,
+          24.322420563549205,
+          -1.25
+        ],
+        [
+          -4.744021796637563,
+          23.478350128978892,
+          -1.25
+        ],
+        [
+          -4.1147760385809224,
+          23.764051880687877,
+          -1.25
+        ],
+        [
+          -5.452660941535024,
+          24.976648773998424,
+          -1.25
+        ],
+        [
+          -4.832621955328969,
+          25.28180929645936,
+          -1.25
+        ],
+        [
+          -3.871852302008657,
+          24.41102072224061,
+          -1.25
+        ],
+        [
+          -4.171483420783071,
+          25.02329870685975,
+          -1.25
+        ],
+        [
+          -5.390988730841665,
+          23.721270050853892,
+          -1.25
+        ]
+      ]
+    },
+    {
+      "id": "micro-sd",
+      "type": "microSD",
+      "parentPart": "sd-native-shell",
+      "positionMm": [
+        -2.6961778635320943,
+        11.553900208324595,
+        -2.7333335876464844
+      ],
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-dxf",
+        "amoled-plus-description-1",
+        "amoled-plus-schematic-fixed"
+      ],
+      "allowConnections": false,
+      "basis": "Actual native CAD lip faces[42] and source DXF/photo; source coordinates rigidly Ry180 and recentered, no scale or camera fitting.",
+      "notes": "Actual source carrier/front-lip visual location only. Independent source frames and local-to-closed-assembly identity recorded; pin1, exact production revision and insertion/mating remain unverified. Anchor is actual retained front metal lip, not a certified card mating origin. Six photo inspection slots repaired; source unloaded holder/card reference overlap1.392809mm3 is retained, stock physical card insertion unknown. Existing virtual64MiB FAT32/transport state unchanged.",
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "tangent": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -2.6961778635320943,
+          11.553900208324595,
+          -2.7333335876464844
+        ],
+        [
+          4.737155533379527,
+          11.553900208324595,
+          -2.3006670475006104
+        ],
+        [
+          -6.529511832648305,
+          11.553900208324595,
+          -2.3006670475006104
+        ],
+        [
+          0.9204879766168315,
+          11.553900208324595,
+          -2.6666669845581055
+        ],
+        [
+          -6.347354316168813,
+          11.553900208324595,
+          -2.731497049331665
+        ],
+        [
+          4.554999924248667,
+          11.553900208324595,
+          -2.731497049331665
+        ],
+        [
+          -6.527675055914907,
+          11.553900208324595,
+          -2.551177978515625
+        ],
+        [
+          4.735318756646128,
+          11.553900208324595,
+          -2.551177978515625
+        ]
+      ]
+    },
+    {
+      "id": "lcd-fpc33-internal",
+      "type": "internal-FPC-33P",
+      "parentPart": "lcd-fpc33-native",
+      "positionMm": [
+        -0.6769260401068014,
+        -1.9474444724615374,
+        3.6036806106567383
+      ],
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-dxf",
+        "amoled-plus-description-1",
+        "amoled-plus-schematic-fixed"
+      ],
+      "allowConnections": false,
+      "basis": "Actual source33P carrier latch surface only, not a verified insertion mouth or mating axis; rigid Ry180/XY recenter, no scale or view fitting.",
+      "notes": "Internal33P FPC actual latch carrier point only, not a certified cable mouth. Insertion axis/pin1 unknown: normal/tangent/mouthViewSamples omitted. Closed screen/PCB obstruction remains; observational explode reveals carrier. Not promoted to external catalog port."
+    },
+    {
+      "id": "gpio-header-low-x-14p",
+      "type": "female-14P-2.54mm",
+      "parentPart": "gpio-header14-low-x-contact-tips",
+      "positionMm": [
+        11.474342058088999,
+        5.5755012870159995,
+        -3.2
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "tangent": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          11.474342058089002,
+          -11.496998712984002,
+          -3.2
+        ],
+        [
+          11.474342058089002,
+          -10.371998712984002,
+          -3.2
+        ],
+        [
+          11.474342058089002,
+          -8.956998712984,
+          -3.2
+        ],
+        [
+          11.474342058089002,
+          -7.831998712983999,
+          -3.2
+        ],
+        [
+          11.474342058089002,
+          -6.416998712984,
+          -3.2
+        ],
+        [
+          11.474342058089002,
+          -5.291998712984,
+          -3.2
+        ],
+        [
+          11.474342058089,
+          -3.876998712984001,
+          -3.2
+        ],
+        [
+          11.474342058089,
+          -2.751998712984001,
+          -3.2
+        ],
+        [
+          11.474342058089,
+          -1.336998712984002,
+          -3.2
+        ],
+        [
+          11.474342058089,
+          -0.21199871298400197,
+          -3.2
+        ],
+        [
+          11.474342058089,
+          1.2030012870160007,
+          -3.2
+        ],
+        [
+          11.474342058089,
+          2.3280012870160007,
+          -3.2
+        ],
+        [
+          11.474342058089,
+          3.743001287016,
+          -3.2
+        ],
+        [
+          11.474342058089,
+          4.868001287016,
+          -3.2
+        ],
+        [
+          11.474342058088999,
+          6.283001287016003,
+          -3.2
+        ],
+        [
+          11.474342058088999,
+          7.408001287016003,
+          -3.2
+        ],
+        [
+          11.474342058088999,
+          8.823001287016002,
+          -3.2
+        ],
+        [
+          11.474342058088999,
+          9.948001287016002,
+          -3.2
+        ],
+        [
+          11.474342058088999,
+          11.363001287016,
+          -3.2
+        ],
+        [
+          11.474342058088999,
+          12.488001287016,
+          -3.2
+        ],
+        [
+          11.474342058088999,
+          13.903001287016,
+          -3.2
+        ],
+        [
+          11.474342058088999,
+          15.028001287016,
+          -3.2
+        ],
+        [
+          11.474342058088997,
+          16.443001287016,
+          -3.2
+        ],
+        [
+          11.474342058088997,
+          17.568001287016,
+          -3.2
+        ],
+        [
+          11.474342058088997,
+          18.983001287016,
+          -3.2
+        ],
+        [
+          11.474342058088997,
+          20.108001287016,
+          -3.2
+        ],
+        [
+          11.474342058088997,
+          21.523001287016005,
+          -3.2
+        ],
+        [
+          11.474342058088997,
+          22.648001287016005,
+          -3.2
+        ]
+      ],
+      "sourceIds": [
+        "amoled-plus-store-header-confirmation",
+        "amoled-plus-description-1",
+        "amoled-plus-gallery-3",
+        "amoled-plus-dxf",
+        "amoled-plus-native-cad"
+      ],
+      "allowConnections": false,
+      "basis": "Exact source2.54pitch/XY plus official confirmation of stock female rows; actual long-slot end contact reconstruction,3.5±.5 body/3.2 contact height and .75x1.55/1.05 relieved entry are photo estimates.",
+      "notes": "Actual14 female receptacles, not the bare PCB pads beneath. All28 sample points lie on reconstructed two-end contact surfaces. Width/height/plating/retention/tail details and physical pin1/net order/mating remain unverified. Loose kit male strips not treated as fitted."
+    },
+    {
+      "id": "gpio-header-high-x-14p",
+      "type": "female-14P-2.54mm",
+      "parentPart": "gpio-header14-high-x-contact-tips",
+      "positionMm": [
+        -11.385657941910994,
+        5.5755012870159995,
+        -3.2
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "tangent": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -11.385657941910997,
+          -11.496998712984002,
+          -3.2
+        ],
+        [
+          -11.385657941910997,
+          -10.371998712984002,
+          -3.2
+        ],
+        [
+          -11.385657941910997,
+          -8.956998712984,
+          -3.2
+        ],
+        [
+          -11.385657941910997,
+          -7.831998712983999,
+          -3.2
+        ],
+        [
+          -11.385657941910997,
+          -6.416998712984,
+          -3.2
+        ],
+        [
+          -11.385657941910997,
+          -5.291998712984,
+          -3.2
+        ],
+        [
+          -11.385657941911001,
+          -3.876998712984001,
+          -3.2
+        ],
+        [
+          -11.385657941911001,
+          -2.751998712984001,
+          -3.2
+        ],
+        [
+          -11.385657941911001,
+          -1.336998712984002,
+          -3.2
+        ],
+        [
+          -11.385657941911001,
+          -0.21199871298400197,
+          -3.2
+        ],
+        [
+          -11.385657941911001,
+          1.2030012870160007,
+          -3.2
+        ],
+        [
+          -11.385657941911001,
+          2.3280012870160007,
+          -3.2
+        ],
+        [
+          -11.385657941911001,
+          3.743001287016,
+          -3.2
+        ],
+        [
+          -11.385657941911001,
+          4.868001287016,
+          -3.2
+        ],
+        [
+          -11.385657941911001,
+          6.283001287016003,
+          -3.2
+        ],
+        [
+          -11.385657941911001,
+          7.408001287016003,
+          -3.2
+        ],
+        [
+          -11.385657941911001,
+          8.823001287016002,
+          -3.2
+        ],
+        [
+          -11.385657941911001,
+          9.948001287016002,
+          -3.2
+        ],
+        [
+          -11.385657941911001,
+          11.363001287016,
+          -3.2
+        ],
+        [
+          -11.385657941911001,
+          12.488001287016,
+          -3.2
+        ],
+        [
+          -11.385657941911001,
+          13.903001287016,
+          -3.2
+        ],
+        [
+          -11.385657941911001,
+          15.028001287016,
+          -3.2
+        ],
+        [
+          -11.385657941911004,
+          16.443001287016,
+          -3.2
+        ],
+        [
+          -11.385657941911004,
+          17.568001287016,
+          -3.2
+        ],
+        [
+          -11.385657941911004,
+          18.983001287016,
+          -3.2
+        ],
+        [
+          -11.385657941911004,
+          20.108001287016,
+          -3.2
+        ],
+        [
+          -11.385657941911004,
+          21.523001287016005,
+          -3.2
+        ],
+        [
+          -11.385657941911004,
+          22.648001287016005,
+          -3.2
+        ]
+      ],
+      "sourceIds": [
+        "amoled-plus-store-header-confirmation",
+        "amoled-plus-description-1",
+        "amoled-plus-gallery-3",
+        "amoled-plus-dxf",
+        "amoled-plus-native-cad"
+      ],
+      "allowConnections": false,
+      "basis": "Exact source2.54pitch/XY plus official confirmation of stock female rows; actual long-slot end contact reconstruction,3.5±.5 body/3.2 contact height and .75x1.55/1.05 relieved entry are photo estimates.",
+      "notes": "Actual14 female receptacles, not the bare PCB pads beneath. All28 sample points lie on reconstructed two-end contact surfaces. Width/height/plating/retention/tail details and physical pin1/net order/mating remain unverified. Loose kit male strips not treated as fitted."
+    },
+    {
+      "id": "sd-service-low-x-2p",
+      "type": "SD-service-PTH-2P",
+      "parentPart": "sd-service-pads-low-x",
+      "positionMm": [
+        7.043200298089,
+        5.5755012870159995,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "tangent": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          6.343200298089,
+          4.305501287016,
+          0.0
+        ],
+        [
+          7.7432002980890005,
+          4.305501287016,
+          0.0
+        ],
+        [
+          7.043200298089,
+          5.005501287015999,
+          0.0
+        ],
+        [
+          7.043200298089,
+          3.6055012870160006,
+          0.0
+        ],
+        [
+          6.343200298089,
+          6.845501287016003,
+          0.0
+        ],
+        [
+          7.7432002980890005,
+          6.845501287016003,
+          0.0
+        ],
+        [
+          7.043200298089,
+          7.545501287016005,
+          0.0
+        ],
+        [
+          7.043200298089,
+          6.145501287016,
+          0.0
+        ]
+      ],
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-dxf",
+        "amoled-plus-description-1",
+        "amoled-plus-schematic-fixed"
+      ],
+      "allowConnections": false,
+      "basis": "Actual two source DXF pad footprints and nativePCB backZ0, native1mm drill preserved; annular surface witnesses, zero-thickness visual copper only.",
+      "notes": "SD signal service pads visible in open back photo; physical pair to logical CN4/CN5 and individual pin1/observed sequence not certified. The stock coax may partly cover them; no hiding/reorienting to force clear. Observe actual expanded antenna peel when needed."
+    },
+    {
+      "id": "sd-service-high-x-2p",
+      "type": "SD-service-PTH-2P",
+      "parentPart": "sd-service-pads-high-x",
+      "positionMm": [
+        -8.298399701911,
+        5.5755012870159995,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "tangent": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -8.998399701911,
+          4.305501287016,
+          0.0
+        ],
+        [
+          -7.598399701911001,
+          4.305501287016,
+          0.0
+        ],
+        [
+          -8.298399701911,
+          5.005501287015999,
+          0.0
+        ],
+        [
+          -8.298399701911,
+          3.6055012870160006,
+          0.0
+        ],
+        [
+          -8.998399701911,
+          6.845501287016003,
+          0.0
+        ],
+        [
+          -7.598399701911001,
+          6.845501287016003,
+          0.0
+        ],
+        [
+          -8.298399701911,
+          7.545501287016005,
+          0.0
+        ],
+        [
+          -8.298399701911,
+          6.145501287016,
+          0.0
+        ]
+      ],
+      "sourceIds": [
+        "amoled-plus-native-cad",
+        "amoled-plus-dxf",
+        "amoled-plus-description-1",
+        "amoled-plus-schematic-fixed"
+      ],
+      "allowConnections": false,
+      "basis": "Actual two source DXF pad footprints and nativePCB backZ0, native1mm drill preserved; annular surface witnesses, zero-thickness visual copper only.",
+      "notes": "SD signal service pads visible in open back photo; physical pair to logical CN4/CN5 and individual pin1/observed sequence not certified. The stock coax may partly cover them; no hiding/reorienting to force clear. Observe actual expanded antenna peel when needed."
+    }
+  ],
+  "binaryCompression": "gzip",
+  "representationScope": "Actual Plus PCB/case plus stock female and TF roof reconstruction;11 visual carrier anchors,10 external catalog candidates/1 internal unpromotedFPC, pin1/mating/electrical/firmware not certified",
+  "omittedComponents": [
+    {
+      "sourceFile": "T-Display-S3-AMOLED-Plus.step",
+      "sourceComponents": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "reason": "Seventeen native solids make a removable15×11×1 MicroSD reference card (body,8contacts,8logo pieces), not soldered board geometry. Original source CAD retained. Default physical stock insertion unknown; virtual prepared64MiB FAT32 unchanged."
+    },
+    {
+      "sourceFile": "0-all_asm.stp",
+      "sourceComponents": [
+        4
+      ],
+      "reason": "Unclassified family upper reference intersects actual Plus SD/passives; rejected. Observed silver roof/FPC/coax rebuilt from same-SKU photos with explicit dimensions estimates."
+    }
+  ]
 }

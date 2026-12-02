@@ -1,28 +1,621 @@
 {
   "productId": "lilygo-t-display-s3-amoled-plus",
-  "modelSha256": "96edb03a3f640f510292292c59eef693ff19f5cdda047d8f1a1029f38202a4be",
-  "geometrySha256": "ea180d000d986762421fe36b54e5cf43ba3df3a0195ef1df47927b86a2f18b01",
-  "storedGeometrySha256": "ea180d000d986762421fe36b54e5cf43ba3df3a0195ef1df47927b86a2f18b01",
-  "storedGeometryBytes": 41760,
-  "expandedGeometryBytes": 41760,
-  "binaryCompression": "none",
-  "mode": "photo-derived",
-  "partCount": 3,
-  "triangleCount": 580,
-  "maxFloat32ExportErrorMm": 1.9010931069374237e-06,
+  "modelSha256": "a0a7c210441edca0aae62508822c53cd712c86a24ec2e593a710c4cb93538c78",
+  "geometrySha256": "1d223ffc046e4f87fd5e4f2664d8805905cae3009c08fe81b2e6cb85c43e9a61",
+  "storedGeometrySha256": "3a6eb65826a7432447a2b4afd659fc429d85c8a614cddd81c961012dde481715",
+  "storedGeometryBytes": 8224453,
+  "expandedGeometryBytes": 38575296,
+  "binaryCompression": "gzip",
+  "mode": "manufacturer-native-board-plus-photo-qualified-case-and-stock-port-reconstruction",
+  "partCount": 61,
+  "triangleCount": 535768,
   "geometryBoundsMm": [
     [
-      -16.436420440673828,
-      -40.0,
-      -1.9723705053329468
+      -16.20567512512207,
+      -29.584501266479492,
+      -5.9862775802612305
     ],
     [
-      46.08567428588867,
-      30.0,
-      1.9723705053329468
+      16.194324493408203,
+      30.017431259155273,
+      6.0137224197387695
     ]
   ],
   "exportPassed": true,
   "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
-  "runtimeValidation": false
+  "runtimeValidation": false,
+  "finiteCoordinates": true,
+  "finiteBounds": true,
+  "partByteRangesCoverBinaryExactly": true,
+  "maxStoredNormalLengthError": 5.960464477539063e-8,
+  "historicalBuildChecks": [
+    {
+      "fileSha256": "e1af81b3dded953ee32facacb0af29a211743ed876a9cd278d80f9908ddec7b0",
+      "record": {
+        "productId": "lilygo-t-display-s3-amoled-plus",
+        "modelSha256": "96edb03a3f640f510292292c59eef693ff19f5cdda047d8f1a1029f38202a4be",
+        "geometrySha256": "ea180d000d986762421fe36b54e5cf43ba3df3a0195ef1df47927b86a2f18b01",
+        "storedGeometrySha256": "ea180d000d986762421fe36b54e5cf43ba3df3a0195ef1df47927b86a2f18b01",
+        "storedGeometryBytes": 41760,
+        "expandedGeometryBytes": 41760,
+        "binaryCompression": "none",
+        "mode": "photo-derived",
+        "partCount": 3,
+        "triangleCount": 580,
+        "maxFloat32ExportErrorMm": 0.0000019010931069374237,
+        "geometryBoundsMm": [
+          [
+            -16.436420440673828,
+            -40,
+            -1.9723705053329468
+          ],
+          [
+            46.08567428588867,
+            30,
+            1.9723705053329468
+          ]
+        ],
+        "exportPassed": true,
+        "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
+        "runtimeValidation": false
+      }
+    },
+    {
+      "fileSha256": "28ad652a11bda488243ccae8a976f0b04c6242177c44d4357eadda13b4547d7c",
+      "record": {
+        "productId": "lilygo-t-display-s3-amoled-plus",
+        "modelSha256": "bb1984ca0aac8555bba575c1a679bcfcbf5e98e9cd24a277054ac3aa3c8ca5f1",
+        "geometrySha256": "1d223ffc046e4f87fd5e4f2664d8805905cae3009c08fe81b2e6cb85c43e9a61",
+        "storedGeometrySha256": "3a6eb65826a7432447a2b4afd659fc429d85c8a614cddd81c961012dde481715",
+        "storedGeometryBytes": 8224453,
+        "expandedGeometryBytes": 38575296,
+        "binaryCompression": "gzip",
+        "mode": "manufacturer-native-board-plus-photo-qualified-case-and-stock-port-reconstruction",
+        "partCount": 61,
+        "triangleCount": 535768,
+        "geometryBoundsMm": [
+          [
+            -16.20567512512207,
+            -29.584501266479492,
+            -5.9862775802612305
+          ],
+          [
+            16.194324493408203,
+            30.017431259155273,
+            6.0137224197387695
+          ]
+        ],
+        "exportPassed": true,
+        "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
+        "runtimeValidation": false,
+        "finiteCoordinates": true,
+        "finiteBounds": true,
+        "partByteRangesCoverBinaryExactly": true,
+        "maxStoredNormalLengthError": 5.960464477539063e-8,
+        "historicalBuildChecks": [
+          {
+            "fileSha256": "e1af81b3dded953ee32facacb0af29a211743ed876a9cd278d80f9908ddec7b0",
+            "record": {
+              "productId": "lilygo-t-display-s3-amoled-plus",
+              "modelSha256": "96edb03a3f640f510292292c59eef693ff19f5cdda047d8f1a1029f38202a4be",
+              "geometrySha256": "ea180d000d986762421fe36b54e5cf43ba3df3a0195ef1df47927b86a2f18b01",
+              "storedGeometrySha256": "ea180d000d986762421fe36b54e5cf43ba3df3a0195ef1df47927b86a2f18b01",
+              "storedGeometryBytes": 41760,
+              "expandedGeometryBytes": 41760,
+              "binaryCompression": "none",
+              "mode": "photo-derived",
+              "partCount": 3,
+              "triangleCount": 580,
+              "maxFloat32ExportErrorMm": 0.0000019010931069374237,
+              "geometryBoundsMm": [
+                [
+                  -16.436420440673828,
+                  -40,
+                  -1.9723705053329468
+                ],
+                [
+                  46.08567428588867,
+                  30,
+                  1.9723705053329468
+                ]
+              ],
+              "exportPassed": true,
+              "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
+              "runtimeValidation": false
+            }
+          }
+        ],
+        "currentCheckScope": "Exact frozen final20 model/binary bytes, finite vertices/normals, part ranges/bounds only; no new export-precision, manufacturing, optical/electrical or firmware claim.",
+        "rebindEvidence": {
+          "basis": "read-only frozen19→20 final actual asset recalculation",
+          "beforeMainCommit": "507eaff0abb22a9c450703c942b023629214e49a",
+          "reboundAt": "2026-12-01T21:22:13.174394Z",
+          "oldFloat32ErrorHistoricalOnly": true
+        }
+      }
+    },
+    {
+      "fileSha256": "60582003f465d3e049926e85dde38a679dfe6260f4348de8b7f311e11409151b",
+      "scope": "Exact complete prior standalone B3 buildcheck; historical, not re-signed for the current composed renderer.",
+      "record": {
+        "productId": "lilygo-t-display-s3-amoled-plus",
+        "modelSha256": "a0a7c210441edca0aae62508822c53cd712c86a24ec2e593a710c4cb93538c78",
+        "geometrySha256": "1d223ffc046e4f87fd5e4f2664d8805905cae3009c08fe81b2e6cb85c43e9a61",
+        "storedGeometrySha256": "3a6eb65826a7432447a2b4afd659fc429d85c8a614cddd81c961012dde481715",
+        "storedGeometryBytes": 8224453,
+        "expandedGeometryBytes": 38575296,
+        "binaryCompression": "gzip",
+        "mode": "manufacturer-native-board-plus-photo-qualified-case-and-stock-port-reconstruction",
+        "partCount": 61,
+        "triangleCount": 535768,
+        "geometryBoundsMm": [
+          [
+            -16.20567512512207,
+            -29.584501266479492,
+            -5.9862775802612305
+          ],
+          [
+            16.194324493408203,
+            30.017431259155273,
+            6.0137224197387695
+          ]
+        ],
+        "exportPassed": true,
+        "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
+        "runtimeValidation": false,
+        "finiteCoordinates": true,
+        "finiteBounds": true,
+        "partByteRangesCoverBinaryExactly": true,
+        "maxStoredNormalLengthError": 5.960464477539063e-8,
+        "historicalBuildChecks": [
+          {
+            "fileSha256": "e1af81b3dded953ee32facacb0af29a211743ed876a9cd278d80f9908ddec7b0",
+            "record": {
+              "productId": "lilygo-t-display-s3-amoled-plus",
+              "modelSha256": "96edb03a3f640f510292292c59eef693ff19f5cdda047d8f1a1029f38202a4be",
+              "geometrySha256": "ea180d000d986762421fe36b54e5cf43ba3df3a0195ef1df47927b86a2f18b01",
+              "storedGeometrySha256": "ea180d000d986762421fe36b54e5cf43ba3df3a0195ef1df47927b86a2f18b01",
+              "storedGeometryBytes": 41760,
+              "expandedGeometryBytes": 41760,
+              "binaryCompression": "none",
+              "mode": "photo-derived",
+              "partCount": 3,
+              "triangleCount": 580,
+              "maxFloat32ExportErrorMm": 0.0000019010931069374237,
+              "geometryBoundsMm": [
+                [
+                  -16.436420440673828,
+                  -40,
+                  -1.9723705053329468
+                ],
+                [
+                  46.08567428588867,
+                  30,
+                  1.9723705053329468
+                ]
+              ],
+              "exportPassed": true,
+              "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
+              "runtimeValidation": false
+            }
+          },
+          {
+            "fileSha256": "28ad652a11bda488243ccae8a976f0b04c6242177c44d4357eadda13b4547d7c",
+            "record": {
+              "productId": "lilygo-t-display-s3-amoled-plus",
+              "modelSha256": "bb1984ca0aac8555bba575c1a679bcfcbf5e98e9cd24a277054ac3aa3c8ca5f1",
+              "geometrySha256": "1d223ffc046e4f87fd5e4f2664d8805905cae3009c08fe81b2e6cb85c43e9a61",
+              "storedGeometrySha256": "3a6eb65826a7432447a2b4afd659fc429d85c8a614cddd81c961012dde481715",
+              "storedGeometryBytes": 8224453,
+              "expandedGeometryBytes": 38575296,
+              "binaryCompression": "gzip",
+              "mode": "manufacturer-native-board-plus-photo-qualified-case-and-stock-port-reconstruction",
+              "partCount": 61,
+              "triangleCount": 535768,
+              "geometryBoundsMm": [
+                [
+                  -16.20567512512207,
+                  -29.584501266479492,
+                  -5.9862775802612305
+                ],
+                [
+                  16.194324493408203,
+                  30.017431259155273,
+                  6.0137224197387695
+                ]
+              ],
+              "exportPassed": true,
+              "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
+              "runtimeValidation": false,
+              "finiteCoordinates": true,
+              "finiteBounds": true,
+              "partByteRangesCoverBinaryExactly": true,
+              "maxStoredNormalLengthError": 5.960464477539063e-8,
+              "historicalBuildChecks": [
+                {
+                  "fileSha256": "e1af81b3dded953ee32facacb0af29a211743ed876a9cd278d80f9908ddec7b0",
+                  "record": {
+                    "productId": "lilygo-t-display-s3-amoled-plus",
+                    "modelSha256": "96edb03a3f640f510292292c59eef693ff19f5cdda047d8f1a1029f38202a4be",
+                    "geometrySha256": "ea180d000d986762421fe36b54e5cf43ba3df3a0195ef1df47927b86a2f18b01",
+                    "storedGeometrySha256": "ea180d000d986762421fe36b54e5cf43ba3df3a0195ef1df47927b86a2f18b01",
+                    "storedGeometryBytes": 41760,
+                    "expandedGeometryBytes": 41760,
+                    "binaryCompression": "none",
+                    "mode": "photo-derived",
+                    "partCount": 3,
+                    "triangleCount": 580,
+                    "maxFloat32ExportErrorMm": 0.0000019010931069374237,
+                    "geometryBoundsMm": [
+                      [
+                        -16.436420440673828,
+                        -40,
+                        -1.9723705053329468
+                      ],
+                      [
+                        46.08567428588867,
+                        30,
+                        1.9723705053329468
+                      ]
+                    ],
+                    "exportPassed": true,
+                    "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
+                    "runtimeValidation": false
+                  }
+                }
+              ],
+              "currentCheckScope": "Exact frozen final20 model/binary bytes, finite vertices/normals, part ranges/bounds only; no new export-precision, manufacturing, optical/electrical or firmware claim.",
+              "rebindEvidence": {
+                "basis": "read-only frozen19→20 final actual asset recalculation",
+                "beforeMainCommit": "507eaff0abb22a9c450703c942b023629214e49a",
+                "reboundAt": "2026-12-01T21:22:13.174394Z",
+                "oldFloat32ErrorHistoricalOnly": true
+              }
+            }
+          }
+        ],
+        "currentCheckScope": "Exact private Plus20+bias model and renderer-factory bytes. Only4native part.material polygonOffset fields added; stored/expanded geometry, source coordinates/normals/ranges/bounds/anchors/carriers/inspection are unchanged and independently rechecked. Original export-precision limits, physical/mating/optical/firmware unknowns remain.",
+        "rebindEvidence": {
+          "basis": "private Plus20 knowledge/buildcheck after→after, four coplanar material opts only",
+          "reboundAt": "2026-12-01T21:55:30Z",
+          "sourceSnapshot": {
+            "knowledgeSha256": "69e5c456c8dfb5ab961252b35e615a8f2337f9b48123971c8efb1c8b0b726eb1",
+            "buildCheckSha256": "28ad652a11bda488243ccae8a976f0b04c6242177c44d4357eadda13b4547d7c",
+            "modelSha256": "bb1984ca0aac8555bba575c1a679bcfcbf5e98e9cd24a277054ac3aa3c8ca5f1",
+            "rendererFactorySha256": "adf53a846bf7980ed9c9e0f81ff9caa7f4ef4cb4ab9f7b7259b390b96a6a293b",
+            "originalCoplanarNegativeSha256": "f37eadd0c05be0d406c5306ab836f0a1ad5f60ec7a28044c6fc09479080f6664"
+          },
+          "projectEvidence": {
+            "kind": "project-derived-local-evidence-not-http-fetch",
+            "codeCommit": "4622791d97632a27669e03e0d666aed4aa3182d1",
+            "evidenceCommit": "ea8ba81e8b6880f489b0993fd6adb4767784ddc1",
+            "status": "private candidate, not adopted",
+            "files": [
+              {
+                "path": "docs/platform/evidence/native-surface-bias-20261202/manifest.json",
+                "sha256": "4ee5552a63f567e1605b30e6dbcb3ebf133685ddbbc8d831d326cfe13d6ff2c3"
+              },
+              {
+                "path": "docs/platform/evidence/native-surface-bias-20261202/source-bound-after.json",
+                "sha256": "779f4e8e7e990794ccb2a389404bd77a2a0bc277f70a2a7c57d0dfe551f3b676"
+              },
+              {
+                "path": "docs/platform/evidence/native-surface-bias-20261202/validation.json",
+                "sha256": "3efc86d92ddcd25e6c26812071a181eb2ef8abd17dc4c4add3a0308f29780e83"
+              },
+              {
+                "path": "docs/platform/evidence/native-surface-bias-20261202/gpu-analysis.json",
+                "sha256": "55e0a18cf20f82621fba4c1fcaf80ee5ff710a7eb94f17e2326de0385f7c2622"
+              },
+              {
+                "path": "docs/platform/evidence/native-surface-bias-20261202/gpu-default-equivalence.json",
+                "sha256": "3982c2ec09932453b81df49489ddcdb81da1e7609be4e174bfd752e3f4f62c1f"
+              },
+              {
+                "path": "docs/platform/evidence/native-surface-bias-20261202/lily-full-regression-equivalence.json",
+                "sha256": "bd93b21ed23a501278a9f75ff272bb579f1427f4e37686268b89087737512078"
+              },
+              {
+                "path": "docs/platform/evidence/native-surface-bias-20261202/source20-coplanar-negative.json",
+                "sha256": "f37eadd0c05be0d406c5306ab836f0a1ad5f60ec7a28044c6fc09479080f6664"
+              }
+            ]
+          },
+          "oldFloat32ErrorHistoricalOnly": true,
+          "rawSourceGeometryUnchanged": true,
+          "noNewFetchedSource": true
+        },
+        "rendererFactorySha256": "0aba5ebdcb3c6883e5786bfd722b4940e60c8ecdd09ef0c2b053166791b3b6a5",
+        "rendererFactoryCodeCommit": "4622791d97632a27669e03e0d666aed4aa3182d1",
+        "visualMaterialCheck": {
+          "issueStatus": "superseded by measured private bias candidate; original negative retained",
+          "currentModelSha256": "a0a7c210441edca0aae62508822c53cd712c86a24ec2e593a710c4cb93538c78",
+          "rendererFactorySha256": "0aba5ebdcb3c6883e5786bfd722b4940e60c8ecdd09ef0c2b053166791b3b6a5",
+          "realPairedFrames": 30,
+          "holeTopologyAndInteractionUnchanged": true,
+          "defaultRasterChangedPixels": 0,
+          "residualLimitations": "仅证固定ANGLE Metal/WebGL2、24bit深度与所测视角；金色覆盖阈值是共面归属稳定性的代理，仍余5/4边缘变动，不保证所有GPU/姿态无闪烁。光学校准、玻璃/胶层/AA注册、物理铜厚、孔/触点制造公差、针序与插合仍未知；raster bias不移动真实几何或改变射线交互。"
+        }
+      }
+    }
+  ],
+  "currentCheckScope": "Current composed source binding only: exact model a0a7, factory e424 and SceneView af949. Geometry numerics are rechecked from unchanged stored3a6/expanded1d223 bytes. Complete prior6058 buildcheck and its0aba30-frame GPU result remain historical. Existing initial e424 UI proof used cb3 SceneView; final af949/HUD full GPU acceptance remains pending. No manufacturing, mating, optical, electrical or runtime promotion.",
+  "rebindEvidence": {
+    "basis": "project-derived-composition-source-binding-not-new-gpu-or-http-fetch",
+    "reboundAt": "2026-12-02T00:14:15Z",
+    "priorBuildCheckSha256": "60582003f465d3e049926e85dde38a679dfe6260f4348de8b7f311e11409151b",
+    "priorKnowledgeSha256": "b3be5b8d22bfe65c7f852cd1a7ea36bbe3338c0a0cd79f7b02dde1c1fb79ee14",
+    "priorRebindEvidence": {
+      "basis": "private Plus20 knowledge/buildcheck after→after, four coplanar material opts only",
+      "reboundAt": "2026-12-01T21:55:30Z",
+      "sourceSnapshot": {
+        "knowledgeSha256": "69e5c456c8dfb5ab961252b35e615a8f2337f9b48123971c8efb1c8b0b726eb1",
+        "buildCheckSha256": "28ad652a11bda488243ccae8a976f0b04c6242177c44d4357eadda13b4547d7c",
+        "modelSha256": "bb1984ca0aac8555bba575c1a679bcfcbf5e98e9cd24a277054ac3aa3c8ca5f1",
+        "rendererFactorySha256": "adf53a846bf7980ed9c9e0f81ff9caa7f4ef4cb4ab9f7b7259b390b96a6a293b",
+        "originalCoplanarNegativeSha256": "f37eadd0c05be0d406c5306ab836f0a1ad5f60ec7a28044c6fc09479080f6664"
+      },
+      "projectEvidence": {
+        "kind": "project-derived-local-evidence-not-http-fetch",
+        "codeCommit": "4622791d97632a27669e03e0d666aed4aa3182d1",
+        "evidenceCommit": "ea8ba81e8b6880f489b0993fd6adb4767784ddc1",
+        "status": "private candidate, not adopted",
+        "files": [
+          {
+            "path": "docs/platform/evidence/native-surface-bias-20261202/manifest.json",
+            "sha256": "4ee5552a63f567e1605b30e6dbcb3ebf133685ddbbc8d831d326cfe13d6ff2c3"
+          },
+          {
+            "path": "docs/platform/evidence/native-surface-bias-20261202/source-bound-after.json",
+            "sha256": "779f4e8e7e990794ccb2a389404bd77a2a0bc277f70a2a7c57d0dfe551f3b676"
+          },
+          {
+            "path": "docs/platform/evidence/native-surface-bias-20261202/validation.json",
+            "sha256": "3efc86d92ddcd25e6c26812071a181eb2ef8abd17dc4c4add3a0308f29780e83"
+          },
+          {
+            "path": "docs/platform/evidence/native-surface-bias-20261202/gpu-analysis.json",
+            "sha256": "55e0a18cf20f82621fba4c1fcaf80ee5ff710a7eb94f17e2326de0385f7c2622"
+          },
+          {
+            "path": "docs/platform/evidence/native-surface-bias-20261202/gpu-default-equivalence.json",
+            "sha256": "3982c2ec09932453b81df49489ddcdb81da1e7609be4e174bfd752e3f4f62c1f"
+          },
+          {
+            "path": "docs/platform/evidence/native-surface-bias-20261202/lily-full-regression-equivalence.json",
+            "sha256": "bd93b21ed23a501278a9f75ff272bb579f1427f4e37686268b89087737512078"
+          },
+          {
+            "path": "docs/platform/evidence/native-surface-bias-20261202/source20-coplanar-negative.json",
+            "sha256": "f37eadd0c05be0d406c5306ab836f0a1ad5f60ec7a28044c6fc09479080f6664"
+          }
+        ]
+      },
+      "oldFloat32ErrorHistoricalOnly": true,
+      "rawSourceGeometryUnchanged": true,
+      "noNewFetchedSource": true
+    },
+    "current": {
+      "status": "source-bound-current-composition-gpu-pending",
+      "modelSha256": "a0a7c210441edca0aae62508822c53cd712c86a24ec2e593a710c4cb93538c78",
+      "rendererFactorySha256": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036",
+      "sceneViewSha256": "af949f2cfb2151c1be05c586cbfa210a1f6d0adfc7a10096feebe8306253a917",
+      "rendererFactoryCodeCommit": null,
+      "codeRevisionScope": "Exact source snapshot hashes; combined source is not assigned a fabricated Git commit.",
+      "prior": {
+        "knowledgeSha256": "b3be5b8d22bfe65c7f852cd1a7ea36bbe3338c0a0cd79f7b02dde1c1fb79ee14",
+        "buildCheckSha256": "60582003f465d3e049926e85dde38a679dfe6260f4348de8b7f311e11409151b",
+        "rendererFactoryBinding": {
+          "modelSha256": "a0a7c210441edca0aae62508822c53cd712c86a24ec2e593a710c4cb93538c78",
+          "rendererFactorySha256": "0aba5ebdcb3c6883e5786bfd722b4940e60c8ecdd09ef0c2b053166791b3b6a5",
+          "codeCommit": "4622791d97632a27669e03e0d666aed4aa3182d1",
+          "scope": "standalone private Plus20+bias after; not combined optics/contact or central release",
+          "supersedes": {
+            "knowledgeSha256": "69e5c456c8dfb5ab961252b35e615a8f2337f9b48123971c8efb1c8b0b726eb1",
+            "buildCheckSha256": "28ad652a11bda488243ccae8a976f0b04c6242177c44d4357eadda13b4547d7c",
+            "modelSha256": "bb1984ca0aac8555bba575c1a679bcfcbf5e98e9cd24a277054ac3aa3c8ca5f1",
+            "rendererFactorySha256": "adf53a846bf7980ed9c9e0f81ff9caa7f4ef4cb4ab9f7b7259b390b96a6a293b",
+            "originalCoplanarNegativeSha256": "f37eadd0c05be0d406c5306ab836f0a1ad5f60ec7a28044c6fc09479080f6664"
+          },
+          "projectEvidence": {
+            "kind": "project-derived-local-evidence-not-http-fetch",
+            "codeCommit": "4622791d97632a27669e03e0d666aed4aa3182d1",
+            "evidenceCommit": "ea8ba81e8b6880f489b0993fd6adb4767784ddc1",
+            "status": "private candidate, not adopted",
+            "files": [
+              {
+                "path": "docs/platform/evidence/native-surface-bias-20261202/manifest.json",
+                "sha256": "4ee5552a63f567e1605b30e6dbcb3ebf133685ddbbc8d831d326cfe13d6ff2c3"
+              },
+              {
+                "path": "docs/platform/evidence/native-surface-bias-20261202/source-bound-after.json",
+                "sha256": "779f4e8e7e990794ccb2a389404bd77a2a0bc277f70a2a7c57d0dfe551f3b676"
+              },
+              {
+                "path": "docs/platform/evidence/native-surface-bias-20261202/validation.json",
+                "sha256": "3efc86d92ddcd25e6c26812071a181eb2ef8abd17dc4c4add3a0308f29780e83"
+              },
+              {
+                "path": "docs/platform/evidence/native-surface-bias-20261202/gpu-analysis.json",
+                "sha256": "55e0a18cf20f82621fba4c1fcaf80ee5ff710a7eb94f17e2326de0385f7c2622"
+              },
+              {
+                "path": "docs/platform/evidence/native-surface-bias-20261202/gpu-default-equivalence.json",
+                "sha256": "3982c2ec09932453b81df49489ddcdb81da1e7609be4e174bfd752e3f4f62c1f"
+              },
+              {
+                "path": "docs/platform/evidence/native-surface-bias-20261202/lily-full-regression-equivalence.json",
+                "sha256": "bd93b21ed23a501278a9f75ff272bb579f1427f4e37686268b89087737512078"
+              },
+              {
+                "path": "docs/platform/evidence/native-surface-bias-20261202/source20-coplanar-negative.json",
+                "sha256": "f37eadd0c05be0d406c5306ab836f0a1ad5f60ec7a28044c6fc09479080f6664"
+              }
+            ]
+          }
+        }
+      },
+      "projectEvidence": {
+        "kind": "project-derived-local-composition-not-http-fetch",
+        "status": "private after-to-after candidate; not release acceptance",
+        "sourceSnapshot": [
+          {
+            "path": "web/platform/assets/lilygo-t-display-s3-amoled-plus/model.json",
+            "bytes": 117873,
+            "sha256": "a0a7c210441edca0aae62508822c53cd712c86a24ec2e593a710c4cb93538c78"
+          },
+          {
+            "path": "web/platform/manufacturer-model.js",
+            "bytes": 41647,
+            "sha256": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036"
+          },
+          {
+            "path": "web/platform/scene-view.js",
+            "bytes": 62570,
+            "sha256": "af949f2cfb2151c1be05c586cbfa210a1f6d0adfc7a10096feebe8306253a917"
+          }
+        ],
+        "limitedUiProof": {
+          "path": "inputs/limited-ui-proof.json",
+          "sha256": "faf54520c80e5ace7c10ccef926428540fbacef692d2ccaed7af303c7e9341a9"
+        },
+        "newHttpFetches": 0,
+        "newGpuRuns": 0
+      },
+      "geometryStoredSha256": "3a6eb65826a7432447a2b4afd659fc429d85c8a614cddd81c961012dde481715",
+      "geometryExpandedSha256": "1d223ffc046e4f87fd5e4f2664d8805905cae3009c08fe81b2e6cb85c43e9a61",
+      "gpuEvidenceScope": {
+        "historicalStandaloneFactorySha256": "0aba5ebdcb3c6883e5786bfd722b4940e60c8ecdd09ef0c2b053166791b3b6a5",
+        "historicalStandalonePairedFrames": 30,
+        "historicalStandaloneResultNotResigned": true,
+        "initialCombinedFactorySha256": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036",
+        "initialCombinedSceneViewSha256": "cb3cd560b2cf2fcaa1f7e7eccc3a65d25b2263ba7b8830a3f76eff5dfded3619",
+        "plusOpaqueSamples": 25,
+        "optedCopperParts": 4,
+        "nativeAndCopperDrillsOpen": 32,
+        "sourcePartsVisible": 61,
+        "finalSceneViewSha256": "af949f2cfb2151c1be05c586cbfa210a1f6d0adfc7a10096feebe8306253a917",
+        "finalSceneGpuAcceptance": "PENDING",
+        "finalHudGpuAcceptance": "PENDING"
+      },
+      "limitations": "Current e424 factory and af949 SceneView binding is a source snapshot, not a fresh full GPU acceptance. The old 0aba paired30-frame material result remains historical. Existing limited initial e424 UI proof used a different cb3 SceneView and supports only its measured Plus25 AA samples,4 opted copper parts and32 drills. Manufacturing dimensions, optical stack, hole/mating tolerances, pin1/electrical and firmware/runtime permissions remain unchanged or unknown."
+    }
+  },
+  "rendererFactorySha256": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036",
+  "rendererFactoryCodeCommit": null,
+  "visualMaterialCheck": {
+    "issueStatus": "superseded by measured private bias candidate; original negative retained",
+    "currentModelSha256": "a0a7c210441edca0aae62508822c53cd712c86a24ec2e593a710c4cb93538c78",
+    "rendererFactorySha256": "0aba5ebdcb3c6883e5786bfd722b4940e60c8ecdd09ef0c2b053166791b3b6a5",
+    "realPairedFrames": 30,
+    "holeTopologyAndInteractionUnchanged": true,
+    "defaultRasterChangedPixels": 0,
+    "residualLimitations": "仅证固定ANGLE Metal/WebGL2、24bit深度与所测视角；金色覆盖阈值是共面归属稳定性的代理，仍余5/4边缘变动，不保证所有GPU/姿态无闪烁。光学校准、玻璃/胶层/AA注册、物理铜厚、孔/触点制造公差、针序与插合仍未知；raster bias不移动真实几何或改变射线交互。"
+  },
+  "currentRendererBinding": {
+    "status": "source-bound-current-composition-gpu-pending",
+    "modelSha256": "a0a7c210441edca0aae62508822c53cd712c86a24ec2e593a710c4cb93538c78",
+    "rendererFactorySha256": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036",
+    "sceneViewSha256": "af949f2cfb2151c1be05c586cbfa210a1f6d0adfc7a10096feebe8306253a917",
+    "rendererFactoryCodeCommit": null,
+    "codeRevisionScope": "Exact source snapshot hashes; combined source is not assigned a fabricated Git commit.",
+    "prior": {
+      "knowledgeSha256": "b3be5b8d22bfe65c7f852cd1a7ea36bbe3338c0a0cd79f7b02dde1c1fb79ee14",
+      "buildCheckSha256": "60582003f465d3e049926e85dde38a679dfe6260f4348de8b7f311e11409151b",
+      "rendererFactoryBinding": {
+        "modelSha256": "a0a7c210441edca0aae62508822c53cd712c86a24ec2e593a710c4cb93538c78",
+        "rendererFactorySha256": "0aba5ebdcb3c6883e5786bfd722b4940e60c8ecdd09ef0c2b053166791b3b6a5",
+        "codeCommit": "4622791d97632a27669e03e0d666aed4aa3182d1",
+        "scope": "standalone private Plus20+bias after; not combined optics/contact or central release",
+        "supersedes": {
+          "knowledgeSha256": "69e5c456c8dfb5ab961252b35e615a8f2337f9b48123971c8efb1c8b0b726eb1",
+          "buildCheckSha256": "28ad652a11bda488243ccae8a976f0b04c6242177c44d4357eadda13b4547d7c",
+          "modelSha256": "bb1984ca0aac8555bba575c1a679bcfcbf5e98e9cd24a277054ac3aa3c8ca5f1",
+          "rendererFactorySha256": "adf53a846bf7980ed9c9e0f81ff9caa7f4ef4cb4ab9f7b7259b390b96a6a293b",
+          "originalCoplanarNegativeSha256": "f37eadd0c05be0d406c5306ab836f0a1ad5f60ec7a28044c6fc09479080f6664"
+        },
+        "projectEvidence": {
+          "kind": "project-derived-local-evidence-not-http-fetch",
+          "codeCommit": "4622791d97632a27669e03e0d666aed4aa3182d1",
+          "evidenceCommit": "ea8ba81e8b6880f489b0993fd6adb4767784ddc1",
+          "status": "private candidate, not adopted",
+          "files": [
+            {
+              "path": "docs/platform/evidence/native-surface-bias-20261202/manifest.json",
+              "sha256": "4ee5552a63f567e1605b30e6dbcb3ebf133685ddbbc8d831d326cfe13d6ff2c3"
+            },
+            {
+              "path": "docs/platform/evidence/native-surface-bias-20261202/source-bound-after.json",
+              "sha256": "779f4e8e7e990794ccb2a389404bd77a2a0bc277f70a2a7c57d0dfe551f3b676"
+            },
+            {
+              "path": "docs/platform/evidence/native-surface-bias-20261202/validation.json",
+              "sha256": "3efc86d92ddcd25e6c26812071a181eb2ef8abd17dc4c4add3a0308f29780e83"
+            },
+            {
+              "path": "docs/platform/evidence/native-surface-bias-20261202/gpu-analysis.json",
+              "sha256": "55e0a18cf20f82621fba4c1fcaf80ee5ff710a7eb94f17e2326de0385f7c2622"
+            },
+            {
+              "path": "docs/platform/evidence/native-surface-bias-20261202/gpu-default-equivalence.json",
+              "sha256": "3982c2ec09932453b81df49489ddcdb81da1e7609be4e174bfd752e3f4f62c1f"
+            },
+            {
+              "path": "docs/platform/evidence/native-surface-bias-20261202/lily-full-regression-equivalence.json",
+              "sha256": "bd93b21ed23a501278a9f75ff272bb579f1427f4e37686268b89087737512078"
+            },
+            {
+              "path": "docs/platform/evidence/native-surface-bias-20261202/source20-coplanar-negative.json",
+              "sha256": "f37eadd0c05be0d406c5306ab836f0a1ad5f60ec7a28044c6fc09479080f6664"
+            }
+          ]
+        }
+      }
+    },
+    "projectEvidence": {
+      "kind": "project-derived-local-composition-not-http-fetch",
+      "status": "private after-to-after candidate; not release acceptance",
+      "sourceSnapshot": [
+        {
+          "path": "web/platform/assets/lilygo-t-display-s3-amoled-plus/model.json",
+          "bytes": 117873,
+          "sha256": "a0a7c210441edca0aae62508822c53cd712c86a24ec2e593a710c4cb93538c78"
+        },
+        {
+          "path": "web/platform/manufacturer-model.js",
+          "bytes": 41647,
+          "sha256": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036"
+        },
+        {
+          "path": "web/platform/scene-view.js",
+          "bytes": 62570,
+          "sha256": "af949f2cfb2151c1be05c586cbfa210a1f6d0adfc7a10096feebe8306253a917"
+        }
+      ],
+      "limitedUiProof": {
+        "path": "inputs/limited-ui-proof.json",
+        "sha256": "faf54520c80e5ace7c10ccef926428540fbacef692d2ccaed7af303c7e9341a9"
+      },
+      "newHttpFetches": 0,
+      "newGpuRuns": 0
+    },
+    "geometryStoredSha256": "3a6eb65826a7432447a2b4afd659fc429d85c8a614cddd81c961012dde481715",
+    "geometryExpandedSha256": "1d223ffc046e4f87fd5e4f2664d8805905cae3009c08fe81b2e6cb85c43e9a61",
+    "gpuEvidenceScope": {
+      "historicalStandaloneFactorySha256": "0aba5ebdcb3c6883e5786bfd722b4940e60c8ecdd09ef0c2b053166791b3b6a5",
+      "historicalStandalonePairedFrames": 30,
+      "historicalStandaloneResultNotResigned": true,
+      "initialCombinedFactorySha256": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036",
+      "initialCombinedSceneViewSha256": "cb3cd560b2cf2fcaa1f7e7eccc3a65d25b2263ba7b8830a3f76eff5dfded3619",
+      "plusOpaqueSamples": 25,
+      "optedCopperParts": 4,
+      "nativeAndCopperDrillsOpen": 32,
+      "sourcePartsVisible": 61,
+      "finalSceneViewSha256": "af949f2cfb2151c1be05c586cbfa210a1f6d0adfc7a10096feebe8306253a917",
+      "finalSceneGpuAcceptance": "PENDING",
+      "finalHudGpuAcceptance": "PENDING"
+    },
+    "limitations": "Current e424 factory and af949 SceneView binding is a source snapshot, not a fresh full GPU acceptance. The old 0aba paired30-frame material result remains historical. Existing limited initial e424 UI proof used a different cb3 SceneView and supports only its measured Plus25 AA samples,4 opted copper parts and32 drills. Manufacturing dimensions, optical stack, hole/mating tolerances, pin1/electrical and firmware/runtime permissions remain unchanged or unknown."
+  },
+  "visualMaterialCheckScope": "Historical exact0aba standalone GPU record retained verbatim; not a currente424/af949 fullGPU result."
 }

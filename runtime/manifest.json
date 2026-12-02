@@ -2697,33 +2697,68 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3-amoled-plus/build-check.json",
-      "sha256": "e1af81b3dded953ee32facacb0af29a211743ed876a9cd278d80f9908ddec7b0",
-      "bytes": 864,
+      "sha256": "804ef1184600a534fa46081d2350c536f0df93bd69ea67aa7236d6302218cf55",
+      "bytes": 32997,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-display-s3-amoled-plus/build-check.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "e1af81b3dded953ee32facacb0af29a211743ed876a9cd278d80f9908ddec7b0",
+        "bytes": 864,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
-      "path": "web/platform/assets/lilygo-t-display-s3-amoled-plus/geometry.bin",
-      "sha256": "ea180d000d986762421fe36b54e5cf43ba3df3a0195ef1df47927b86a2f18b01",
-      "bytes": 41760,
+      "path": "web/platform/assets/lilygo-t-display-s3-amoled-plus/geometry.bin.gz",
+      "addedAfterImport": true,
+      "sha256": "3a6eb65826a7432447a2b4afd659fc429d85c8a614cddd81c961012dde481715",
+      "bytes": 8224453,
       "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
       "storage": {
         "module": "lilygo-runtime",
-        "path": "objects/ea/ea180d000d986762421fe36b54e5cf43ba3df3a0195ef1df47927b86a2f18b01.bin"
+        "path": "objects/3a/3a6eb65826a7432447a2b4afd659fc429d85c8a614cddd81c961012dde481715.bin.gz"
       }
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3-amoled-plus/model.json",
-      "sha256": "96edb03a3f640f510292292c59eef693ff19f5cdda047d8f1a1029f38202a4be",
-      "bytes": 18079,
+      "sha256": "a0a7c210441edca0aae62508822c53cd712c86a24ec2e593a710c4cb93538c78",
+      "bytes": 117873,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t-display-s3-amoled-plus/model.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "96edb03a3f640f510292292c59eef693ff19f5cdda047d8f1a1029f38202a4be",
+        "bytes": 18079,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3-amoled-plus/reference-0.png",
@@ -8736,23 +8771,102 @@
       }
     },
     {
-      "path": "web/platform/assets/lilygo-ttgo-t-display/geometry.bin",
-      "sha256": "8172b33dfeaa2fc25e072831519924d336a265b1132fa1af4a8edc3db72467ea",
-      "bytes": 20972376,
+      "path": "web/platform/assets/lilygo-ttgo-t-display/build-check.json",
+      "addedAfterImport": true,
+      "sha256": "722fa34e8945f31e6ec4d89a86b4a2332b3bd6a835237f0b49e8cfe9c3c33fdb",
+      "bytes": 4579,
       "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
       "storage": {
         "module": "lilygo-runtime",
-        "path": "objects/81/8172b33dfeaa2fc25e072831519924d336a265b1132fa1af4a8edc3db72467ea.bin"
+        "path": "models/lilygo-ttgo-t-display/build-check.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-ttgo-t-display/geometry.bin.gz",
+      "addedAfterImport": true,
+      "sha256": "88c14692bf3227f220dbf81b4a742f296e76e8625991a910e3eec0714d2e6c9d",
+      "bytes": 4162766,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/88/88c14692bf3227f220dbf81b4a742f296e76e8625991a910e3eec0714d2e6c9d.bin.gz"
       }
     },
     {
       "path": "web/platform/assets/lilygo-ttgo-t-display/model.json",
-      "sha256": "c00cc7d24b15d7e9e45d31fd41e3ff3d5a65a4f182209ff3bc2bb172b22ee29c",
-      "bytes": 17923,
+      "sha256": "e4e82668242cc4054b6d29bcd06ea4d07e6bec5e25e54fc02efa21b4e390be29",
+      "bytes": 82163,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-ttgo-t-display/model.json"
+      },
+      "migrationSource": {
+        "sha256": "c00cc7d24b15d7e9e45d31fd41e3ff3d5a65a4f182209ff3bc2bb172b22ee29c",
+        "bytes": 17923,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/lilygo-ttgo-t-display/observed-front-silk.svg",
+      "addedAfterImport": true,
+      "sha256": "41db9b109d7d6fd9c6802d12791df30de395229e5f3ccb3b11e9c35c8588b6a1",
+      "bytes": 4339,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "models/lilygo-ttgo-t-display/observed-front-silk.svg"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-ttgo-t-display/reference-current-product.jpg",
+      "addedAfterImport": true,
+      "sha256": "c606360820de110c4e2775cb4c486846516607a50498f2ffedc860d19cd447f8",
+      "bytes": 110590,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/c6/c606360820de110c4e2775cb4c486846516607a50498f2ffedc860d19cd447f8.jpg"
       }
     },
     {
@@ -9260,13 +9374,26 @@
     },
     {
       "path": "web/platform/knowledge/lilygo-t-display-s3-amoled-plus.json",
-      "sha256": "a9fc6680cf570bb17cc70c2ce29fdf240e961127a341f31cfb1f3d237c7bb3c7",
-      "bytes": 24709,
+      "sha256": "cb3c89b6ed8765eb6c919d264ab893adc58e879c5bcd62492f9aa038ee96229b",
+      "bytes": 57158,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "knowledge/lilygo-t-display-s3-amoled-plus.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "a9fc6680cf570bb17cc70c2ce29fdf240e961127a341f31cfb1f3d237c7bb3c7",
+        "bytes": 24709,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/lilygo-t-display-s3-amoled.json",
@@ -10225,13 +10352,26 @@
     },
     {
       "path": "web/platform/knowledge/lilygo-ttgo-t-display.json",
-      "sha256": "5b5cc565789f41df415fb162d98946c02caac76571aa2b810baa8a9035a643e1",
-      "bytes": 14445,
+      "sha256": "4c263bd3ae0d88b34fd7e0dbf86056f7777e857cd00023ee3a3ef58b6f25ca0f",
+      "bytes": 35043,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
         "path": "knowledge/lilygo-ttgo-t-display.json"
-      }
+      },
+      "migrationSource": {
+        "sha256": "5b5cc565789f41df415fb162d98946c02caac76571aa2b810baa8a9035a643e1",
+        "bytes": 14445,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round06-six-brand-source-model-port-knowledge-repair",
+          "baselineCoreCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+          "receipt": "docs/platform/evidence/ports-round06-20261202/adoption.json",
+          "scope": "Source-backed bounded visible model, screen contact and mouth frame repair; estimated/closed/internal unknowns retained; no added electrical or guest execution claim"
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/lilygo-watch-keyboard-c3-v1-0.json",
@@ -10438,8 +10578,8 @@
     },
     {
       "path": "controllers/lilygo-t-display-amoled-lite/index.json",
-      "sha256": "f6671672f30bdb2a306e6bec2ef5cb1fa624764d2a5ae467ccdb3d812bf310ed",
-      "bytes": 1394
+      "sha256": "0f4a57911b478dff76b89a640c9be5c73463679f7805a5c9bbe79edd646def8a",
+      "bytes": 3826
     },
     {
       "path": "controllers/lilygo-t-display-bar/index.json",

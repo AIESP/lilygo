@@ -9,7 +9,7 @@
     "official-repo",
     "official-docs"
   ],
-  "updatedAt": "2026-11-22T09:33:51Z",
+  "updatedAt": "2026-12-01T23:33:53.170036Z",
   "hardwareRevision": "V18 pin mapping; 4MB variant",
   "identity": {
     "manufacturer": "LILYGO",
@@ -192,6 +192,168 @@
         "official-store-shopify-1"
       ],
       "notes": "官方硬件版次日期优先；上架时间只是代用排序依据，不宣称零售首发日期。"
+    },
+    {
+      "id": "derived-model-stage21-binding",
+      "label": "TTGO T-Display 原生与派生资产绑定",
+      "value": {
+        "modelSha256": "dd8b312a68cb1d1d2afbe8271f1675f1a25f08794759b6923f83299a10863e44",
+        "modelBytes": 81995,
+        "stage21TarSha256": "6e223f0d3b7e20ec02b212cf8b0fc30e425b83d68e2c66e01e406861230986e3",
+        "stage21PlanSha256": "3105c822e96fb92d9a55b47ca647d7c2a393e4e52e3acb022669e53123b36c68",
+        "sourceToolsCommit": "230f2a8a6578be14ce97034117743f3cfcbb4d8e",
+        "storedBinary": "geometry.bin.gz",
+        "storedBinarySha256": "88c14692bf3227f220dbf81b4a742f296e76e8625991a910e3eec0714d2e6c9d",
+        "expandedBinarySha256": "8550d4feefd5470647c9fed3c634679be6e4fbc98464622de20a013d32e1372a",
+        "partCount": 42,
+        "triangleCount": 278065,
+        "sourceNativeEntities": 725,
+        "optionalHeaderSourcePiecesNotFitted": 384,
+        "sourceEmptyEntities": 4,
+        "sourceNativeGeometrySurvivorsExact": true,
+        "nativePlaceholderReferencesRebuilt": [
+          582,
+          583,
+          584,
+          585,
+          586,
+          587,
+          588,
+          589,
+          590,
+          591,
+          592,
+          652,
+          665,
+          694,
+          695,
+          702
+        ],
+        "currentProductionRevisionOrActualDieCertified": false
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "source-c693279643b8",
+        "ttgo-display-store-gallery-0",
+        "ttgo-display-uart-package-reference"
+      ],
+      "method": "从固定21 tar独立重算model/压缩和展开几何SHA、有限值、部件连续范围/包围盒及计数。725实体全量源审计，源开放拓扑与401退化/近退化导出三角独立保留；默认裸板不加384可选已焊排针源件。16原生占位引用显式按本型号照片重建，其余有效原生三角Counter逐字节一致。",
+      "notes": "原CAD、原下载身份和现有assets不变，派生模型SHA不替换厂家来源。当前图LILYGO/24端QFN与历史TTGO/SOP10占位不同；原理图CP2014与商店CH9102差异保留，不推断所有当前量产版。未认证隐藏线路/焊接/内部器件。"
+    },
+    {
+      "id": "derived-visual-carriers-stage21",
+      "label": "裸板实际口沿、焊孔与内部软带视觉载体",
+      "value": {
+        "anchorIds": [
+          "usb-c",
+          "battery-1-25-2p",
+          "gpio-pad-row-low-x-12p",
+          "gpio-pad-row-high-x-12p",
+          "i2c-header",
+          "lcd-flex-carrier-internal"
+        ],
+        "anchorCount": 6,
+        "externalCatalogLocationDescriptors": 5,
+        "distinctExternalGeometryCarriers": 4,
+        "internalFlexCarrierLocations": 1,
+        "bareNativePthHoles": 24,
+        "allAllowConnections": false,
+        "physicalRegistryPromotions": 0,
+        "finiteFrames": 72,
+        "actualCarrierMappings": 24,
+        "sourceOnlyFalseClearCount": 0,
+        "insertionPin1MatingOrFirmwareCertified": false
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-pinmap",
+        "ttgo-display-schematic-fixed",
+        "ttgo-display-readme-fixed",
+        "ttgo-display-store-gallery-0",
+        "ttgo-display-store-gallery-2"
+      ],
+      "method": "USB源721面308口沿和电池538前柱11/17独立定位；26柱面按PCB分缝去重为24真实孔，两排12P铜面落在真实PCB前后表面。I2C只共享高源X行实际第三/四孔GPIO21/22，不新增虚构I2C插座。内部LCD只绑定照片重建软带载体位置，未知插入轴省略normal/tangent。72真实有限画幅与24实际消费/旋转展开复位、48孔正反面见证绑定21最终资产。",
+      "notes": "USB口沿是开C形带接缝，以凸包余域作视觉点，不认证闭环/插合基准；703/717位置重合但法向相反的互补面保留。电池系列源库MOLEX1.25与商店GH1.25资料差异保留，不认证针1/极性/精密插合。6锚点并非6个独立外部插座；全部仅视觉，不增加USB/SD/电气路由或固件能力。两Cu parts/24pads与PCB真实共面，近景Z-fighting风险待独立通用bias，不声称已修。"
+    },
+    {
+      "id": "derived-display-bearing-stage21",
+      "label": "真实玻璃、承载与照片可见零件重建",
+      "value": {
+        "estimatedAaSizeMm": [
+          14.2,
+          25.24
+        ],
+        "livePositionMm": [
+          0.9031119346618652,
+          -0.07418441772460938,
+          1.3524985313415527
+        ],
+        "glassThicknessEstimateMm": 0.25,
+        "glassThicknessUncertaintyMm": 0.1,
+        "carrierRemovedInternalVolumeMm3": 8.109840829445488,
+        "minimumRemainingCarrierWebMm": 0.039998400835138614,
+        "sourceLcdCandidatePairsClear": 19,
+        "derivedSolidPairsClear": 190,
+        "screenAaWitnesses": 25,
+        "edgeWitnesses": 128,
+        "glassContacts": 2,
+        "nativePcbBearings": 5,
+        "rigidPoses": 4,
+        "photoHeldOutCentres": 20,
+        "photoHeldOutMaxPx": 0.3176590714741687,
+        "opticalManufacturingCalibrationCertified": false
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-current-wiki",
+        "ttgo-display-store-description-0",
+        "ttgo-display-store-description-1",
+        "ttgo-display-store-gallery-0",
+        "ttgo-display-store-gallery-2"
+      ],
+      "method": "原LCD盒与19个实际源器件穿插，只改派生背层局部避让、实际PCB/器件/盖前面及外廓不移。照片补圆前键、侧reset、金属罐、24端QFN和黑色折叠LCD软带；软带第一版穿源SMD已拒绝，最终13原生候选与落点胶层无正体积交叠，190派生实体对为0。屏面25AA/128edge/2接触/5支撑/4姿态实际loader复核。照片仅四孔端点图像配准，20未拟合孔复核，不缩放CAD或调相机。",
+      "uncertainty": "AA14.20×25.24来自1.14英寸/135:240推导，位置/尺寸±.4mm，缺厂家AA图；玻璃.25±.1、胶层/圆角、侧reset外凸1.5±.3、金属罐3.3×2.5±.2、QFN高度.8±.2及软带宽12→8.5±1/.7/厚.08±.03/伸出3.7±.7均显式估算，隐藏落点/路径和导体未知。",
+      "notes": "源CAD板51.485×25.192与厂家尺寸图51.49×25.09、孔排22.9108与22.86差异保留，不强缩源模型。QFN循环误覆LCD中心的未冻原型已被屏面检查拒绝，修变量并加独立源中心断言后全部复验。机外debug panel不参与完成；LIVE为合成纹理，无新固件/光学制造或全视觉通过结论。"
+    },
+    {
+      "id": "derived-stage21-copper-bias-supersession",
+      "label": "两铜面材质偏置与当前派生绑定（新GPU待验）",
+      "value": {
+        "supersedesBindingFactId": "derived-model-stage21-binding",
+        "supersessionScope": "Current model metadata binding only; all original source/facts/raw identity and physical geometry evidence stay historical and unchanged.",
+        "beforeModelSha256": "dd8b312a68cb1d1d2afbe8271f1675f1a25f08794759b6923f83299a10863e44",
+        "modelSha256": "e4e82668242cc4054b6d29bcd06ea4d07e6bec5e25e54fc02efa21b4e390be29",
+        "modelBytes": 82163,
+        "manufacturerFactorySha256": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036",
+        "baseStage21TarSha256": "6e223f0d3b7e20ec02b212cf8b0fc30e425b83d68e2c66e01e406861230986e3",
+        "copperBiasPacketSha256": "3c96fe9537843ba0a7ae642aa80225a840a78cc3b40517444fb0f7fe08fcb275",
+        "storedBinarySha256": "88c14692bf3227f220dbf81b4a742f296e76e8625991a910e3eec0714d2e6c9d",
+        "expandedBinarySha256": "8550d4feefd5470647c9fed3c634679be6e4fbc98464622de20a013d32e1372a",
+        "optInPartIds": [
+          "gpio-pad-row-low-x-12p",
+          "gpio-pad-row-high-x-12p"
+        ],
+        "logicalPadCount": 24,
+        "polygonOffset": {
+          "factor": -1,
+          "units": -2
+        },
+        "reverseRestorationOfBeforeModelByteExact": true,
+        "geometryAnchorsNormalsTangentSamplesScreenInspectionAndControlsUnchanged": true,
+        "originalDd8ScreenshotsAndFiniteAaPortChecksResignedAsE4": false,
+        "newGpuRasterValidationPending": true,
+        "physicalMatingFirmwareOrFullVisualCertified": false
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-gallery-2"
+      ],
+      "method": "只读固定21及其独立Cu包，删除两项新material.polygonOffset字段后逐字节恢复原dd8模型；原压缩/展开binary和全部几何字段不变。独立重算有限坐标/normal、part连续字节范围/包围盒，与旧check数值完全相等。当前e4e模型消费依赖根通用manufacturer factory e424…；项目派生hash不替换厂家原件身份。",
+      "notes": "原Cu共面negative/光学局限和所有旧facts仍保留；本事实只说明两part材质opt-in和绑定，不先称斑驳已修。旧dd8的72画幅/AA/孔口/屏支撑收据仅作为同几何的历史证据，不标记为新e4 GPU栅格通过。后续须按真实ordinary before/after GPU结果另据实登记。未知die/量产版、玻璃层叠、针1/插合与固件限制均不改变。"
     }
   ],
   "revisions": [],
@@ -321,6 +483,228 @@
       "title": "official wiki t display",
       "kind": "official-product-document",
       "archiveName": "en__products__t-display-series__t-display__index.md"
+    },
+    {
+      "id": "source-fc9e0a64f860",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/3d_file/T-Display.step",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/3d_file/T-Display.step",
+      "sha256": "b9bd7ee06d32b3eeb841754cf1a1af987f69bad53bff365851a17e6381242264",
+      "bytes": 13287160,
+      "mediaType": "text/plain",
+      "title": "Official source T-Display.step",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "T-Display.step",
+      "fetchedAt": "2026-10-28T04:23:22.705224Z"
+    },
+    {
+      "id": "source-c693279643b8",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/LICENSE",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/LICENSE",
+      "sha256": "a3cf9a727a86cc7167e449116d845c51d57e51fcd980b7dc342d1d4f0519809a",
+      "bytes": 1071,
+      "mediaType": "text/plain",
+      "title": "Official source LICENSE",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "LICENSE",
+      "fetchedAt": "2026-10-28T04:23:21.709670Z"
+    },
+    {
+      "id": "photo-e226f120ec34",
+      "url": "https://wiki.lilygo.cc/products/t-display-series/t-display/index/image/t-display-1.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-display-series/t-display/index/image/t-display-1.jpg",
+      "sha256": "52dcfa237ee3c376afec48c10ef55af4c55b1e72e986dc729d54489bd5ce41b1",
+      "bytes": 353492,
+      "mediaType": "image/jpeg",
+      "title": "Official source reference-t-display-1.jpg",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "reference-t-display-1.jpg",
+      "fetchedAt": "2026-10-28T04:24:22.226452Z"
+    },
+    {
+      "id": "photo-1a54bf9cf244",
+      "url": "https://wiki.lilygo.cc/products/t-display-series/t-display/index/image/t-display-info.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-display-series/t-display/index/image/t-display-info.jpg",
+      "sha256": "1373840d24fac0986ceeb8771f43901e214856eadb6d95415f85f7b8e8bf9c6e",
+      "bytes": 392648,
+      "mediaType": "image/jpeg",
+      "title": "Official source reference-t-display-info.jpg",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "reference-t-display-info.jpg",
+      "fetchedAt": "2026-10-28T04:24:22.492626Z"
+    },
+    {
+      "id": "ttgo-display-current-wiki",
+      "url": "https://wiki.lilygo.cc/products/t-display-series/t-display/",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-display-series/t-display/",
+      "sha256": "f040b469fbc94e4a4b95d97a344255637ebc874c79f2724db93930168b0847d9",
+      "bytes": 239600,
+      "mediaType": "text/html; charset=utf-8",
+      "title": "Official T-Display product documentation",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "official-wiki.html",
+      "fetchedAt": "2026-12-01T21:25:15.826302Z"
+    },
+    {
+      "id": "ttgo-display-pinmap",
+      "url": "https://wiki.lilygo.cc/products/t-display-series/t-display/index/image/t-display-pinout.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-display-series/t-display/index/image/t-display-pinout.jpg",
+      "sha256": "fdea840f194a9a6c98bd39c25070b37c0c541a522f6b5f20a5eb6dd86336a142",
+      "bytes": 1923350,
+      "mediaType": "image/jpeg",
+      "title": "Official source official-pinmap.jpg",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "official-pinmap.jpg",
+      "fetchedAt": "2026-12-01T21:27:02.312623Z"
+    },
+    {
+      "id": "ttgo-display-store",
+      "url": "https://lilygo.cc/products/t-display.js",
+      "resolvedUrl": "https://lilygo.cc/products/t-display.js",
+      "sha256": "3bb84c2d5dfc8e7581f408cf605196175af568a1276ff27614c36d745d3fdb36",
+      "bytes": 20037,
+      "mediaType": "text/javascript; charset=utf-8",
+      "title": "Official source official-store.json",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "official-store.json",
+      "fetchedAt": "2026-12-01T21:27:02.002520Z"
+    },
+    {
+      "id": "ttgo-display-schematic-fixed",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/schematic/ESP32-TFT%286-26%29.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/schematic/ESP32-TFT%286-26%29.pdf",
+      "sha256": "aea09366b9e23c498d127363b73dc8211cd1cff9031b7482dbe521cb8b807121",
+      "bytes": 384845,
+      "mediaType": "application/octet-stream",
+      "title": "Official source fixed-schematic.pdf",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "fixed-schematic.pdf",
+      "fetchedAt": "2026-12-01T21:27:02.251774Z"
+    },
+    {
+      "id": "ttgo-display-readme-fixed",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/README.MD",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/README.MD",
+      "sha256": "29fd27a03fa4e9f8fd80900552a41d8238d670e6b34cc53ac5f78a5deb01e491",
+      "bytes": 3183,
+      "mediaType": "text/plain; charset=utf-8",
+      "title": "Official source fixed-README.MD",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "fixed-README.MD",
+      "fetchedAt": "2026-12-01T21:27:02.079118Z"
+    },
+    {
+      "id": "ttgo-display-store-description-0",
+      "url": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/T-display_1024x1024.jpg?v=1656915404",
+      "resolvedUrl": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/T-display_1024x1024.jpg?v=1656915404",
+      "sha256": "637d6dce8f2194a0fb3469c554899355e6957b360d3c1736bb4253a7152c1ae3",
+      "bytes": 77802,
+      "mediaType": "image/jpeg",
+      "title": "Exact product manufacturer store image",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "store-description-0.jpg",
+      "fetchedAt": "2026-12-01T21:30:35.630369Z"
+    },
+    {
+      "id": "ttgo-display-store-description-1",
+      "url": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/T-display-size_1024x1024.jpg?v=1656915292",
+      "resolvedUrl": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/T-display-size_1024x1024.jpg?v=1656915292",
+      "sha256": "4562b024e201a1369f1f156b9bcd71cb546694d91c64a59898f5b903bb1a00f3",
+      "bytes": 75613,
+      "mediaType": "image/jpeg",
+      "title": "Exact product manufacturer store image",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "store-description-1.jpg",
+      "fetchedAt": "2026-12-01T21:30:35.251288Z"
+    },
+    {
+      "id": "ttgo-display-store-description-2",
+      "url": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/T-display-pin-diagram_1024x1024.jpg?v=1656915470",
+      "resolvedUrl": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/T-display-pin-diagram_1024x1024.jpg?v=1656915470",
+      "sha256": "3a1de7d106832c3d107f63655db7d6a3b3409d78658638f0f642d158cf49648c",
+      "bytes": 105775,
+      "mediaType": "image/jpeg",
+      "title": "Exact product manufacturer store image",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "store-description-2.jpg",
+      "fetchedAt": "2026-12-01T21:30:35.516637Z"
+    },
+    {
+      "id": "ttgo-display-store-description-3",
+      "url": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/shipping-list_1024x1024.png?v=1656915066",
+      "resolvedUrl": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/shipping-list_1024x1024.png?v=1656915066",
+      "sha256": "176d4e70dfd02102dd3e4e559205ce4021c51ec2e8ea4bc60e40fbe9aafb36dd",
+      "bytes": 157923,
+      "mediaType": "image/png",
+      "title": "Exact product manufacturer store image",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "store-description-3.png",
+      "fetchedAt": "2026-12-01T21:30:35.789982Z"
+    },
+    {
+      "id": "ttgo-display-store-gallery-1",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K163-T-DISPLAY-LILYGO.jpg?v=1700812284",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K163-T-DISPLAY-LILYGO.jpg?v=1700812284",
+      "sha256": "abcea8e828d89898fcb5e3d715ba0c74eca6596db9540307e02a079c6531b853",
+      "bytes": 26897,
+      "mediaType": "image/jpeg",
+      "title": "Exact product manufacturer store image",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "store-gallery-1.jpg",
+      "fetchedAt": "2026-12-01T21:30:35.300889Z"
+    },
+    {
+      "id": "ttgo-display-store-gallery-0",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISPLAY_5_cd0e2152-00a0-4403-a557-f96f6ba0d1e4.jpg?v=1700812284",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISPLAY_5_cd0e2152-00a0-4403-a557-f96f6ba0d1e4.jpg?v=1700812284",
+      "sha256": "c606360820de110c4e2775cb4c486846516607a50498f2ffedc860d19cd447f8",
+      "bytes": 110590,
+      "mediaType": "image/jpeg",
+      "title": "Manufacturer product gallery image",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "store-gallery-0.jpg",
+      "fetchedAt": "2026-12-01T22:15:55.092047Z"
+    },
+    {
+      "id": "ttgo-display-store-gallery-2",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISPLAY_4_7412d565-6195-48cd-a0ca-92ea944b928b.jpg?v=1700812284",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISPLAY_4_7412d565-6195-48cd-a0ca-92ea944b928b.jpg?v=1700812284",
+      "sha256": "0fb912d89ec9ccd0ef9e5a9e03114053b801adf21692353e79d86ce9a51efde5",
+      "bytes": 55581,
+      "mediaType": "image/jpeg",
+      "title": "Manufacturer product gallery image",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "store-gallery-2.jpg",
+      "fetchedAt": "2026-12-01T22:15:55.523087Z"
+    },
+    {
+      "id": "ttgo-display-uart-package-reference",
+      "url": "https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/datasheet/Embedded/stamp%20isp/CH9102F.pdf",
+      "resolvedUrl": "https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/datasheet/Embedded/stamp%20isp/CH9102F.pdf",
+      "sha256": "f90947416da0a7ae060245b365bbb0664932d1d5d50d9072f8c72de731e1038d",
+      "bytes": 188115,
+      "mediaType": "application/pdf",
+      "title": "WCH original CH9102F mechanical datasheet, official hardware vendor mirror",
+      "kind": "component-original-datasheet-official-mirror",
+      "status": "fetched",
+      "archiveName": "ch9102f-package-reference.pdf",
+      "fetchedAt": "2026-12-01T22:19:31.678422Z",
+      "notes": "WCH原始CH9102F资料由官方硬件厂商M5镜像保留，仅外部QFN形态参考，不据此推断用户板实际芯片或所有量产版。"
     }
   ],
   "assets": [
