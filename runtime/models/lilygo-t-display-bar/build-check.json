@@ -1,28 +1,76 @@
 {
   "productId": "lilygo-t-display-bar",
-  "modelSha256": "48472e788c9fffb23deafc98400551d213c36f1aa4c449be62055f26cbcf45d1",
-  "geometrySha256": "43fe62009eabca717b323d7259f16a42ea36d89f5e4130ea66eeda818c44ae7c",
-  "storedGeometrySha256": "43fe62009eabca717b323d7259f16a42ea36d89f5e4130ea66eeda818c44ae7c",
-  "storedGeometryBytes": 174528,
-  "expandedGeometryBytes": 174528,
-  "binaryCompression": "none",
-  "mode": "photo-derived",
-  "partCount": 10,
-  "triangleCount": 2424,
-  "maxFloat32ExportErrorMm": 1.8186272541242943e-06,
+  "modelSha256": "9d4cfb47c8460a47a87341a2c6f373281d9b0709371aa78e62ca6fde23514376",
+  "geometrySha256": "d9f0488fe8fed1199fa8bfc3a7b62b3d78abab821a0dd73532725d4281a57e9b",
+  "storedGeometrySha256": "0d35b669e02cf4f070e8171f25d6e22e7f53b4514e1c9d655db9c49634445ef2",
+  "storedGeometryBytes": 9664557,
+  "expandedGeometryBytes": 44445600,
+  "binaryCompression": "gzip",
+  "mode": "manufacturer-native-board-plus-photo-estimated-visible-assembly",
+  "partCount": 58,
+  "triangleCount": 617300,
   "geometryBoundsMm": [
     [
-      -12.0,
-      -44.5,
-      -6.400000095367432
+      -11.697579383850098,
+      -34.778690338134766,
+      -9.023056983947754
     ],
     [
-      12.0,
-      34.45000076293945,
-      7.400000095367432
+      11.692970275878906,
+      43.318870544433594,
+      8.5
     ]
   ],
+  "finiteCoordinates": true,
+  "finiteBounds": true,
+  "partByteRangesCoverBinaryExactly": true,
+  "maxStoredNormalLengthError": 5.960464477539063e-08,
   "exportPassed": true,
-  "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
-  "runtimeValidation": false
+  "runtimeValidation": false,
+  "historicalChecks": [
+    {
+      "sha256": "b29dcfc56a016026c393f0282d46615acdc2d96790da23f5e648f57c334e39e1",
+      "record": {
+        "productId": "lilygo-t-display-bar",
+        "modelSha256": "48472e788c9fffb23deafc98400551d213c36f1aa4c449be62055f26cbcf45d1",
+        "geometrySha256": "43fe62009eabca717b323d7259f16a42ea36d89f5e4130ea66eeda818c44ae7c",
+        "storedGeometrySha256": "43fe62009eabca717b323d7259f16a42ea36d89f5e4130ea66eeda818c44ae7c",
+        "storedGeometryBytes": 174528,
+        "expandedGeometryBytes": 174528,
+        "binaryCompression": "none",
+        "mode": "photo-derived",
+        "partCount": 10,
+        "triangleCount": 2424,
+        "maxFloat32ExportErrorMm": 1.8186272541242943e-06,
+        "geometryBoundsMm": [
+          [
+            -12.0,
+            -44.5,
+            -6.400000095367432
+          ],
+          [
+            12.0,
+            34.45000076293945,
+            7.400000095367432
+          ]
+        ],
+        "exportPassed": true,
+        "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
+        "runtimeValidation": false
+      },
+      "scope": "Exact original coarse-model check retained as history, not a check of current native source geometry."
+    }
+  ],
+  "currentCheckScope": "Actual stored bytes/ranges/finite values/bounds independently recomputed from immutable22. Old Float32 export-error is history only; current original CAD precision not inferred. No physical, production, optical, electrical or firmware certification.",
+  "physicalValidation": "Not implied by byte/range/finite verification; actual source/browser checks retain estimates, unknown internals and real blocked states.",
+  "bindingEvidence": {
+    "beforeMainCommit": "0594b2d199e559904c7c17a4cb6cdc19847d4b83",
+    "beforeLilygoGitlink": "7491bce3a8eaefa3b73a04296081ae321a60dcd2",
+    "stage22TarSha256": "7563a6100fda38c6b872f952a3d3255a50813d1d2f8aa2bb3c663c3666b5ecd5",
+    "stage22PlanSha256": "9c946fa48be0722c09a382c396b30cea713e5e88d5804f1302e38ccc6fc31243",
+    "factorySha256": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036",
+    "factoryScope": "root-private conditional e424, not claimed centrally adopted",
+    "checkedAt": "2026-12-02T00:48:24.131780Z",
+    "beforeModelSha256": "48472e788c9fffb23deafc98400551d213c36f1aa4c449be62055f26cbcf45d1"
+  }
 }

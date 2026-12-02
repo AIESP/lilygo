@@ -8,7 +8,7 @@
   "summarySourceIds": [
     "spark-product-catalog"
   ],
-  "updatedAt": "2026-11-23T03:29:32Z",
+  "updatedAt": "2026-12-02T06:07:01.532282Z",
   "hardwareRevision": "T-Display-S3-Long with AXS15231B integrated touch; GFX_AXS15231B_Image example (not CST3530 assembly)",
   "identity": {
     "manufacturer": "LILYGO",
@@ -155,6 +155,147 @@
         "official-factory-bin"
       ],
       "notes": "AXS15231B 直接触摸版本；CST3530 版使用单独的 factory-cst3530.bin。"
+    },
+    {
+      "id": "derived-model-stage23-binding",
+      "label": "Long 原厂BASIC与精细供料的独立配准和最终资产",
+      "value": {
+        "modelSha256": "d41195f3b72ea5b5d175ac34f67189e9872b99b188733d1dff9534fb3e261f1a",
+        "modelBytes": 479958,
+        "stage23TarSha256": "418b6ff6cc20899d81529ec5d8ad6d867bdecd4473d850011fe13d965a5e338f",
+        "stage23PlanSha256": "61a1c804b6cddb851898015ba6a06923efc7fefe811869d1ecf749e9a937e9b4",
+        "sourceToolsCommit": "3ab2944a500e6062b7424113398e3e1f9fc1a472",
+        "storedBinary": "geometry.bin.gz",
+        "storedBinarySha256": "b73a17931f38bf34e288867ccc1c0cbd5e31b5226ac9a607a2a04227c920cd29",
+        "expandedBinarySha256": "8dc714415f0024825476950e92aeac321312918a0201f7791d6499eef0961bb9",
+        "partCount": 324,
+        "triangleCount": 414976,
+        "selectedNativeEntities": 308,
+        "effectiveNativeTrianglesRetained": 413760,
+        "allSelectedNativePositionsAndNormalsConserved": true,
+        "manufacturerCurrentProductionRevisionCertified": false
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "long-stage23-board-cad",
+        "long-stage23-shell-cad",
+        "long-stage23-board-dwg",
+        "long-stage23-display-dwg"
+      ],
+      "method": "从固定23私有tar重算所有资产SHA、有限值、连续字节范围和包围盒。4真实R1安装孔及共用PCB背面独立推得精细板纯平移Y−2.25699707031mm、X约−3.43e−7mm，孔残差<9.78e−7mm；源LCM背面至原载体前面纯Z−1.05mm。DWG孔位及独立QFN交叉核对；未靠端口/相机/外包围盒配准。",
+      "notes": "保留308选定原件全部有效坐标和法向；粗PCB与重复开关有实际交叠依据而未采用，可选壳不借给BASIC。厂家CAD修复不证明当前量产触控组件、电气BOM或隐藏内部结构；旧raw和初始粗模评审完整保留为历史。"
+    },
+    {
+      "id": "derived-visual-carriers-stage23",
+      "label": "Long 真口沿、实际载体与运行身份保持",
+      "value": {
+        "anchorIds": [
+          "usb-c-native",
+          "i2c-4p-native",
+          "uart-4p-native",
+          "micro-sd-native",
+          "ufl-native",
+          "gpio-2x15-native",
+          "battery-photo-2p",
+          "internal-fpc-31p-carrier"
+        ],
+        "anchorCount": 8,
+        "externalVisualLocations": 7,
+        "internalFpcCarriers": 1,
+        "allAllowConnections": false,
+        "finiteFrames": 96,
+        "falseClearCount": 0,
+        "actualStrictAliasCarrierMappings": 32,
+        "internalFpcGenericBlockedFrames": 12,
+        "ordinaryUiSevenExternalPortSelections": true,
+        "runtimeSdTransportUnchanged": true,
+        "runtimeControlOnActualNativeCap": "boot",
+        "resetAndPowerUnbound": true
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "long-stage23-shell-cad",
+        "long-stage23-board-cad",
+        "long-stage23-board-dwg",
+        "long-stage23-pinmap-current",
+        "long-stage23-pins",
+        "long-stage23-readme"
+      ],
+      "method": "5个原生接口由真实口沿平面/内壁/圆柱独立核中心和轴，68口内0.05mm样本空腔检查；microSD真负Y口不取其后壁。排针30原生金属尖端定位，BAT照片侧插重建口沿9点空腔。完整拟采用目录在真实loader中32旋转展开消费，电气type与图形anchorType别名全部显式。",
+      "notes": "BAT简化腔体/针序/极性、FPC31参考触点与真实内部朝向/功能未认证，FPC无独立轴故不填normal；通用12画幅阻挡真实保留，仅既有展开oblique可观察。原AXS集成触控hardwareRevision、SD40/39/41/38/已实现传输、GPIO0和全部旧运行字段不改；CST3530当前仓库与旧CAD机械来源差异不推断为认证版次。"
+    },
+    {
+      "id": "derived-visible-assembly-stage23",
+      "label": "Long TFT实面承载、可见缺件和厂家内部交叠限制",
+      "value": {
+        "manufacturerAaSizeMm": [
+          23.22,
+          82.56
+        ],
+        "livePositionMm": [
+          0,
+          0,
+          2.3550000000002633
+        ],
+        "manufacturerVaMm": [
+          23.82,
+          83.16
+        ],
+        "estimatedSeatThicknessMm": 0.3762776,
+        "actualBrepParts": 317,
+        "allUnorderedPairs": 50086,
+        "sourceInternalPositivePairs": 72,
+        "newVsSourceOrNewPositivePairs": 0,
+        "unresolvedFinalBooleanPairs": 0,
+        "actualBearingWitnesses": 4,
+        "aaEdgeWitnesses": 8,
+        "nativeCapFirstHits": 12,
+        "rigidPoseResetChecks": 20,
+        "fourCornerFastenerIdentityUnresolved": true,
+        "inventedHiddenBatteryOrSpeaker": false
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "long-stage23-display-dwg",
+        "long-stage23-board-dwg",
+        "long-stage23-board-cad",
+        "long-stage23-shell-cad",
+        "long-stage23-pinmap-current",
+        "long-stage23-jst-gh-dimensions",
+        "long-stage23-jst-gh-page",
+        "long-stage23-hdgc-fpc-drawing",
+        "lilygo-t-display-s3-long-official-photo-1"
+      ],
+      "method": "真实CG/LCM在源界面拆材质且原生三角精确保留，实际AA位于CG下。照片+同SKU DWG补BAT侧插/FPC31/三维开槽金属天线；源载体后面按真实轮廓补明确估算薄座。317BRep独立深复制逐对检查，全部输入序列化SHA前后不变。",
+      "uncertainty": "薄座0.3763mm是两供料实际厚度差的几何补位，不是OEM胶层BOM；BAT/FPC隐藏腔体/装配配合未知，JST/HDGC仅厂家族参考。天线照片配准残差约0.330mm/轮廓误差0.4mm，厚0.12±0.05/抬高1±0.35mm及折弯估算。四角金属盘或紧固件身份不明，未按孔数虚造螺钉或金属印刷。",
+      "notes": "72对正体积均为原厂内部焊脚/封装等，原USB/SD0.3681376mm³在SD真口后6.47mm以上，有源局限证据而未移动/隐藏。初始Boolean输入可变、可选壳玻璃交叠、错误−Z上插BAT版本均保留负例。所有新增件之间及对原件零正交叠不等于制造可装配或插合认证。"
+    },
+    {
+      "id": "derived-native-cover-nominal-ui-stage23",
+      "label": "Long 原生CG透视与保守名义接触区",
+      "value": {
+        "modelSha256": "d41195f3b72ea5b5d175ac34f67189e9872b99b188733d1dff9534fb3e261f1a",
+        "factorySha256": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036",
+        "actualCover": "display-native-glass",
+        "sourcePlaneMaxDeviationMm": 2.9792023710228932e-05,
+        "existingPlaneToleranceMm": 0.0001,
+        "nominalUiAaInsetMm": 0.2,
+        "afterActualContactSamples": 60,
+        "pairedBeforeAfterGpuPoses": 4,
+        "allPairedPngBytesExact": true,
+        "sensorBoundaryOrRawCalibrationCertified": false,
+        "firmwareExecutionRetested": false
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "long-stage23-shell-cad",
+        "long-stage23-display-dwg",
+        "long-stage23-readme",
+        "long-stage23-pinmap-current"
+      ],
+      "method": "先保留未登记真实CG首命中但接触不获准的negative；仅给真实glass添加opticalLayer和presentation.displayContact，删除2字段可逐字节还原before，所有几何/源法向/AA/锚点/展开不变。原生正面三角在AA内缩0.2区域完整覆盖，面积加权XY名义平面残差小于既有1e−4mm门槛；60实际hit/UV/optic及4姿态GPU字节配对检查。",
+      "uncertainty": "有效区内缩0.2mm是保守名义UI选择，不是实测TP传感边界或触控标定；玻璃opacity0.14为视觉估算，折射/色彩/真实透过率未标定。固定GPU同帧对不保证其他GPU/照明完全相同。",
+      "notes": "越界接触、展开分离CG的hit/drag拒绝保留；只有已有runtime/preview/isRunning门槛决定运行交互，未执行新固件。不是当前生产触控版、全光学或制造完成认证。"
     }
   ],
   "revisions": [],
@@ -416,6 +557,241 @@
       "sha256": "e0bb2cb5ed53839cc711cd2c1ac702da6d72dac9e27009f006f90af38321e566",
       "bytes": 1815872,
       "archiveName": "e0bb2cb5ed53839cc711cd2c1ac702da6d72dac9e27009f006f90af38321e566.bin"
+    },
+    {
+      "id": "long-stage23-hdgc-fpc-drawing",
+      "url": "https://xonstorage.z8.web.core.windows.net/pdf/hdgc_03kqx71pwb_apr22_xonlink.pdf",
+      "resolvedUrl": "https://xonstorage.z8.web.core.windows.net/pdf/hdgc_03kqx71pwb_apr22_xonlink.pdf",
+      "sha256": "1add5499f4fd61703a30944ccb4f94ca42eccc1de984892162c076d043855940",
+      "bytes": 939261,
+      "mediaType": "application/pdf",
+      "title": "long-stage23-hdgc-fpc-drawing",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "hdgc-fpc-03k-qx-family-drawing.pdf",
+      "fetchedAt": "2026-12-02T04:31:42.971526Z",
+      "notes": "HDGC-authored family dimensional drawing archived from distributor XON mirror; no procurement BOM or actual SKU pin1 certification."
+    },
+    {
+      "id": "long-stage23-jst-gh-dimensions",
+      "url": "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf",
+      "resolvedUrl": "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf",
+      "sha256": "b1dcb317b6b9a4fbbedd2dbf42c64c95306a252d23de8933b85fcf161240b722",
+      "bytes": 146619,
+      "mediaType": "application/pdf",
+      "title": "long-stage23-jst-gh-dimensions",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "jst-gh-dimensions.pdf",
+      "fetchedAt": "2026-12-02T04:21:01.169400Z"
+    },
+    {
+      "id": "long-stage23-jst-gh-page",
+      "url": "https://www.jst-mfg.com/product/index.php?lang=2&series=105",
+      "resolvedUrl": "https://www.jst-mfg.com/product/index.php?lang=2&series=105",
+      "sha256": "f8105f68b59c1c96bfcd35cdf488192cacaee3039a452f7d3967299c10adc145",
+      "bytes": 54524,
+      "mediaType": "text/html",
+      "title": "long-stage23-jst-gh-page",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "jst-gh-reference-page.html",
+      "fetchedAt": "2026-12-02T04:21:01.169752Z"
+    },
+    {
+      "id": "long-stage23-box-shell",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISLAY_1.jpg?v=1716969518",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISLAY_1.jpg?v=1716969518",
+      "sha256": "bcaef2287f50720399c48481415882caef3628633d7a3ac94edd699bcb939564",
+      "bytes": 44543,
+      "mediaType": "image/jpeg",
+      "title": "long-stage23-box-shell",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "official-with-shell-box.jpg",
+      "fetchedAt": "2026-12-02T03:07:42.543636Z"
+    },
+    {
+      "id": "long-stage23-box-basic",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-Display_-S3_-Long_3.jpg?v=1782444443",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-Display_-S3_-Long_3.jpg?v=1782444443",
+      "sha256": "b5a2388a896b3c2f7b1a62963d4d2394331e119da7a2ddf2084c6a15a3251a05",
+      "bytes": 43363,
+      "mediaType": "image/jpeg",
+      "title": "long-stage23-box-basic",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "official-basic-box.jpg",
+      "fetchedAt": "2026-12-02T03:07:42.544241Z"
+    },
+    {
+      "id": "long-stage23-pinmap-current",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display-S3-Long_40158543-d945-4021-bbb5-7258b4e8dead.jpg?v=1782963326",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display-S3-Long_40158543-d945-4021-bbb5-7258b4e8dead.jpg?v=1782963326",
+      "sha256": "a2086ce0a1a2ec1f814abfb912b827bf55dbff8eec3a1d1c2bfc1b67ccd77f71",
+      "bytes": 379916,
+      "mediaType": "image/jpeg",
+      "title": "long-stage23-pinmap-current",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "official-pinmap-current.jpg",
+      "fetchedAt": "2026-12-02T03:07:42.544373Z"
+    },
+    {
+      "id": "long-stage23-master-shell-cad",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/8e9d2623b3f6562972799e58f3a14b7ed99d80d8/dimensions/shell.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/8e9d2623b3f6562972799e58f3a14b7ed99d80d8/dimensions/shell.stp",
+      "sha256": "6a1180f32a4e512f1d86a226f818e9a2fcad88ff182e194c2f25f181b84c5853",
+      "bytes": 1777622,
+      "mediaType": "text/plain",
+      "title": "long-stage23-master-shell-cad",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "master-shell.stp",
+      "fetchedAt": "2026-12-02T00:57:51.648261Z"
+    },
+    {
+      "id": "long-stage23-master-shell-dxf",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/8e9d2623b3f6562972799e58f3a14b7ed99d80d8/dimensions/Shell.dxf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/8e9d2623b3f6562972799e58f3a14b7ed99d80d8/dimensions/Shell.dxf",
+      "sha256": "3573a58140f1a91d02251ead9fe55a4ed1713b95ad3989936ef29c03c4cf573e",
+      "bytes": 1202979,
+      "mediaType": "application/octet-stream",
+      "title": "long-stage23-master-shell-dxf",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "master-Shell.dxf",
+      "fetchedAt": "2026-12-02T00:57:51.648582Z"
+    },
+    {
+      "id": "long-stage23-board-cad",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/dimensions/T-Display-S3-Long-PCB-3D.zip",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/dimensions/T-Display-S3-Long-PCB-3D.zip",
+      "sha256": "ac96a4ca2de0b25f76749021e75e7c4e4a2f73e1930d85199a4ccdcbe3efd41f",
+      "bytes": 1331839,
+      "mediaType": "application/zip",
+      "title": "long-stage23-board-cad",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "T-Display-S3-Long-PCB-3D.zip",
+      "fetchedAt": "2026-12-02T00:56:20.020131Z"
+    },
+    {
+      "id": "long-stage23-shell-cad",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/dimensions/T-Display-S3-Long-Shell.7z",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/dimensions/T-Display-S3-Long-Shell.7z",
+      "sha256": "3f17b888f2553d0df9d4b79785dce0284fe473adb69aa790ba17967579b4ed40",
+      "bytes": 2380927,
+      "mediaType": "application/octet-stream",
+      "title": "long-stage23-shell-cad",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "T-Display-S3-Long-Shell.7z",
+      "fetchedAt": "2026-12-02T00:56:20.020471Z"
+    },
+    {
+      "id": "long-stage23-board-dwg",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/dimensions/T-Display-S3-Long-3.4-PCB.DWG",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/dimensions/T-Display-S3-Long-3.4-PCB.DWG",
+      "sha256": "aee8b823627ae79e0557cffc1dfc593aa4a328ba11fe14571a0e1cc84e57a02e",
+      "bytes": 117152,
+      "mediaType": "image/vnd.dwg",
+      "title": "long-stage23-board-dwg",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "T-Display-S3-Long-3.4-PCB.DWG",
+      "fetchedAt": "2026-12-02T00:56:20.020588Z"
+    },
+    {
+      "id": "long-stage23-display-dwg",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/dimensions/DISPLAY.dwg",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/dimensions/DISPLAY.dwg",
+      "sha256": "d6a671eb6604298513c0ad6029f33bb24fa9013727b6f13d772ea5e22478a555",
+      "bytes": 110796,
+      "mediaType": "image/vnd.dwg",
+      "title": "long-stage23-display-dwg",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "DISPLAY.dwg",
+      "fetchedAt": "2026-12-02T00:56:20.020700Z"
+    },
+    {
+      "id": "long-stage23-readme",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/README.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/README.md",
+      "sha256": "5a503799d09cfb4e6b59bdae69c25c32d9418a43578609595006a20827029799",
+      "bytes": 5016,
+      "mediaType": "text/plain",
+      "title": "long-stage23-readme",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "fixed-README.md",
+      "fetchedAt": "2026-12-02T00:56:20.559117Z"
+    },
+    {
+      "id": "long-stage23-schematic",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/schematic/T-Display-S3-Long-3.4-V1.0.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/schematic/T-Display-S3-Long-3.4-V1.0.pdf",
+      "sha256": "7ca6e7037f67c84485b37e2aa2067683768c174fd351f21f52519fe8e0146a3c",
+      "bytes": 330477,
+      "mediaType": "application/octet-stream",
+      "title": "long-stage23-schematic",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "fixed-schematic-v1.0.pdf",
+      "fetchedAt": "2026-12-02T00:56:20.566180Z"
+    },
+    {
+      "id": "long-stage23-schematic-sd",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/schematic/T-Display-S3-Long-3.4-with-SD-slot.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/schematic/T-Display-S3-Long-3.4-with-SD-slot.pdf",
+      "sha256": "157ef432daaefb8f02e1d3578d044cad576324a784f98f10121232bf9193a344",
+      "bytes": 341862,
+      "mediaType": "application/octet-stream",
+      "title": "long-stage23-schematic-sd",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "fixed-schematic-with-sd.pdf",
+      "fetchedAt": "2026-12-02T00:56:20.741124Z"
+    },
+    {
+      "id": "long-stage23-pins",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/examples/factory/pins_config.h",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/examples/factory/pins_config.h",
+      "sha256": "4b34305321c79b17faf04834b6deec1413e96391d23f2e74a9f626a0288ec4c7",
+      "bytes": 1715,
+      "mediaType": "text/plain",
+      "title": "long-stage23-pins",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "fixed-pins_config.h",
+      "fetchedAt": "2026-12-02T00:56:20.830262Z"
+    },
+    {
+      "id": "long-stage23-display-controller",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/datasheet/AXS15231_Datasheet_V0.4_20221108.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/datasheet/AXS15231_Datasheet_V0.4_20221108.pdf",
+      "sha256": "61281aff757afeda3ae6fd75267439b8b841d5019e0190e47380be9eb613cff4",
+      "bytes": 8808542,
+      "mediaType": "application/octet-stream",
+      "title": "long-stage23-display-controller",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "AXS15231_Datasheet_V0.4_20221108.pdf",
+      "fetchedAt": "2026-12-02T00:56:20.935475Z"
+    },
+    {
+      "id": "long-stage23-wiki",
+      "url": "https://wiki.lilygo.cc/products/t-display-series/t-display-s3-long/",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-display-series/t-display-s3-long/",
+      "sha256": "280742657ec24736ba93a663c032b4981d70a00951bc882e11517e404dbe13c1",
+      "bytes": 246336,
+      "mediaType": "text/html",
+      "title": "long-stage23-wiki",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "official-wiki.html",
+      "fetchedAt": "2026-12-02T00:56:21.046754Z"
     }
   ],
   "assets": [

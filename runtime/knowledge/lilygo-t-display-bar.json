@@ -8,7 +8,7 @@
   "summarySourceIds": [
     "spark-product-catalog"
   ],
-  "updatedAt": "2026-11-23T03:32:37Z",
+  "updatedAt": "2026-12-02T00:48:24.131780Z",
   "hardwareRevision": "source-defined board; see selected scope",
   "identity": {
     "manufacturer": "LILYGO",
@@ -165,6 +165,212 @@
         "official-factory-bin"
       ],
       "notes": "厂家提供 T-Display-Bar 的 Factory V1.6 固件。"
+    },
+    {
+      "id": "derived-model-stage22-binding",
+      "label": "Bar 原厂板级CAD与本次派生资产绑定",
+      "value": {
+        "modelSha256": "9d4cfb47c8460a47a87341a2c6f373281d9b0709371aa78e62ca6fde23514376",
+        "modelBytes": 137067,
+        "stage22TarSha256": "7563a6100fda38c6b872f952a3d3255a50813d1d2f8aa2bb3c663c3666b5ecd5",
+        "stage22PlanSha256": "9c946fa48be0722c09a382c396b30cea713e5e88d5804f1302e38ccc6fc31243",
+        "sourceToolsCommit": "e1c858704b10e15a74468121f4cfc1f677ee2485",
+        "storedBinary": "geometry.bin.gz",
+        "storedBinarySha256": "0d35b669e02cf4f070e8171f25d6e22e7f53b4514e1c9d655db9c49634445ef2",
+        "expandedBinarySha256": "d9f0488fe8fed1199fa8bfc3a7b62b3d78abab821a0dd73532725d4281a57e9b",
+        "partCount": 58,
+        "triangleCount": 617300,
+        "sourceNativeEntities": 1792,
+        "effectiveNativeTrianglesRetained": 544130,
+        "allNativeCoordinatesAndScalePreserved": true,
+        "sourceCadBoardVersion": "V1.0",
+        "currentProductionRevisionCertified": false
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "bar-stage22-native-cad",
+        "bar-stage22-dwg-top",
+        "bar-stage22-dwg-bottom",
+        "bar-stage22-pinmap"
+      ],
+      "method": "从固定22 tar独立重算model、压缩/展开几何SHA、有限值、部件连续字节范围和包围盒。1792实体全量有效源三角Counter逐字节相等；554退化/近零面积导出三角和1个原厂无效BRep独立记录，不把源内部结构当制造认证。源STEP fresh导出byteexact，四派生NPZ固定输入重建4资产byteexact；fresh Boolean/Pipe/Loft三角排序不保证。",
+      "notes": "当前原厂固定ea3b8e提交的CAD优先；较早d3f4b仓库当时无CAD，不能据旧树称厂家目前无CAD。原raw来源、assets和历史modelReview字段不动，初次导入的粗模/未知主板表述仅历史，当前可视模型由本派生事实绑定。量产版、实际die/BOM和隐藏线路不认证。"
+    },
+    {
+      "id": "derived-visual-carriers-stage22",
+      "label": "Bar 真实口沿、裸焊孔、内部载体及按钮位置",
+      "value": {
+        "anchorIds": [
+          "usb-c-native",
+          "micro-sd-native",
+          "i2c-4p-native",
+          "uart-4p-native",
+          "battery-3p-native",
+          "gpio-bare-13p-native",
+          "internal-fpc-native-72-carrier",
+          "internal-fpc-native-76-carrier"
+        ],
+        "anchorCount": 8,
+        "externalLocationDescriptors": 6,
+        "internalFpcCarriers": 2,
+        "allAllowConnections": false,
+        "physicalRegistryPromotions": 0,
+        "actualFiniteFrames": 96,
+        "sourceOnlyFalseClearCount": 0,
+        "actualCatalogCarrierMappings": 32,
+        "explicitElectricalVisualTypeAliases": true,
+        "actualBarePthHoles": 13,
+        "actualFrontBackCopperWitnesses": 26,
+        "actualNativeCaps": 4,
+        "runtimeControlsOnActualCaps": [
+          "boot",
+          "button-1"
+        ],
+        "resetAndSleepUnbound": true,
+        "retainedBlockedGroups": [
+          {
+            "progress": 0,
+            "id": "battery-3p-native",
+            "clearBySixViews": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "blockers": [
+              "battery-observed-stock-plug",
+              "battery-photo-observed-black-insulated-wire",
+              "battery-photo-observed-red-insulated-wire",
+              "battery-photo-observed-white-insulated-wire"
+            ]
+          },
+          {
+            "progress": 0,
+            "id": "internal-fpc-native-76-carrier",
+            "clearBySixViews": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "blockers": [
+              "observed-support-bracket-right"
+            ]
+          },
+          {
+            "progress": 1,
+            "id": "internal-fpc-native-72-carrier",
+            "clearBySixViews": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "blockers": [
+              "pcb-native-back-face"
+            ]
+          }
+        ]
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "bar-stage22-native-cad",
+        "bar-stage22-pinmap",
+        "bar-stage22-dwg-top",
+        "bar-stage22-dwg-bottom",
+        "bar-stage22-schematic-fixed",
+        "bar-stage22-readme-fixed"
+      ],
+      "method": "五口分别以原厂口沿平面/内壁独立定位，175点在口沿内侧空腔，保留真实USB舌片/TF底板；不是用外包围盒猜轴。实际拟采用catalog全部显式modelAnchorType，通过严格loader及32旋转展开消费。13真孔与DWG方/圆铜环对齐，源DWG英寸乘25.4后孔心差<2e-6mm。",
+      "notes": "两同形四针座厂家均标QWIIC，实际一UART一I2C；未加新电气pins/运行路由。照片电池座保持插头占用；内部FPC76闭合侧架挡、FPC72展开通用推导朝PCB背面挡的真实false保留，72在既有展开oblique实际可见、76展开planner可见。8P/6P footprint与9P/13P/15P版本资料差异保留；FPC功能/接点数/插入轴、外口针1/极性/插合和当前量产版不认证。"
+    },
+    {
+      "id": "derived-visible-assembly-stage22",
+      "label": "Bar 实际屏幕承载与照片可见缺件重建",
+      "value": {
+        "estimatedAaSizeMm": [
+          14.773811235646294,
+          55.207399880573
+        ],
+        "livePositionMm": [
+          0,
+          2.4,
+          7.91
+        ],
+        "nominalManufacturerBodyMm": [
+          23,
+          69,
+          15
+        ],
+        "nativePlusEstimatedRigidBodyApproxMm": [
+          23.39055,
+          68.095,
+          15
+        ],
+        "overallWithLooseWiresMm": [
+          23.390548706054688,
+          78.09756469726562,
+          17.523056030273438
+        ],
+        "estimatedGlassThicknessMm": 0.6,
+        "estimatedBackingThicknessMm": 1.3,
+        "closedNewSolids": 17,
+        "newSolidPairsClear": 136,
+        "screenAaWitnesses": 25,
+        "roundedCoverEdgeWitnesses": 128,
+        "glassBackingContacts": 2,
+        "actualNativeMountStacks": 4,
+        "rigidPoses": 4,
+        "hiddenBatteryCellShapeInvented": false
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "lilygo-t-display-bar-official-photo-0",
+        "lilygo-t-display-bar-official-photo-1",
+        "lilygo-t-display-bar-official-photo-2",
+        "bar-stage22-pinmap",
+        "bar-stage22-native-cad"
+      ],
+      "method": "照片同SKU补前屏玻璃/黑边/背层、4真安装位的支柱十字螺钉和透明侧架、3线占用插头、三色可见绝缘线环和金色普通LCD折弯。以原生孔位和按钮包络开窗，不按全部孔数猜螺钉。实际25AA/128圆角轮廓边缘、2层接触、4组原PCB-支柱-侧架-屏背及头部承载、4帽体直接ray复验；17派生实体136两两对无正体积交叠。",
+      "uncertainty": "AA由2.25in/76:284推导，无独立厂家AA图；玻璃.6±.15、背层1.3±.3、前层分配±1、侧架.35壁/.25法兰和隐藏支撑轮廓±.15、线半径.35±.1/路径±1.5、可见金色折弯宽18±1/厚.08±.03mm均估算。15mm是选定照片刚体估算分配，不是独立实测层叠；松弛线环不挤入该尺寸。",
+      "notes": "初始两次插头穿原座、三线互穿、正背线环成针状、近色SoC消失和裸支柱漏侧架均保留负面后修正；原PCB/所有原生几何不移动、不缩放、不隐藏。未推断隐藏电芯、隐藏导体/终端、真实弯折拆装或全光学制造；LIVE为合成测试纹理，没有新固件执行。"
+    },
+    {
+      "id": "derived-native-copper-optics-stage22",
+      "label": "Bar 真实共面铜环的独立材质与GPU证据",
+      "value": {
+        "part": "gpio-header-native-13p-copper",
+        "physicalPads": 13,
+        "frontBackCopperSurfaces": 26,
+        "polygonOffset": {
+          "factor": -1,
+          "units": -2
+        },
+        "conditionalFactorySha256": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036",
+        "pairedActualGpuFrames": 30,
+        "actualDepthBits": 24,
+        "fixedAnnulusUnstableBefore": 13037,
+        "fixedAnnulusUnstableAfter": 0,
+        "fourHoleCentresAndUsbControlChangedPixels": 0,
+        "allGeometryAnchorsNormalsAndPairedCamerasUnchanged": true,
+        "centralSharedCapabilityAdoptionClaimed": false
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "bar-stage22-native-cad",
+        "bar-stage22-dwg-top",
+        "bar-stage22-dwg-bottom",
+        "lilygo-t-display-bar-official-photo-0"
+      ],
+      "method": "同一e424工厂在未声明与仅1个真实Cu material opt-in之间作30实际GPU配对帧；删除新polygonOffset字段可逐字节还原before完整model。所有几何/13孔/锚点/法向/屏/展开及相机相同。固定环ROI不稳定像素13037→0，四孔中心与USB对照0变化；原斑驳负例与最终model/binary绑定收据保留。",
+      "uncertainty": "固定阈值/ROI与配对亚像素取景只刻画这组真实GPU帧的局部表面归属；抗锯齿及其他GPU/相机不保证相同，像素计数不是物理尺寸或全光学标定。",
+      "notes": "这是本GPU的局部表面归属证据，不是所有GPU光学/颜色/制造认证。仅消费根私有组合e424能力，中央/正式发布采用另行决定；不声称当前工厂拒绝该合法字段，不把旧工厂负例移签。"
     }
   ],
   "revisions": [],
@@ -416,6 +622,97 @@
       "sha256": "eebe6cc1db68e4a4d2b72707632521d4291508b84e4c54ab94aa95847244af25",
       "bytes": 2714416,
       "archiveName": "eebe6cc1db68e4a4d2b72707632521d4291508b84e4c54ab94aa95847244af25.bin"
+    },
+    {
+      "id": "bar-stage22-wiki",
+      "url": "https://wiki.lilygo.cc/products/t-display-series/t-display-bar/",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-display-series/t-display-bar/",
+      "sha256": "3c6444705d1d2ef3485976e88e36f7e53e43d67d15edc63ca3bb2564682fd071",
+      "bytes": 243290,
+      "mediaType": "text/html",
+      "title": "Official source official-wiki.html",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "official-wiki.html",
+      "fetchedAt": "2026-12-01T22:54:06.595412Z"
+    },
+    {
+      "id": "bar-stage22-readme-fixed",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-Bar/d3f4b8974be1dfb8bc35262d105e0453a697b459/README.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-Bar/d3f4b8974be1dfb8bc35262d105e0453a697b459/README.md",
+      "sha256": "2eebc1437644f9c5ba3257618110d6cab2358cae7bdd72cb24a0cc9a6b276e67",
+      "bytes": 11369,
+      "mediaType": "text/plain",
+      "title": "Official source fixed-README.md",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "fixed-README.md",
+      "fetchedAt": "2026-12-01T22:54:06.389780Z"
+    },
+    {
+      "id": "bar-stage22-schematic-fixed",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-Bar/d3f4b8974be1dfb8bc35262d105e0453a697b459/hardware/H764%20T-Display%20Bar_V1.1.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-Bar/d3f4b8974be1dfb8bc35262d105e0453a697b459/hardware/H764%20T-Display%20Bar_V1.1.pdf",
+      "sha256": "1acb0ef7336af203cdbeb414f3d5db33c4ead4468db76e451c865df37dbf0391",
+      "bytes": 500562,
+      "mediaType": "application/octet-stream",
+      "title": "Official source fixed-schematic.pdf",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "fixed-schematic.pdf",
+      "fetchedAt": "2026-12-01T22:54:33.564621Z"
+    },
+    {
+      "id": "bar-stage22-pinmap",
+      "url": "https://wiki.lilygo.cc/products/t-display-series/t-display-bar/index/image/t-display-bar-pin.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-display-series/t-display-bar/index/image/t-display-bar-pin.jpg",
+      "sha256": "c396cb512b4a786b250c27c29238a9b58714dcd6fc0f9a45b53b8f8e35c90f88",
+      "bytes": 982731,
+      "mediaType": "image/jpeg",
+      "title": "Official source official-pinmap.jpg",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "official-pinmap.jpg",
+      "fetchedAt": "2026-12-01T23:03:20.272379Z"
+    },
+    {
+      "id": "bar-stage22-native-cad",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-Bar/ea3b8e354f8185fb2c41ffc1b4ea99849e773204/3d_files/H764%20T-Display%20Bar_V1.0.step",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-Bar/ea3b8e354f8185fb2c41ffc1b4ea99849e773204/3d_files/H764%20T-Display%20Bar_V1.0.step",
+      "sha256": "cb949ae0e6f94110d19e0ee639a9be9fa79263ba3db514c61191678d02861ad2",
+      "bytes": 26176296,
+      "mediaType": "text/plain",
+      "title": "Manufacturer native T-Display Bar V1.0 STEP at current fixed commit",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "H764-T-Display-Bar-V1.0.step",
+      "fetchedAt": "2026-12-01T23:05:52.170120Z"
+    },
+    {
+      "id": "bar-stage22-dwg-top",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-Bar/ea3b8e354f8185fb2c41ffc1b4ea99849e773204/3d_files/H764%20T-Display%20Bar_V1.0.DWG",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-Bar/ea3b8e354f8185fb2c41ffc1b4ea99849e773204/3d_files/H764%20T-Display%20Bar_V1.0.DWG",
+      "sha256": "05eb4bba52cf742178c5b1be9ec210ef9f71b814e862b08da48ecaba40bd44eb",
+      "bytes": 467616,
+      "mediaType": "image/vnd.dwg",
+      "title": "Official source H764-T-Display-Bar-V1.0.DWG",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "H764-T-Display-Bar-V1.0.DWG",
+      "fetchedAt": "2026-12-01T23:09:07.346149Z"
+    },
+    {
+      "id": "bar-stage22-dwg-bottom",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-Bar/ea3b8e354f8185fb2c41ffc1b4ea99849e773204/3d_files/H764%20T-Display%20Bar_V1.0_Bottom.DWG",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-Bar/ea3b8e354f8185fb2c41ffc1b4ea99849e773204/3d_files/H764%20T-Display%20Bar_V1.0_Bottom.DWG",
+      "sha256": "8be1c3a8c8efc1e64efb6f9eefe5f9f5ac222650e35d82bf5fe574152bb2237c",
+      "bytes": 569280,
+      "mediaType": "image/vnd.dwg",
+      "title": "Official source H764-T-Display-Bar-V1.0-Bottom.DWG",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "H764-T-Display-Bar-V1.0-Bottom.DWG",
+      "fetchedAt": "2026-12-01T23:09:07.403712Z"
     }
   ],
   "assets": [

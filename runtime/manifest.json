@@ -2342,8 +2342,8 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-display-bar/build-check.json",
-      "sha256": "b29dcfc56a016026c393f0282d46615acdc2d96790da23f5e648f57c334e39e1",
-      "bytes": 841,
+      "sha256": "1935517037f61faa42b978843fc92a9b289d42ead93954920fb169819bfae5a3",
+      "bytes": 3304,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
@@ -2362,8 +2362,8 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-display-bar/model.json",
-      "sha256": "48472e788c9fffb23deafc98400551d213c36f1aa4c449be62055f26cbcf45d1",
-      "bytes": 23141,
+      "sha256": "9d4cfb47c8460a47a87341a2c6f373281d9b0709371aa78e62ca6fde23514376",
+      "bytes": 137067,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
@@ -2896,8 +2896,8 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3-long/build-check.json",
-      "sha256": "94870a3f062f16545fda849786dc24d512daded97c144462fce370e9923a8e8f",
-      "bytes": 831,
+      "sha256": "85f04a28500894544c8d4c795602c208e78dc5790cf4809536dc8373a2d68966",
+      "bytes": 3159,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
@@ -2916,8 +2916,8 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-display-s3-long/model.json",
-      "sha256": "204a3df2da41fb806e64d89bf1212b1e5188403fdc414b6e69279035fd1ad09f",
-      "bytes": 22274,
+      "sha256": "d41195f3b72ea5b5d175ac34f67189e9872b99b188733d1dff9534fb3e261f1a",
+      "bytes": 479958,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
@@ -9321,8 +9321,8 @@
     },
     {
       "path": "web/platform/knowledge/lilygo-t-display-bar.json",
-      "sha256": "7a61e8a718b96461713609491321bc5dd39dcea2913f7352a4c3a30b3bc94e91",
-      "bytes": 28213,
+      "sha256": "7ea54bc3e24a13a65d3df6c69d8fea15d25f88e9c38357a6db997435e73acb59",
+      "bytes": 42855,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
@@ -9407,8 +9407,8 @@
     },
     {
       "path": "web/platform/knowledge/lilygo-t-display-s3-long.json",
-      "sha256": "b6898ca56e82d8c2f4bee95707419a097cacc73060c1cfc5cfe89abb1b2e2583",
-      "bytes": 31150,
+      "sha256": "a094f49574255fadbdc1e61b48c251f46aedf3830925db02dcaf970e7f06c5f6",
+      "bytes": 51488,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
@@ -10381,6 +10381,56 @@
       "storage": {
         "module": "lilygo-runtime",
         "path": "knowledge/lilygo-watch-keyboard-c3-v1-0.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-bar/dwg-observed-back-silk.svg",
+      "sha256": "a291613c07d093d641433c2518db87b3a139b1df744ee6a0b126aa0a4ab9a6f5",
+      "bytes": 780767,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/a2/a291613c07d093d641433c2518db87b3a139b1df744ee6a0b126aa0a4ab9a6f5.svg"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-bar/dwg-observed-front-silk.svg",
+      "sha256": "c611ddd5c10a63c96f6734d2e31d4cae2569ff60008860849bbdd12f4ba1ea30",
+      "bytes": 510099,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/c6/c611ddd5c10a63c96f6734d2e31d4cae2569ff60008860849bbdd12f4ba1ea30.svg"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-bar/geometry.bin.gz",
+      "sha256": "0d35b669e02cf4f070e8171f25d6e22e7f53b4514e1c9d655db9c49634445ef2",
+      "bytes": 9664557,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/0d/0d35b669e02cf4f070e8171f25d6e22e7f53b4514e1c9d655db9c49634445ef2.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-s3-long/dwg-and-photo-observed-back-silk.svg",
+      "sha256": "1a18c61b9b7df711602ceaebdc8c84edfeef57faa017f31d51041653fa0d3430",
+      "bytes": 649630,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/1a/1a18c61b9b7df711602ceaebdc8c84edfeef57faa017f31d51041653fa0d3430.svg"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-s3-long/geometry.bin.gz",
+      "sha256": "b73a17931f38bf34e288867ccc1c0cbd5e31b5226ac9a607a2a04227c920cd29",
+      "bytes": 8162353,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/b7/b73a17931f38bf34e288867ccc1c0cbd5e31b5226ac9a607a2a04227c920cd29.gz"
       }
     }
   ],

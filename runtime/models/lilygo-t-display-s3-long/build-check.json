@@ -1,28 +1,75 @@
 {
   "productId": "lilygo-t-display-s3-long",
-  "modelSha256": "204a3df2da41fb806e64d89bf1212b1e5188403fdc414b6e69279035fd1ad09f",
-  "geometrySha256": "e0e1a5b26d9ba67221bb0a5d9d7cb87fc43e3480d6253ce94931d66c8088c80f",
-  "storedGeometrySha256": "e0e1a5b26d9ba67221bb0a5d9d7cb87fc43e3480d6253ce94931d66c8088c80f",
-  "storedGeometryBytes": 40320,
-  "expandedGeometryBytes": 40320,
-  "binaryCompression": "none",
-  "mode": "photo-derived",
-  "partCount": 3,
-  "triangleCount": 560,
-  "maxFloat32ExportErrorMm": 1.852144642100484e-06,
+  "modelSha256": "d41195f3b72ea5b5d175ac34f67189e9872b99b188733d1dff9534fb3e261f1a",
+  "geometrySha256": "8dc714415f0024825476950e92aeac321312918a0201f7791d6499eef0961bb9",
+  "storedGeometrySha256": "b73a17931f38bf34e288867ccc1c0cbd5e31b5226ac9a607a2a04227c920cd29",
+  "storedGeometryBytes": 8162353,
+  "expandedGeometryBytes": 29878272,
+  "binaryCompression": "gzip",
+  "mode": "manufacturer-native-plus-reference-rebuilt-basic-assembly",
+  "partCount": 324,
+  "triangleCount": 414976,
   "geometryBoundsMm": [
     [
-      -30.0,
-      -32.5,
-      -1.100000023841858
+      -13.860474586486816,
+      -46.6719970703125,
+      -10.350000381469727
     ],
     [
-      52.15625,
-      26.5,
-      1.100000023841858
+      14.359999656677246,
+      46.27594757080078,
+      3.350147008895874
     ]
   ],
+  "finiteCoordinates": true,
+  "finiteBounds": true,
+  "partByteRangesCoverBinaryExactly": true,
+  "maxStoredNormalLengthError": 5.960464477539063e-08,
   "exportPassed": true,
-  "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
-  "runtimeValidation": false
+  "runtimeValidation": false,
+  "historicalChecks": [
+    {
+      "sha256": "94870a3f062f16545fda849786dc24d512daded97c144462fce370e9923a8e8f",
+      "record": {
+        "productId": "lilygo-t-display-s3-long",
+        "modelSha256": "204a3df2da41fb806e64d89bf1212b1e5188403fdc414b6e69279035fd1ad09f",
+        "geometrySha256": "e0e1a5b26d9ba67221bb0a5d9d7cb87fc43e3480d6253ce94931d66c8088c80f",
+        "storedGeometrySha256": "e0e1a5b26d9ba67221bb0a5d9d7cb87fc43e3480d6253ce94931d66c8088c80f",
+        "storedGeometryBytes": 40320,
+        "expandedGeometryBytes": 40320,
+        "binaryCompression": "none",
+        "mode": "photo-derived",
+        "partCount": 3,
+        "triangleCount": 560,
+        "maxFloat32ExportErrorMm": 1.852144642100484e-06,
+        "geometryBoundsMm": [
+          [
+            -30.0,
+            -32.5,
+            -1.100000023841858
+          ],
+          [
+            52.15625,
+            26.5,
+            1.100000023841858
+          ]
+        ],
+        "exportPassed": true,
+        "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
+        "runtimeValidation": false
+      },
+      "scope": "Exact original coarse model check retained as history; not precision evidence for current native model."
+    }
+  ],
+  "currentCheckScope": "Current immutable23 bytes/ranges/bounds/finite values independently recomputed. No inherited original export precision or physical/optical/mating/production/firmware certification.",
+  "physicalValidation": "Not implied by byte/range/finite checks; source overlaps, estimates, blocked internal FPC and mechanical variant differences remain explicit.",
+  "bindingEvidence": {
+    "beforeMainCommit": "e6977a60a28c5e2273d4c8bd27ea0b618b6bb609",
+    "beforeLilygoGitlink": "0a49cf8cae2b0ff5e5bf704a51493b2f88f5addc",
+    "stage23TarSha256": "418b6ff6cc20899d81529ec5d8ad6d867bdecd4473d850011fe13d965a5e338f",
+    "stage23PlanSha256": "61a1c804b6cddb851898015ba6a06923efc7fefe811869d1ecf749e9a937e9b4",
+    "factorySha256": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036",
+    "checkedAt": "2026-12-02T06:07:01.532282Z",
+    "beforeModelSha256": "204a3df2da41fb806e64d89bf1212b1e5188403fdc414b6e69279035fd1ad09f"
+  }
 }

@@ -1,0 +1,404 @@
+{
+  "schemaVersion": 1,
+  "kind": "full-source-archive-alias-registry",
+  "scope": "Exact source receipt and stored body ownership. Historical fetch timestamps preserved; no new fetch, runtime authority or hardware completion claim.",
+  "aliases": [
+    {
+      "productId": "lilygo-t-display-bar",
+      "url": "https://wiki.lilygo.cc/products/t-display-series/t-display-bar/",
+      "archiveName": "official-wiki.html",
+      "fetchedAt": "2026-12-01T22:54:06.595412Z",
+      "sha256": "3c6444705d1d2ef3485976e88e36f7e53e43d67d15edc63ca3bb2564682fd071",
+      "bytes": 243290,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/3c/3c6444705d1d2ef3485976e88e36f7e53e43d67d15edc63ca3bb2564682fd071.html"
+      },
+      "sourceId": "bar-stage22-wiki"
+    },
+    {
+      "productId": "lilygo-t-display-bar",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-Bar/d3f4b8974be1dfb8bc35262d105e0453a697b459/README.md",
+      "archiveName": "fixed-README.md",
+      "fetchedAt": "2026-12-01T22:54:06.389780Z",
+      "sha256": "2eebc1437644f9c5ba3257618110d6cab2358cae7bdd72cb24a0cc9a6b276e67",
+      "bytes": 11369,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/2e/2eebc1437644f9c5ba3257618110d6cab2358cae7bdd72cb24a0cc9a6b276e67.md"
+      },
+      "sourceId": "bar-stage22-readme-fixed"
+    },
+    {
+      "productId": "lilygo-t-display-bar",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-Bar/d3f4b8974be1dfb8bc35262d105e0453a697b459/hardware/H764%20T-Display%20Bar_V1.1.pdf",
+      "archiveName": "fixed-schematic.pdf",
+      "fetchedAt": "2026-12-01T22:54:33.564621Z",
+      "sha256": "1acb0ef7336af203cdbeb414f3d5db33c4ead4468db76e451c865df37dbf0391",
+      "bytes": 500562,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/1a/1acb0ef7336af203cdbeb414f3d5db33c4ead4468db76e451c865df37dbf0391.pdf"
+      },
+      "sourceId": "bar-stage22-schematic-fixed"
+    },
+    {
+      "productId": "lilygo-t-display-bar",
+      "url": "https://wiki.lilygo.cc/products/t-display-series/t-display-bar/index/image/t-display-bar-pin.jpg",
+      "archiveName": "official-pinmap.jpg",
+      "fetchedAt": "2026-12-01T23:03:20.272379Z",
+      "sha256": "c396cb512b4a786b250c27c29238a9b58714dcd6fc0f9a45b53b8f8e35c90f88",
+      "bytes": 982731,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/c3/c396cb512b4a786b250c27c29238a9b58714dcd6fc0f9a45b53b8f8e35c90f88.jpg"
+      },
+      "sourceId": "bar-stage22-pinmap"
+    },
+    {
+      "productId": "lilygo-t-display-bar",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-Bar/ea3b8e354f8185fb2c41ffc1b4ea99849e773204/3d_files/H764%20T-Display%20Bar_V1.0.step",
+      "archiveName": "H764-T-Display-Bar-V1.0.step",
+      "fetchedAt": "2026-12-01T23:05:52.170120Z",
+      "sha256": "cb949ae0e6f94110d19e0ee639a9be9fa79263ba3db514c61191678d02861ad2",
+      "bytes": 26176296,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/cb/cb949ae0e6f94110d19e0ee639a9be9fa79263ba3db514c61191678d02861ad2.step"
+      },
+      "sourceId": "bar-stage22-native-cad"
+    },
+    {
+      "productId": "lilygo-t-display-bar",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-Bar/ea3b8e354f8185fb2c41ffc1b4ea99849e773204/3d_files/H764%20T-Display%20Bar_V1.0.DWG",
+      "archiveName": "H764-T-Display-Bar-V1.0.DWG",
+      "fetchedAt": "2026-12-01T23:09:07.346149Z",
+      "sha256": "05eb4bba52cf742178c5b1be9ec210ef9f71b814e862b08da48ecaba40bd44eb",
+      "bytes": 467616,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/05/05eb4bba52cf742178c5b1be9ec210ef9f71b814e862b08da48ecaba40bd44eb.DWG"
+      },
+      "sourceId": "bar-stage22-dwg-top"
+    },
+    {
+      "productId": "lilygo-t-display-bar",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-Bar/ea3b8e354f8185fb2c41ffc1b4ea99849e773204/3d_files/H764%20T-Display%20Bar_V1.0_Bottom.DWG",
+      "archiveName": "H764-T-Display-Bar-V1.0-Bottom.DWG",
+      "fetchedAt": "2026-12-01T23:09:07.403712Z",
+      "sha256": "8be1c3a8c8efc1e64efb6f9eefe5f9f5ac222650e35d82bf5fe574152bb2237c",
+      "bytes": 569280,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/8b/8be1c3a8c8efc1e64efb6f9eefe5f9f5ac222650e35d82bf5fe574152bb2237c.DWG"
+      },
+      "sourceId": "bar-stage22-dwg-bottom"
+    },
+    {
+      "productId": "lilygo-t-display-s3-long",
+      "url": "https://xonstorage.z8.web.core.windows.net/pdf/hdgc_03kqx71pwb_apr22_xonlink.pdf",
+      "resolvedUrl": "https://xonstorage.z8.web.core.windows.net/pdf/hdgc_03kqx71pwb_apr22_xonlink.pdf",
+      "archiveName": "hdgc-fpc-03k-qx-family-drawing.pdf",
+      "fetchedAt": "2026-12-02T04:31:42.971526Z",
+      "sha256": "1add5499f4fd61703a30944ccb4f94ca42eccc1de984892162c076d043855940",
+      "bytes": 939261,
+      "status": "fetched",
+      "kind": "manufacturer-document",
+      "mediaType": "application/pdf",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/1a/1add5499f4fd61703a30944ccb4f94ca42eccc1de984892162c076d043855940.pdf"
+      },
+      "sourceId": "long-stage23-hdgc-fpc-drawing"
+    },
+    {
+      "productId": "lilygo-t-display-s3-long",
+      "url": "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf",
+      "resolvedUrl": "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf",
+      "archiveName": "jst-gh-dimensions.pdf",
+      "fetchedAt": "2026-12-02T04:21:01.169400Z",
+      "sha256": "b1dcb317b6b9a4fbbedd2dbf42c64c95306a252d23de8933b85fcf161240b722",
+      "bytes": 146619,
+      "status": "fetched",
+      "kind": "manufacturer-document",
+      "mediaType": "application/pdf",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/b1/b1dcb317b6b9a4fbbedd2dbf42c64c95306a252d23de8933b85fcf161240b722.pdf"
+      },
+      "sourceId": "long-stage23-jst-gh-dimensions"
+    },
+    {
+      "productId": "lilygo-t-display-s3-long",
+      "url": "https://www.jst-mfg.com/product/index.php?lang=2&series=105",
+      "resolvedUrl": "https://www.jst-mfg.com/product/index.php?lang=2&series=105",
+      "archiveName": "jst-gh-reference-page.html",
+      "fetchedAt": "2026-12-02T04:21:01.169752Z",
+      "sha256": "f8105f68b59c1c96bfcd35cdf488192cacaee3039a452f7d3967299c10adc145",
+      "bytes": 54524,
+      "status": "fetched",
+      "kind": "manufacturer-document",
+      "mediaType": "text/html",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/f8/f8105f68b59c1c96bfcd35cdf488192cacaee3039a452f7d3967299c10adc145.html"
+      },
+      "sourceId": "long-stage23-jst-gh-page"
+    },
+    {
+      "productId": "lilygo-t-display-s3-long",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISLAY_1.jpg?v=1716969518",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISLAY_1.jpg?v=1716969518",
+      "archiveName": "official-with-shell-box.jpg",
+      "fetchedAt": "2026-12-02T03:07:42.543636Z",
+      "sha256": "bcaef2287f50720399c48481415882caef3628633d7a3ac94edd699bcb939564",
+      "bytes": 44543,
+      "status": "fetched",
+      "kind": "manufacturer-photo",
+      "mediaType": "image/jpeg",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/bc/bcaef2287f50720399c48481415882caef3628633d7a3ac94edd699bcb939564.jpg"
+      },
+      "sourceId": "long-stage23-box-shell"
+    },
+    {
+      "productId": "lilygo-t-display-s3-long",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-Display_-S3_-Long_3.jpg?v=1782444443",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-Display_-S3_-Long_3.jpg?v=1782444443",
+      "archiveName": "official-basic-box.jpg",
+      "fetchedAt": "2026-12-02T03:07:42.544241Z",
+      "sha256": "b5a2388a896b3c2f7b1a62963d4d2394331e119da7a2ddf2084c6a15a3251a05",
+      "bytes": 43363,
+      "status": "fetched",
+      "kind": "manufacturer-photo",
+      "mediaType": "image/jpeg",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/b5/b5a2388a896b3c2f7b1a62963d4d2394331e119da7a2ddf2084c6a15a3251a05.jpg"
+      },
+      "sourceId": "long-stage23-box-basic"
+    },
+    {
+      "productId": "lilygo-t-display-s3-long",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display-S3-Long_40158543-d945-4021-bbb5-7258b4e8dead.jpg?v=1782963326",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Display-S3-Long_40158543-d945-4021-bbb5-7258b4e8dead.jpg?v=1782963326",
+      "archiveName": "official-pinmap-current.jpg",
+      "fetchedAt": "2026-12-02T03:07:42.544373Z",
+      "sha256": "a2086ce0a1a2ec1f814abfb912b827bf55dbff8eec3a1d1c2bfc1b67ccd77f71",
+      "bytes": 379916,
+      "status": "fetched",
+      "kind": "manufacturer-photo",
+      "mediaType": "image/jpeg",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/a2/a2086ce0a1a2ec1f814abfb912b827bf55dbff8eec3a1d1c2bfc1b67ccd77f71.jpg"
+      },
+      "sourceId": "long-stage23-pinmap-current"
+    },
+    {
+      "productId": "lilygo-t-display-s3-long",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/8e9d2623b3f6562972799e58f3a14b7ed99d80d8/dimensions/shell.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/8e9d2623b3f6562972799e58f3a14b7ed99d80d8/dimensions/shell.stp",
+      "archiveName": "master-shell.stp",
+      "fetchedAt": "2026-12-02T00:57:51.648261Z",
+      "sha256": "6a1180f32a4e512f1d86a226f818e9a2fcad88ff182e194c2f25f181b84c5853",
+      "bytes": 1777622,
+      "status": "fetched",
+      "kind": "manufacturer-cad",
+      "mediaType": "text/plain",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/6a/6a1180f32a4e512f1d86a226f818e9a2fcad88ff182e194c2f25f181b84c5853.stp"
+      },
+      "sourceId": "long-stage23-master-shell-cad"
+    },
+    {
+      "productId": "lilygo-t-display-s3-long",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/8e9d2623b3f6562972799e58f3a14b7ed99d80d8/dimensions/Shell.dxf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/8e9d2623b3f6562972799e58f3a14b7ed99d80d8/dimensions/Shell.dxf",
+      "archiveName": "master-Shell.dxf",
+      "fetchedAt": "2026-12-02T00:57:51.648582Z",
+      "sha256": "3573a58140f1a91d02251ead9fe55a4ed1713b95ad3989936ef29c03c4cf573e",
+      "bytes": 1202979,
+      "status": "fetched",
+      "kind": "manufacturer-cad",
+      "mediaType": "application/octet-stream",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/35/3573a58140f1a91d02251ead9fe55a4ed1713b95ad3989936ef29c03c4cf573e.dxf"
+      },
+      "sourceId": "long-stage23-master-shell-dxf"
+    },
+    {
+      "productId": "lilygo-t-display-s3-long",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/dimensions/T-Display-S3-Long-PCB-3D.zip",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/dimensions/T-Display-S3-Long-PCB-3D.zip",
+      "archiveName": "T-Display-S3-Long-PCB-3D.zip",
+      "fetchedAt": "2026-12-02T00:56:20.020131Z",
+      "sha256": "ac96a4ca2de0b25f76749021e75e7c4e4a2f73e1930d85199a4ccdcbe3efd41f",
+      "bytes": 1331839,
+      "status": "fetched",
+      "kind": "manufacturer-cad",
+      "mediaType": "application/zip",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/ac/ac96a4ca2de0b25f76749021e75e7c4e4a2f73e1930d85199a4ccdcbe3efd41f.zip"
+      },
+      "sourceId": "long-stage23-board-cad"
+    },
+    {
+      "productId": "lilygo-t-display-s3-long",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/dimensions/T-Display-S3-Long-Shell.7z",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/dimensions/T-Display-S3-Long-Shell.7z",
+      "archiveName": "T-Display-S3-Long-Shell.7z",
+      "fetchedAt": "2026-12-02T00:56:20.020471Z",
+      "sha256": "3f17b888f2553d0df9d4b79785dce0284fe473adb69aa790ba17967579b4ed40",
+      "bytes": 2380927,
+      "status": "fetched",
+      "kind": "manufacturer-cad",
+      "mediaType": "application/octet-stream",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/3f/3f17b888f2553d0df9d4b79785dce0284fe473adb69aa790ba17967579b4ed40.7z"
+      },
+      "sourceId": "long-stage23-shell-cad"
+    },
+    {
+      "productId": "lilygo-t-display-s3-long",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/dimensions/T-Display-S3-Long-3.4-PCB.DWG",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/dimensions/T-Display-S3-Long-3.4-PCB.DWG",
+      "archiveName": "T-Display-S3-Long-3.4-PCB.DWG",
+      "fetchedAt": "2026-12-02T00:56:20.020588Z",
+      "sha256": "aee8b823627ae79e0557cffc1dfc593aa4a328ba11fe14571a0e1cc84e57a02e",
+      "bytes": 117152,
+      "status": "fetched",
+      "kind": "manufacturer-cad",
+      "mediaType": "image/vnd.dwg",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/ae/aee8b823627ae79e0557cffc1dfc593aa4a328ba11fe14571a0e1cc84e57a02e.DWG"
+      },
+      "sourceId": "long-stage23-board-dwg"
+    },
+    {
+      "productId": "lilygo-t-display-s3-long",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/dimensions/DISPLAY.dwg",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/dimensions/DISPLAY.dwg",
+      "archiveName": "DISPLAY.dwg",
+      "fetchedAt": "2026-12-02T00:56:20.020700Z",
+      "sha256": "d6a671eb6604298513c0ad6029f33bb24fa9013727b6f13d772ea5e22478a555",
+      "bytes": 110796,
+      "status": "fetched",
+      "kind": "manufacturer-cad",
+      "mediaType": "image/vnd.dwg",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/d6/d6a671eb6604298513c0ad6029f33bb24fa9013727b6f13d772ea5e22478a555.dwg"
+      },
+      "sourceId": "long-stage23-display-dwg"
+    },
+    {
+      "productId": "lilygo-t-display-s3-long",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/README.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/README.md",
+      "archiveName": "fixed-README.md",
+      "fetchedAt": "2026-12-02T00:56:20.559117Z",
+      "sha256": "5a503799d09cfb4e6b59bdae69c25c32d9418a43578609595006a20827029799",
+      "bytes": 5016,
+      "status": "fetched",
+      "kind": "manufacturer-document",
+      "mediaType": "text/plain",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/5a/5a503799d09cfb4e6b59bdae69c25c32d9418a43578609595006a20827029799.md"
+      },
+      "sourceId": "long-stage23-readme"
+    },
+    {
+      "productId": "lilygo-t-display-s3-long",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/schematic/T-Display-S3-Long-3.4-V1.0.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/schematic/T-Display-S3-Long-3.4-V1.0.pdf",
+      "archiveName": "fixed-schematic-v1.0.pdf",
+      "fetchedAt": "2026-12-02T00:56:20.566180Z",
+      "sha256": "7ca6e7037f67c84485b37e2aa2067683768c174fd351f21f52519fe8e0146a3c",
+      "bytes": 330477,
+      "status": "fetched",
+      "kind": "manufacturer-document",
+      "mediaType": "application/octet-stream",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/7c/7ca6e7037f67c84485b37e2aa2067683768c174fd351f21f52519fe8e0146a3c.pdf"
+      },
+      "sourceId": "long-stage23-schematic"
+    },
+    {
+      "productId": "lilygo-t-display-s3-long",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/schematic/T-Display-S3-Long-3.4-with-SD-slot.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/schematic/T-Display-S3-Long-3.4-with-SD-slot.pdf",
+      "archiveName": "fixed-schematic-with-sd.pdf",
+      "fetchedAt": "2026-12-02T00:56:20.741124Z",
+      "sha256": "157ef432daaefb8f02e1d3578d044cad576324a784f98f10121232bf9193a344",
+      "bytes": 341862,
+      "status": "fetched",
+      "kind": "manufacturer-document",
+      "mediaType": "application/octet-stream",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/15/157ef432daaefb8f02e1d3578d044cad576324a784f98f10121232bf9193a344.pdf"
+      },
+      "sourceId": "long-stage23-schematic-sd"
+    },
+    {
+      "productId": "lilygo-t-display-s3-long",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/examples/factory/pins_config.h",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/examples/factory/pins_config.h",
+      "archiveName": "fixed-pins_config.h",
+      "fetchedAt": "2026-12-02T00:56:20.830262Z",
+      "sha256": "4b34305321c79b17faf04834b6deec1413e96391d23f2e74a9f626a0288ec4c7",
+      "bytes": 1715,
+      "status": "fetched",
+      "kind": "manufacturer-document",
+      "mediaType": "text/plain",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/4b/4b34305321c79b17faf04834b6deec1413e96391d23f2e74a9f626a0288ec4c7.h"
+      },
+      "sourceId": "long-stage23-pins"
+    },
+    {
+      "productId": "lilygo-t-display-s3-long",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/datasheet/AXS15231_Datasheet_V0.4_20221108.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Display-S3-Long/3deece89098f25e7d155e41e4e0f5dd8b368ab02/datasheet/AXS15231_Datasheet_V0.4_20221108.pdf",
+      "archiveName": "AXS15231_Datasheet_V0.4_20221108.pdf",
+      "fetchedAt": "2026-12-02T00:56:20.935475Z",
+      "sha256": "61281aff757afeda3ae6fd75267439b8b841d5019e0190e47380be9eb613cff4",
+      "bytes": 8808542,
+      "status": "fetched",
+      "kind": "manufacturer-document",
+      "mediaType": "application/octet-stream",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/61/61281aff757afeda3ae6fd75267439b8b841d5019e0190e47380be9eb613cff4.pdf"
+      },
+      "sourceId": "long-stage23-display-controller"
+    },
+    {
+      "productId": "lilygo-t-display-s3-long",
+      "url": "https://wiki.lilygo.cc/products/t-display-series/t-display-s3-long/",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-display-series/t-display-s3-long/",
+      "archiveName": "official-wiki.html",
+      "fetchedAt": "2026-12-02T00:56:21.046754Z",
+      "sha256": "280742657ec24736ba93a663c032b4981d70a00951bc882e11517e404dbe13c1",
+      "bytes": 246336,
+      "status": "fetched",
+      "kind": "manufacturer-document",
+      "mediaType": "text/html",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/28/280742657ec24736ba93a663c032b4981d70a00951bc882e11517e404dbe13c1.html"
+      },
+      "sourceId": "long-stage23-wiki"
+    }
+  ]
+}
