@@ -41,14 +41,38 @@
       "title": "官方原理图",
       "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/schematic/LilyGo_TBeam_V1.2.pdf",
       "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "beam12-stage27-latest-schematic",
+      "title": "LILYGO V1.2 primary visual source · beam12-stage27-latest-schematic",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/schematic/LilyGo_TBeam_V1.2-lastest.pdf",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "cad-v1x",
+      "title": "LILYGO V1.2 primary visual source · cad-v1x",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/dimensions/T-Beam-V1X.7z",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "photo-angle",
+      "title": "LILYGO V1.2 primary visual source · photo-angle",
+      "url": "https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM_3_42e9cc44-d2ee-42ed-9e9f-075be459e93d.jpg?v=1753065307",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "photo-back",
+      "title": "LILYGO V1.2 primary visual source · photo-back",
+      "url": "https://lilygo.cc/cdn/shop/files/Q408-LILYGO-T-Beam_4.jpg?v=1753065307",
+      "checkedAt": "2026-10-28"
     }
   ],
   "model": {
     "type": "source-derived",
     "url": "./assets/lilygo-t-beam-v1-2/model.json",
     "status": "partial",
-    "basis": "photo-proxy",
-    "notes": "有限照片预览，UNKNOWN PCB；不是V1.2厂家CAD。"
+    "basis": "photo-derived",
+    "notes": "同V1.2照片重建可见实体；旧V1X只借用经4安装孔/26独立点核对的PCB机械轮廓，26孔径已按实拍修正。默认无OLED/电芯；真实MicroUSB与SMA中空口、空电池座和竖GPS重建。11载体仅视觉/禁止连接，SPI/UART不冒作RF插口；厚度、隐藏布线、芯片批次、插合和固件仍未认证。"
   },
   "defaultFirmwareId": "lilygo-t-beam-v1-2-factory"
 }

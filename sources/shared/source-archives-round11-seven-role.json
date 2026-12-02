@@ -1,0 +1,749 @@
+{
+  "schemaVersion": 1,
+  "kind": "full-source-archive-alias-registry",
+  "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+  "scopeRoles": 7,
+  "canonicalOwnerCASPlanSha256": "ac56744a2ebd7a559ba9f1d5089ddab7a0fde771335778cd520b7f45700e8faf",
+  "compatibilityMappingSha256": "6942a53175eea0bb98b965c51846b723c284e14fe5a928dbca6bd08bf6159bd3",
+  "scope": "110 source bindings classified across four physical/logical states. 52 new absent docs aliases and10 prior registry-only proposals stay metadata, not brand.files. Current2 rows refer one real new data photo; old46 actual entries remain verbatim. Historical153/71 debts intersect47 union177 remain separate.",
+  "aliases": [
+    {
+      "productId": "lilygo-t-beam-v1-2",
+      "sourceId": "official-repo",
+      "logicalArchiveAlias": "docs/platform/research/sources/lilygo-t-beam-v1-2/LilyGo-LoRa-Series-readme.md",
+      "logicalOwner": "lilygo-sources",
+      "existingLogicalOwner": null,
+      "actualAliasDisposition": "NEW_ABSENT_METADATA_ALIAS_ONLY",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "official-repo",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/README.MD",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/README.MD",
+        "fetchedAt": "2026-10-28T04:24:26Z",
+        "bytes": 8104,
+        "sha256": "b24b42c2113d547f9d24b984facb410312eb2463c8763b710ec39981ed58bcbd",
+        "mediaType": "text/plain",
+        "archiveName": "LilyGo-LoRa-Series-readme.md",
+        "title": "LILYGO 官方仓库说明",
+        "kind": "manufacturer-source",
+        "status": "fetched"
+      },
+      "archiveName": "LilyGo-LoRa-Series-readme.md",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/README.MD",
+      "fetchedAt": "2026-10-28T04:24:26Z",
+      "sha256": "b24b42c2113d547f9d24b984facb410312eb2463c8763b710ec39981ed58bcbd",
+      "bytes": 8104,
+      "storedSha256": "b24b42c2113d547f9d24b984facb410312eb2463c8763b710ec39981ed58bcbd",
+      "storedBytes": 8104,
+      "encoding": "identity",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/b2/b24b42c2113d547f9d24b984facb410312eb2463c8763b710ec39981ed58bcbd.md"
+      },
+      "canonicalAfterFileEntryForAppendOnly": {
+        "path": "docs/platform/research/sources/lilygo-t-beam-v1-2/LilyGo-LoRa-Series-readme.md",
+        "sha256": "b24b42c2113d547f9d24b984facb410312eb2463c8763b710ec39981ed58bcbd",
+        "bytes": 8104,
+        "mode": 420,
+        "storage": {
+          "module": "lilygo-sources",
+          "path": "objects/b2/b24b42c2113d547f9d24b984facb410312eb2463c8763b710ec39981ed58bcbd.md"
+        }
+      },
+      "canonicalBeforeEntryOrProposal": null,
+      "canonicalOriginalOperation": "append-one-source-alias-after-absence-guard",
+      "before": null,
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "lilygo-t-beam-v1-2",
+      "sourceId": "schematic",
+      "logicalArchiveAlias": "docs/platform/research/sources/lilygo-t-beam-v1-2/beam-schematic.pdf",
+      "logicalOwner": "lilygo-sources",
+      "existingLogicalOwner": null,
+      "actualAliasDisposition": "NEW_ABSENT_METADATA_ALIAS_ONLY",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "schematic",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/schematic/LilyGo_TBeam_V1.2.pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/schematic/LilyGo_TBeam_V1.2.pdf",
+        "fetchedAt": "2026-10-28T04:28:46Z",
+        "bytes": 174894,
+        "sha256": "3d4655bf3a94af495138d535cf6a21bcc7ee28f3b2939b8f4d240c11c8fb578c",
+        "mediaType": "application/octet-stream",
+        "archiveName": "beam-schematic.pdf",
+        "title": "官方原理图",
+        "kind": "manufacturer-schematic",
+        "status": "fetched"
+      },
+      "archiveName": "beam-schematic.pdf",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/schematic/LilyGo_TBeam_V1.2.pdf",
+      "fetchedAt": "2026-10-28T04:28:46Z",
+      "sha256": "3d4655bf3a94af495138d535cf6a21bcc7ee28f3b2939b8f4d240c11c8fb578c",
+      "bytes": 174894,
+      "storedSha256": "3d4655bf3a94af495138d535cf6a21bcc7ee28f3b2939b8f4d240c11c8fb578c",
+      "storedBytes": 174894,
+      "encoding": "identity",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/3d/3d4655bf3a94af495138d535cf6a21bcc7ee28f3b2939b8f4d240c11c8fb578c.pdf"
+      },
+      "canonicalAfterFileEntryForAppendOnly": {
+        "path": "docs/platform/research/sources/lilygo-t-beam-v1-2/beam-schematic.pdf",
+        "sha256": "3d4655bf3a94af495138d535cf6a21bcc7ee28f3b2939b8f4d240c11c8fb578c",
+        "bytes": 174894,
+        "mode": 420,
+        "storage": {
+          "module": "lilygo-sources",
+          "path": "objects/3d/3d4655bf3a94af495138d535cf6a21bcc7ee28f3b2939b8f4d240c11c8fb578c.pdf"
+        }
+      },
+      "canonicalBeforeEntryOrProposal": null,
+      "canonicalOriginalOperation": "append-one-source-alias-after-absence-guard",
+      "before": null,
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "lilygo-t-beam-v1-2",
+      "sourceId": "hardware-doc",
+      "logicalArchiveAlias": "docs/platform/research/sources/lilygo-t-beam-v1-2/beam-hardware.md",
+      "logicalOwner": "lilygo-sources",
+      "existingLogicalOwner": null,
+      "actualAliasDisposition": "NEW_ABSENT_METADATA_ALIAS_ONLY",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "hardware-doc",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/docs/en/t_beam/t_beam_hw.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/docs/en/t_beam/t_beam_hw.md",
+        "fetchedAt": "2026-10-28T04:24:55Z",
+        "bytes": 10208,
+        "sha256": "e2c4d236a3a65aa5b80620b900409d7103e7d6939c2548351e48c4d20d208411",
+        "mediaType": "text/plain",
+        "archiveName": "beam-hardware.md",
+        "title": "指定型号官方硬件资料",
+        "kind": "official-hardware-document",
+        "status": "fetched"
+      },
+      "archiveName": "beam-hardware.md",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/docs/en/t_beam/t_beam_hw.md",
+      "fetchedAt": "2026-10-28T04:24:55Z",
+      "sha256": "e2c4d236a3a65aa5b80620b900409d7103e7d6939c2548351e48c4d20d208411",
+      "bytes": 10208,
+      "storedSha256": "e2c4d236a3a65aa5b80620b900409d7103e7d6939c2548351e48c4d20d208411",
+      "storedBytes": 10208,
+      "encoding": "identity",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/e2/e2c4d236a3a65aa5b80620b900409d7103e7d6939c2548351e48c4d20d208411.md"
+      },
+      "canonicalAfterFileEntryForAppendOnly": {
+        "path": "docs/platform/research/sources/lilygo-t-beam-v1-2/beam-hardware.md",
+        "sha256": "e2c4d236a3a65aa5b80620b900409d7103e7d6939c2548351e48c4d20d208411",
+        "bytes": 10208,
+        "mode": 420,
+        "storage": {
+          "module": "lilygo-sources",
+          "path": "objects/e2/e2c4d236a3a65aa5b80620b900409d7103e7d6939c2548351e48c4d20d208411.md"
+        }
+      },
+      "canonicalBeforeEntryOrProposal": null,
+      "canonicalOriginalOperation": "append-one-source-alias-after-absence-guard",
+      "before": null,
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "lilygo-t-beam-v1-2",
+      "sourceId": "photo-angle",
+      "logicalArchiveAlias": "web/platform/assets/lilygo-t-beam-v1-2/reference-v12-no-oled.jpg",
+      "logicalOwner": "lilygo-runtime",
+      "existingLogicalOwner": "lilygo-runtime",
+      "actualAliasDisposition": "EXISTING_MANIFEST_ENTRY_VERBATIM",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "photo-angle",
+        "title": "LILYGO 官方照片 / 尺寸参考",
+        "kind": "manufacturer-photo",
+        "status": "fetched",
+        "url": "https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM_3_42e9cc44-d2ee-42ed-9e9f-075be459e93d.jpg?v=1753065307",
+        "resolvedUrl": "https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM_3_42e9cc44-d2ee-42ed-9e9f-075be459e93d.jpg?v=1753065307",
+        "fetchedAt": "2026-10-28T06:25:13Z",
+        "sha256": "b3878459f6da850c4ee13faa01caab3431cd2c73c4356546418a106aba2a69f2",
+        "bytes": 100864,
+        "mediaType": "image/jpeg",
+        "archiveName": "reference-v12-no-oled.jpg",
+        "notes": "照片含其他射频标签，只作共用外形参照；旧版尺寸图不能证明 V1.2 精确尺寸。"
+      },
+      "archiveName": "reference-v12-no-oled.jpg",
+      "url": "https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM_3_42e9cc44-d2ee-42ed-9e9f-075be459e93d.jpg?v=1753065307",
+      "fetchedAt": "2026-10-28T06:25:13Z",
+      "sha256": "b3878459f6da850c4ee13faa01caab3431cd2c73c4356546418a106aba2a69f2",
+      "bytes": 100864,
+      "storedSha256": "b3878459f6da850c4ee13faa01caab3431cd2c73c4356546418a106aba2a69f2",
+      "storedBytes": 100864,
+      "encoding": "identity",
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/b3/b3878459f6da850c4ee13faa01caab3431cd2c73c4356546418a106aba2a69f2.jpg"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "path": "web/platform/assets/lilygo-t-beam-v1-2/reference-v12-no-oled.jpg",
+        "sha256": "b3878459f6da850c4ee13faa01caab3431cd2c73c4356546418a106aba2a69f2",
+        "bytes": 100864,
+        "mode": 420,
+        "storage": {
+          "module": "lilygo-runtime",
+          "path": "objects/b3/b3878459f6da850c4ee13faa01caab3431cd2c73c4356546418a106aba2a69f2.jpg"
+        }
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": "guarded by actual existing entry or current data-after",
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "lilygo-t-beam-v1-2",
+      "sourceId": "photo-back",
+      "logicalArchiveAlias": "web/platform/assets/lilygo-t-beam-v1-2/reference-v12-angle.jpg",
+      "logicalOwner": "lilygo-runtime",
+      "existingLogicalOwner": "lilygo-runtime",
+      "actualAliasDisposition": "EXISTING_MANIFEST_ENTRY_VERBATIM",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "photo-back",
+        "title": "LILYGO 官方照片 / 尺寸参考",
+        "kind": "manufacturer-photo",
+        "status": "fetched",
+        "url": "https://lilygo.cc/cdn/shop/files/Q408-LILYGO-T-Beam_4.jpg?v=1753065307",
+        "resolvedUrl": "https://lilygo.cc/cdn/shop/files/Q408-LILYGO-T-Beam_4.jpg?v=1753065307",
+        "fetchedAt": "2026-10-28T06:25:11Z",
+        "sha256": "85922605b3b87b0467ef1405e19ce15997049b58c06195deb0b6649ba4474d0a",
+        "bytes": 73791,
+        "mediaType": "image/jpeg",
+        "archiveName": "reference-v12-angle.jpg",
+        "notes": "照片含其他射频标签，只作共用外形参照；旧版尺寸图不能证明 V1.2 精确尺寸。"
+      },
+      "archiveName": "reference-v12-angle.jpg",
+      "url": "https://lilygo.cc/cdn/shop/files/Q408-LILYGO-T-Beam_4.jpg?v=1753065307",
+      "fetchedAt": "2026-10-28T06:25:11Z",
+      "sha256": "85922605b3b87b0467ef1405e19ce15997049b58c06195deb0b6649ba4474d0a",
+      "bytes": 73791,
+      "storedSha256": "85922605b3b87b0467ef1405e19ce15997049b58c06195deb0b6649ba4474d0a",
+      "storedBytes": 73791,
+      "encoding": "identity",
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/85/85922605b3b87b0467ef1405e19ce15997049b58c06195deb0b6649ba4474d0a.jpg"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "path": "web/platform/assets/lilygo-t-beam-v1-2/reference-v12-angle.jpg",
+        "sha256": "85922605b3b87b0467ef1405e19ce15997049b58c06195deb0b6649ba4474d0a",
+        "bytes": 73791,
+        "mode": 420,
+        "storage": {
+          "module": "lilygo-runtime",
+          "path": "objects/85/85922605b3b87b0467ef1405e19ce15997049b58c06195deb0b6649ba4474d0a.jpg"
+        }
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": "guarded by actual existing entry or current data-after",
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "lilygo-t-beam-v1-2",
+      "sourceId": "photo-dimensions",
+      "logicalArchiveAlias": "web/platform/assets/lilygo-t-beam-v1-2/reference-v1x-dimensions.png",
+      "logicalOwner": "lilygo-runtime",
+      "existingLogicalOwner": "lilygo-runtime",
+      "actualAliasDisposition": "EXISTING_MANIFEST_ENTRY_VERBATIM",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "photo-dimensions",
+        "title": "LILYGO 官方照片 / 尺寸参考",
+        "kind": "manufacturer-photo",
+        "status": "fetched",
+        "url": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/product-size_1024x1024.png?v=1656990054",
+        "resolvedUrl": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/product-size_1024x1024.png?v=1656990054",
+        "fetchedAt": "2026-10-28T06:25:12Z",
+        "sha256": "ee8f8290ab80d9f85fb817b0a71334ca74bf126890e01e93bf4ff899023ce6c4",
+        "bytes": 46306,
+        "mediaType": "image/png",
+        "archiveName": "reference-v1x-dimensions.png",
+        "notes": "照片含其他射频标签，只作共用外形参照；旧版尺寸图不能证明 V1.2 精确尺寸。"
+      },
+      "archiveName": "reference-v1x-dimensions.png",
+      "url": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/product-size_1024x1024.png?v=1656990054",
+      "fetchedAt": "2026-10-28T06:25:12Z",
+      "sha256": "ee8f8290ab80d9f85fb817b0a71334ca74bf126890e01e93bf4ff899023ce6c4",
+      "bytes": 46306,
+      "storedSha256": "ee8f8290ab80d9f85fb817b0a71334ca74bf126890e01e93bf4ff899023ce6c4",
+      "storedBytes": 46306,
+      "encoding": "identity",
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/ee/ee8f8290ab80d9f85fb817b0a71334ca74bf126890e01e93bf4ff899023ce6c4.png"
+      },
+      "canonicalAfterFileEntryForAppendOnly": null,
+      "canonicalBeforeEntryOrProposal": {
+        "path": "web/platform/assets/lilygo-t-beam-v1-2/reference-v1x-dimensions.png",
+        "sha256": "ee8f8290ab80d9f85fb817b0a71334ca74bf126890e01e93bf4ff899023ce6c4",
+        "bytes": 46306,
+        "mode": 420,
+        "storage": {
+          "module": "lilygo-runtime",
+          "path": "objects/ee/ee8f8290ab80d9f85fb817b0a71334ca74bf126890e01e93bf4ff899023ce6c4.png"
+        }
+      },
+      "canonicalOriginalOperation": "reuse-exact-selected-logical-entry-verbatim",
+      "before": "guarded by actual existing entry or current data-after",
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "lilygo-t-beam-v1-2",
+      "sourceId": "cad-v1x",
+      "logicalArchiveAlias": "docs/platform/research/sources/lilygo-t-beam-v1-2/T-Beam-V1X.7z",
+      "logicalOwner": "lilygo-sources",
+      "existingLogicalOwner": null,
+      "actualAliasDisposition": "NEW_ABSENT_METADATA_ALIAS_ONLY",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "cad-v1x",
+        "title": "官方 T-Beam-V1X CAD 压缩包",
+        "kind": "manufacturer-cad",
+        "status": "fetched",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/dimensions/T-Beam-V1X.7z",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/dimensions/T-Beam-V1X.7z",
+        "fetchedAt": "2026-10-28T06:14:57Z",
+        "sha256": "1ecef0a98f5888059964a8993d7ff12685b1eafbf8d9394c1e87f87e02d9ab0d",
+        "bytes": 408372,
+        "mediaType": "application/octet-stream",
+        "archiveName": "T-Beam-V1X.7z"
+      },
+      "archiveName": "T-Beam-V1X.7z",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/dimensions/T-Beam-V1X.7z",
+      "fetchedAt": "2026-10-28T06:14:57Z",
+      "sha256": "1ecef0a98f5888059964a8993d7ff12685b1eafbf8d9394c1e87f87e02d9ab0d",
+      "bytes": 408372,
+      "storedSha256": "1ecef0a98f5888059964a8993d7ff12685b1eafbf8d9394c1e87f87e02d9ab0d",
+      "storedBytes": 408372,
+      "encoding": "identity",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/1e/1ecef0a98f5888059964a8993d7ff12685b1eafbf8d9394c1e87f87e02d9ab0d.7z"
+      },
+      "canonicalAfterFileEntryForAppendOnly": {
+        "path": "docs/platform/research/sources/lilygo-t-beam-v1-2/T-Beam-V1X.7z",
+        "sha256": "1ecef0a98f5888059964a8993d7ff12685b1eafbf8d9394c1e87f87e02d9ab0d",
+        "bytes": 408372,
+        "mode": 420,
+        "storage": {
+          "module": "lilygo-sources",
+          "path": "objects/1e/1ecef0a98f5888059964a8993d7ff12685b1eafbf8d9394c1e87f87e02d9ab0d.7z"
+        }
+      },
+      "canonicalBeforeEntryOrProposal": null,
+      "canonicalOriginalOperation": "append-one-source-alias-after-absence-guard",
+      "before": null,
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "lilygo-t-beam-v1-2",
+      "sourceId": "beam12-stage27-official-wiki",
+      "logicalArchiveAlias": "docs/platform/research/sources/lilygo-t-beam-v1-2/official-wiki--index.html",
+      "logicalOwner": "lilygo-sources",
+      "existingLogicalOwner": null,
+      "actualAliasDisposition": "NEW_ABSENT_METADATA_ALIAS_ONLY",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "beam12-stage27-official-wiki",
+        "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/",
+        "sha256": "554c6a843ce33b5b4c85b83c373ee1265b08e146dfd974613c4e6d10e72186d6",
+        "bytes": 240117,
+        "mediaType": "text/html; charset=utf-8",
+        "title": "official-wiki",
+        "kind": "manufacturer-document",
+        "status": "fetched",
+        "archiveName": "official-wiki--index.html",
+        "fetchedAt": "2026-12-02T05:04:18.788918Z"
+      },
+      "archiveName": "official-wiki--index.html",
+      "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/",
+      "fetchedAt": "2026-12-02T05:04:18.788918Z",
+      "sha256": "554c6a843ce33b5b4c85b83c373ee1265b08e146dfd974613c4e6d10e72186d6",
+      "bytes": 240117,
+      "storedSha256": "554c6a843ce33b5b4c85b83c373ee1265b08e146dfd974613c4e6d10e72186d6",
+      "storedBytes": 240117,
+      "encoding": "identity",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/55/554c6a843ce33b5b4c85b83c373ee1265b08e146dfd974613c4e6d10e72186d6.html"
+      },
+      "canonicalAfterFileEntryForAppendOnly": {
+        "path": "docs/platform/research/sources/lilygo-t-beam-v1-2/official-wiki--index.html",
+        "sha256": "554c6a843ce33b5b4c85b83c373ee1265b08e146dfd974613c4e6d10e72186d6",
+        "bytes": 240117,
+        "mode": 420,
+        "storage": {
+          "module": "lilygo-sources",
+          "path": "objects/55/554c6a843ce33b5b4c85b83c373ee1265b08e146dfd974613c4e6d10e72186d6.html"
+        }
+      },
+      "canonicalBeforeEntryOrProposal": null,
+      "canonicalOriginalOperation": "append-one-source-alias-after-absence-guard",
+      "before": null,
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "lilygo-t-beam-v1-2",
+      "sourceId": "beam12-stage27-wiki-image-0",
+      "logicalArchiveAlias": "docs/platform/research/sources/lilygo-t-beam-v1-2/t-beam-1.jpg",
+      "logicalOwner": "lilygo-sources",
+      "existingLogicalOwner": null,
+      "actualAliasDisposition": "NEW_ABSENT_METADATA_ALIAS_ONLY",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "beam12-stage27-wiki-image-0",
+        "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-1.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-1.jpg",
+        "sha256": "edc203d8c8560ce1f85013c2422397c82ef0033ee11c137d8551e894871661cf",
+        "bytes": 204596,
+        "mediaType": "image/jpeg",
+        "title": "wiki-image-0",
+        "kind": "manufacturer-document",
+        "status": "fetched",
+        "archiveName": "t-beam-1.jpg",
+        "fetchedAt": "2026-12-02T05:05:49.313746Z"
+      },
+      "archiveName": "t-beam-1.jpg",
+      "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-1.jpg",
+      "fetchedAt": "2026-12-02T05:05:49.313746Z",
+      "sha256": "edc203d8c8560ce1f85013c2422397c82ef0033ee11c137d8551e894871661cf",
+      "bytes": 204596,
+      "storedSha256": "edc203d8c8560ce1f85013c2422397c82ef0033ee11c137d8551e894871661cf",
+      "storedBytes": 204596,
+      "encoding": "identity",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/ed/edc203d8c8560ce1f85013c2422397c82ef0033ee11c137d8551e894871661cf.jpg"
+      },
+      "canonicalAfterFileEntryForAppendOnly": {
+        "path": "docs/platform/research/sources/lilygo-t-beam-v1-2/t-beam-1.jpg",
+        "sha256": "edc203d8c8560ce1f85013c2422397c82ef0033ee11c137d8551e894871661cf",
+        "bytes": 204596,
+        "mode": 420,
+        "storage": {
+          "module": "lilygo-sources",
+          "path": "objects/ed/edc203d8c8560ce1f85013c2422397c82ef0033ee11c137d8551e894871661cf.jpg"
+        }
+      },
+      "canonicalBeforeEntryOrProposal": null,
+      "canonicalOriginalOperation": "append-one-source-alias-after-absence-guard",
+      "before": null,
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "lilygo-t-beam-v1-2",
+      "sourceId": "beam12-stage27-wiki-image-1",
+      "logicalArchiveAlias": "docs/platform/research/sources/lilygo-t-beam-v1-2/t-beam-2.jpg",
+      "logicalOwner": "lilygo-sources",
+      "existingLogicalOwner": null,
+      "actualAliasDisposition": "NEW_ABSENT_METADATA_ALIAS_ONLY",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "beam12-stage27-wiki-image-1",
+        "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-2.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-2.jpg",
+        "sha256": "4ed8ba4969799b6ec26962f2c28abb16eedd9a8fb70a54eaf1458a381b764f39",
+        "bytes": 191652,
+        "mediaType": "image/jpeg",
+        "title": "wiki-image-1",
+        "kind": "manufacturer-document",
+        "status": "fetched",
+        "archiveName": "t-beam-2.jpg",
+        "fetchedAt": "2026-12-02T05:05:49.357172Z"
+      },
+      "archiveName": "t-beam-2.jpg",
+      "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-2.jpg",
+      "fetchedAt": "2026-12-02T05:05:49.357172Z",
+      "sha256": "4ed8ba4969799b6ec26962f2c28abb16eedd9a8fb70a54eaf1458a381b764f39",
+      "bytes": 191652,
+      "storedSha256": "4ed8ba4969799b6ec26962f2c28abb16eedd9a8fb70a54eaf1458a381b764f39",
+      "storedBytes": 191652,
+      "encoding": "identity",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/4e/4ed8ba4969799b6ec26962f2c28abb16eedd9a8fb70a54eaf1458a381b764f39.jpg"
+      },
+      "canonicalAfterFileEntryForAppendOnly": {
+        "path": "docs/platform/research/sources/lilygo-t-beam-v1-2/t-beam-2.jpg",
+        "sha256": "4ed8ba4969799b6ec26962f2c28abb16eedd9a8fb70a54eaf1458a381b764f39",
+        "bytes": 191652,
+        "mode": 420,
+        "storage": {
+          "module": "lilygo-sources",
+          "path": "objects/4e/4ed8ba4969799b6ec26962f2c28abb16eedd9a8fb70a54eaf1458a381b764f39.jpg"
+        }
+      },
+      "canonicalBeforeEntryOrProposal": null,
+      "canonicalOriginalOperation": "append-one-source-alias-after-absence-guard",
+      "before": null,
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "lilygo-t-beam-v1-2",
+      "sourceId": "beam12-stage27-wiki-image-2",
+      "logicalArchiveAlias": "docs/platform/research/sources/lilygo-t-beam-v1-2/t-beam-3.jpg",
+      "logicalOwner": "lilygo-sources",
+      "existingLogicalOwner": null,
+      "actualAliasDisposition": "NEW_ABSENT_METADATA_ALIAS_ONLY",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "beam12-stage27-wiki-image-2",
+        "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-3.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-3.jpg",
+        "sha256": "1e11fb1fbecd40dd5b486ee6c3206ead8c2eff0bbd44b438e37de12a4388c39c",
+        "bytes": 118866,
+        "mediaType": "image/jpeg",
+        "title": "wiki-image-2",
+        "kind": "manufacturer-document",
+        "status": "fetched",
+        "archiveName": "t-beam-3.jpg",
+        "fetchedAt": "2026-12-02T05:05:49.506618Z"
+      },
+      "archiveName": "t-beam-3.jpg",
+      "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-3.jpg",
+      "fetchedAt": "2026-12-02T05:05:49.506618Z",
+      "sha256": "1e11fb1fbecd40dd5b486ee6c3206ead8c2eff0bbd44b438e37de12a4388c39c",
+      "bytes": 118866,
+      "storedSha256": "1e11fb1fbecd40dd5b486ee6c3206ead8c2eff0bbd44b438e37de12a4388c39c",
+      "storedBytes": 118866,
+      "encoding": "identity",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/1e/1e11fb1fbecd40dd5b486ee6c3206ead8c2eff0bbd44b438e37de12a4388c39c.jpg"
+      },
+      "canonicalAfterFileEntryForAppendOnly": {
+        "path": "docs/platform/research/sources/lilygo-t-beam-v1-2/t-beam-3.jpg",
+        "sha256": "1e11fb1fbecd40dd5b486ee6c3206ead8c2eff0bbd44b438e37de12a4388c39c",
+        "bytes": 118866,
+        "mode": 420,
+        "storage": {
+          "module": "lilygo-sources",
+          "path": "objects/1e/1e11fb1fbecd40dd5b486ee6c3206ead8c2eff0bbd44b438e37de12a4388c39c.jpg"
+        }
+      },
+      "canonicalBeforeEntryOrProposal": null,
+      "canonicalOriginalOperation": "append-one-source-alias-after-absence-guard",
+      "before": null,
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "lilygo-t-beam-v1-2",
+      "sourceId": "beam12-stage27-wiki-image-3",
+      "logicalArchiveAlias": "docs/platform/research/sources/lilygo-t-beam-v1-2/t-beam-info.jpg",
+      "logicalOwner": "lilygo-sources",
+      "existingLogicalOwner": null,
+      "actualAliasDisposition": "NEW_ABSENT_METADATA_ALIAS_ONLY",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "beam12-stage27-wiki-image-3",
+        "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-info.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-info.jpg",
+        "sha256": "fe21dc39aac9d6e80e65a1269ec034c5840db52d7e815e19c00775da31aadf8f",
+        "bytes": 237864,
+        "mediaType": "image/jpeg",
+        "title": "wiki-image-3",
+        "kind": "manufacturer-document",
+        "status": "fetched",
+        "archiveName": "t-beam-info.jpg",
+        "fetchedAt": "2026-12-02T05:05:49.595451Z"
+      },
+      "archiveName": "t-beam-info.jpg",
+      "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-info.jpg",
+      "fetchedAt": "2026-12-02T05:05:49.595451Z",
+      "sha256": "fe21dc39aac9d6e80e65a1269ec034c5840db52d7e815e19c00775da31aadf8f",
+      "bytes": 237864,
+      "storedSha256": "fe21dc39aac9d6e80e65a1269ec034c5840db52d7e815e19c00775da31aadf8f",
+      "storedBytes": 237864,
+      "encoding": "identity",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/fe/fe21dc39aac9d6e80e65a1269ec034c5840db52d7e815e19c00775da31aadf8f.jpg"
+      },
+      "canonicalAfterFileEntryForAppendOnly": {
+        "path": "docs/platform/research/sources/lilygo-t-beam-v1-2/t-beam-info.jpg",
+        "sha256": "fe21dc39aac9d6e80e65a1269ec034c5840db52d7e815e19c00775da31aadf8f",
+        "bytes": 237864,
+        "mode": 420,
+        "storage": {
+          "module": "lilygo-sources",
+          "path": "objects/fe/fe21dc39aac9d6e80e65a1269ec034c5840db52d7e815e19c00775da31aadf8f.jpg"
+        }
+      },
+      "canonicalBeforeEntryOrProposal": null,
+      "canonicalOriginalOperation": "append-one-source-alias-after-absence-guard",
+      "before": null,
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "lilygo-t-beam-v1-2",
+      "sourceId": "beam12-stage27-wiki-image-4",
+      "logicalArchiveAlias": "docs/platform/research/sources/lilygo-t-beam-v1-2/t-beam-pinout.jpg",
+      "logicalOwner": "lilygo-sources",
+      "existingLogicalOwner": null,
+      "actualAliasDisposition": "NEW_ABSENT_METADATA_ALIAS_ONLY",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "beam12-stage27-wiki-image-4",
+        "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-pinout.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-pinout.jpg",
+        "sha256": "9559bc8c3e5db9376855b9dca719894005954c19fb7b7027b21061d8dfc36d46",
+        "bytes": 1223504,
+        "mediaType": "image/jpeg",
+        "title": "wiki-image-4",
+        "kind": "manufacturer-document",
+        "status": "fetched",
+        "archiveName": "t-beam-pinout.jpg",
+        "fetchedAt": "2026-12-02T05:05:51.138090Z"
+      },
+      "archiveName": "t-beam-pinout.jpg",
+      "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-pinout.jpg",
+      "fetchedAt": "2026-12-02T05:05:51.138090Z",
+      "sha256": "9559bc8c3e5db9376855b9dca719894005954c19fb7b7027b21061d8dfc36d46",
+      "bytes": 1223504,
+      "storedSha256": "9559bc8c3e5db9376855b9dca719894005954c19fb7b7027b21061d8dfc36d46",
+      "storedBytes": 1223504,
+      "encoding": "identity",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/95/9559bc8c3e5db9376855b9dca719894005954c19fb7b7027b21061d8dfc36d46.jpg"
+      },
+      "canonicalAfterFileEntryForAppendOnly": {
+        "path": "docs/platform/research/sources/lilygo-t-beam-v1-2/t-beam-pinout.jpg",
+        "sha256": "9559bc8c3e5db9376855b9dca719894005954c19fb7b7027b21061d8dfc36d46",
+        "bytes": 1223504,
+        "mode": 420,
+        "storage": {
+          "module": "lilygo-sources",
+          "path": "objects/95/9559bc8c3e5db9376855b9dca719894005954c19fb7b7027b21061d8dfc36d46.jpg"
+        }
+      },
+      "canonicalBeforeEntryOrProposal": null,
+      "canonicalOriginalOperation": "append-one-source-alias-after-absence-guard",
+      "before": null,
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "lilygo-t-beam-v1-2",
+      "sourceId": "beam12-stage27-latest-schematic",
+      "logicalArchiveAlias": "docs/platform/research/sources/lilygo-t-beam-v1-2/beam-v12-latest-schematic.pdf",
+      "logicalOwner": "lilygo-sources",
+      "existingLogicalOwner": null,
+      "actualAliasDisposition": "NEW_ABSENT_METADATA_ALIAS_ONLY",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "beam12-stage27-latest-schematic",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/schematic/LilyGo_TBeam_V1.2-lastest.pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/schematic/LilyGo_TBeam_V1.2-lastest.pdf",
+        "sha256": "1c4ce5d0304b8a82a2f1cec4a67b18adca196008200e6ea4b6e6bb969823fb9b",
+        "bytes": 635097,
+        "mediaType": "application/octet-stream",
+        "title": "schematic/LilyGo_TBeam_V1.2-lastest.pdf",
+        "kind": "manufacturer-document",
+        "status": "fetched",
+        "archiveName": "beam-v12-latest-schematic.pdf",
+        "fetchedAt": "2026-12-02T12:54:31.088948Z"
+      },
+      "archiveName": "beam-v12-latest-schematic.pdf",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/schematic/LilyGo_TBeam_V1.2-lastest.pdf",
+      "fetchedAt": "2026-12-02T12:54:31.088948Z",
+      "sha256": "1c4ce5d0304b8a82a2f1cec4a67b18adca196008200e6ea4b6e6bb969823fb9b",
+      "bytes": 635097,
+      "storedSha256": "1c4ce5d0304b8a82a2f1cec4a67b18adca196008200e6ea4b6e6bb969823fb9b",
+      "storedBytes": 635097,
+      "encoding": "identity",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/1c/1c4ce5d0304b8a82a2f1cec4a67b18adca196008200e6ea4b6e6bb969823fb9b.pdf"
+      },
+      "canonicalAfterFileEntryForAppendOnly": {
+        "path": "docs/platform/research/sources/lilygo-t-beam-v1-2/beam-v12-latest-schematic.pdf",
+        "sha256": "1c4ce5d0304b8a82a2f1cec4a67b18adca196008200e6ea4b6e6bb969823fb9b",
+        "bytes": 635097,
+        "mode": 420,
+        "storage": {
+          "module": "lilygo-sources",
+          "path": "objects/1c/1c4ce5d0304b8a82a2f1cec4a67b18adca196008200e6ea4b6e6bb969823fb9b.pdf"
+        }
+      },
+      "canonicalBeforeEntryOrProposal": null,
+      "canonicalOriginalOperation": "append-one-source-alias-after-absence-guard",
+      "before": null,
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    },
+    {
+      "productId": "lilygo-t-beam-v1-2",
+      "sourceId": "beam12-stage27-dimensions-readme",
+      "logicalArchiveAlias": "docs/platform/research/sources/lilygo-t-beam-v1-2/dimensions-README.md",
+      "logicalOwner": "lilygo-sources",
+      "existingLogicalOwner": null,
+      "actualAliasDisposition": "NEW_ABSENT_METADATA_ALIAS_ONLY",
+      "sourceRole": "full-original-source-record",
+      "sourceRecord": {
+        "id": "beam12-stage27-dimensions-readme",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/dimensions/README.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/dimensions/README.md",
+        "sha256": "0c38970f71ce090be1c75bd56a0cc7ff8d97adb99189fb67178d65c2630ecbd7",
+        "bytes": 1121,
+        "mediaType": "text/plain; charset=utf-8",
+        "title": "dimensions/README.md",
+        "kind": "manufacturer-document",
+        "status": "fetched",
+        "archiveName": "dimensions-README.md",
+        "fetchedAt": "2026-12-02T12:54:31.853382Z"
+      },
+      "archiveName": "dimensions-README.md",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/dimensions/README.md",
+      "fetchedAt": "2026-12-02T12:54:31.853382Z",
+      "sha256": "0c38970f71ce090be1c75bd56a0cc7ff8d97adb99189fb67178d65c2630ecbd7",
+      "bytes": 1121,
+      "storedSha256": "0c38970f71ce090be1c75bd56a0cc7ff8d97adb99189fb67178d65c2630ecbd7",
+      "storedBytes": 1121,
+      "encoding": "identity",
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/0c/0c38970f71ce090be1c75bd56a0cc7ff8d97adb99189fb67178d65c2630ecbd7.md"
+      },
+      "canonicalAfterFileEntryForAppendOnly": {
+        "path": "docs/platform/research/sources/lilygo-t-beam-v1-2/dimensions-README.md",
+        "sha256": "0c38970f71ce090be1c75bd56a0cc7ff8d97adb99189fb67178d65c2630ecbd7",
+        "bytes": 1121,
+        "mode": 420,
+        "storage": {
+          "module": "lilygo-sources",
+          "path": "objects/0c/0c38970f71ce090be1c75bd56a0cc7ff8d97adb99189fb67178d65c2630ecbd7.md"
+        }
+      },
+      "canonicalBeforeEntryOrProposal": null,
+      "canonicalOriginalOperation": "append-one-source-alias-after-absence-guard",
+      "before": null,
+      "notANewHTTPFetch": true,
+      "noAdditionalRuntimeSourceMirror": true
+    }
+  ]
+}

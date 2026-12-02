@@ -1,0 +1,4464 @@
+{
+  "schemaVersion": "1",
+  "id": "lilygo-t-beam-v1-2",
+  "dimensions": {
+    "width": 41.24897766113281,
+    "height": 100.12680053710938,
+    "depth": 28.075000762939453,
+    "basis": "Finite visible reference assembly extent; photoestimated hidden depths, not manufacturing envelope certification."
+  },
+  "presentation": {
+    "bodySizeMm": [
+      41.24897766113281,
+      100.12680053710938,
+      28.075000762939453
+    ],
+    "inspectionGroups": [
+      {
+        "id": "main-pcb",
+        "parts": [
+          "pcb-v12-photo-qualified-outline",
+          "gpio-26-front-copper",
+          "gpio-26-back-copper",
+          "wifi-antenna-observed-metal",
+          "esp32-photo-qfn",
+          "top-crystal-photo",
+          "flash-photo-8lead-body",
+          "psram-photo-8lead-body",
+          "upper-regulator-photo",
+          "upper-photo-qfn",
+          "pmu-photo-axp-region",
+          "power-inductor-photo",
+          "lower-power-photo",
+          "radio-module-photo-pcb",
+          "radio-module-photo-cover",
+          "gnss-photo-module-pcb",
+          "gnss-photo-metal-cover",
+          "radio-16-photo-castellations",
+          "gnss-photo-castellated-edges",
+          "observed-smd-000",
+          "observed-smd-001",
+          "observed-smd-002",
+          "observed-smd-003",
+          "observed-smd-004",
+          "observed-smd-005",
+          "observed-smd-006",
+          "observed-smd-007",
+          "observed-smd-008",
+          "observed-smd-009",
+          "observed-smd-010",
+          "observed-smd-011",
+          "observed-smd-012",
+          "observed-smd-013",
+          "observed-smd-014",
+          "observed-smd-016",
+          "observed-smd-017",
+          "observed-smd-018",
+          "observed-smd-019",
+          "observed-smd-020",
+          "observed-smd-021",
+          "observed-smd-022",
+          "observed-smd-023",
+          "observed-smd-024",
+          "observed-smd-025",
+          "observed-smd-026",
+          "observed-smd-027",
+          "observed-smd-028",
+          "observed-smd-029",
+          "observed-smd-030",
+          "observed-smd-031",
+          "observed-smd-032",
+          "observed-smd-033",
+          "observed-smd-034",
+          "observed-smd-035",
+          "observed-smd-038",
+          "observed-smd-039",
+          "observed-smd-040",
+          "observed-smd-041",
+          "observed-smd-042",
+          "observed-smd-043",
+          "observed-smd-044",
+          "observed-smd-045",
+          "observed-smd-046",
+          "observed-smd-047",
+          "observed-smd-048",
+          "observed-smd-049",
+          "observed-smd-050",
+          "observed-smd-051",
+          "observed-smd-052",
+          "observed-smd-053",
+          "observed-smd-054",
+          "observed-smd-055",
+          "observed-smd-056",
+          "observed-smd-057",
+          "observed-smd-058",
+          "observed-smd-059",
+          "observed-smd-060",
+          "observed-smd-061",
+          "observed-smd-062",
+          "observed-smd-063",
+          "observed-smd-064",
+          "observed-smd-065",
+          "observed-smd-066",
+          "observed-smd-067",
+          "observed-smd-068",
+          "observed-smd-070",
+          "observed-smd-071",
+          "gnss-backup-photo-cell",
+          "charge-led-observed",
+          "status-led-observed",
+          "micro-usb-photo-hollow-shell",
+          "micro-usb-photo-tongue",
+          "micro-usb-five-reference-contacts",
+          "button-power-photo-housing",
+          "button-power",
+          "button-user-photo-housing",
+          "button-user",
+          "button-reset-photo-housing",
+          "button-reset",
+          "sma-photo-hollow-thread-reference",
+          "sma-photo-dielectric",
+          "sma-photo-centre-socket",
+          "upper-microcoax-base",
+          "upper-microcoax-ring",
+          "upper-microcoax-photo-insulator",
+          "upper-microcoax-photo-centre-pin",
+          "gnss-microcoax-base",
+          "gnss-microcoax-photo-occupied-plug",
+          "gnss-photo-exposed-coax-to-aperture",
+          "pcb-observed-back-ink"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          14
+        ],
+        "sourceIds": [
+          "photo-angle"
+        ],
+        "notes": "Rigid observation only, actual wire disconnect/deformation not modeled."
+      },
+      {
+        "id": "battery-holder",
+        "parts": [
+          "battery-holder-empty-v12-photo",
+          "battery-leaf-photo-0",
+          "battery-leaf-photo-root-foil-0",
+          "battery-leaf-photo-1",
+          "battery-leaf-photo-root-foil-1"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -14
+        ],
+        "sourceIds": [
+          "photo-angle"
+        ],
+        "notes": "Empty stock holder, no batterycell; rigid observation only."
+      },
+      {
+        "id": "gps-patch",
+        "parts": [
+          "gnss-patch-photo-backing",
+          "gnss-patch-photo-ceramic",
+          "gnss-patch-photo-foil"
+        ],
+        "offsetMm": [
+          10,
+          0,
+          0
+        ],
+        "sourceIds": [
+          "photo-angle",
+          "photo-back"
+        ],
+        "notes": "Actual sidepatch estimates, hiddencoaxroute unknown; rigid observation not certifieddisassembly."
+      }
+    ]
+  },
+  "derivedParts": [
+    {
+      "id": "pcb-observed-back-ink",
+      "kind": "label",
+      "texture": "source-observed-back-pcb-ink.svg",
+      "geometry": {
+        "sizeMm": [
+          32.893,
+          100.1268
+        ],
+        "centerMm": [
+          0,
+          0,
+          -1.5
+        ],
+        "rotation": [
+          0,
+          3.141592653589793,
+          0
+        ]
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Only independently registered observed light ink, all47hole footprints and actual holder/patch masked; existingalphaTestlabelcontract at exactPCBbackplane, not a duplicatedphysicalboard or a wholeproductphotograph."
+    }
+  ],
+  "referencePhotos": [
+    {
+      "sourceId": "photo-angle",
+      "file": "reference-v12-no-oled.jpg",
+      "view": "front",
+      "notes": "Source contains other radio labels; only shared V1.2 outline and visible controls used. No radio-layout or SKU equivalence claim."
+    },
+    {
+      "sourceId": "photo-back",
+      "file": "reference-v12-angle.jpg",
+      "view": "back",
+      "notes": "Source contains other radio labels; only shared V1.2 outline and visible controls used. No radio-layout or SKU equivalence claim."
+    },
+    {
+      "sourceId": "photo-dimensions",
+      "file": "reference-v1x-dimensions.png",
+      "view": "legacy-dimension",
+      "notes": "Source contains other radio labels; only shared V1.2 outline and visible controls used. No radio-layout or SKU equivalence claim."
+    }
+  ],
+  "provenance": {
+    "kind": "photo-qualified-legacy-pcb-outline-plus-v12-visible-photo-reconstruction",
+    "sources": [
+      {
+        "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/",
+        "sha256": "554c6a843ce33b5b4c85b83c373ee1265b08e146dfd974613c4e6d10e72186d6",
+        "bytes": 240117,
+        "mediaType": "text/html; charset=utf-8",
+        "fetchedAt": "2026-12-02T05:04:18.788918Z",
+        "id": "beam12-stage27-official-wiki",
+        "archiveName": "official-wiki--index.html",
+        "file": "official-wiki--index.html",
+        "status": "fetched",
+        "kind": "manufacturer-document",
+        "title": "official-wiki",
+        "preflightSourceAlias": "official-wiki"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/README.MD",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/README.MD",
+        "sha256": "b24b42c2113d547f9d24b984facb410312eb2463c8763b710ec39981ed58bcbd",
+        "bytes": 8104,
+        "mediaType": "text/plain; charset=utf-8",
+        "fetchedAt": "2026-10-28T04:24:26Z",
+        "id": "official-repo",
+        "archiveName": "LilyGo-LoRa-Series-readme.md",
+        "file": "LilyGo-LoRa-Series-readme.md",
+        "status": "fetched",
+        "kind": "manufacturer-source",
+        "title": "LILYGO 官方仓库说明",
+        "preflightSourceAlias": "official-repo",
+        "identityScope": "Original historical download instant/hash/bytes preserved, fixed preflight recovery not a new historical acquisition."
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/schematic/LilyGo_TBeam_V1.2.pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/schematic/LilyGo_TBeam_V1.2.pdf",
+        "sha256": "3d4655bf3a94af495138d535cf6a21bcc7ee28f3b2939b8f4d240c11c8fb578c",
+        "bytes": 174894,
+        "mediaType": "application/octet-stream",
+        "fetchedAt": "2026-10-28T04:28:46Z",
+        "id": "schematic",
+        "archiveName": "beam-schematic.pdf",
+        "file": "beam-schematic.pdf",
+        "status": "fetched",
+        "kind": "manufacturer-schematic",
+        "title": "官方原理图",
+        "preflightSourceAlias": "schematic",
+        "identityScope": "Original historical download instant/hash/bytes preserved, fixed preflight recovery not a new historical acquisition."
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/docs/en/t_beam/t_beam_hw.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/docs/en/t_beam/t_beam_hw.md",
+        "sha256": "e2c4d236a3a65aa5b80620b900409d7103e7d6939c2548351e48c4d20d208411",
+        "bytes": 10208,
+        "mediaType": "text/plain; charset=utf-8",
+        "fetchedAt": "2026-10-28T04:24:55Z",
+        "id": "hardware-doc",
+        "archiveName": "beam-hardware.md",
+        "file": "beam-hardware.md",
+        "status": "fetched",
+        "kind": "official-hardware-document",
+        "title": "指定型号官方硬件资料",
+        "preflightSourceAlias": "hardware-doc",
+        "identityScope": "Original historical download instant/hash/bytes preserved, fixed preflight recovery not a new historical acquisition."
+      },
+      {
+        "url": "https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM_3_42e9cc44-d2ee-42ed-9e9f-075be459e93d.jpg?v=1753065307",
+        "resolvedUrl": "https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM_3_42e9cc44-d2ee-42ed-9e9f-075be459e93d.jpg?v=1753065307",
+        "sha256": "b3878459f6da850c4ee13faa01caab3431cd2c73c4356546418a106aba2a69f2",
+        "bytes": 100864,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-10-28T06:25:13Z",
+        "id": "photo-angle",
+        "archiveName": "reference-v12-no-oled.jpg",
+        "file": "reference-v12-no-oled.jpg",
+        "status": "fetched",
+        "kind": "manufacturer-photo",
+        "title": "LILYGO 官方照片 / 尺寸参考",
+        "preflightSourceAlias": "photo-angle",
+        "identityScope": "Original historical download instant/hash/bytes preserved, fixed preflight recovery not a new historical acquisition."
+      },
+      {
+        "url": "https://lilygo.cc/cdn/shop/files/Q408-LILYGO-T-Beam_4.jpg?v=1753065307",
+        "resolvedUrl": "https://lilygo.cc/cdn/shop/files/Q408-LILYGO-T-Beam_4.jpg?v=1753065307",
+        "sha256": "85922605b3b87b0467ef1405e19ce15997049b58c06195deb0b6649ba4474d0a",
+        "bytes": 73791,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-10-28T06:25:11Z",
+        "id": "photo-back",
+        "archiveName": "reference-v12-angle.jpg",
+        "file": "reference-v12-angle.jpg",
+        "status": "fetched",
+        "kind": "manufacturer-photo",
+        "title": "LILYGO 官方照片 / 尺寸参考",
+        "preflightSourceAlias": "photo-back",
+        "identityScope": "Original historical download instant/hash/bytes preserved, fixed preflight recovery not a new historical acquisition."
+      },
+      {
+        "url": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/product-size_1024x1024.png?v=1656990054",
+        "resolvedUrl": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/product-size_1024x1024.png?v=1656990054",
+        "sha256": "ee8f8290ab80d9f85fb817b0a71334ca74bf126890e01e93bf4ff899023ce6c4",
+        "bytes": 46306,
+        "mediaType": "image/png",
+        "fetchedAt": "2026-10-28T06:25:12Z",
+        "id": "photo-dimensions",
+        "archiveName": "reference-v1x-dimensions.png",
+        "file": "reference-v1x-dimensions.png",
+        "status": "fetched",
+        "kind": "manufacturer-photo",
+        "title": "LILYGO 官方照片 / 尺寸参考",
+        "preflightSourceAlias": "photo-dimensions",
+        "identityScope": "Original historical download instant/hash/bytes preserved, fixed preflight recovery not a new historical acquisition."
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/dimensions/T-Beam-V1X.7z",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/dimensions/T-Beam-V1X.7z",
+        "sha256": "1ecef0a98f5888059964a8993d7ff12685b1eafbf8d9394c1e87f87e02d9ab0d",
+        "bytes": 408372,
+        "mediaType": "application/octet-stream",
+        "fetchedAt": "2026-10-28T06:14:57Z",
+        "id": "cad-v1x",
+        "archiveName": "T-Beam-V1X.7z",
+        "file": "T-Beam-V1X.7z",
+        "status": "fetched",
+        "kind": "manufacturer-cad",
+        "title": "官方 T-Beam-V1X CAD 压缩包",
+        "preflightSourceAlias": "cad-v1x",
+        "identityScope": "Original historical download instant/hash/bytes preserved, fixed preflight recovery not a new historical acquisition."
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-1.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-1.jpg",
+        "sha256": "edc203d8c8560ce1f85013c2422397c82ef0033ee11c137d8551e894871661cf",
+        "bytes": 204596,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-02T05:05:49.313746Z",
+        "id": "beam12-stage27-wiki-image-0",
+        "archiveName": "t-beam-1.jpg",
+        "file": "t-beam-1.jpg",
+        "status": "fetched",
+        "kind": "manufacturer-document",
+        "title": "wiki-image-0",
+        "preflightSourceAlias": "wiki-image-0"
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-2.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-2.jpg",
+        "sha256": "4ed8ba4969799b6ec26962f2c28abb16eedd9a8fb70a54eaf1458a381b764f39",
+        "bytes": 191652,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-02T05:05:49.357172Z",
+        "id": "beam12-stage27-wiki-image-1",
+        "archiveName": "t-beam-2.jpg",
+        "file": "t-beam-2.jpg",
+        "status": "fetched",
+        "kind": "manufacturer-document",
+        "title": "wiki-image-1",
+        "preflightSourceAlias": "wiki-image-1"
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-3.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-3.jpg",
+        "sha256": "1e11fb1fbecd40dd5b486ee6c3206ead8c2eff0bbd44b438e37de12a4388c39c",
+        "bytes": 118866,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-02T05:05:49.506618Z",
+        "id": "beam12-stage27-wiki-image-2",
+        "archiveName": "t-beam-3.jpg",
+        "file": "t-beam-3.jpg",
+        "status": "fetched",
+        "kind": "manufacturer-document",
+        "title": "wiki-image-2",
+        "preflightSourceAlias": "wiki-image-2"
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-info.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-info.jpg",
+        "sha256": "fe21dc39aac9d6e80e65a1269ec034c5840db52d7e815e19c00775da31aadf8f",
+        "bytes": 237864,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-02T05:05:49.595451Z",
+        "id": "beam12-stage27-wiki-image-3",
+        "archiveName": "t-beam-info.jpg",
+        "file": "t-beam-info.jpg",
+        "status": "fetched",
+        "kind": "manufacturer-document",
+        "title": "wiki-image-3",
+        "preflightSourceAlias": "wiki-image-3"
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-pinout.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-pinout.jpg",
+        "sha256": "9559bc8c3e5db9376855b9dca719894005954c19fb7b7027b21061d8dfc36d46",
+        "bytes": 1223504,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-02T05:05:51.138090Z",
+        "id": "beam12-stage27-wiki-image-4",
+        "archiveName": "t-beam-pinout.jpg",
+        "file": "t-beam-pinout.jpg",
+        "status": "fetched",
+        "kind": "manufacturer-document",
+        "title": "wiki-image-4",
+        "preflightSourceAlias": "wiki-image-4"
+      },
+      {
+        "id": "beam12-stage27-latest-schematic",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/schematic/LilyGo_TBeam_V1.2-lastest.pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/schematic/LilyGo_TBeam_V1.2-lastest.pdf",
+        "fetchedAt": "2026-12-02T12:54:31.088948Z",
+        "status": "fetched",
+        "archiveName": "beam-v12-latest-schematic.pdf",
+        "file": "beam-v12-latest-schematic.pdf",
+        "sha256": "1c4ce5d0304b8a82a2f1cec4a67b18adca196008200e6ea4b6e6bb969823fb9b",
+        "bytes": 635097,
+        "mediaType": "application/octet-stream",
+        "kind": "manufacturer-document",
+        "title": "schematic/LilyGo_TBeam_V1.2-lastest.pdf"
+      },
+      {
+        "id": "beam12-stage27-dimensions-readme",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/dimensions/README.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/dimensions/README.md",
+        "fetchedAt": "2026-12-02T12:54:31.853382Z",
+        "status": "fetched",
+        "archiveName": "dimensions-README.md",
+        "file": "dimensions-README.md",
+        "sha256": "0c38970f71ce090be1c75bd56a0cc7ff8d97adb99189fb67178d65c2630ecbd7",
+        "bytes": 1121,
+        "mediaType": "text/plain; charset=utf-8",
+        "kind": "manufacturer-document",
+        "title": "dimensions/README.md"
+      }
+    ],
+    "license": "Manufacturer photographs remain copyright LILYGO; no separate open photo licence established. Generated proxy geometry is repository code."
+  },
+  "limitations": [
+    "V1.2实拍确认轮廓/空电池座/三键/MicroUSB/SMA/两个同轴载体/竖置GPS；只有PCB轮廓借用经4孔+26点独立实拍检验的旧V1X机械截面，未冒用整套V1.1 CAD。",
+    "元件外形按同款照片；923MHz与433/470MHz参考照片不改变目录868/915MHz或GNSS批次未定身份。厚度、内孔、陶瓷尺寸和隐藏线路均估算，不认证制造、插合、电路或现售批次。",
+    "默认产品没有可选OLED或18650电芯；不新增运行显示，不把SPI/UART电气接口映成RF插口。",
+    "可见外形与端口载体属于来源重建草稿；数值、渲染和界面证据须绑定准确模型SHA，不等同制造、插合或完整校准认证。"
+  ],
+  "reviewViews": {
+    "front": {
+      "position": [
+        0,
+        0,
+        250
+      ],
+      "span": 125
+    },
+    "back": {
+      "position": [
+        0,
+        0,
+        -250
+      ],
+      "span": 125
+    },
+    "side": {
+      "position": [
+        250,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "span": 125
+    }
+  },
+  "unit": "mm",
+  "strideFloats": 6,
+  "binary": "geometry.bin.gz",
+  "parts": [
+    {
+      "name": "pcb-v12-photo-qualified-outline",
+      "role": "pcb",
+      "color": "#1b211e",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle",
+        "cad-v1x"
+      ],
+      "basis": "Old V1X T22_GPS_V1-1 PCB mid-section only, source frame proper identity+T[16.4465,-50.0634,0]. Four independent actual V1.2 mount points fit;26 held-out GPIO centres max1.1392px. Only26 oldR.9 CAD voids replaced by actual-photo drillR.45±.1mm; fourmounts/wire aperture retained. Covered USB/SMA/switch through-holes conditional legacy mechanical reference, actual V1.2 hidden shapes unverified. Sampled profile simplified within.00005mm and Manifold EvenOdd extrusion area delta<.00001mm2 before float32; sourceBRep untouched. This removes zero-area aligned tangent triangulation seams without moving physical hole centres. Thickness1.5±.2mm remains estimate.",
+      "byteOffset": 0,
+      "vertexCount": 117096,
+      "boundsMm": [
+        [
+          -16.446500778198242,
+          -50.06340026855469,
+          -1.5
+        ],
+        [
+          16.446500778198242,
+          50.06340026855469,
+          0.0
+        ]
+      ],
+      "texture": {
+        "file": "source-observed-front-pcb-ink.svg",
+        "projection": "xy",
+        "side": "front",
+        "mode": "decal",
+        "boundsMm": [
+          -16.4465,
+          -50.0634,
+          16.4465,
+          50.0634
+        ],
+        "zPlanesMm": [
+          0
+        ],
+        "zToleranceMm": 1e-05,
+        "minNormalZ": 0.99
+      }
+    },
+    {
+      "name": "gpio-26-front-copper",
+      "role": "connector",
+      "color": "#c6ab57",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.37,
+        "polygonOffset": {
+          "factor": -1,
+          "units": -2
+        }
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Exactly26 independently counted source-photo annuli on actual PCB surfaces, outerR.9 reference/innerR.45±.1 photo estimate. Zero-thickness visual copper opt-in depth bias; no moved geometry, inner layers, ordinal or mating claim.",
+      "byteOffset": 2810304,
+      "vertexCount": 14976,
+      "boundsMm": [
+        [
+          -13.434900283813477,
+          11.393600463867188,
+          0.0
+        ],
+        [
+          13.76509952545166,
+          43.67359924316406,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "gpio-26-back-copper",
+      "role": "connector",
+      "color": "#c6ab57",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.37,
+        "polygonOffset": {
+          "factor": -1,
+          "units": -2
+        }
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Exactly26 independently counted source-photo annuli on actual PCB surfaces, outerR.9 reference/innerR.45±.1 photo estimate. Zero-thickness visual copper opt-in depth bias; no moved geometry, inner layers, ordinal or mating claim.",
+      "byteOffset": 3169728,
+      "vertexCount": 14976,
+      "boundsMm": [
+        [
+          -13.434900283813477,
+          11.393600463867188,
+          -1.5
+        ],
+        [
+          13.76509952545166,
+          43.67359924316406,
+          -1.5
+        ]
+      ]
+    },
+    {
+      "name": "battery-holder-empty-v12-photo",
+      "role": "component",
+      "color": "#111713",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle",
+        "cad-v1x"
+      ],
+      "basis": "SameSKU rear photo empty18650 cradle; V1X native outer21×77.1268, endwalls and R9.05 cradle are conditional mechanical starting dimensions, corroborated V1.2 photo. Source fused65×Ø18 cell excluded. Endwall slots receiving actual leaves simplified; ±.8mm visible plastic and hidden relief uncertainty. No battery cell/capacity/hidden structure claimed.",
+      "byteOffset": 3529152,
+      "vertexCount": 1656,
+      "boundsMm": [
+        [
+          -10.5,
+          -38.06340026855469,
+          -16.5
+        ],
+        [
+          10.5,
+          39.06340026855469,
+          -1.5
+        ]
+      ]
+    },
+    {
+      "name": "battery-leaf-photo-0",
+      "role": "connector",
+      "color": "#bba55d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.37
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Two actual rear-photo bent brass contact leaves, width6.4±.8/sheet.25±.1 and bend±1mm estimates. Actual empty holder surface, no polarity, insertion axis or mating certification.",
+      "byteOffset": 3568896,
+      "vertexCount": 108,
+      "boundsMm": [
+        [
+          -3.200000047683716,
+          -36.988399505615234,
+          -10.023036003112793
+        ],
+        [
+          3.200000047683716,
+          -29.54054069519043,
+          -1.5
+        ]
+      ]
+    },
+    {
+      "name": "battery-leaf-photo-root-foil-0",
+      "role": "connector",
+      "color": "#bac0b5",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.37
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Actual rearphoto silver rootfoil soldertab outside emptyholder, not flattenedPCBprinting. Width6.4±.8/visiblelength6.475±1/sheet.25±.1mm estimate on actual estimatedPCBbackplane; meets goldleaf exterior. Receiving.25mm shallowholderrelief explicitlyestimated, hidden solderjoint/electricalpolarity unknown.",
+      "byteOffset": 3571488,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -3.200000047683716,
+          -43.463401794433594,
+          -1.75
+        ],
+        [
+          3.200000047683716,
+          -36.988399505615234,
+          -1.5
+        ]
+      ]
+    },
+    {
+      "name": "battery-leaf-photo-1",
+      "role": "connector",
+      "color": "#bba55d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.37
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Two actual rear-photo bent brass contact leaves, width6.4±.8/sheet.25±.1 and bend±1mm estimates. Actual empty holder surface, no polarity, insertion axis or mating certification.",
+      "byteOffset": 3572352,
+      "vertexCount": 108,
+      "boundsMm": [
+        [
+          -3.200000047683716,
+          30.54054069519043,
+          -10.023036003112793
+        ],
+        [
+          3.200000047683716,
+          37.988399505615234,
+          -1.5
+        ]
+      ]
+    },
+    {
+      "name": "battery-leaf-photo-root-foil-1",
+      "role": "connector",
+      "color": "#bac0b5",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.37
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Actual rearphoto silver rootfoil soldertab outside emptyholder, not flattenedPCBprinting. Width6.4±.8/visiblelength6.475±1/sheet.25±.1mm estimate on actual estimatedPCBbackplane; meets goldleaf exterior. Receiving.25mm shallowholderrelief explicitlyestimated, hidden solderjoint/electricalpolarity unknown.",
+      "byteOffset": 3574944,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -3.200000047683716,
+          37.988399505615234,
+          -1.75
+        ],
+        [
+          3.200000047683716,
+          44.463401794433594,
+          -1.5
+        ]
+      ]
+    },
+    {
+      "name": "wifi-antenna-observed-metal",
+      "role": "component",
+      "color": "#babfb0",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Visible top stamped antenna housing only; schematic page4 supports3D_ANT, actual internal feed not reconstructed.",
+      "byteOffset": 3575808,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -7.542350769042969,
+          43.906982421875,
+          0.0
+        ],
+        [
+          6.775587558746338,
+          49.95149230957031,
+          1.600000023841858
+        ]
+      ],
+      "texture": {
+        "file": "observed-wifi-antenna-observed-metal-top.svg",
+        "projection": "xy",
+        "side": "front",
+        "mode": "decal",
+        "boundsMm": [
+          -7.542350769042969,
+          43.906982421875,
+          6.775587558746338,
+          49.95149230957031
+        ],
+        "zPlanesMm": [
+          1.600000023841858
+        ],
+        "zToleranceMm": 1e-05,
+        "minNormalZ": 0.99
+      }
+    },
+    {
+      "name": "esp32-photo-qfn",
+      "role": "component",
+      "color": "#151b18",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Schematic names ESP32-DOWDQ6; visible square package, die/currentproduction unverified.",
+      "byteOffset": 3576672,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -4.396883010864258,
+          30.85335922241211,
+          0.0
+        ],
+        [
+          1.3807954788208008,
+          36.63278579711914,
+          0.8500000238418579
+        ]
+      ],
+      "texture": {
+        "file": "observed-esp32-photo-qfn-top.svg",
+        "projection": "xy",
+        "side": "front",
+        "mode": "decal",
+        "boundsMm": [
+          -4.396883010864258,
+          30.85335922241211,
+          1.3807954788208008,
+          36.63278579711914
+        ],
+        "zPlanesMm": [
+          0.8500000238418579
+        ],
+        "zToleranceMm": 1e-05,
+        "minNormalZ": 0.99
+      }
+    },
+    {
+      "name": "top-crystal-photo",
+      "role": "component",
+      "color": "#bcc0b4",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. ",
+      "byteOffset": 3577536,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          5.020018100738525,
+          31.603290557861328,
+          0.0
+        ],
+        [
+          7.530544757843018,
+          34.994041442871094,
+          1.0
+        ]
+      ],
+      "texture": {
+        "file": "observed-top-crystal-photo-top.svg",
+        "projection": "xy",
+        "side": "front",
+        "mode": "decal",
+        "boundsMm": [
+          5.020018100738525,
+          31.603290557861328,
+          7.530544757843018,
+          34.994041442871094
+        ],
+        "zPlanesMm": [
+          1.0
+        ],
+        "zToleranceMm": 1e-05,
+        "minNormalZ": 0.99
+      }
+    },
+    {
+      "name": "flash-photo-8lead-body",
+      "role": "component",
+      "color": "#151b18",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. ",
+      "byteOffset": 3578400,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -7.1555328369140625,
+          20.686965942382812,
+          0.0
+        ],
+        [
+          -2.256972551345825,
+          24.57959747314453,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "psram-photo-8lead-body",
+      "role": "component",
+      "color": "#151b18",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. ",
+      "byteOffset": 3579264,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -1.2537620067596436,
+          20.68597984313965,
+          0.0
+        ],
+        [
+          3.6424269676208496,
+          24.45230484008789,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "upper-regulator-photo",
+      "role": "component",
+      "color": "#151b18",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. ",
+      "byteOffset": 3580128,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          6.652582168579102,
+          26.959171295166016,
+          0.0
+        ],
+        [
+          8.535012245178223,
+          28.96796417236328,
+          0.6499999761581421
+        ]
+      ]
+    },
+    {
+      "name": "upper-photo-qfn",
+      "role": "component",
+      "color": "#151b18",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. ",
+      "byteOffset": 3580992,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          5.900918960571289,
+          18.803102493286133,
+          0.0
+        ],
+        [
+          9.539688110351562,
+          21.94041633605957,
+          0.800000011920929
+        ]
+      ]
+    },
+    {
+      "name": "pmu-photo-axp-region",
+      "role": "component",
+      "color": "#151b18",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. ExactV1.2 AXP2101 source schematic/PCB printing; package only, inner routes/die unknown.",
+      "byteOffset": 3581856,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          1.3871949911117554,
+          0.3622928261756897,
+          0.0
+        ],
+        [
+          7.409931182861328,
+          5.506889820098877,
+          0.800000011920929
+        ]
+      ]
+    },
+    {
+      "name": "power-inductor-photo",
+      "role": "component",
+      "color": "#8c9290",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. ",
+      "byteOffset": 3582720,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          0.259674072265625,
+          -4.278535842895508,
+          0.0
+        ],
+        [
+          3.647825002670288,
+          -1.392167091369629,
+          1.5
+        ]
+      ]
+    },
+    {
+      "name": "lower-power-photo",
+      "role": "component",
+      "color": "#151b18",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. ",
+      "byteOffset": 3583584,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          8.287886619567871,
+          -2.0163490772247314,
+          0.0
+        ],
+        [
+          11.046920776367188,
+          0.11660806834697723,
+          0.800000011920929
+        ]
+      ]
+    },
+    {
+      "name": "radio-module-photo-pcb",
+      "role": "component",
+      "color": "#3d6242",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Mechanical outline from923MHz source photo, target868/915 RF selection unchanged. SameV1.2 common footprint reference, vendor/BOM exactidentity unverified. Visible castellated receiving edges explicitly simplified to contact silhouettes; hidden edge profile unknown.",
+      "byteOffset": 3584448,
+      "vertexCount": 900,
+      "boundsMm": [
+        [
+          -11.66265869140625,
+          -24.854228973388672,
+          0.0
+        ],
+        [
+          3.9030728340148926,
+          -7.786690711975098,
+          0.800000011920929
+        ]
+      ]
+    },
+    {
+      "name": "radio-module-photo-cover",
+      "role": "component",
+      "color": "#b6b9af",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Unlabelled metal cover instead of copying923MHz sticker to868/915 target.",
+      "byteOffset": 3606048,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -11.034154891967773,
+          -23.34891128540039,
+          0.800000011920929
+        ],
+        [
+          3.150315046310425,
+          -9.291769981384277,
+          2.799999952316284
+        ]
+      ]
+    },
+    {
+      "name": "gnss-photo-module-pcb",
+      "role": "component",
+      "color": "#39694c",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Mechanical carrier from sourceV1.2 photo; GNSSbatchunspecified, NEO6/M8 labels not promoted to currenttarget identity. Simplified visible castellated receiving edges, not hidden manufacturing profile.",
+      "byteOffset": 3606912,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -6.38291597366333,
+          -42.01490783691406,
+          0.0
+        ],
+        [
+          6.037776470184326,
+          -25.95742416381836,
+          0.800000011920929
+        ]
+      ]
+    },
+    {
+      "name": "gnss-photo-metal-cover",
+      "role": "component",
+      "color": "#c1c4b9",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. No copiedNEO-6M label/currentproduction claim.",
+      "byteOffset": 3621600,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -5.629654884338379,
+          -41.13648223876953,
+          0.800000011920929
+        ],
+        [
+          5.160149574279785,
+          -26.961009979248047,
+          2.5999999046325684
+        ]
+      ]
+    },
+    {
+      "name": "radio-16-photo-castellations",
+      "role": "connector",
+      "color": "#bca65c",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.37
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Photo independently shows8+8castellations, schematic16lead carrier. Visible pads only; no pin1/electrical mapping or plug axis.",
+      "byteOffset": 3622464,
+      "vertexCount": 576,
+      "boundsMm": [
+        [
+          -11.537264823913574,
+          -24.477943420410156,
+          0.0
+        ],
+        [
+          3.652189016342163,
+          -7.410767555236816,
+          0.800000011920929
+        ]
+      ]
+    },
+    {
+      "name": "gnss-photo-castellated-edges",
+      "role": "connector",
+      "color": "#c0b57f",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.37
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Source photo visible castellated side edges, schematic24-pinGNSS footprint; not currentGNSSpart identity, ordinal or electrical routing.",
+      "byteOffset": 3636288,
+      "vertexCount": 864,
+      "boundsMm": [
+        [
+          -7.010018348693848,
+          -41.38972473144531,
+          0.0
+        ],
+        [
+          6.413706302642822,
+          -26.833900451660156,
+          0.75
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-000",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3657024,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -8.921714782714844,
+          40.40325164794922,
+          0.0
+        ],
+        [
+          -7.538575649261475,
+          43.1682014465332,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-001",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3657888,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -7.03713846206665,
+          40.40188217163086,
+          0.0
+        ],
+        [
+          -5.905488014221191,
+          43.166446685791016,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-002",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3658752,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -5.529422760009766,
+          40.52643585205078,
+          0.0
+        ],
+        [
+          -4.649433612823486,
+          42.53696060180664,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-003",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3659616,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -4.273227691650391,
+          40.650978088378906,
+          0.0
+        ],
+        [
+          -3.393481969833374,
+          42.28459548950195,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-004",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3660480,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -2.6406524181365967,
+          40.64970016479492,
+          0.0
+        ],
+        [
+          -1.8864288330078125,
+          42.91114044189453,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-005",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3661344,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          0.6246176958084106,
+          39.13993453979492,
+          0.0
+        ],
+        [
+          1.5042533874511719,
+          42.02900314331055,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-006",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3662208,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          0.7510699033737183,
+          36.628509521484375,
+          0.0
+        ],
+        [
+          1.630426049232483,
+          38.63823699951172,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-007",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3663072,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          3.2619504928588867,
+          37.75651550292969,
+          0.0
+        ],
+        [
+          4.391886234283447,
+          38.63628387451172,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-008",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3663936,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          5.144853591918945,
+          37.628910064697266,
+          0.0
+        ],
+        [
+          7.153128147125244,
+          38.5092658996582,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-009",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3664800,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          5.521656513214111,
+          36.12244415283203,
+          0.0
+        ],
+        [
+          7.153368949890137,
+          37.1279296875,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-010",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3665664,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          5.521866798400879,
+          35.24362564086914,
+          0.0
+        ],
+        [
+          7.2790021896362305,
+          35.99803161621094,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-011",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3666528,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          3.2627317905426025,
+          34.115352630615234,
+          0.0
+        ],
+        [
+          4.894679069519043,
+          35.1207389831543,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-012",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3667392,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -7.4104766845703125,
+          33.242942810058594,
+          0.0
+        ],
+        [
+          -5.777244567871094,
+          34.12302780151367,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-013",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3668256,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          3.138077974319458,
+          29.721981048583984,
+          0.0
+        ],
+        [
+          4.644536018371582,
+          31.229055404663086,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-014",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3669120,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          5.522824287414551,
+          29.846179962158203,
+          0.0
+        ],
+        [
+          7.405335426330566,
+          30.851234436035156,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-016",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3669984,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          9.287434577941895,
+          27.962400436401367,
+          0.0
+        ],
+        [
+          10.291303634643555,
+          29.719776153564453,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-017",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3670848,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          9.162226676940918,
+          25.954635620117188,
+          0.0
+        ],
+        [
+          10.291523933410645,
+          27.711881637573242,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-018",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3671712,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          9.287939071655273,
+          24.574298858642578,
+          0.0
+        ],
+        [
+          10.542563438415527,
+          25.70401382446289,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-019",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3672576,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -8.161948204040527,
+          26.71407127380371,
+          0.0
+        ],
+        [
+          -7.2819623947143555,
+          28.597900390625,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-020",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3673440,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -7.031495571136475,
+          26.713603973388672,
+          0.0
+        ],
+        [
+          -6.026022434234619,
+          28.597408294677734,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-021",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3674304,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -5.77544641494751,
+          26.83877944946289,
+          0.0
+        ],
+        [
+          -5.021391868591309,
+          28.345741271972656,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-022",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3675168,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -4.394023418426514,
+          26.838117599487305,
+          0.0
+        ],
+        [
+          -3.2633726596832275,
+          28.345149993896484,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-023",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3676032,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -2.887164831161499,
+          26.83759880065918,
+          0.0
+        ],
+        [
+          -1.8822190761566162,
+          28.344505310058594,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-024",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3676896,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -1.5060133934020996,
+          26.837125778198242,
+          0.0
+        ],
+        [
+          -0.626737654209137,
+          28.343915939331055,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-025",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3677760,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -0.7522449493408203,
+          25.079496383666992,
+          0.0
+        ],
+        [
+          0.1269787847995758,
+          26.711641311645508,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-026",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3678624,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          0.628669798374176,
+          25.079059600830078,
+          0.0
+        ],
+        [
+          1.507774829864502,
+          26.71112823486328,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-027",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3679488,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          2.0094547271728516,
+          25.078622817993164,
+          0.0
+        ],
+        [
+          2.8884410858154297,
+          26.710613250732422,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-028",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3680352,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          3.3901100158691406,
+          25.07822608947754,
+          0.0
+        ],
+        [
+          4.143479824066162,
+          26.710100173950195,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-029",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3681216,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          5.774755477905273,
+          24.826292037963867,
+          0.0
+        ],
+        [
+          7.155175685882568,
+          25.7052001953125,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-030",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3682080,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          5.524038791656494,
+          23.32041358947754,
+          0.0
+        ],
+        [
+          7.280885219573975,
+          24.324810028076172,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-031",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3682944,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          6.529037952423096,
+          16.67044448852539,
+          0.0
+        ],
+        [
+          9.03819751739502,
+          17.54875373840332,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-032",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3683808,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          6.152908802032471,
+          15.165029525756836,
+          0.0
+        ],
+        [
+          9.16382884979248,
+          16.043230056762695,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-033",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3684672,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          6.529506683349609,
+          13.408732414245605,
+          0.0
+        ],
+        [
+          9.289484977722168,
+          14.78877067565918,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-034",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3685536,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          3.267390727996826,
+          12.530257225036621,
+          0.0
+        ],
+        [
+          4.89891242980957,
+          14.161333084106445,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-035",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3686400,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          3.1424970626831055,
+          9.519401550292969,
+          0.0
+        ],
+        [
+          4.899502754211426,
+          11.526850700378418,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-038",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3687264,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -3.384974718093872,
+          14.16087818145752,
+          0.0
+        ],
+        [
+          -1.7528280019760132,
+          14.788400650024414,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-039",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3688128,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -0.8743470907211304,
+          14.161016464233398,
+          0.0
+        ],
+        [
+          1.0085045099258423,
+          14.788493156433105,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-040",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3688992,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -1.8764433860778809,
+          7.009092807769775,
+          0.0
+        ],
+        [
+          0.2574002146720886,
+          7.887876510620117,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-041",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3689856,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -1.876060962677002,
+          5.7545485496521,
+          0.0
+        ],
+        [
+          0.2577396333217621,
+          6.633388042449951,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-042",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3690720,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -1.750168800354004,
+          4.500102519989014,
+          0.0
+        ],
+        [
+          0.25807905197143555,
+          5.3789496421813965,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-043",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3691584,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -1.8752962350845337,
+          2.9947280883789062,
+          0.0
+        ],
+        [
+          0.0075096189975738525,
+          4.124462127685547,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-044",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3692448,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -1.8747227191925049,
+          1.3640400171279907,
+          0.0
+        ],
+        [
+          0.007957369089126587,
+          2.2429587841033936,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-045",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3693312,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          5.276214122772217,
+          6.885799884796143,
+          0.0
+        ],
+        [
+          7.158044338226318,
+          7.764306545257568,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-046",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3694176,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          8.663201332092285,
+          6.008955955505371,
+          0.0
+        ],
+        [
+          10.669928550720215,
+          6.8874311447143555,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-047",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3695040,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          8.788825988769531,
+          4.504144668579102,
+          0.0
+        ],
+        [
+          10.670084953308105,
+          5.382632255554199,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-048",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3695904,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          8.789027214050293,
+          2.9993643760681152,
+          0.0
+        ],
+        [
+          10.67024040222168,
+          3.87790584564209,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-049",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3696768,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          8.914641380310059,
+          1.4947177171707153,
+          0.0
+        ],
+        [
+          10.67039680480957,
+          2.3732521533966064,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-050",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3697632,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -8.780574798583984,
+          5.124794006347656,
+          0.0
+        ],
+        [
+          -7.147958278656006,
+          5.878225803375244,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-051",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3698496,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -8.780000686645508,
+          3.870030641555786,
+          0.0
+        ],
+        [
+          -7.273022651672363,
+          4.497983932495117,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-052",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3699360,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -8.779375076293945,
+          2.2389137744903564,
+          0.0
+        ],
+        [
+          -7.146834850311279,
+          2.992435932159424,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-053",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3700224,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -8.90425968170166,
+          0.733278751373291,
+          0.0
+        ],
+        [
+          -7.146248817443848,
+          1.3614554405212402,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-054",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3701088,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -8.778072357177734,
+          -1.0230642557144165,
+          0.0
+        ],
+        [
+          -7.271108150482178,
+          -0.1440572738647461,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-055",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3701952,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -8.777498245239258,
+          -2.2775802612304688,
+          0.0
+        ],
+        [
+          -7.2706170082092285,
+          -1.523990273475647,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-056",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3702816,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -8.776873588562012,
+          -4.033817768096924,
+          0.0
+        ],
+        [
+          -7.144392967224121,
+          -3.029221773147583,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-057",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3703680,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -3.128634214401245,
+          -3.6537563800811768,
+          0.0
+        ],
+        [
+          -1.9984186887741089,
+          -1.3954651355743408,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-058",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3704544,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          4.148990631103516,
+          -3.7743349075317383,
+          0.0
+        ],
+        [
+          5.278407573699951,
+          -1.3912144899368286,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-059",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3705408,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -1.2451832294464111,
+          -5.533626556396484,
+          0.0
+        ],
+        [
+          1.6409001350402832,
+          -4.653781890869141,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-060",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3706272,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          5.403578281402588,
+          -3.8988828659057617,
+          0.0
+        ],
+        [
+          6.281841278076172,
+          -2.39371919631958,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-061",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3707136,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          6.407025337219238,
+          -4.02358865737915,
+          0.0
+        ],
+        [
+          7.285202503204346,
+          -2.5184788703918457,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-062",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3708000,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          5.530409812927246,
+          -11.546133041381836,
+          0.0
+        ],
+        [
+          6.65938663482666,
+          -9.915543556213379,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-063",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3708864,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          5.405417442321777,
+          -13.55180549621582,
+          0.0
+        ],
+        [
+          6.4089226722717285,
+          -12.172045707702637,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-064",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3709728,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -10.650160789489746,
+          -26.8586368560791,
+          0.0
+        ],
+        [
+          -9.771041870117188,
+          -25.72915267944336,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-065",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3710592,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -10.649490356445312,
+          -28.237546920776367,
+          0.0
+        ],
+        [
+          -9.644937515258789,
+          -27.233240127563477,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-066",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3711456,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -10.523360252380371,
+          -29.61620330810547,
+          0.0
+        ],
+        [
+          -9.6443452835083,
+          -28.61208724975586,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-067",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3712320,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -10.648205757141113,
+          -31.245866775512695,
+          0.0
+        ],
+        [
+          -9.643645286560059,
+          -30.116212844848633,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-068",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3713184,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -10.39646053314209,
+          -32.74950408935547,
+          0.0
+        ],
+        [
+          -9.517499923706055,
+          -31.745399475097656,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-070",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3714048,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -11.399471282958984,
+          -35.383140563964844,
+          0.0
+        ],
+        [
+          -9.265389442443848,
+          -34.126224517822266,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "observed-smd-071",
+      "role": "component",
+      "color": "#777d6d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual photo visible passive footprint; .45±.25mm height estimate, value/die/BOMunresolved.",
+      "byteOffset": 3714912,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -11.021581649780273,
+          -38.766090393066406,
+          0.0
+        ],
+        [
+          -9.263956069946289,
+          -37.13383102416992,
+          0.44999998807907104
+        ]
+      ]
+    },
+    {
+      "name": "gnss-backup-photo-cell",
+      "role": "component",
+      "color": "#bfc3b9",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.37
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Visible round backup package in sameV1.2 photo, approximate diameter6.3±.5/height1.9±.5mm; chemistry/capacity/pin polarity unverified.",
+      "byteOffset": 3715776,
+      "vertexCount": 2292,
+      "boundsMm": [
+        [
+          9.403782844543457,
+          -36.7382698059082,
+          0.0
+        ],
+        [
+          15.70378303527832,
+          -30.438268661499023,
+          1.899999976158142
+        ]
+      ]
+    },
+    {
+      "name": "charge-led-observed",
+      "role": "led",
+      "color": "#bcbba5",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Visible light package only; no fabricated current runtime electrical binding.",
+      "byteOffset": 3770784,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -4.012187957763672,
+          11.902017593383789,
+          0.0
+        ],
+        [
+          -1.7521440982818604,
+          13.282583236694336,
+          0.6499999761581421
+        ]
+      ]
+    },
+    {
+      "name": "status-led-observed",
+      "role": "led",
+      "color": "#bcbba5",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Visible light package only; no fabricated current runtime electrical binding.",
+      "byteOffset": 3771648,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -0.9994305372238159,
+          11.776942253112793,
+          0.0
+        ],
+        [
+          1.1346187591552734,
+          13.282828330993652,
+          0.6499999761581421
+        ]
+      ]
+    },
+    {
+      "name": "micro-usb-photo-hollow-shell",
+      "role": "connector",
+      "color": "#b9bdb7",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.37
+      },
+      "sourceIds": [
+        "photo-angle",
+        "beam12-stage27-latest-schematic"
+      ],
+      "basis": "Actual sameSKU photo Micro shell footprint, sourceV1.2 latestschematic J1 MICRO_USB_SMT. Height2.72±.5/wall.3±.1/internaldepthestimated; actual hollow sleeve and tongue, not legacy unqualified13.6mm suppliedplug, not TypeC or matingcertificate.",
+      "byteOffset": 3772512,
+      "vertexCount": 84,
+      "boundsMm": [
+        [
+          -17.698978424072266,
+          -1.906591534614563,
+          0.07999999821186066
+        ],
+        [
+          -11.037498474121094,
+          6.253392219543457,
+          2.799999952316284
+        ]
+      ]
+    },
+    {
+      "name": "micro-usb-photo-tongue",
+      "role": "connector",
+      "color": "#222822",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Reference Micro5-contact black tongue physically inside source-observed metal sleeve; hidden crosssection±.25mm not manufacturerCAD.",
+      "byteOffset": 3774528,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -17.09897804260254,
+          -1.2565914392471313,
+          1.0499999523162842
+        ],
+        [
+          -11.38749885559082,
+          5.603392601013184,
+          1.5499999523162842
+        ]
+      ]
+    },
+    {
+      "name": "micro-usb-five-reference-contacts",
+      "role": "connector",
+      "color": "#bba75d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.37
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Fivecontacts from sameSKU J1 MICRO_USB_SMT source schematic; visual estimated pitch/layout only, no pinordinal/axis/mating grant.",
+      "byteOffset": 3775392,
+      "vertexCount": 180,
+      "boundsMm": [
+        [
+          -17.048978805541992,
+          -1.0465915203094482,
+          1.5499999523162842
+        ],
+        [
+          -11.537498474121094,
+          5.393392562866211,
+          1.6100000143051147
+        ]
+      ]
+    },
+    {
+      "name": "button-power-photo-housing",
+      "role": "component",
+      "color": "#b7bcb5",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.37
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual visible metal switchhousing, mechanical registration independently from sameV1.2 photo.",
+      "byteOffset": 3779712,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -16.687095642089844,
+          -10.43775463104248,
+          0.0
+        ],
+        [
+          -13.16826343536377,
+          -6.169538497924805,
+          2.0
+        ]
+      ]
+    },
+    {
+      "name": "button-power",
+      "role": "button",
+      "color": "#d4d6c8",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Visible sideactuator estimate ±.3mm, existing runtime binding only. Reset visualonly, no inventedGPIO.",
+      "byteOffset": 3780576,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -17.48709487915039,
+          -9.637754440307617,
+          0.5
+        ],
+        [
+          -16.687095642089844,
+          -6.969538688659668,
+          1.5
+        ]
+      ],
+      "controlId": "power"
+    },
+    {
+      "name": "button-user-photo-housing",
+      "role": "component",
+      "color": "#b7bcb5",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.37
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual visible metal switchhousing, mechanical registration independently from sameV1.2 photo.",
+      "byteOffset": 3781440,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -16.68199348449707,
+          -19.59425926208496,
+          0.0
+        ],
+        [
+          -13.163814544677734,
+          -15.577032089233398,
+          2.0
+        ]
+      ]
+    },
+    {
+      "name": "button-user",
+      "role": "button",
+      "color": "#d4d6c8",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Visible sideactuator estimate ±.3mm, existing runtime binding only. Reset visualonly, no inventedGPIO.",
+      "byteOffset": 3782304,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -17.481992721557617,
+          -18.794260025024414,
+          0.5
+        ],
+        [
+          -16.68199348449707,
+          -16.377031326293945,
+          1.5
+        ]
+      ],
+      "controlId": "user"
+    },
+    {
+      "name": "button-reset-photo-housing",
+      "role": "component",
+      "color": "#b7bcb5",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.37
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Actual visible metal switchhousing, mechanical registration independently from sameV1.2 photo.",
+      "byteOffset": 3783168,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -16.676891326904297,
+          -28.748075485229492,
+          0.0
+        ],
+        [
+          -13.159366607666016,
+          -24.981687545776367,
+          2.0
+        ]
+      ]
+    },
+    {
+      "name": "button-reset",
+      "role": "button",
+      "color": "#d4d6c8",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Visible sideactuator estimate ±.3mm, existing runtime binding only. Reset visualonly, no inventedGPIO.",
+      "byteOffset": 3784032,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -17.476890563964844,
+          -27.948076248168945,
+          0.5
+        ],
+        [
+          -16.676891326904297,
+          -25.781686782836914,
+          1.5
+        ]
+      ]
+    },
+    {
+      "name": "sma-photo-hollow-thread-reference",
+      "role": "connector",
+      "color": "#baa05b",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.37
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Actual photo RF shaftoutward+X and6.35mm reference diameter, tipX23.55±.8mm from registeredphoto versus legacytip22.9465. Photo squarebase+roundedmetal body joined physically to hollowshaft. Bodyheight9±.8mm and hiddenbore backstop estimated; spiralreliefpitch.75±.1/depth.18±.1mm inferred only fromvisiblephoto, not nominalmanufacturer threadform/tolerance or matingprecision.",
+      "byteOffset": 3784896,
+      "vertexCount": 87936,
+      "boundsMm": [
+        [
+          7.536509037017822,
+          -14.558239936828613,
+          0.0
+        ],
+        [
+          23.549999237060547,
+          -7.058239936828613,
+          9.375
+        ]
+      ]
+    },
+    {
+      "name": "sma-photo-dielectric",
+      "role": "connector",
+      "color": "#ded9bc",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Visible coax mouth reference, hidden dimensions±.3mm; dielectric/socket lumen, no mating/contactgendercertification.",
+      "byteOffset": 5895360,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          22.950000762939453,
+          -12.958239555358887,
+          4.050000190734863
+        ],
+        [
+          23.549999237060547,
+          -8.65824031829834,
+          8.350000381469727
+        ]
+      ]
+    },
+    {
+      "name": "sma-photo-centre-socket",
+      "role": "connector",
+      "color": "#bba05a",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.37
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Visible coax mouth reference, hidden dimensions±.3mm; dielectric/socket lumen, no mating/contactgendercertification.",
+      "byteOffset": 5950656,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          22.75,
+          -11.50823974609375,
+          5.5
+        ],
+        [
+          23.549999237060547,
+          -10.108240127563477,
+          6.900000095367432
+        ]
+      ]
+    },
+    {
+      "name": "upper-microcoax-base",
+      "role": "connector",
+      "color": "#b6ad86",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.37
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Photo-confirmed legacy native mechanical microcoaxposition, actual V1.2 visible XY. Exactconnectorvendor/pin1/currentboardrole unverified.",
+      "byteOffset": 6005952,
+      "vertexCount": 1524,
+      "boundsMm": [
+        [
+          7.419394016265869,
+          40.0677375793457,
+          0.0
+        ],
+        [
+          10.3193941116333,
+          42.96773910522461,
+          0.3499999940395355
+        ]
+      ]
+    },
+    {
+      "name": "upper-microcoax-ring",
+      "role": "connector",
+      "color": "#bba25f",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.37
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Visible reference microcoax annular surface, diameter2±.3/height.85±.3; no insertion/matingcertificate.",
+      "byteOffset": 6042528,
+      "vertexCount": 1536,
+      "boundsMm": [
+        [
+          7.869393825531006,
+          40.517738342285156,
+          0.3499999940395355
+        ],
+        [
+          9.869394302368164,
+          42.517738342285156,
+          1.2000000476837158
+        ]
+      ]
+    },
+    {
+      "name": "upper-microcoax-photo-insulator",
+      "role": "connector",
+      "color": "#d5d4bd",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Photo visible pale centralinsulator, simplifiedannular reference, no exactvendor/pitch/mating claim.",
+      "byteOffset": 6079392,
+      "vertexCount": 1536,
+      "boundsMm": [
+        [
+          8.3193941116333,
+          40.96773910522461,
+          0.3499999940395355
+        ],
+        [
+          9.419393539428711,
+          42.0677375793457,
+          0.8999999761581421
+        ]
+      ]
+    },
+    {
+      "name": "upper-microcoax-photo-centre-pin",
+      "role": "connector",
+      "color": "#bfa95e",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.37
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Photo visible centralgoldpoint, simplifiedreference diameter.4±.15/height.65±.2mm, no electricalroute/ordinal claim.",
+      "byteOffset": 6116256,
+      "vertexCount": 768,
+      "boundsMm": [
+        [
+          8.669393539428711,
+          41.3177375793457,
+          0.3499999940395355
+        ],
+        [
+          9.0693941116333,
+          41.71773910522461,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "gnss-microcoax-base",
+      "role": "connector",
+      "color": "#b6ad86",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.37
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Photo-confirmed legacy native mechanical microcoaxposition, actual V1.2 visible XY. Exactconnectorvendor/pin1/currentboardrole unverified.",
+      "byteOffset": 6134688,
+      "vertexCount": 1524,
+      "boundsMm": [
+        [
+          -15.62854290008545,
+          -41.184288024902344,
+          0.0
+        ],
+        [
+          -12.728543281555176,
+          -38.28428649902344,
+          0.3499999940395355
+        ]
+      ]
+    },
+    {
+      "name": "gnss-microcoax-photo-occupied-plug",
+      "role": "component",
+      "color": "#bba25c",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.37
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Same V1.2 primary front photo four-mount homography; actual visible XY footprint. Height/hidden profile estimated, not OEM solid. Source clearly contains actual goldrightangle plug+blackcoax; occupied identity retained, this topbodyisobserversurface notemptyinsertionaxis.",
+      "byteOffset": 6171264,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -15.916143417358398,
+          -42.409610748291016,
+          0.3499999940395355
+        ],
+        [
+          -12.776200294494629,
+          -38.769351959228516,
+          2.1499998569488525
+        ]
+      ]
+    },
+    {
+      "name": "gnss-patch-photo-backing",
+      "role": "component",
+      "color": "#3d6140",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "SameV1.2 orthorear andconditionaloblique bothshow ceramicpatchuprightonholder+X SAMEsideasSMA. Square16.4±1/PCB.6±.2, Ycentre−7±1 andZcentre−10.5±1.5mm estimates; exactpartunknown.",
+      "byteOffset": 6172128,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          10.600000381469727,
+          -15.199999809265137,
+          -18.700000762939453
+        ],
+        [
+          11.199999809265137,
+          1.2000000476837158,
+          -2.299999952316284
+        ]
+      ]
+    },
+    {
+      "name": "gnss-patch-photo-ceramic",
+      "role": "component",
+      "color": "#bba175",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Visible ceramicpatchnormal+X, thickness3.7±.7 estimate. Hiddenfeed/adhesive/RFproperties/standard18mmidentity notclaimed.",
+      "byteOffset": 6172992,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          11.199999809265137,
+          -15.199999809265137,
+          -18.700000762939453
+        ],
+        [
+          14.899999618530273,
+          1.2000000476837158,
+          -2.299999952316284
+        ]
+      ]
+    },
+    {
+      "name": "gnss-patch-photo-foil",
+      "role": "component",
+      "color": "#c9c9b6",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.37
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Photoobserved pale foil face, estimatedcontinuousshape14×14mm; not patchRF feedpattern or currentproduction antennaidentity.",
+      "byteOffset": 6173856,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          14.899999618530273,
+          -14.0,
+          -17.5
+        ],
+        [
+          14.90999984741211,
+          0.0,
+          -3.5
+        ]
+      ]
+    },
+    {
+      "name": "gnss-photo-exposed-coax-to-aperture",
+      "role": "component",
+      "color": "#111613",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.72
+      },
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "basis": "Only exposed blackwirefromoccupiedGNSSplug through actualPCBaperture, approximatepath±.8mm. Wire receiving face meets reconstructed plug exterior exactly; hiddenwireinsideplug notdoublemodeled. Hiddenroute fromaperturetoverticalpatch remainsunknown, notfabricated routing.",
+      "byteOffset": 6174720,
+      "vertexCount": 1332,
+      "boundsMm": [
+        [
+          -12.777012825012207,
+          -44.79301452636719,
+          -3.1649320125579834
+        ],
+        [
+          -8.08966064453125,
+          -40.71086883544922,
+          1.421486496925354
+        ]
+      ]
+    }
+  ],
+  "artifacts": {
+    "geometry.bin.gz": "5e7f586c47950c859c47010aea3325479fb07e38a0ac047acaa82ba7bb7e5644",
+    "reference-v12-no-oled.jpg": "b3878459f6da850c4ee13faa01caab3431cd2c73c4356546418a106aba2a69f2",
+    "reference-v12-angle.jpg": "85922605b3b87b0467ef1405e19ce15997049b58c06195deb0b6649ba4474d0a",
+    "reference-v1x-dimensions.png": "ee8f8290ab80d9f85fb817b0a71334ca74bf126890e01e93bf4ff899023ce6c4",
+    "source-observed-front-pcb-ink.svg": "2569e8fa58fe116bb731e4efa1c65c35ef1406b8615780ba8aed9372632b7b9c",
+    "source-observed-back-pcb-ink.svg": "1e2729621d5552b213f8d799d015049e5e7f5fbaaa86d1a6dc9ce5502014cefd",
+    "observed-wifi-antenna-observed-metal-top.svg": "fc228b0df15bd9300ead5fe8b6f1f77566a5a6b445273b68d408fe841c4c3a86",
+    "observed-esp32-photo-qfn-top.svg": "10c481646ec4bd5830c37d5ff7e7811070d3ea989068cb0dd8a1516003e4a4f9",
+    "observed-top-crystal-photo-top.svg": "bb4f5d578cad4ee29e0cdfaccb99798cb316d3013d8fa971530c374d6f7c8b04"
+  },
+  "connectorAnchors": [
+    {
+      "id": "micro-usb",
+      "type": "USB-Micro",
+      "parentPart": "micro-usb-photo-hollow-shell",
+      "positionMm": [
+        -17.698978424072266,
+        2.173400342464447,
+        1.95
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "tangent": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -17.698978424072266,
+          -1.731591534614563,
+          1.95
+        ],
+        [
+          -17.698978424072266,
+          6.078392219543457,
+          1.95
+        ],
+        [
+          -17.698978424072266,
+          2.173400342464447,
+          0.22999999821186065
+        ],
+        [
+          -17.698978424072266,
+          2.173400342464447,
+          2.6499999523162843
+        ]
+      ],
+      "sourceIds": [
+        "photo-angle",
+        "beam12-stage27-latest-schematic"
+      ],
+      "allowConnections": false,
+      "basis": "SameV1.2 visible photo/corroborated PCB outline; carrier-local coordinates are the baked assembly millimetres. Hidden depths/reference profiles estimated, not contact, insertion-axis, pinordinal, mating or currentproduction certification.",
+      "notes": "J1 source specifically MICRO_USB_SMT, actual stockphoto MicroUSB. Visualmouth outward−X; originalcatalogUSB electricalpins unchanged, no USBprotocol/role/currentboardvendor/mating certification. Legacy13.6mm suppliedUSBreference not adopted."
+    },
+    {
+      "id": "oled-shared-4pad-carrier",
+      "type": "shared-GPIO-pad-group",
+      "parentPart": "gpio-26-front-copper",
+      "positionMm": [
+        13.5651,
+        22.45360000000001,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tangent": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          13.5651,
+          22.45360000000001,
+          0.0
+        ],
+        [
+          13.5651,
+          19.913600000000073,
+          0.0
+        ],
+        [
+          13.5651,
+          17.37360000000008,
+          0.0
+        ],
+        [
+          13.5651,
+          14.833600000000104,
+          0.0
+        ]
+      ],
+      "sourceIds": [
+        "photo-angle",
+        "beam12-stage27-latest-schematic"
+      ],
+      "allowConnections": false,
+      "basis": "SameV1.2 visible photo/corroborated PCB outline; carrier-local coordinates are the baked assembly millimetres. Hidden depths/reference profiles estimated, not contact, insertion-axis, pinordinal, mating or currentproduction certification.",
+      "notes": "Actual SCL/SDA/3V3/GND subgroup shares four of existing13pads on positiveX row, sourcephoto topindices8..11. No separate4holes or optionalOLED/module added. ExistingGPIO21/22 pins retained, visualgroup position does not independently certify pin1/polarity/productionbatch."
+    },
+    {
+      "id": "lora-module-16p-carrier",
+      "type": "internal-radio-module-castellation-carrier",
+      "parentPart": "radio-16-photo-castellations",
+      "positionMm": [
+        -11.160397549349778,
+        -7.79876363561597,
+        0.8
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tangent": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -11.160397549349778,
+          -7.79876363561597,
+          0.8
+        ]
+      ],
+      "sourceIds": [
+        "photo-angle",
+        "beam12-stage27-latest-schematic"
+      ],
+      "allowConnections": false,
+      "basis": "SameV1.2 visible photo/corroborated PCB outline; carrier-local coordinates are the baked assembly millimetres. Hidden depths/reference profiles estimated, not contact, insertion-axis, pinordinal, mating or currentproduction certification.",
+      "notes": "Original logical SPI radio bus observes actual occupied modulecastellation carrier. Position is a visible carrier surface, not any inferred SPI/UART signal contact, socketinsertionaxis or electricalnet-to-castellation map. Existingpins unchanged. Not RF antenna connector.",
+      "displayOnly": true
+    },
+    {
+      "id": "gnss-module-uart-carrier",
+      "type": "internal-GNSS-module-castellation-carrier",
+      "parentPart": "gnss-photo-castellated-edges",
+      "positionMm": [
+        -6.758945684093625,
+        -27.103678730274577,
+        0.75
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tangent": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -6.758945684093625,
+          -27.103678730274577,
+          0.75
+        ]
+      ],
+      "sourceIds": [
+        "photo-angle",
+        "beam12-stage27-latest-schematic"
+      ],
+      "allowConnections": false,
+      "basis": "SameV1.2 visible photo/corroborated PCB outline; carrier-local coordinates are the baked assembly millimetres. Hidden depths/reference profiles estimated, not contact, insertion-axis, pinordinal, mating or currentproduction certification.",
+      "notes": "Original logical UART GNSS bus observes actual occupied modulecastellation carrier. Position is a visible carrier surface, not any inferred SPI/UART signal contact, socketinsertionaxis or electricalnet-to-castellation map. Existingpins unchanged. Not RF antenna connector.",
+      "displayOnly": true
+    },
+    {
+      "id": "lora-sma-physical",
+      "type": "SMA-reference",
+      "parentPart": "sma-photo-hollow-thread-reference",
+      "positionMm": [
+        23.549999237060547,
+        -10.808240000000005,
+        6.2
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "tangent": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          23.549999237060547,
+          -8.208240000000005,
+          6.2
+        ],
+        [
+          23.549999237060547,
+          -13.408240000000005,
+          6.2
+        ],
+        [
+          23.549999237060547,
+          -10.808240000000005,
+          8.8
+        ],
+        [
+          23.549999237060547,
+          -10.808240000000005,
+          3.6
+        ]
+      ],
+      "sourceIds": [
+        "photo-angle",
+        "beam12-stage27-latest-schematic"
+      ],
+      "allowConnections": false,
+      "basis": "SameV1.2 visible photo/corroborated PCB outline; carrier-local coordinates are the baked assembly millimetres. Hidden depths/reference profiles estimated, not contact, insertion-axis, pinordinal, mating or currentproduction certification.",
+      "notes": "Actual RF shaft is separate from logicalSPI carrier. Photo outward+X orientation; approximate bore/thread relief and hiddenbody dimensions, not RF band, gender, vendor threadstandard or mating fit. Target868/915 SKU identity unchanged; no copied923MHz sticker."
+    },
+    {
+      "id": "upper-microcoax-physical",
+      "type": "micro-coax-role-unresolved",
+      "parentPart": "upper-microcoax-ring",
+      "positionMm": [
+        8.869394,
+        41.517739,
+        1.2
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tangent": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          9.669394,
+          41.517739,
+          1.2
+        ],
+        [
+          8.069393999999999,
+          41.517739,
+          1.2
+        ],
+        [
+          8.869394,
+          42.317738999999996,
+          1.2
+        ],
+        [
+          8.869394,
+          40.717739,
+          1.2
+        ]
+      ],
+      "sourceIds": [
+        "photo-angle",
+        "beam12-stage27-latest-schematic"
+      ],
+      "allowConnections": false,
+      "basis": "SameV1.2 visible photo/corroborated PCB outline; carrier-local coordinates are the baked assembly millimetres. Hidden depths/reference profiles estimated, not contact, insertion-axis, pinordinal, mating or currentproduction certification.",
+      "notes": "Actual upperempty microcoax visible inV1.2 photo. Observe lip +Z; exactseries/matingheight/radio routing role unresolved, proximity toWiFiantenna is not an independently proved route."
+    },
+    {
+      "id": "gnss-rf-occupied-observer",
+      "type": "occupied-micro-coax-photo-observer",
+      "parentPart": "gnss-microcoax-photo-occupied-plug",
+      "positionMm": [
+        -14.346171855926514,
+        -40.589481353759766,
+        2.1499998569488525
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tangent": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -14.346171855926514,
+          -40.589481353759766,
+          2.1499998569488525
+        ]
+      ],
+      "sourceIds": [
+        "photo-angle",
+        "photo-back"
+      ],
+      "allowConnections": false,
+      "basis": "SameV1.2 visible photo/corroborated PCB outline; carrier-local coordinates are the baked assembly millimetres. Hidden depths/reference profiles estimated, not contact, insertion-axis, pinordinal, mating or currentproduction certification.",
+      "notes": "Actual bottomgoldplug alreadyoccupied byblackcoax leading throughPCB aperture. +Z is reconstructedplugtop observer normal, not empty socket/insertionaxis; hiddenroute toactual verticalGPS patch remains unknown. UARTcarrier is separate.",
+      "displayOnly": true
+    },
+    {
+      "id": "gpio-negative-x-13pad",
+      "type": "GPIO-pad-row-reference",
+      "parentPart": "gpio-26-front-copper",
+      "positionMm": [
+        -11.834900000000022,
+        27.533600000000035,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tangent": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -11.834900000000008,
+          42.7736000000001,
+          0.0
+        ],
+        [
+          -11.834900000000033,
+          40.23359999999998,
+          0.0
+        ],
+        [
+          -11.834900000000033,
+          37.6936,
+          0.0
+        ],
+        [
+          -11.834900000000008,
+          35.153599999999926,
+          0.0
+        ],
+        [
+          -11.834900000000022,
+          32.61360000000009,
+          0.0
+        ],
+        [
+          -11.834900000000033,
+          30.073600000000027,
+          0.0
+        ],
+        [
+          -11.834900000000022,
+          27.533600000000035,
+          0.0
+        ],
+        [
+          -11.834900000000022,
+          24.993599999999986,
+          0.0
+        ],
+        [
+          -11.834900000000033,
+          22.453599999999895,
+          0.0
+        ],
+        [
+          -11.834900000000033,
+          19.91360000000003,
+          0.0
+        ],
+        [
+          -11.834900000000033,
+          17.37360133329996,
+          0.0
+        ],
+        [
+          -11.834900000000026,
+          14.833599333300029,
+          0.0
+        ],
+        [
+          -11.834899999999966,
+          12.293599999999898,
+          0.0
+        ]
+      ],
+      "sourceIds": [
+        "photo-angle",
+        "cad-v1x"
+      ],
+      "allowConnections": false,
+      "basis": "SameV1.2 visible photo/corroborated PCB outline; carrier-local coordinates are the baked assembly millimetres. Hidden depths/reference profiles estimated, not contact, insertion-axis, pinordinal, mating or currentproduction certification.",
+      "notes": "Exactly13bare pads on this actualsource side, centres from oldPCBmechanics independently verified againstV1.2 photo. DrillR.45±.1/annulusouterR.9 estimate. +Z visiblecopper normal only; no pin1/VCC/net/polarity or plugmating inference. OLED subgroup shares positiveX row."
+    },
+    {
+      "id": "gpio-positive-x-13pad",
+      "type": "GPIO-pad-row-reference",
+      "parentPart": "gpio-26-front-copper",
+      "positionMm": [
+        13.565100000000001,
+        27.53360000000002,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tangent": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          13.5651,
+          42.77359999999996,
+          0.0
+        ],
+        [
+          13.5651,
+          40.233600666700184,
+          0.0
+        ],
+        [
+          13.5651,
+          37.69359866670008,
+          0.0
+        ],
+        [
+          13.5651,
+          35.15359999999994,
+          0.0
+        ],
+        [
+          13.5651,
+          32.61360000000009,
+          0.0
+        ],
+        [
+          13.5651,
+          30.07359999999997,
+          0.0
+        ],
+        [
+          13.565100000000001,
+          27.53360000000002,
+          0.0
+        ],
+        [
+          13.5651,
+          24.99360000000007,
+          0.0
+        ],
+        [
+          13.5651,
+          22.45360000000001,
+          0.0
+        ],
+        [
+          13.5651,
+          19.913600000000073,
+          0.0
+        ],
+        [
+          13.5651,
+          17.37360000000008,
+          0.0
+        ],
+        [
+          13.5651,
+          14.833600000000104,
+          0.0
+        ],
+        [
+          13.565100000000001,
+          12.29359999999999,
+          0.0
+        ]
+      ],
+      "sourceIds": [
+        "photo-angle",
+        "cad-v1x"
+      ],
+      "allowConnections": false,
+      "basis": "SameV1.2 visible photo/corroborated PCB outline; carrier-local coordinates are the baked assembly millimetres. Hidden depths/reference profiles estimated, not contact, insertion-axis, pinordinal, mating or currentproduction certification.",
+      "notes": "Exactly13bare pads on this actualsource side, centres from oldPCBmechanics independently verified againstV1.2 photo. DrillR.45±.1/annulusouterR.9 estimate. +Z visiblecopper normal only; no pin1/VCC/net/polarity or plugmating inference. OLED subgroup shares positiveX row."
+    },
+    {
+      "id": "battery-contact-observer-0",
+      "type": "battery-contact-photo-observer",
+      "parentPart": "battery-leaf-photo-0",
+      "positionMm": [
+        -1.0666667222976685,
+        -33.21345901489258,
+        -8.115459442138672
+      ],
+      "normal": [
+        -0.0,
+        -0.12531988322734833,
+        -0.992116391658783
+      ],
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -1.0666667222976685,
+          -33.21345901489258,
+          -8.115459442138672
+        ]
+      ],
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "allowConnections": false,
+      "basis": "SameV1.2 visible photo/corroborated PCB outline; carrier-local coordinates are the baked assembly millimetres. Hidden depths/reference profiles estimated, not contact, insertion-axis, pinordinal, mating or currentproduction certification.",
+      "notes": "Actual emptyholder bentleaf reconstructedfromsameV1.2 rearphoto. Outwardnormal is exact selectedreconstructedfacet geometry, as readonly estimatedobserver, not electricalpolarity, contact insertionaxis/productiontolerance. Bend±1mm/sheet.25±.1/width6.4±.8 estimate.",
+      "displayOnly": true
+    },
+    {
+      "id": "battery-contact-observer-1",
+      "type": "battery-contact-photo-observer",
+      "parentPart": "battery-leaf-photo-1",
+      "positionMm": [
+        -1.0666667222976685,
+        32.64146423339844,
+        -8.314026832580566
+      ],
+      "normal": [
+        0.0,
+        0.12531988322734833,
+        -0.992116391658783
+      ],
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -1.0666667222976685,
+          32.64146423339844,
+          -8.314026832580566
+        ]
+      ],
+      "sourceIds": [
+        "photo-angle"
+      ],
+      "allowConnections": false,
+      "basis": "SameV1.2 visible photo/corroborated PCB outline; carrier-local coordinates are the baked assembly millimetres. Hidden depths/reference profiles estimated, not contact, insertion-axis, pinordinal, mating or currentproduction certification.",
+      "notes": "Actual emptyholder bentleaf reconstructedfromsameV1.2 rearphoto. Outwardnormal is exact selectedreconstructedfacet geometry, as readonly estimatedobserver, not electricalpolarity, contact insertionaxis/productiontolerance. Bend±1mm/sheet.25±.1/width6.4±.8 estimate.",
+      "displayOnly": true
+    }
+  ],
+  "binaryCompression": "gzip",
+  "sourceTransform": {
+    "matrixRows": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "unit": "mm",
+    "basis": "Finalphysicalframeproperidentity; oldPCBsourceonly uses identity+T[16.4465,-50.0634,0], independent mountedphoto qualification. No fullV1.1nativeassembly adopted."
+  },
+  "representationScope": "Source-backed V1.2 visible physical reconstruction draft. PCB outline qualified by actual fourmounts and26held-out holes; visible components and hollow reference ports reconstructed. Independent numerical/renderer/UI evidence must bind exactmodelSHA. Hidden dimensions/copperlayers/die/currentproduction/mating/firmware remainunknown."
+}

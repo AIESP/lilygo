@@ -1,0 +1,43 @@
+{
+  "productId": "lilygo-t-beam-v1-2",
+  "modelSha256": "c62f89088c7d717bd00c8887382d7954bf4b50695c465f3dc70f20a9bca0f62a",
+  "geometrySha256": "253505d51320b73d1831422765037aadc41e61a381c14575f1528bc23a974e7f",
+  "storedGeometrySha256": "5e7f586c47950c859c47010aea3325479fb07e38a0ac047acaa82ba7bb7e5644",
+  "storedGeometryBytes": 1374734,
+  "expandedGeometryBytes": 6206688,
+  "binaryCompression": "gzip",
+  "mode": "photo-qualified-legacy-pcb-outline-plus-v12-visible-photo-reconstruction",
+  "partCount": 117,
+  "triangleCount": 86204,
+  "geometryBoundsMm": [
+    [
+      -17.698978424072266,
+      -50.06340026855469,
+      -18.700000762939453
+    ],
+    [
+      23.549999237060547,
+      50.06340026855469,
+      9.375
+    ]
+  ],
+  "finiteCoordinates": true,
+  "finiteBounds": true,
+  "partByteRangesCoverBinaryExactly": true,
+  "maxStoredNormalLengthError": 5.960464477539063e-08,
+  "exportPassed": true,
+  "runtimeValidation": false,
+  "historicalChecks": [],
+  "historicalCheckAbsent": true,
+  "currentCheckScope": "New finitebyte/range/bounds receipt for frozen27 only. Originalpinnedmanifest/coregit/assembledtarget have no buildcheck; no historicalcheck or firmware test invented.",
+  "physicalValidation": "Photoestimated visible reconstruction; 6555mechanicalpairs/52drillrays/10cavitybackstops actualnumericalchecks separatelybound. Not manufacture/insertfit/productionBOM/electricalhiddenrouting certification.",
+  "bindingEvidence": {
+    "beforeMainCommit": "e6977a60a28c5e2273d4c8bd27ea0b618b6bb609",
+    "beforeLilygoGitlink": "0a49cf8cae2b0ff5e5bf704a51493b2f88f5addc",
+    "stage27TarSha256": "4d825d445b501531d853122273f339926c1922aee852156d55082da967d7e0dc",
+    "stage27PlanSha256": "7a565831eab51194223f9a6d157f63a5b57948797e57b9aae9e18e1514bf87d4",
+    "factorySha256AtActualCapture": "29c4ee2bb13d484af87dcb2b6cafa6a14d5b32d99a31b7b3fc3a47497bf1ef06",
+    "checkedAt": "2026-12-02T14:43:29.989875Z",
+    "beforeModelSha256": "1b9bd8fc365e80c9df77388aae87d8ebb280c18e1f03469fc3610230bf4c7041"
+  }
+}

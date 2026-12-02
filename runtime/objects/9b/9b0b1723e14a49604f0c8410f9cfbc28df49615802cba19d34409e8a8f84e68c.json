@@ -1,0 +1,805 @@
+{
+  "schemaVersion": "1",
+  "id": "lilygo-t-beam-v1-2",
+  "kind": "product",
+  "catalogId": "lilygo-t-beam-v1-2",
+  "title": "LILYGO T-Beam V1.2 · SX1276",
+  "summary": "集成 SX1276 LoRa、GNSS 和 18650 电池座的 ESP32 开发板；限定 V1.2 AXP2101、868/915MHz 版本，OLED 为另装扩展。",
+  "summarySourceIds": [
+    "hardware-doc"
+  ],
+  "updatedAt": "2026-12-02T14:43:29.989875Z",
+  "hardwareRevision": "V1.2 AXP2101; GNSS batch unspecified",
+  "identity": {
+    "manufacturer": "LILYGO",
+    "sku": "T-Beam V1.2 SX1276 868/915MHz",
+    "sourceRepository": "Xinyuan-LilyGO/LilyGo-LoRa-Series",
+    "family": {
+      "id": "t-beam-series",
+      "name": "T-Beam 系列"
+    },
+    "providers": {
+      "lilygo-spark": {
+        "productId": "t-beam",
+        "groupId": "t-beam-series",
+        "mappingScope": "hardware-variant",
+        "catalogRevision": "0fd728e800d9ebaa5a15515b49aa6244f3453340"
+      }
+    }
+  },
+  "facts": [
+    {
+      "id": "soc",
+      "label": "主控",
+      "value": "ESP32-D0WDQ6-V3",
+      "basis": "official",
+      "sourceIds": [
+        "hardware-doc"
+      ]
+    },
+    {
+      "id": "cpu",
+      "label": "CPU",
+      "value": {
+        "architecture": "Xtensa LX6",
+        "cores": 2,
+        "maxClockMHz": 240
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-docs"
+      ]
+    },
+    {
+      "id": "flash",
+      "label": "Flash 容量",
+      "value": 4,
+      "basis": "official",
+      "sourceIds": [
+        "hardware-doc"
+      ],
+      "unit": "MiB"
+    },
+    {
+      "id": "psram",
+      "label": "PSRAM 容量",
+      "value": 8,
+      "basis": "official",
+      "sourceIds": [
+        "hardware-doc"
+      ],
+      "unit": "MiB"
+    },
+    {
+      "id": "frameworks",
+      "label": "官方开发入口",
+      "value": [
+        "Arduino",
+        "PlatformIO"
+      ],
+      "basis": "official",
+      "sourceIds": [
+        "official-repo"
+      ]
+    },
+    {
+      "id": "factory-source",
+      "label": "官方出厂测试 / 恢复固件",
+      "value": {
+        "version": "20260817",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/firmware/tbeam-v1.x-all-band-sx1276-factory-20260817_0x0.bin",
+        "sha256": "2867c0cdfe47a9ad70cb69504a7fbe757ccaf73b044fc2345a2250d93284a4b6",
+        "format": "merged",
+        "flashOffset": 0
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-repo",
+        "factory-doc"
+      ],
+      "notes": "固定官方镜像已验证 ROM 启动、GPIO38 菜单、AXP2101 短按 IRQ、SX1276 数字收发与串口频率修改。完整功能及实机刷写未验收；见 docs/platform/lilygo-tbeam-runtime.md。"
+    },
+    {
+      "id": "radio",
+      "label": "LoRa 型号 / 频段",
+      "value": {
+        "chip": "SX1276",
+        "productBandsMHz": [
+          868,
+          915
+        ]
+      },
+      "basis": "official",
+      "sourceIds": [
+        "hardware-doc"
+      ]
+    },
+    {
+      "id": "power",
+      "label": "电源管理",
+      "value": {
+        "pmu": "AXP2101",
+        "i2cAddress": "0x34",
+        "irqGpio": 35,
+        "battery": "18650 3.7V Li-ion"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "hardware-doc"
+      ]
+    },
+    {
+      "id": "gnss",
+      "label": "GNSS 批次范围",
+      "value": "u-blox M6 / M8；具体模块随购买选项，未固定为某一模块",
+      "basis": "official",
+      "sourceIds": [
+        "hardware-doc"
+      ]
+    },
+    {
+      "id": "optional-oled",
+      "label": "可选显示扩展",
+      "value": {
+        "controller": "SSD1306",
+        "width": 128,
+        "height": 64,
+        "i2cAddress": "0x3c"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "hardware-doc"
+      ],
+      "notes": "目录主机不默认安装选配 OLED。"
+    },
+    {
+      "id": "runtime-wiring",
+      "label": "本次板级模型采用的官方引脚",
+      "value": {
+        "user": 38,
+        "pmuSda": 21,
+        "pmuScl": 22,
+        "pmuIrq": 35,
+        "lora": {
+          "sck": 5,
+          "miso": 19,
+          "mosi": 27,
+          "cs": 18,
+          "reset": 23,
+          "dio0": 26,
+          "dio1": 33,
+          "dio2": 32
+        }
+      },
+      "basis": "official",
+      "sourceIds": [
+        "pinmap",
+        "schematic"
+      ]
+    },
+    {
+      "id": "spark-product-identity",
+      "label": "Spark 商品与系列标识",
+      "value": {
+        "productId": "t-beam",
+        "groupId": "t-beam-series",
+        "mappingScope": "hardware-variant",
+        "catalogRevision": "0fd728e800d9ebaa5a15515b49aa6244f3453340"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "spark-product-catalog"
+      ],
+      "notes": "本地条目保留已核验硬件变体；Spark 商品入口可能覆盖其他配置，不扩大固件适用范围。"
+    },
+    {
+      "id": "adaptation-chronology",
+      "label": "排序日期及依据",
+      "value": {
+        "date": "2022-07-18",
+        "basis": "storefront-publication",
+        "sourceUrl": "https://lilygo.cc/products/t-beam",
+        "sourceId": "official-store-shopify-1",
+        "confidence": "low",
+        "hardwareRevision": "V1.2 AXP2101; GNSS batch unspecified",
+        "notes": "Official Shopify published_at is a provisional listing-order proxy, not a confirmed hardware release. It can reflect republishing and software-preloaded editions; created_at is retained separately."
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-store-shopify-1"
+      ],
+      "notes": "官方硬件版次日期优先；上架时间只是代用排序依据，不宣称零售首发日期。"
+    },
+    {
+      "id": "derived-model-stage27-binding",
+      "label": "T-Beam V1.2 可见实体重建与准确资产绑定",
+      "value": {
+        "modelSha256": "c62f89088c7d717bd00c8887382d7954bf4b50695c465f3dc70f20a9bca0f62a",
+        "storedGeometrySha256": "5e7f586c47950c859c47010aea3325479fb07e38a0ac047acaa82ba7bb7e5644",
+        "stage27TarSha256": "4d825d445b501531d853122273f339926c1922aee852156d55082da967d7e0dc",
+        "stage27PlanSha256": "7a565831eab51194223f9a6d157f63a5b57948797e57b9aae9e18e1514bf87d4",
+        "sourceToolsCommit": "17f52cd0d6c372928caedfb1a9309f1b4e0afd40",
+        "parts": 117,
+        "triangles": 86204,
+        "manufacturerWholeV12CadClaimed": false,
+        "onlyPhotoQualifiedLegacyPcbOutlineBorrowed": true,
+        "originalFullV11CellOledAntennasNotAdopted": true
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "photo-angle",
+        "cad-v1x",
+        "beam12-stage27-latest-schematic"
+      ],
+      "method": "从不可变27原件重算范围、有限值与SHA。厂家V1X实际PRODUCT为T22_GPS_V1-1-PCB，只借经同V1.2四安装孔/26独立点核验的PCB外轮廓；117可见件含照片估算器件/空电池座与真实根部金属/竖GPS/真实口腔，不复制完整旧V1.1装配。",
+      "uncertainty": "仅来源照片支持的可见结构与只读观察位置；厚度、口内深度、触片/承接槽和竖GPS尺寸均估算，不认证制造、插合、隐藏电路或当前生产BOM。",
+      "notes": "此新派生绑定替代旧exact-v12-model/collectionNotes中“当前只有UNKNOWN局部预览”的历史阶段状态；保留原13facts/17sources/unknowns原文为历史，精确V1.2厂家CAD、隐藏结构和制造精度仍未确认。"
+    },
+    {
+      "id": "derived-source-carriers-stage27",
+      "label": "T-Beam 十一只读载体与真实接口关系",
+      "value": {
+        "modelSha256": "c62f89088c7d717bd00c8887382d7954bf4b50695c465f3dc70f20a9bca0f62a",
+        "anchorIds": [
+          "micro-usb",
+          "oled-shared-4pad-carrier",
+          "lora-module-16p-carrier",
+          "gnss-module-uart-carrier",
+          "lora-sma-physical",
+          "upper-microcoax-physical",
+          "gnss-rf-occupied-observer",
+          "gpio-negative-x-13pad",
+          "gpio-positive-x-13pad",
+          "battery-contact-observer-0",
+          "battery-contact-observer-1"
+        ],
+        "external": 8,
+        "internalLogicalOrOccupied": 3,
+        "finiteFrames": 132,
+        "strictCarrierMappings": 44,
+        "falseClearCount": 0,
+        "allClosedAndExpandedSourceVisible": true,
+        "allAllowConnections": false,
+        "originalFourElectricalTypesPinsRuntimeUnchanged": true,
+        "spiAndUartNotMappedToRfSockets": true,
+        "optionalOledFourPadsShareRight13PadRow": true
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "photo-angle",
+        "photo-back",
+        "beam12-stage27-latest-schematic"
+      ],
+      "method": "Micro USB/SMA/微同轴/焊盘/两触片各落实际承载件，法向为口外观察或估算表面方向，局部毫米点随载体旋转展开复位。SPI/UART观察模块焊边而非RF同轴；四条原电气接口显式modelAnchorType，原GPIO/pins保持。实际29c工厂132有限画幅、44载体消费及普通UI八外口选择通过。",
+      "uncertainty": "全部连接禁用。触片/占用插头只是只读面法向，不能当插入轴；顶部同轴角色/具体系列、针1/VCC/触点顺序、当前BOM/真实布线和插合仍未知。",
+      "notes": "目录868/915SX1276及GNSS批次未定不变，923MHz和433/470照片只取可见共用机械依据，不推断当前生产版。"
+    },
+    {
+      "id": "derived-mechanical-geometry-stage27",
+      "label": "T-Beam 实际孔、空腔与估算承托检查",
+      "value": {
+        "modelSha256": "c62f89088c7d717bd00c8887382d7954bf4b50695c465f3dc70f20a9bca0f62a",
+        "geometrySha256": "5e7f586c47950c859c47010aea3325479fb07e38a0ac047acaa82ba7bb7e5644",
+        "gpioThroughHoles": 26,
+        "zeroThicknessCopperFaces": 52,
+        "legacyCutoutRadiusMm": 0.9,
+        "photoEstimatedDrillRadiusMm": 0.45,
+        "drillRadiusUncertaintyMm": 0.1,
+        "frontHeldout26MaxResidualPx": 1.1391720354018984,
+        "rearHeldout26MaxResidualPx": 2.9217323157024153,
+        "allMechanicalPairs": 6555,
+        "positiveIntersections": 0,
+        "unresolvedBooleanPairs": 0,
+        "actualBothSideDrillRays": 52,
+        "microUsbAndSmaCavityBackstopRays": 10,
+        "actualEstimatedHolderBearings": 4,
+        "optionalOledDefaultDisplayAdded": false,
+        "batteryCellAdded": false,
+        "newFirmwareExecution": false
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "photo-angle",
+        "cad-v1x",
+        "beam12-stage27-latest-schematic"
+      ],
+      "method": "原CAD R.9留孔不是实拍实际钻孔；独立白孔阈值约R.41，按R.45±.1重建真正孔及共面铜环。6555对数值检查仅评价本次照片重建草稿实体，52穿孔线无盖孔、10口腔线命中内部止壁。相机/法向不为clear调整，无隐藏壳体。无默认OLED/LIVE屏，原power/user保持、reset未绑新GPIO。",
+      "uncertainty": "仅来源照片支持的可见结构与只读观察位置；厚度、口内深度、触片/承接槽和竖GPS尺寸均估算，不认证制造、插合、隐藏电路或当前生产BOM。",
+      "notes": "共线耳切零面积缝、首版重复贴片/边界、触片根部误平面白像素和承接槽首版交叠均保留负例；已补真实新增件和接触关系，不把数值Boolean当厂家制造认证。"
+    },
+    {
+      "id": "derived-source-replay-and-conflicts-stage27",
+      "label": "T-Beam 原文冲突、可复现边界与当前未知项",
+      "value": {
+        "modelSha256": "c62f89088c7d717bd00c8887382d7954bf4b50695c465f3dc70f20a9bca0f62a",
+        "factorySha256AtActualCapture": "29c4ee2bb13d484af87dcb2b6cafa6a14d5b32d99a31b7b3fc3a47497bf1ef06",
+        "sourceArchivedBodies": 15,
+        "freshRebuiltAssetCount": 7,
+        "freshAllAssetsByteExact": true,
+        "qualifiedNpzOrExtractedStepGeneratedSvgFinalPayloadCopiedAsInput": false,
+        "newFetchedStateSourceRecords": 8,
+        "newHttpAcquisitionsClaimedByThisKnowledgePacket": 0,
+        "originalBuildCheckAbsent": true,
+        "runtimeValidation": false
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "photo-angle",
+        "photo-back",
+        "cad-v1x",
+        "hardware-doc",
+        "beam12-stage27-latest-schematic",
+        "beam12-stage27-dimensions-readme"
+      ],
+      "method": "固定15原始归档重新解压STEP、原BRep深复制且前后SHA不变，独立来源资格检查并重建7资产逐字节一致；没有私有NPZ缺口。V1.2最新原理图J1=MICRO_USB_SMT与实拍一致，generic硬件文档TypeC文案只保留为源冲突，不添加虚构TypeC。",
+      "uncertainty": "旧V1X整包不是V1.2；相片板号20230508、923/433频段不证当前868/915或GNSS批次。隐藏同轴路径从PCB孔到竖GPS未补造，实际PCB层叠、芯片、光学与制造/插合/电气仍未知。",
+      "notes": "实际29c Metal WebGL和普通UI证据只属捕获时源码；后续组合需重验。旧runtime/firmware/revision/原17sources原时刻、rawassets、13facts及unknowns全部原样保留，新check只据实际有限字节生成，不捏造旧check或固件测试。"
+    }
+  ],
+  "revisions": [],
+  "sources": [
+    {
+      "id": "official-docs",
+      "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/",
+      "fetchedAt": "2026-10-28T04:22:45Z",
+      "bytes": 238832,
+      "sha256": "e88c3d99e7b5a916bf56236c41e69aff4636ec8fee2d9072ea2aa9db5c45f05e",
+      "mediaType": "text/html",
+      "archiveName": "beam-docs.html",
+      "title": "LILYGO 官方产品文档",
+      "kind": "official-product-document",
+      "status": "fetched"
+    },
+    {
+      "id": "official-repo",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/README.MD",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/README.MD",
+      "fetchedAt": "2026-10-28T04:24:26Z",
+      "bytes": 8104,
+      "sha256": "b24b42c2113d547f9d24b984facb410312eb2463c8763b710ec39981ed58bcbd",
+      "mediaType": "text/plain",
+      "archiveName": "LilyGo-LoRa-Series-readme.md",
+      "title": "LILYGO 官方仓库说明",
+      "kind": "manufacturer-source",
+      "status": "fetched"
+    },
+    {
+      "id": "factory-doc",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/firmware/README.MD",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/firmware/README.MD",
+      "fetchedAt": "2026-10-28T04:24:26Z",
+      "bytes": 8060,
+      "sha256": "863ea73cfc6f906b6057cd6f48953434cc9113e8f489eb0e28a98b4a06f17b76",
+      "mediaType": "text/plain",
+      "archiveName": "LilyGo-LoRa-Series-firmware.md",
+      "title": "LILYGO 官方固件说明",
+      "kind": "firmware-document",
+      "status": "fetched"
+    },
+    {
+      "id": "schematic",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/schematic/LilyGo_TBeam_V1.2.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/schematic/LilyGo_TBeam_V1.2.pdf",
+      "fetchedAt": "2026-10-28T04:28:46Z",
+      "bytes": 174894,
+      "sha256": "3d4655bf3a94af495138d535cf6a21bcc7ee28f3b2939b8f4d240c11c8fb578c",
+      "mediaType": "application/octet-stream",
+      "archiveName": "beam-schematic.pdf",
+      "title": "官方原理图",
+      "kind": "manufacturer-schematic",
+      "status": "fetched"
+    },
+    {
+      "id": "hardware-doc",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/docs/en/t_beam/t_beam_hw.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/docs/en/t_beam/t_beam_hw.md",
+      "fetchedAt": "2026-10-28T04:24:55Z",
+      "bytes": 10208,
+      "sha256": "e2c4d236a3a65aa5b80620b900409d7103e7d6939c2548351e48c4d20d208411",
+      "mediaType": "text/plain",
+      "archiveName": "beam-hardware.md",
+      "title": "指定型号官方硬件资料",
+      "kind": "official-hardware-document",
+      "status": "fetched"
+    },
+    {
+      "id": "pinmap",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/examples/Factory/utilities.h",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/examples/Factory/utilities.h",
+      "fetchedAt": "2026-10-28T04:24:26Z",
+      "bytes": 28783,
+      "sha256": "1f234017d45099f90e3a5cb7fb6ed16b78dfe11fa57f2b82a58f9d1b9411f733",
+      "mediaType": "text/plain",
+      "archiveName": "beam-pins.h",
+      "title": "官方引脚定义",
+      "kind": "software-source",
+      "status": "fetched"
+    },
+    {
+      "id": "popularity-repo",
+      "url": "https://api.github.com/repos/Xinyuan-LilyGO/LilyGo-LoRa-Series",
+      "resolvedUrl": "https://api.github.com/repos/Xinyuan-LilyGO/LilyGo-LoRa-Series",
+      "fetchedAt": "2026-10-28T04:23:04Z",
+      "bytes": 7087,
+      "sha256": "a6065dcda554a1a209305260885d6d617b721942053ed7e256e3ba89974ca707",
+      "mediaType": "application/json",
+      "archiveName": "LilyGo-LoRa-Series-repo.json",
+      "title": "GitHub 仓库关注度采样",
+      "kind": "repository-metadata",
+      "status": "fetched"
+    },
+    {
+      "id": "photo-angle",
+      "title": "LILYGO 官方照片 / 尺寸参考",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "url": "https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM_3_42e9cc44-d2ee-42ed-9e9f-075be459e93d.jpg?v=1753065307",
+      "resolvedUrl": "https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM_3_42e9cc44-d2ee-42ed-9e9f-075be459e93d.jpg?v=1753065307",
+      "fetchedAt": "2026-10-28T06:25:13Z",
+      "sha256": "b3878459f6da850c4ee13faa01caab3431cd2c73c4356546418a106aba2a69f2",
+      "bytes": 100864,
+      "mediaType": "image/jpeg",
+      "archiveName": "reference-v12-no-oled.jpg",
+      "notes": "照片含其他射频标签，只作共用外形参照；旧版尺寸图不能证明 V1.2 精确尺寸。"
+    },
+    {
+      "id": "photo-back",
+      "title": "LILYGO 官方照片 / 尺寸参考",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "url": "https://lilygo.cc/cdn/shop/files/Q408-LILYGO-T-Beam_4.jpg?v=1753065307",
+      "resolvedUrl": "https://lilygo.cc/cdn/shop/files/Q408-LILYGO-T-Beam_4.jpg?v=1753065307",
+      "fetchedAt": "2026-10-28T06:25:11Z",
+      "sha256": "85922605b3b87b0467ef1405e19ce15997049b58c06195deb0b6649ba4474d0a",
+      "bytes": 73791,
+      "mediaType": "image/jpeg",
+      "archiveName": "reference-v12-angle.jpg",
+      "notes": "照片含其他射频标签，只作共用外形参照；旧版尺寸图不能证明 V1.2 精确尺寸。"
+    },
+    {
+      "id": "photo-dimensions",
+      "title": "LILYGO 官方照片 / 尺寸参考",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "url": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/product-size_1024x1024.png?v=1656990054",
+      "resolvedUrl": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/product-size_1024x1024.png?v=1656990054",
+      "fetchedAt": "2026-10-28T06:25:12Z",
+      "sha256": "ee8f8290ab80d9f85fb817b0a71334ca74bf126890e01e93bf4ff899023ce6c4",
+      "bytes": 46306,
+      "mediaType": "image/png",
+      "archiveName": "reference-v1x-dimensions.png",
+      "notes": "照片含其他射频标签，只作共用外形参照；旧版尺寸图不能证明 V1.2 精确尺寸。"
+    },
+    {
+      "id": "cad-v1x",
+      "title": "官方 T-Beam-V1X CAD 压缩包",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/dimensions/T-Beam-V1X.7z",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/dimensions/T-Beam-V1X.7z",
+      "fetchedAt": "2026-10-28T06:14:57Z",
+      "sha256": "1ecef0a98f5888059964a8993d7ff12685b1eafbf8d9394c1e87f87e02d9ab0d",
+      "bytes": 408372,
+      "mediaType": "application/octet-stream",
+      "archiveName": "T-Beam-V1X.7z"
+    },
+    {
+      "id": "factory-code",
+      "title": "固定版本官方 Factory 源码",
+      "kind": "software-source",
+      "status": "fetched",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/examples/Factory/Factory.ino",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/examples/Factory/Factory.ino",
+      "fetchedAt": "2026-10-28T06:14:57Z",
+      "sha256": "c80b9736f36f73193511d456087d11a955e1cfb4e83a9ba0094495af055b7878",
+      "bytes": 67216,
+      "mediaType": "text/plain; charset=utf-8",
+      "archiveName": "Factory.ino"
+    },
+    {
+      "id": "pmu-registers",
+      "title": "官方固件内 AXP2101 寄存器定义",
+      "kind": "software-source",
+      "status": "fetched",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/lib/XPowersLib/src/REG/AXP2101Constants.h",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/lib/XPowersLib/src/REG/AXP2101Constants.h",
+      "fetchedAt": "2026-10-28T06:14:56Z",
+      "sha256": "ee5ae2828fdf6583600e228f4be927ddd20e0299e6c71dc292469d16f27b366e",
+      "bytes": 10604,
+      "mediaType": "text/plain; charset=utf-8",
+      "archiveName": "AXP2101Constants.h"
+    },
+    {
+      "id": "radio-registers",
+      "title": "官方固件内 SX127x 寄存器定义",
+      "kind": "software-source",
+      "status": "fetched",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/lib/RadioLib/src/modules/SX127x/SX127x.h",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/lib/RadioLib/src/modules/SX127x/SX127x.h",
+      "fetchedAt": "2026-10-28T06:14:57Z",
+      "sha256": "fd9c0fd1266d2191dab6419ca9e1ec3df8240eca73006cd23e54935a560e928d",
+      "bytes": 81923,
+      "mediaType": "text/plain; charset=utf-8",
+      "archiveName": "SX127x.h"
+    },
+    {
+      "id": "spark-product-catalog",
+      "title": "LILYGO Spark 固定提交产品目录",
+      "kind": "official-product-inventory",
+      "status": "fetched",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "fetchedAt": "2026-10-28T05:17:33Z",
+      "sha256": "e2a6b0ee0c1531db400120b927b2b4f70b3e70fdb922814245fa173eaba8deb9",
+      "bytes": 436499,
+      "mediaType": "text/plain",
+      "archiveName": "firmware_manifest_v2.json",
+      "revision": {
+        "commit": "0fd728e800d9ebaa5a15515b49aa6244f3453340",
+        "committedAt": "2026-09-05T15:03:40Z"
+      }
+    },
+    {
+      "id": "official-store-shopify-1",
+      "status": "fetched",
+      "url": "https://lilygo.cc/products.json?limit=250&page=1",
+      "resolvedUrl": "https://lilygo.cc/products.json?limit=250&page=1",
+      "fetchedAt": "2026-11-22T06:40:59Z",
+      "mediaType": "application/json",
+      "bytes": 2507924,
+      "sha256": "104c2d8fd1db5a4292c535622aba59f69185931038e6934e1a32df2e31799ba1",
+      "title": "official-store-shopify-1",
+      "kind": "official-documentation",
+      "archiveName": "official-store-shopify-1.source",
+      "archiveStorage": "Retained in ignored manufacturer audit cache; pinned URL and content hash permit re-fetch."
+    },
+    {
+      "id": "official-wiki-t-beam",
+      "status": "fetched",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t-beam-series/t-beam/index.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t-beam-series/t-beam/index.md",
+      "fetchedAt": "2026-11-22T06:42:40Z",
+      "mediaType": "text/plain",
+      "bytes": 4798,
+      "sha256": "1ba18b1238462e06a603e15334f6b885ca566cb1580a1c86d0b1feb901b6c6bf",
+      "gitBlobSha": "e8ab930abe5c48d62a532b9d425b57a79743db29",
+      "path": "en/products/t-beam-series/t-beam/index.md",
+      "gitTreeSha": "87ffff2a3c69d63edd2188d683692bc6b6395e52",
+      "revision": "4cee08b29a7fd174915da3dfbed5caac17328b61",
+      "revisionKind": "git-commit",
+      "commit": "4cee08b29a7fd174915da3dfbed5caac17328b61",
+      "gitRevisionEvidence": {
+        "url": "https://api.github.com/repos/Xinyuan-LilyGO/documentation/git/commits/4cee08b29a7fd174915da3dfbed5caac17328b61",
+        "resolvedUrl": "https://api.github.com/repos/Xinyuan-LilyGO/documentation/git/commits/4cee08b29a7fd174915da3dfbed5caac17328b61",
+        "status": "fetched",
+        "fetchedAt": "2026-11-22T07:38:51Z",
+        "mediaType": "application/json",
+        "bytes": 1156,
+        "sha256": "3a7599230d379c76ee1d0565cdd6bbe91130854a7e9da6e9672bd7dc53bf5615",
+        "transport": "GitHub connector GET git/commits; exact returned UTF-8 snapshot",
+        "archiveName": "target/lilygo-audit/git-object-verification/Xinyuan-LilyGO__documentation.raw"
+      },
+      "title": "official wiki t beam",
+      "kind": "official-product-document",
+      "archiveName": "en__products__t-beam-series__t-beam__index.md"
+    },
+    {
+      "id": "beam12-stage27-official-wiki",
+      "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/",
+      "sha256": "554c6a843ce33b5b4c85b83c373ee1265b08e146dfd974613c4e6d10e72186d6",
+      "bytes": 240117,
+      "mediaType": "text/html; charset=utf-8",
+      "title": "official-wiki",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "official-wiki--index.html",
+      "fetchedAt": "2026-12-02T05:04:18.788918Z"
+    },
+    {
+      "id": "beam12-stage27-wiki-image-0",
+      "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-1.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-1.jpg",
+      "sha256": "edc203d8c8560ce1f85013c2422397c82ef0033ee11c137d8551e894871661cf",
+      "bytes": 204596,
+      "mediaType": "image/jpeg",
+      "title": "wiki-image-0",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "t-beam-1.jpg",
+      "fetchedAt": "2026-12-02T05:05:49.313746Z"
+    },
+    {
+      "id": "beam12-stage27-wiki-image-1",
+      "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-2.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-2.jpg",
+      "sha256": "4ed8ba4969799b6ec26962f2c28abb16eedd9a8fb70a54eaf1458a381b764f39",
+      "bytes": 191652,
+      "mediaType": "image/jpeg",
+      "title": "wiki-image-1",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "t-beam-2.jpg",
+      "fetchedAt": "2026-12-02T05:05:49.357172Z"
+    },
+    {
+      "id": "beam12-stage27-wiki-image-2",
+      "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-3.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-3.jpg",
+      "sha256": "1e11fb1fbecd40dd5b486ee6c3206ead8c2eff0bbd44b438e37de12a4388c39c",
+      "bytes": 118866,
+      "mediaType": "image/jpeg",
+      "title": "wiki-image-2",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "t-beam-3.jpg",
+      "fetchedAt": "2026-12-02T05:05:49.506618Z"
+    },
+    {
+      "id": "beam12-stage27-wiki-image-3",
+      "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-info.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-info.jpg",
+      "sha256": "fe21dc39aac9d6e80e65a1269ec034c5840db52d7e815e19c00775da31aadf8f",
+      "bytes": 237864,
+      "mediaType": "image/jpeg",
+      "title": "wiki-image-3",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "t-beam-info.jpg",
+      "fetchedAt": "2026-12-02T05:05:49.595451Z"
+    },
+    {
+      "id": "beam12-stage27-wiki-image-4",
+      "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-pinout.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-pinout.jpg",
+      "sha256": "9559bc8c3e5db9376855b9dca719894005954c19fb7b7027b21061d8dfc36d46",
+      "bytes": 1223504,
+      "mediaType": "image/jpeg",
+      "title": "wiki-image-4",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "t-beam-pinout.jpg",
+      "fetchedAt": "2026-12-02T05:05:51.138090Z"
+    },
+    {
+      "id": "beam12-stage27-latest-schematic",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/schematic/LilyGo_TBeam_V1.2-lastest.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/schematic/LilyGo_TBeam_V1.2-lastest.pdf",
+      "sha256": "1c4ce5d0304b8a82a2f1cec4a67b18adca196008200e6ea4b6e6bb969823fb9b",
+      "bytes": 635097,
+      "mediaType": "application/octet-stream",
+      "title": "schematic/LilyGo_TBeam_V1.2-lastest.pdf",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "beam-v12-latest-schematic.pdf",
+      "fetchedAt": "2026-12-02T12:54:31.088948Z"
+    },
+    {
+      "id": "beam12-stage27-dimensions-readme",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/dimensions/README.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/dimensions/README.md",
+      "sha256": "0c38970f71ce090be1c75bd56a0cc7ff8d97adb99189fb67178d65c2630ecbd7",
+      "bytes": 1121,
+      "mediaType": "text/plain; charset=utf-8",
+      "title": "dimensions/README.md",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "dimensions-README.md",
+      "fetchedAt": "2026-12-02T12:54:31.853382Z"
+    }
+  ],
+  "assets": [
+    {
+      "id": "schematic",
+      "sourceId": "schematic",
+      "role": "schematic",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/1991b1ed70915d4f246b841f99f6027166ea7330/schematic/LilyGo_TBeam_V1.2.pdf"
+    },
+    {
+      "id": "photo-angle",
+      "sourceId": "photo-angle",
+      "role": "model-reference",
+      "url": "https://lilygo.cc/cdn/shop/files/LILYGO-T-BEAM_3_42e9cc44-d2ee-42ed-9e9f-075be459e93d.jpg?v=1753065307",
+      "localUrl": "./assets/lilygo-t-beam-v1-2/reference-v12-no-oled.jpg"
+    },
+    {
+      "id": "photo-back",
+      "sourceId": "photo-back",
+      "role": "model-reference",
+      "url": "https://lilygo.cc/cdn/shop/files/Q408-LILYGO-T-Beam_4.jpg?v=1753065307",
+      "localUrl": "./assets/lilygo-t-beam-v1-2/reference-v12-angle.jpg"
+    },
+    {
+      "id": "photo-dimensions",
+      "sourceId": "photo-dimensions",
+      "role": "model-reference",
+      "url": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/product-size_1024x1024.png?v=1656990054",
+      "localUrl": "./assets/lilygo-t-beam-v1-2/reference-v1x-dimensions.png"
+    }
+  ],
+  "unknowns": [
+    {
+      "id": "unknown-1",
+      "label": "未确认项 1",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-docs"
+      ],
+      "notes": "官方 wiki 沿用 AXP192/V1.1 介绍；本条目采用 V1.2 官方硬件资料的 AXP2101。"
+    },
+    {
+      "id": "unknown-2",
+      "label": "未确认项 2",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-docs"
+      ],
+      "notes": "官方硬件文档称 USB-C，而 wiki/部分产品照片为 Micro-USB；未将接口批次冲突隐藏。"
+    },
+    {
+      "id": "unknown-3",
+      "label": "未确认项 3",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-docs"
+      ],
+      "notes": "GNSS 型号、射频地区选项和可选 OLED 是否随货安装不能从系列名称推断。"
+    },
+    {
+      "id": "runtime-coverage",
+      "label": "完整固件 / 实机行为",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-docs"
+      ],
+      "notes": "已验证操作仅限当前官方出厂镜像的 ROM 启动、按键、PMU IRQ 与 SX1276 数字收发；PSRAM/GNSS/可选 OLED/真实 RF/Wi-Fi、电池模拟、物理断电和长按睡眠唤醒仍未验收，未进行实机刷写。"
+    },
+    {
+      "id": "weight",
+      "label": "重量",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-docs"
+      ],
+      "notes": "未从本次核验的一手资料取得适用该配置的重量。"
+    },
+    {
+      "id": "exact-v12-model",
+      "label": "V1.2 精确几何 / 内部结构",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "cad-v1x",
+        "photo-angle",
+        "photo-back",
+        "photo-dimensions"
+      ],
+      "notes": "官方 V1X STEP 标识 T22_GPS_V1-1-PCB，不能作为 V1.2 CAD。当前仅有明示 UNKNOWN 的局部照片模型；厚度、孔位、连接器与 1:1 叠图误差未验收。"
+    }
+  ],
+  "collectionNotes": [
+    "资料按具体型号和固定 GitHub 提交核验；未提交第三方固件二进制。",
+    "来源清单保留实际抓取 URL、UTC、字节数和 SHA-256；原始 API 的作者、账号、邮件和下载者信息不入库。",
+    "局部照片模型及重建工具已入库；官方 V1.1 CAD 未套用至 V1.2。通用渲染器正/背/侧面可见，但 1:1 几何验收未通过，不作完整模型声明。",
+    "运行与 3D 按键通过同一浏览器 worker 验证；证据、复现方法及边界见 docs/platform/lilygo-tbeam-runtime.md。",
+    "2026-11-22 按官方版次日期优先、官方上架日期代用的顺序补充适配；日期不明的项目排在末尾。"
+  ],
+  "factoryFirmwareInvestigation": {
+    "status": "not-found-in-inspected-pages",
+    "sourceIds": [
+      "official-store-shopify-1",
+      "official-wiki-t-beam"
+    ],
+    "links": [],
+    "evidenceNotes": [],
+    "binaryFetched": false,
+    "simulationVerified": false,
+    "notes": "Product page and official documentation inspected. Linked firmware directories are discovery evidence only; this audit does not establish an exact complete image, digest, factory identity for a sibling variant, or runtime compatibility."
+  }
+}

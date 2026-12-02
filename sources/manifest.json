@@ -233,6 +233,29 @@
       }
     },
     {
+      "path": "web/platform/assets/lilygo-t-beam-v1-2/build-check.json",
+      "addedAfterImport": true,
+      "sha256": "c6b1a0fb250aedccb04ff2bb248fe90cf55d5e2c75e4560e4dd01d17f8bf5318",
+      "bytes": 2025,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round11-seven-role-source-bound-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "c6b1a0fb250aedccb04ff2bb248fe90cf55d5e2c75e4560e4dd01d17f8bf5318",
+          "inputFreezeSha256": "e2fe7c54e91b31d042994c3bcdc484ffd85ebc00939f8c913f670373a570e419",
+          "sourceAliasCompatibilityPlanSha256": "0e1ed9dcf7d15166bc7143649806082b37e55940509ef950470457020aa88f07",
+          "canonicalSourceOwnerCASPlanSha256": "ac56744a2ebd7a559ba9f1d5089ddab7a0fde771335778cd520b7f45700e8faf",
+          "newFirmwareOrElectricalPermissions": false,
+          "actualSourceAliasCompatibilityPlanSha256": "6942a53175eea0bb98b965c51846b723c284e14fe5a928dbca6bd08bf6159bd3"
+        }
+      ],
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/c6/c6b1a0fb250aedccb04ff2bb248fe90cf55d5e2c75e4560e4dd01d17f8bf5318.json"
+      }
+    },
+    {
       "path": "web/platform/assets/lilygo-t-beam-v1-2/model-plan.json",
       "sha256": "acee3b58091341e651b9625bdda34a84973d3a26f3fcd4b41524916eb2210ce8",
       "bytes": 7281,
@@ -2369,8 +2392,8 @@
     },
     {
       "path": "controllers/lilygo-t-beam-v1-2/index.json",
-      "sha256": "287a6ecba2d2a2ec5eaafcab7c24d07e49523335bdb0d7417d89d3d3ba256d9f",
-      "bytes": 1694
+      "sha256": "8d26cf755448828d3da55b2c6d806b2360538e5c6aac0244865fbe31be51bb94",
+      "bytes": 3091
     },
     {
       "path": "controllers/lilygo-t-call-v1-4/index.json",
@@ -2921,6 +2944,11 @@
       "path": "shared/source-archives-round09-nine-role.json",
       "sha256": "e0ae8715bb5754a4702a51fb5d42e767ef1db75ec1867b308ee7a22db96ec785",
       "bytes": 82029
+    },
+    {
+      "path": "shared/source-archives-round11-seven-role.json",
+      "sha256": "892fb1041e8137503882b7a54c684f8a3430a109293896c7f462761786e2b548",
+      "bytes": 36773
     }
   ]
 }
