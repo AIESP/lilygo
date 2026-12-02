@@ -1,0 +1,888 @@
+{
+  "schemaVersion": "1",
+  "id": "lilygo-t-deck",
+  "kind": "product",
+  "catalogId": "lilygo-t-deck",
+  "title": "LILYGO T-Deck · SX1262",
+  "summary": "原版 T-Deck 手持终端，带 2.8 英寸触摸屏、独立 ESP32-C3 键盘和五向轨迹球；本条目包含 SX1262，不含 Plus 的板载 GNSS。",
+  "summarySourceIds": [
+    "hardware-doc"
+  ],
+  "updatedAt": "2026-12-02T16:27:35.438600Z",
+  "hardwareRevision": "original; not Plus, Pro or V2",
+  "identity": {
+    "manufacturer": "LILYGO",
+    "sku": "T-Deck original SX1262 868/915MHz",
+    "sourceRepository": "Xinyuan-LilyGO/T-Deck",
+    "family": {
+      "id": "t-deck-series",
+      "name": "T-Deck 系列"
+    },
+    "providers": {
+      "lilygo-spark": {
+        "productId": "t-deck",
+        "groupId": "t-deck-series",
+        "mappingScope": "hardware-variant",
+        "catalogRevision": "0fd728e800d9ebaa5a15515b49aa6244f3453340"
+      }
+    }
+  },
+  "facts": [
+    {
+      "id": "soc",
+      "label": "主控",
+      "value": "ESP32-S3FN16R8",
+      "basis": "official",
+      "sourceIds": [
+        "hardware-doc"
+      ]
+    },
+    {
+      "id": "cpu",
+      "label": "CPU",
+      "value": {
+        "architecture": "Xtensa LX7",
+        "cores": 2,
+        "maxClockMHz": 240
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-docs"
+      ]
+    },
+    {
+      "id": "flash",
+      "label": "Flash 容量",
+      "value": 16,
+      "basis": "official",
+      "sourceIds": [
+        "hardware-doc"
+      ],
+      "unit": "MiB"
+    },
+    {
+      "id": "psram",
+      "label": "PSRAM 容量",
+      "value": 8,
+      "basis": "official",
+      "sourceIds": [
+        "hardware-doc"
+      ],
+      "unit": "MiB"
+    },
+    {
+      "id": "display",
+      "label": "显示配置",
+      "value": {
+        "width": 320,
+        "height": 240,
+        "controller": "ST7789",
+        "bus": "SPI"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "hardware-doc"
+      ]
+    },
+    {
+      "id": "frameworks",
+      "label": "官方开发入口",
+      "value": [
+        "Arduino",
+        "PlatformIO"
+      ],
+      "basis": "official",
+      "sourceIds": [
+        "official-repo"
+      ]
+    },
+    {
+      "id": "factory-source",
+      "label": "官方出厂测试 / 恢复固件",
+      "value": {
+        "version": "20261024",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/firmware/tdeck-sx1262-factory-20261024-0x0.bin",
+        "sha256": "6985490c35ca5e5245321a60036f44f81ae3182423a0194fa74f8bf97870302c",
+        "format": "merged",
+        "flashOffset": 0
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-repo",
+        "factory-doc"
+      ],
+      "notes": "布局、芯片和容量已校验；另有指定模拟输入/画面验证，范围及限制见 docs/platform/lilygo-t-deck-runtime.md；未实机验证。"
+    },
+    {
+      "id": "display-diagonal",
+      "label": "屏幕对角线",
+      "value": 2.8,
+      "basis": "official",
+      "sourceIds": [
+        "hardware-doc"
+      ],
+      "unit": "inch"
+    },
+    {
+      "id": "touch",
+      "label": "电容触摸控制器",
+      "value": "GT911",
+      "basis": "official",
+      "sourceIds": [
+        "hardware-doc"
+      ]
+    },
+    {
+      "id": "keyboard",
+      "label": "键盘控制器",
+      "value": {
+        "chip": "ESP32-C3",
+        "protocol": "I2C",
+        "address": "0x55",
+        "interruptGpio": 46
+      },
+      "basis": "official",
+      "sourceIds": [
+        "hardware-doc"
+      ]
+    },
+    {
+      "id": "radio",
+      "label": "LoRa",
+      "value": "SX1262 868/915MHz 本条目配置",
+      "basis": "official",
+      "sourceIds": [
+        "hardware-doc"
+      ]
+    },
+    {
+      "id": "audio",
+      "label": "音频",
+      "value": "ES7210 麦克风 ADC + I2S 扬声器输出",
+      "basis": "official",
+      "sourceIds": [
+        "hardware-doc"
+      ]
+    },
+    {
+      "id": "gnss",
+      "label": "板载 GNSS",
+      "value": false,
+      "basis": "official",
+      "sourceIds": [
+        "hardware-doc"
+      ],
+      "notes": "原版没有板载 GNSS；Plus 将 GPIO43/44 分配给板载 GNSS，不能混用。"
+    },
+    {
+      "id": "keyboard-protocol",
+      "label": "键盘扫描协议",
+      "value": {
+        "electricalColumns": 5,
+        "electricalRows": 7,
+        "keys": 35,
+        "rawCommand": "0x03",
+        "rawReadBytes": 5,
+        "characterCommand": "0x04",
+        "scanDelayPerSwitchMs": 1
+      },
+      "basis": "official",
+      "sourceIds": [
+        "keyboard-controller-source"
+      ],
+      "notes": "平台物理行列为四排 10 / 10 / 10 / 5 键，独立映射至控制器 5×7 电气矩阵；末排空位拒绝输入。"
+    },
+    {
+      "id": "spark-product-identity",
+      "label": "Spark 商品与系列标识",
+      "value": {
+        "productId": "t-deck",
+        "groupId": "t-deck-series",
+        "mappingScope": "hardware-variant",
+        "catalogRevision": "0fd728e800d9ebaa5a15515b49aa6244f3453340"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "spark-product-catalog"
+      ],
+      "notes": "本地条目保留已核验硬件变体；Spark 商品入口可能覆盖其他配置，不扩大固件适用范围。"
+    },
+    {
+      "id": "adaptation-chronology",
+      "label": "排序日期及依据",
+      "value": {
+        "date": "2023-05-26",
+        "basis": "storefront-publication",
+        "sourceUrl": "https://lilygo.cc/products/t-deck",
+        "sourceId": "official-store-shopify-1",
+        "confidence": "low",
+        "hardwareRevision": "original; not Plus, Pro or V2",
+        "notes": "Official Shopify published_at is a provisional listing-order proxy, not a confirmed hardware release. It can reflect republishing and software-preloaded editions; created_at is retained separately."
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-store-shopify-1"
+      ],
+      "notes": "官方硬件版次日期优先；上架时间只是代用排序依据，不宣称零售首发日期。"
+    },
+    {
+      "id": "derived-model-stage28-binding",
+      "label": "原版T-Deck可见实体与当前精确资产绑定",
+      "value": {
+        "modelSha256": "770e8d3f516fa51e1336409c7600ce11a304588ad80212b0734bd216377d7bde",
+        "storedGeometrySha256": "b7b507c228356770993b22f5a58cd2e698ca289b4fb3ff7ed18e9fae2c15e5f0",
+        "stage28TarSha256": "e05cde29943c030501b7f42d14e2576e0302723fd2da71e78cc0c0543f86b0cb",
+        "stage28PlanSha256": "6c21e9bff5cc117ef0e78f8c5eb63b009f8d2979570de0999ae8ad472e494683",
+        "sourceToolsCommit": "e2038e25c3e9f7cb7850cf3606bea1533ce6fd81",
+        "parts": 165,
+        "triangles": 56152,
+        "changedRuntimeAssets": 6,
+        "unchangedReferencePhotos": 2,
+        "wholeManufacturerCadClaimed": false,
+        "sourceOriginalNotPlusProV2": true
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "source-970ec816affc",
+        "photo-9bfa157f998f",
+        "deck-stage28-extra-t-deck-dxf"
+      ],
+      "method": "固定28原件重算SHA/范围/有限值；八体原型中只采用经同SKU照片/DXF核对的PCB中截面、两LCD支撑与明确切面以下键盘底座。35独立实际键帽、真实黑球、屏盖承托、背部可见器件/软排线/空BAT和中空口逐件重建，未加Plus外壳/GNSS/电芯/未安装天线。",
+      "uncertainty": "仅同SKU可见实体/只读载体；隐藏BOM/层叠/接线、AA与光学、厚度/口内深度/线材扭绕、生产公差/实际供应商、针1/针序/极性/插合未知或估算，不作固件或制造认证。",
+      "notes": "新增当前派生模型状态，旧16facts/11sources、rawassets、版本/firmware/runtime与unknowns全保留。原型连续键顶/扁圆柱球/错位M2/闭口/不符实拍背部包络不盲用；不是全部127款已完成。"
+    },
+    {
+      "id": "derived-source-carriers-stage28",
+      "label": "原版T-Deck十三只读口与真实承载关系",
+      "value": {
+        "modelSha256": "770e8d3f516fa51e1336409c7600ce11a304588ad80212b0734bd216377d7bde",
+        "anchorIds": [
+          "usb-c",
+          "micro-sd",
+          "grove",
+          "i2c-occupied-carrier",
+          "lcd-internal-carrier",
+          "battery-empty-mouth",
+          "speaker-occupied-observer",
+          "c3-six-service-pads",
+          "rf-empty-microcoax",
+          "occupied-flex-carrier",
+          "mic-0-acoustic-observer",
+          "mic-1-acoustic-observer",
+          "speaker-acoustic-observer"
+        ],
+        "external": 9,
+        "internalLogicalOrOccupied": 4,
+        "finiteFrames": 156,
+        "strictCarrierMappings": 52,
+        "falseClearCount": 0,
+        "closedLcdBackCarrierBlocked": true,
+        "expandedLcdBackCarrierVisible": true,
+        "allowConnectionsAllFalse": true,
+        "existingFiveElectricalTypesPinsExternalRuntimePreserved": true,
+        "explicitModelAnchorTypeAliases": true
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "photo-9bfa157f998f",
+        "schematic",
+        "deck-stage28-wiki-image-3",
+        "deck-stage28-jst-gh-family-datasheet"
+      ],
+      "method": "USB-C−Y/TF+X/HY2.0−X/BAT−Y为实际口外观察；Cu/空微同轴、麦克风/扬声器声学面及占用插头/FPC为真实表面−Z只读观察。I2C以实际占用键盘控制器作为代表载体，LCD SPI以实际模组背部载体，不推断信号对应封装脚或另造插口。13口在实际29c工厂进行156有限画幅与52次旋转展开复位消费；原5接口type/pins/external保留。",
+      "uncertainty": "仅同SKU可见实体/只读载体；隐藏BOM/层叠/接线、AA与光学、厚度/口内深度/线材扭绕、生产公差/实际供应商、针1/针序/极性/插合未知或估算，不作固件或制造认证。",
+      "notes": "JST官方GH2P是家族尺寸参照，不证本板供应商/针序/极性/插合；USB原理图16逻辑触点不证实体触点数。speaker插头及软排线已占用，法向不是空口插入轴；声学面不是接线口。合拢LCD背部真被PCB遮挡，展开才可见，不调相机/法向追clear。"
+    },
+    {
+      "id": "derived-screen-keys-openings-stage28",
+      "label": "T-Deck屏幕、键帽、真实孔腔和支撑检查",
+      "value": {
+        "modelSha256": "770e8d3f516fa51e1336409c7600ce11a304588ad80212b0734bd216377d7bde",
+        "geometrySha256": "b7b507c228356770993b22f5a58cd2e698ca289b4fb3ff7ed18e9fae2c15e5f0",
+        "physicalCaps": 35,
+        "sphereTrackball": 1,
+        "existingControlCount": 41,
+        "aaEstimatedSizeMm": [
+          58,
+          43.5
+        ],
+        "liveFramebufferPixels": [
+          320,
+          240
+        ],
+        "aaRays": 25,
+        "blackBorderRays": 8,
+        "actualSupportContactWitnesses": 6,
+        "realCapsAndBallFirstHits": 36,
+        "solidPairs": 13203,
+        "positiveIntersections": 0,
+        "unresolvedBooleans": 0,
+        "holeBothSideRays": 14,
+        "actualInteriorCavityBackstops": 5,
+        "twoZeroThicknessCopperSurfaces": true,
+        "newRuntimeExecution": false
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "photo-9bfa157f998f",
+        "source-970ec816affc",
+        "deck-stage28-extra-t-deck-dxf"
+      ],
+      "method": "前LCD独立四角配准，35旧输入字形中心最大3.775px偏差；背面2上角+7DXF圆作9点仿射拟合最大.609px，七圆不是留出测试。PCB/DXF平移残差<.001mm。像素面6.552mm位于盖板6.60..7.0之后、黑边内；两原支撑与补建.6mm垫块接触。14双向穿孔与5腔体线命中真实内止壁；13203实体对0新正交叠，不以Boolean自洽宣称制造认证。",
+      "uncertainty": "仅同SKU可见实体/只读载体；隐藏BOM/层叠/接线、AA与光学、厚度/口内深度/线材扭绕、生产公差/实际供应商、针1/针序/极性/插合未知或估算，不作固件或制造认证。",
+      "notes": "新增外围支撑曾挡6服务孔，按实拍给新增trim/support开R.85±.2让位，PCB/Cu/anchors未移动，负面保存。原厂CAD两处交叠独立保留。四方向轨迹球热区随真实前组展开；41controls/原GPIO不变，sourcepin图与既有轨迹球GPIO冲突不擅改，物理RST/powerslide仍未绑虚假控制。"
+    },
+    {
+      "id": "derived-source-replay-conflicts-stage28",
+      "label": "T-Deck来源冲突、复现与历史渲染条件",
+      "value": {
+        "modelSha256": "770e8d3f516fa51e1336409c7600ce11a304588ad80212b0734bd216377d7bde",
+        "factorySha256AtActualCapture": "29c4ee2bb13d484af87dcb2b6cafa6a14d5b32d99a31b7b3fc3a47497bf1ef06",
+        "originalSourceReceiptRecords": 25,
+        "distinctOriginalBodies": 22,
+        "newFetchedStateSourceRecords": 22,
+        "newHttpAcquisitionsByThisKnowledgePacket": 0,
+        "freshRebuiltChangedAssets": 6,
+        "freshPreservedReferencePhotos": 2,
+        "freshAllEightFilesByteExact": true,
+        "npzExtractedCadGeneratedSvgOrFinalPayloadCopiedAsInput": false,
+        "buildCheckOriginalAbsent": true,
+        "runtimeValidation": false
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "photo-9bfa157f998f",
+        "source-970ec816affc",
+        "deck-stage28-extra-t-deck-dxf",
+        "hardware-doc",
+        "deck-stage28-official-wiki",
+        "deck-stage28-jst-gh-family-datasheet"
+      ],
+      "method": "固定原始STEP/DXF/照片从头导出、非破坏性资格检查与重建6变更运行资产/2原身份参考照片逐字节一致。原文file属于归档名，runtime binary/texture/artifacts/referencePhotos依赖独立完整。官网混Plus概述、可选壳体/868FPC天线不自动转移原版当前BOM；JST STEP下载失败无虚构原文，官方GH PDF按家族参考使用。",
+      "uncertainty": "仅同SKU可见实体/只读载体；隐藏BOM/层叠/接线、AA与光学、厚度/口内深度/线材扭绕、生产公差/实际供应商、针1/针序/极性/插合未知或估算，不作固件或制造认证。",
+      "notes": "25身份含历史/预抓取重复原文，只22不同hash，不把重复资料算新CAD。22新fetched状态记录均有原archiveName/bytes/SHA/UTC；本KG未发HTTP。29c Metal和普通UI九口/展开复位/2D3D仅历史捕获组合，adopter需实测最终组合，不重签旧截图。保留旧固件运行验收事实，本轮没有启动固件或扩大RF/音频/SD等运行结论。"
+    }
+  ],
+  "revisions": [],
+  "sources": [
+    {
+      "id": "official-docs",
+      "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck/",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-deck-series/t-deck/",
+      "fetchedAt": "2026-10-28T04:22:45Z",
+      "bytes": 277210,
+      "sha256": "2da12efad94443e6adef36e0133d6a60c90c3c20ac82dfb456e53ac6327e29bf",
+      "mediaType": "text/html",
+      "archiveName": "deck-docs.html",
+      "title": "LILYGO 官方产品文档",
+      "kind": "official-product-document",
+      "status": "fetched"
+    },
+    {
+      "id": "official-repo",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/README.MD",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/README.MD",
+      "fetchedAt": "2026-10-28T04:24:25Z",
+      "bytes": 5421,
+      "sha256": "f8dc7598ddbdfd6d673a55af3bb1032b49b715c3dd9033634bfec76f56fdabe2",
+      "mediaType": "text/plain",
+      "archiveName": "T-Deck-readme.md",
+      "title": "LILYGO 官方仓库说明",
+      "kind": "manufacturer-source",
+      "status": "fetched"
+    },
+    {
+      "id": "factory-doc",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/firmware/README.MD",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/firmware/README.MD",
+      "fetchedAt": "2026-10-28T04:24:25Z",
+      "bytes": 8390,
+      "sha256": "6a751c7cedb18214bde0f8e0857daf8c0b18cd86227aba30e76bc81a5ce629f8",
+      "mediaType": "text/plain",
+      "archiveName": "T-Deck-firmware.md",
+      "title": "LILYGO 官方固件说明",
+      "kind": "firmware-document",
+      "status": "fetched"
+    },
+    {
+      "id": "schematic",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/schematic/schematic.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/schematic/schematic.pdf",
+      "fetchedAt": "2026-10-28T04:28:46Z",
+      "bytes": 1137059,
+      "sha256": "c3dcd1de8cc7966c69c5bff182deb41c776ee36d4c3a1e32afbc2a5164269ff4",
+      "mediaType": "application/octet-stream",
+      "archiveName": "deck-schematic.pdf",
+      "title": "官方原理图",
+      "kind": "manufacturer-schematic",
+      "status": "fetched"
+    },
+    {
+      "id": "hardware-doc",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGoLib/57f6414e682ae124817ae0936f7b8251ac17d6c3/docs/hardware/lilygo-t-deck.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGoLib/57f6414e682ae124817ae0936f7b8251ac17d6c3/docs/hardware/lilygo-t-deck.md",
+      "fetchedAt": "2026-10-28T04:24:55Z",
+      "bytes": 10210,
+      "sha256": "d5abc55458cb7d0e7b4f86ceadbbc1534c79648fc5c892096d0db4cababd9bb0",
+      "mediaType": "text/plain",
+      "archiveName": "deck-hardware.md",
+      "title": "指定型号官方硬件资料",
+      "kind": "official-hardware-document",
+      "status": "fetched"
+    },
+    {
+      "id": "pinmap",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/examples/UnitTest/utilities.h",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/examples/UnitTest/utilities.h",
+      "fetchedAt": "2026-10-28T04:24:26Z",
+      "bytes": 1811,
+      "sha256": "b6b7f887136ec4962d8d9dbfb0b0d919c1f927d3eeb9fdb2c90956d02e8cd44e",
+      "mediaType": "text/plain",
+      "archiveName": "deck-pins.h",
+      "title": "官方引脚定义",
+      "kind": "software-source",
+      "status": "fetched"
+    },
+    {
+      "id": "popularity-repo",
+      "url": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck",
+      "resolvedUrl": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck",
+      "fetchedAt": "2026-10-28T04:23:04Z",
+      "bytes": 6477,
+      "sha256": "31d4727dec8a1b359feff2926ae398ddd27be00aa0934cb02b1a21375cbab365",
+      "mediaType": "application/json",
+      "archiveName": "T-Deck-repo.json",
+      "title": "GitHub 仓库关注度采样",
+      "kind": "repository-metadata",
+      "status": "fetched"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/examples/Keyboard_ESP32C3/Keyboard_ESP32C3.ino",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/examples/Keyboard_ESP32C3/Keyboard_ESP32C3.ino",
+      "fetchedAt": "2026-10-28T05:58:31Z",
+      "bytes": 11588,
+      "sha256": "81133f226e69b4d32cec8190e71737f5cfd7d158a555f7906e3f5a798357236d",
+      "mediaType": "text/plain; charset=utf-8",
+      "id": "keyboard-controller-source",
+      "title": "官方 ESP32-C3 键盘 I2C 协议与扫描源码",
+      "kind": "software-source",
+      "status": "fetched",
+      "archiveName": "Keyboard_ESP32C3.ino"
+    },
+    {
+      "id": "spark-product-catalog",
+      "title": "LILYGO Spark 固定提交产品目录",
+      "kind": "official-product-inventory",
+      "status": "fetched",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "fetchedAt": "2026-10-28T05:17:33Z",
+      "sha256": "e2a6b0ee0c1531db400120b927b2b4f70b3e70fdb922814245fa173eaba8deb9",
+      "bytes": 436499,
+      "mediaType": "text/plain",
+      "archiveName": "firmware_manifest_v2.json",
+      "revision": {
+        "commit": "0fd728e800d9ebaa5a15515b49aa6244f3453340",
+        "committedAt": "2026-09-05T15:03:40Z"
+      }
+    },
+    {
+      "id": "official-store-shopify-1",
+      "status": "fetched",
+      "url": "https://lilygo.cc/products.json?limit=250&page=1",
+      "resolvedUrl": "https://lilygo.cc/products.json?limit=250&page=1",
+      "fetchedAt": "2026-11-22T06:40:59Z",
+      "mediaType": "application/json",
+      "bytes": 2507924,
+      "sha256": "104c2d8fd1db5a4292c535622aba59f69185931038e6934e1a32df2e31799ba1",
+      "title": "official-store-shopify-1",
+      "kind": "official-documentation",
+      "archiveName": "official-store-shopify-1.source",
+      "archiveStorage": "Retained in ignored manufacturer audit cache; pinned URL and content hash permit re-fetch."
+    },
+    {
+      "id": "official-wiki-t-deck",
+      "status": "fetched",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t-deck-series/t-deck/index.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t-deck-series/t-deck/index.md",
+      "fetchedAt": "2026-11-22T06:42:50Z",
+      "mediaType": "text/plain",
+      "bytes": 12138,
+      "sha256": "419e60879f7111597aa8408340c29beaea10513b1570099e2c8ecf6828e60437",
+      "gitBlobSha": "55bf86657d4d058ff21be3f15107a784d7762c8d",
+      "path": "en/products/t-deck-series/t-deck/index.md",
+      "gitTreeSha": "87ffff2a3c69d63edd2188d683692bc6b6395e52",
+      "revision": "4cee08b29a7fd174915da3dfbed5caac17328b61",
+      "revisionKind": "git-commit",
+      "commit": "4cee08b29a7fd174915da3dfbed5caac17328b61",
+      "gitRevisionEvidence": {
+        "url": "https://api.github.com/repos/Xinyuan-LilyGO/documentation/git/commits/4cee08b29a7fd174915da3dfbed5caac17328b61",
+        "resolvedUrl": "https://api.github.com/repos/Xinyuan-LilyGO/documentation/git/commits/4cee08b29a7fd174915da3dfbed5caac17328b61",
+        "status": "fetched",
+        "fetchedAt": "2026-11-22T07:38:51Z",
+        "mediaType": "application/json",
+        "bytes": 1156,
+        "sha256": "3a7599230d379c76ee1d0565cdd6bbe91130854a7e9da6e9672bd7dc53bf5615",
+        "transport": "GitHub connector GET git/commits; exact returned UTF-8 snapshot",
+        "archiveName": "target/lilygo-audit/git-object-verification/Xinyuan-LilyGO__documentation.raw"
+      },
+      "title": "official wiki t deck",
+      "kind": "official-product-document",
+      "archiveName": "en__products__t-deck-series__t-deck__index.md"
+    },
+    {
+      "id": "deck-stage28-official-wiki",
+      "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck/",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-deck-series/t-deck/",
+      "sha256": "019f2067654b3f2063edee127b2781b873159ff5e7a340ca5461412bf65f0355",
+      "bytes": 278495,
+      "mediaType": "text/html; charset=utf-8",
+      "title": "official-wiki",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "official-wiki--index.html",
+      "fetchedAt": "2026-12-02T05:04:19.892236Z"
+    },
+    {
+      "id": "deck-stage28-source-970ec816affc",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/T-Deck-PCB-3D.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/T-Deck-PCB-3D.stp",
+      "sha256": "61108aa6f0ee1b3eab495d5d61402a87711988e41a69ba79eead6ba494053e2d",
+      "bytes": 647702,
+      "mediaType": "text/plain; charset=utf-8",
+      "title": "source-970ec816affc",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "source-970ec816affc--T-Deck-PCB-3D.stp",
+      "fetchedAt": "2026-12-02T05:04:21.012858Z"
+    },
+    {
+      "id": "deck-stage28-wiki-image-0",
+      "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck/index/image/t-deck-1.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-deck-series/t-deck/index/image/t-deck-1.jpg",
+      "sha256": "4100dd0daccbb26015c0a64cc6b28efcdca4f81d2ec74e05e45b5e65b5eb32e4",
+      "bytes": 637783,
+      "mediaType": "image/jpeg",
+      "title": "wiki-image-0",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "t-deck-1.jpg",
+      "fetchedAt": "2026-12-02T05:05:50.941105Z"
+    },
+    {
+      "id": "deck-stage28-wiki-image-1",
+      "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck/index/image/t-deck-2.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-deck-series/t-deck/index/image/t-deck-2.jpg",
+      "sha256": "abdb9b743421b7b018038961bf9c60f40e63d5ee8364de2423beed81114c72f7",
+      "bytes": 559756,
+      "mediaType": "image/jpeg",
+      "title": "wiki-image-1",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "t-deck-2.jpg",
+      "fetchedAt": "2026-12-02T05:05:50.921502Z"
+    },
+    {
+      "id": "deck-stage28-wiki-image-2",
+      "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck/index/image/t-deck-info-en.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-deck-series/t-deck/index/image/t-deck-info-en.jpg",
+      "sha256": "1083099de7947fc9eb198ef4021b7a2b7d3a8233a5fa5192d5b1fb7078205296",
+      "bytes": 438554,
+      "mediaType": "image/jpeg",
+      "title": "wiki-image-2",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "t-deck-info-en.jpg",
+      "fetchedAt": "2026-12-02T05:05:50.864294Z"
+    },
+    {
+      "id": "deck-stage28-wiki-image-3",
+      "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck/index/image/t-deck-pin-en.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-deck-series/t-deck/index/image/t-deck-pin-en.jpg",
+      "sha256": "de4ea53827a367c9e2f0db690ded9dd24d08110c868f20f0245c9259f004523f",
+      "bytes": 823026,
+      "mediaType": "image/jpeg",
+      "title": "wiki-image-3",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "t-deck-pin-en.jpg",
+      "fetchedAt": "2026-12-02T05:05:52.572664Z"
+    },
+    {
+      "id": "source-970ec816affc",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/T-Deck-PCB-3D.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/T-Deck-PCB-3D.stp",
+      "sha256": "61108aa6f0ee1b3eab495d5d61402a87711988e41a69ba79eead6ba494053e2d",
+      "bytes": 647702,
+      "mediaType": "text/plain",
+      "title": "LILYGO source file: T-Deck-PCB-3D.stp",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "T-Deck-PCB-3D.stp",
+      "fetchedAt": "2026-10-28T04:23:21.907862Z"
+    },
+    {
+      "id": "photo-9bfa157f998f",
+      "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck/index/image/t-deck-1.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-deck-series/t-deck/index/image/t-deck-1.jpg",
+      "sha256": "4100dd0daccbb26015c0a64cc6b28efcdca4f81d2ec74e05e45b5e65b5eb32e4",
+      "bytes": 637783,
+      "mediaType": "image/jpeg",
+      "title": "LILYGO source file: reference-t-deck-1.jpg",
+      "kind": "product-photo",
+      "status": "fetched",
+      "archiveName": "reference-t-deck-1.jpg",
+      "fetchedAt": "2026-10-28T04:24:22.728594Z"
+    },
+    {
+      "id": "photo-73d3fb12c888",
+      "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck/index/image/t-deck-2.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-deck-series/t-deck/index/image/t-deck-2.jpg",
+      "sha256": "abdb9b743421b7b018038961bf9c60f40e63d5ee8364de2423beed81114c72f7",
+      "bytes": 559756,
+      "mediaType": "image/jpeg",
+      "title": "LILYGO source file: reference-t-deck-2.jpg",
+      "kind": "product-photo",
+      "status": "fetched",
+      "archiveName": "reference-t-deck-2.jpg",
+      "fetchedAt": "2026-10-28T04:24:22.710372Z"
+    },
+    {
+      "id": "deck-stage28-extra-readme-md",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/README.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/README.md",
+      "sha256": "4a5e870120d2ee0faebab145ca3ab776143dedbb2421698b0fdd6263b9758912",
+      "bytes": 106,
+      "mediaType": "text/plain",
+      "title": "LILYGO originalT-Deck fixed shell/README.md",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "original-deck-README.md",
+      "fetchedAt": "2026-12-02T15:00:13.013439Z"
+    },
+    {
+      "id": "deck-stage28-extra-pcb_3d-png",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/PCB_3D.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/PCB_3D.png",
+      "sha256": "1955a15ee6260a645b9e198d7087fa4399a0fb60aa9b54e80808fedb715a56c6",
+      "bytes": 9030,
+      "mediaType": "image/png",
+      "title": "LILYGO originalT-Deck fixed shell/PCB_3D.png",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "original-deck-PCB_3D.png",
+      "fetchedAt": "2026-12-02T15:00:13.056442Z"
+    },
+    {
+      "id": "deck-stage28-extra-shell_3d-png",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/SHELL_3D.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/SHELL_3D.png",
+      "sha256": "a9d110c7525ef0ed2e279df9eef178fe86aee6590f8dfae220f644deb5b68e25",
+      "bytes": 23000,
+      "mediaType": "image/png",
+      "title": "LILYGO originalT-Deck fixed shell/SHELL_3D.png",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "original-deck-SHELL_3D.png",
+      "fetchedAt": "2026-12-02T15:00:12.859316Z"
+    },
+    {
+      "id": "deck-stage28-extra-iamge-png",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/IAMGE.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/IAMGE.png",
+      "sha256": "f0be64bc8770a7d3cc8f18434c17aacbba7e873b35e6b87692638b100894975a",
+      "bytes": 26801,
+      "mediaType": "image/png",
+      "title": "LILYGO originalT-Deck fixed shell/IAMGE.png",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "original-deck-IAMGE.png",
+      "fetchedAt": "2026-12-02T15:00:13.103894Z"
+    },
+    {
+      "id": "deck-stage28-extra-t_deck_2-png",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/T_Deck_2.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/T_Deck_2.png",
+      "sha256": "37bf2b5909db55b47f4d20ef46e59c09266d74a43d2c365dbdf3b1e33865533f",
+      "bytes": 87748,
+      "mediaType": "image/png",
+      "title": "LILYGO originalT-Deck fixed shell/T_Deck_2.png",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "original-deck-T_Deck_2.png",
+      "fetchedAt": "2026-12-02T15:00:13.522031Z"
+    },
+    {
+      "id": "deck-stage28-extra-t-deck-shell-stp",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/T-Deck-Shell.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/T-Deck-Shell.stp",
+      "sha256": "333a57fd1d3fcdf696c9662ccaaf04f3bbba0646e142308a5ca966e4718eb7a6",
+      "bytes": 2806627,
+      "mediaType": "text/plain",
+      "title": "LILYGO originalT-Deck fixed shell/T-Deck-Shell.stp",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "original-deck-T-Deck-Shell.stp",
+      "fetchedAt": "2026-12-02T15:00:14.223836Z"
+    },
+    {
+      "id": "deck-stage28-extra-t-deck-dxf",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/T-Deck.dxf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/T-Deck.dxf",
+      "sha256": "613793564aba35656343f7c716141cea23dc01727bebfbe3c0246a31ee0a0e28",
+      "bytes": 1720686,
+      "mediaType": "application/octet-stream",
+      "title": "LILYGO originalT-Deck fixed shell/T-Deck.dxf",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "original-deck-T-Deck.dxf",
+      "fetchedAt": "2026-12-02T15:00:14.576472Z"
+    },
+    {
+      "id": "deck-stage28-extra-t-deck-stp",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/T-Deck.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/T-Deck.stp",
+      "sha256": "eb15439072f93d70724af258e3d3b24a61d649e9dd797759b674f5b83e5fe366",
+      "bytes": 448517,
+      "mediaType": "text/plain",
+      "title": "LILYGO originalT-Deck fixed shell/T-Deck.stp",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "original-deck-T-Deck.stp",
+      "fetchedAt": "2026-12-02T15:00:13.991605Z"
+    },
+    {
+      "id": "deck-stage28-extra-t_deck_1-stp",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/T_Deck_1.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/T_Deck_1.stp",
+      "sha256": "7c86ef56ea0da9dae3fc5d8c4f3d0d3fac61112851bb513acc8304c571c1087a",
+      "bytes": 1025785,
+      "mediaType": "text/plain",
+      "title": "LILYGO originalT-Deck fixed shell/T_Deck_1.stp",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "original-deck-T_Deck_1.stp",
+      "fetchedAt": "2026-12-02T15:00:14.643740Z"
+    },
+    {
+      "id": "deck-stage28-extra-t_deck_2-stp",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/T_Deck_2.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/T_Deck_2.stp",
+      "sha256": "9c2db4caec61a248912f4ca4f3ac4f50b50e1420b950584ea51005dead636dc6",
+      "bytes": 2581725,
+      "mediaType": "text/plain",
+      "title": "LILYGO originalT-Deck fixed shell/T_Deck_2.stp",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "original-deck-T_Deck_2.stp",
+      "fetchedAt": "2026-12-02T15:00:15.642769Z"
+    },
+    {
+      "id": "deck-stage28-extra-t-deck-ant-868-915mhz-pdf-pdf",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/datasheet/T-Deck%20ANT%20868-915MHZ.pdf.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/datasheet/T-Deck%20ANT%20868-915MHZ.pdf.pdf",
+      "sha256": "4be5c9706bf29813e91f3b71d7eaffbe95b6587d1211d6d4336ef0069ede3e31",
+      "bytes": 372840,
+      "mediaType": "application/octet-stream",
+      "title": "LILYGO originalT-Deck fixed datasheet/T-Deck ANT 868-915MHZ.pdf.pdf",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "original-deck-T-Deck-ANT-868-915MHZ.pdf.pdf",
+      "fetchedAt": "2026-12-02T15:00:14.857881Z"
+    },
+    {
+      "id": "deck-stage28-jst-gh-reference-page",
+      "url": "https://www.jst-mfg.com/product/index.php?lang=2&series=105",
+      "resolvedUrl": "https://www.jst-mfg.com/product/index.php?lang=2&series=105",
+      "sha256": "7fd8528948348bdc4011c8373fdb99c571ae8f53f64d8149d2e9bc207dd00453",
+      "bytes": 54524,
+      "mediaType": "text/html",
+      "title": "J.S.T. GH family manufacturer product page",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "jst-reference-gh-family.html",
+      "fetchedAt": "2026-12-02T15:37:30.483208Z"
+    },
+    {
+      "id": "deck-stage28-jst-gh-family-datasheet",
+      "url": "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf",
+      "resolvedUrl": "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf",
+      "sha256": "b1dcb317b6b9a4fbbedd2dbf42c64c95306a252d23de8933b85fcf161240b722",
+      "bytes": 146619,
+      "mediaType": "application/pdf",
+      "title": "J.S.T. GH family manufacturer catalog, side-entry2P reference",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "jst-reference-gh-family.pdf",
+      "fetchedAt": "2026-12-02T15:37:30.910764Z"
+    }
+  ],
+  "assets": [
+    {
+      "id": "schematic",
+      "sourceId": "schematic",
+      "role": "schematic",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/schematic/schematic.pdf"
+    }
+  ],
+  "unknowns": [
+    {
+      "id": "unknown-1",
+      "label": "未确认项 1",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-docs"
+      ],
+      "notes": "官方 wiki 部分段落误混 Plus 的 GNSS/电池，并称无触摸；采用明确标注 original 的 LilyGoLib 硬件文档与原理图。"
+    },
+    {
+      "id": "unknown-3",
+      "label": "未确认项 3",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-docs"
+      ],
+      "notes": "Grove 端子物理针序与连接器方向尚未逐针核验，暂不提供已连接线缆。"
+    },
+    {
+      "id": "runtime-coverage",
+      "label": "完整固件 / 实机行为",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-docs"
+      ],
+      "notes": "完整镜像已通过原厂菜单、触摸翻页、键盘 q / Shift+Q / Enter、四向轨迹球及中键反馈；不证明所有菜单、真实 RF 或硬件刷写。音频、SD、GNSS、Wi-Fi / Bluetooth 与睡眠唤醒未验证，键盘为 I2C 协议模型而非第二颗 CPU。详见 docs/platform/lilygo-t-deck-runtime.md。"
+    },
+    {
+      "id": "weight",
+      "label": "重量",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-docs"
+      ],
+      "notes": "未从本次核验的一手资料取得适用该配置的重量。"
+    }
+  ],
+  "collectionNotes": [
+    "资料按具体型号和固定 GitHub 提交核验；未提交第三方固件二进制。",
+    "来源清单保留实际抓取 URL、UTC、字节数和 SHA-256；原始 API 的作者、账号、邮件和下载者信息不入库。",
+    "3D 来源、装配变换和尺寸偏差由 assets/lilygo-t-deck/ 中的模型报告单独记录。",
+    "2026-11-22 按官方版次日期优先、官方上架日期代用的顺序补充适配；日期不明的项目排在末尾。"
+  ],
+  "factoryFirmwareInvestigation": {
+    "status": "not-found-in-inspected-pages",
+    "sourceIds": [
+      "official-store-shopify-1",
+      "official-wiki-t-deck"
+    ],
+    "links": [],
+    "evidenceNotes": [],
+    "binaryFetched": false,
+    "simulationVerified": false,
+    "notes": "Product page and official documentation inspected. Linked firmware directories are discovery evidence only; this audit does not establish an exact complete image, digest, factory identity for a sibling variant, or runtime compatibility."
+  }
+}

@@ -2498,13 +2498,23 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-deck/model.json",
-      "sha256": "36696f7365e4a4029ea10e89b6cdc4e8890dc6462b9352fcf4612f31a2ef1ac1",
-      "bytes": 26964,
+      "sha256": "770e8d3f516fa51e1336409c7600ce11a304588ad80212b0734bd216377d7bde",
+      "bytes": 208101,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "models/lilygo-t-deck/model.json"
-      }
+        "path": "objects/77/770e8d3f516fa51e1336409c7600ce11a304588ad80212b0734bd216377d7bde.json"
+      },
+      "updateProvenance": [
+        {
+          "kind": "round13-three-role-source-bound-intake",
+          "preparedAgainstCore": "dc2be2a3d4d46e01e6bb58b3e1b4acdf4bc2dc61",
+          "originalFrozenIntakeSha256": "55da7436305aca01b929ad2e8d18fcdba1e877a94e622c22139e69eaf5719591",
+          "canonicalSourceOwnerPlanSha256": "9d0dd6b1e2fc3dbe82cf33361de81a25b3e9a985fc67db94da06b99b85388a31",
+          "sourceArtifactSha256": "770e8d3f516fa51e1336409c7600ce11a304588ad80212b0734bd216377d7bde",
+          "newRuntimeOrElectricalPermissions": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-deck/reference-t-deck-1.jpg",
@@ -9862,13 +9872,23 @@
     },
     {
       "path": "web/platform/knowledge/lilygo-t-deck.json",
-      "sha256": "cf67f356b2ea57daf71f422793a2a144eb69981c17a3ae2c03ba0c535d2f3311",
-      "bytes": 17259,
+      "sha256": "7c469f1555f041815d25c5937504dc5e522544115abd9f9b1df8575d71b0eecf",
+      "bytes": 40129,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "knowledge/lilygo-t-deck.json"
-      }
+        "path": "objects/7c/7c469f1555f041815d25c5937504dc5e522544115abd9f9b1df8575d71b0eecf.json"
+      },
+      "updateProvenance": [
+        {
+          "kind": "round13-three-role-source-bound-intake",
+          "preparedAgainstCore": "dc2be2a3d4d46e01e6bb58b3e1b4acdf4bc2dc61",
+          "originalFrozenIntakeSha256": "55da7436305aca01b929ad2e8d18fcdba1e877a94e622c22139e69eaf5719591",
+          "canonicalSourceOwnerPlanSha256": "9d0dd6b1e2fc3dbe82cf33361de81a25b3e9a985fc67db94da06b99b85388a31",
+          "sourceArtifactSha256": "7c469f1555f041815d25c5937504dc5e522544115abd9f9b1df8575d71b0eecf",
+          "newRuntimeOrElectricalPermissions": false
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/lilygo-t-display-amoled-lite.json",
@@ -10988,6 +11008,111 @@
         "module": "lilygo-runtime",
         "path": "knowledge/lilygo-watch-keyboard-c3-v1-0.json"
       }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck/geometry.bin.gz",
+      "addedAfterImport": true,
+      "sha256": "b7b507c228356770993b22f5a58cd2e698ca289b4fb3ff7ed18e9fae2c15e5f0",
+      "bytes": 913732,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/b7/b7b507c228356770993b22f5a58cd2e698ca289b4fb3ff7ed18e9fae2c15e5f0.gz"
+      },
+      "updateProvenance": [
+        {
+          "kind": "round13-three-role-source-bound-intake",
+          "preparedAgainstCore": "dc2be2a3d4d46e01e6bb58b3e1b4acdf4bc2dc61",
+          "originalFrozenIntakeSha256": "55da7436305aca01b929ad2e8d18fcdba1e877a94e622c22139e69eaf5719591",
+          "canonicalSourceOwnerPlanSha256": "9d0dd6b1e2fc3dbe82cf33361de81a25b3e9a985fc67db94da06b99b85388a31",
+          "sourceArtifactSha256": "b7b507c228356770993b22f5a58cd2e698ca289b4fb3ff7ed18e9fae2c15e5f0",
+          "newRuntimeOrElectricalPermissions": false
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck/observed-front-printed-trim-and-logo.svg",
+      "addedAfterImport": true,
+      "sha256": "ea89d5c930e599782be6e6510f53eeff7d3d4b6c9757516447e9fa5e6e5e89cc",
+      "bytes": 35982,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/ea/ea89d5c930e599782be6e6510f53eeff7d3d4b6c9757516447e9fa5e6e5e89cc.svg"
+      },
+      "updateProvenance": [
+        {
+          "kind": "round13-three-role-source-bound-intake",
+          "preparedAgainstCore": "dc2be2a3d4d46e01e6bb58b3e1b4acdf4bc2dc61",
+          "originalFrozenIntakeSha256": "55da7436305aca01b929ad2e8d18fcdba1e877a94e622c22139e69eaf5719591",
+          "canonicalSourceOwnerPlanSha256": "9d0dd6b1e2fc3dbe82cf33361de81a25b3e9a985fc67db94da06b99b85388a31",
+          "sourceArtifactSha256": "ea89d5c930e599782be6e6510f53eeff7d3d4b6c9757516447e9fa5e6e5e89cc",
+          "newRuntimeOrElectricalPermissions": false
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck/observed-raised-rear-component-faces.svg",
+      "addedAfterImport": true,
+      "sha256": "15a944adf9e4fea2f03d7e045b59a9ebd8d97e745e4df885cd14c03ec3ad9a83",
+      "bytes": 1209082,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/15/15a944adf9e4fea2f03d7e045b59a9ebd8d97e745e4df885cd14c03ec3ad9a83.svg"
+      },
+      "updateProvenance": [
+        {
+          "kind": "round13-three-role-source-bound-intake",
+          "preparedAgainstCore": "dc2be2a3d4d46e01e6bb58b3e1b4acdf4bc2dc61",
+          "originalFrozenIntakeSha256": "55da7436305aca01b929ad2e8d18fcdba1e877a94e622c22139e69eaf5719591",
+          "canonicalSourceOwnerPlanSha256": "9d0dd6b1e2fc3dbe82cf33361de81a25b3e9a985fc67db94da06b99b85388a31",
+          "sourceArtifactSha256": "15a944adf9e4fea2f03d7e045b59a9ebd8d97e745e4df885cd14c03ec3ad9a83",
+          "newRuntimeOrElectricalPermissions": false
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck/observed-rear-pcb-printing-only.svg",
+      "addedAfterImport": true,
+      "sha256": "b758a0aa5b69500d7fd5ede832adebbcc7717bce03e657368a80a59bb1d2e898",
+      "bytes": 35114,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/b7/b758a0aa5b69500d7fd5ede832adebbcc7717bce03e657368a80a59bb1d2e898.svg"
+      },
+      "updateProvenance": [
+        {
+          "kind": "round13-three-role-source-bound-intake",
+          "preparedAgainstCore": "dc2be2a3d4d46e01e6bb58b3e1b4acdf4bc2dc61",
+          "originalFrozenIntakeSha256": "55da7436305aca01b929ad2e8d18fcdba1e877a94e622c22139e69eaf5719591",
+          "canonicalSourceOwnerPlanSha256": "9d0dd6b1e2fc3dbe82cf33361de81a25b3e9a985fc67db94da06b99b85388a31",
+          "sourceArtifactSha256": "b758a0aa5b69500d7fd5ede832adebbcc7717bce03e657368a80a59bb1d2e898",
+          "newRuntimeOrElectricalPermissions": false
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck/observed-thirty-five-key-glyphs.svg",
+      "addedAfterImport": true,
+      "sha256": "18b158087e30d5a4c3508cfba71295a28c0c18d7b06f88be0ec6417a70c41b10",
+      "bytes": 537130,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/18/18b158087e30d5a4c3508cfba71295a28c0c18d7b06f88be0ec6417a70c41b10.svg"
+      },
+      "updateProvenance": [
+        {
+          "kind": "round13-three-role-source-bound-intake",
+          "preparedAgainstCore": "dc2be2a3d4d46e01e6bb58b3e1b4acdf4bc2dc61",
+          "originalFrozenIntakeSha256": "55da7436305aca01b929ad2e8d18fcdba1e877a94e622c22139e69eaf5719591",
+          "canonicalSourceOwnerPlanSha256": "9d0dd6b1e2fc3dbe82cf33361de81a25b3e9a985fc67db94da06b99b85388a31",
+          "sourceArtifactSha256": "18b158087e30d5a4c3508cfba71295a28c0c18d7b06f88be0ec6417a70c41b10",
+          "newRuntimeOrElectricalPermissions": false
+        }
+      ]
     }
   ],
   "dependencies": [],
@@ -11179,8 +11304,8 @@
     },
     {
       "path": "controllers/lilygo-t-deck/index.json",
-      "sha256": "7be1fa857a4002c0be26a33574b8c53446d49c1c9cfe78a60f2a43e70febf7bd",
-      "bytes": 1511
+      "sha256": "c3a477bff0b88e7f39dbd6ae474554bf9bdf374ffaa0fb6748a710f08fc0a15f",
+      "bytes": 3662
     },
     {
       "path": "controllers/lilygo-t-display-amoled-lite/index.json",

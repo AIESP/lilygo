@@ -41,12 +41,56 @@
       "title": "官方原理图",
       "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/schematic/schematic.pdf",
       "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "deck-stage28-extra-t-deck-dxf",
+      "title": "LILYGO originalT-Deck fixed shell/T-Deck.dxf",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/T-Deck.dxf",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "deck-stage28-jst-gh-family-datasheet",
+      "title": "J.S.T. GH family manufacturer catalog, side-entry2P reference",
+      "url": "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "deck-stage28-wiki-image-3",
+      "title": "wiki-image-3",
+      "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck/index/image/t-deck-pin-en.jpg",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "official-repo",
+      "title": "LILYGO 官方仓库说明",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/README.MD",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "photo-9bfa157f998f",
+      "title": "LILYGO source file: reference-t-deck-1.jpg",
+      "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck/index/image/t-deck-1.jpg",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "schematic",
+      "title": "官方原理图",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/schematic/schematic.pdf",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "source-970ec816affc",
+      "title": "LILYGO source file: T-Deck-PCB-3D.stp",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/2027dee79198af949a9e14e1a09e301f993fc7cf/shell/T-Deck-PCB-3D.stp",
+      "checkedAt": "2026-10-28"
     }
   ],
   "model": {
-    "type": "manufacturer-cad",
+    "type": "source-derived",
     "url": "./assets/lilygo-t-deck/model.json",
-    "status": "partial"
+    "status": "partial",
+    "basis": "photo-derived",
+    "notes": "原版T-Deck同SKU可见装配重建，非Plus/Pro/V2。厂家机械原型只采用经DXF/照片核对的板形及两支撑；35键帽、真实轨迹球、屏幕与透明盖板、背部器件和中空口逐件重建。13口仅视觉/禁止连接，原41controls与电气/固件不变；源图轨迹球GPIO差异、隐藏BOM、AA/光学、厚度、插合与厂商公差未知。"
   },
   "defaultFirmwareId": "lilygo-t-deck-factory"
 }

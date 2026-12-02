@@ -1,0 +1,43 @@
+{
+  "productId": "lilygo-t-deck",
+  "modelSha256": "770e8d3f516fa51e1336409c7600ce11a304588ad80212b0734bd216377d7bde",
+  "geometrySha256": "182b96be3239a183600504dd95f876d40d3109e9dbc68e668bf7bb0287fd5d40",
+  "storedGeometrySha256": "b7b507c228356770993b22f5a58cd2e698ca289b4fb3ff7ed18e9fae2c15e5f0",
+  "storedGeometryBytes": 913732,
+  "expandedGeometryBytes": 4042944,
+  "binaryCompression": "gzip",
+  "mode": "native-outline-plus-source-photo-visible-reconstruction",
+  "partCount": 165,
+  "triangleCount": 56152,
+  "geometryBoundsMm": [
+    [
+      -34.79616928100586,
+      -50.76336669921875,
+      -5.800000190734863
+    ],
+    [
+      34.79623031616211,
+      48.76335906982422,
+      7.699999809265137
+    ]
+  ],
+  "finiteCoordinates": true,
+  "finiteBounds": true,
+  "partByteRangesCoverBinaryExactly": true,
+  "maxStoredNormalLengthError": 5.960464477539063e-08,
+  "exportPassed": true,
+  "runtimeValidation": false,
+  "historicalChecks": [],
+  "historicalCheckAbsent": true,
+  "currentCheckScope": "New finitebytes/ranges/bounds receipt for frozenDeck28. Originalpinnedmanifest/coreGit/assembledtarget no check; no historicalfirmware/build/runtime check invented, oldKB runtime facts unchanged.",
+  "physicalValidation": "Photoestimated visibleassembly, 13203pairs/14holerays/5cavitybackstops/25AA+8edges/6support/36caps-ball firsthits independentlybound. Not manufacture/currentBOM/mating/optical/electricalhiddenrouting certificate.",
+  "bindingEvidence": {
+    "beforeMainCommit": "cac85d0d933507a289374d257c68dfc54a4d28f5",
+    "beforeLilygoGitlink": "ac4f522bd7bedeeb56da7cf294862cfb3a918ad7",
+    "stage28TarSha256": "e05cde29943c030501b7f42d14e2576e0302723fd2da71e78cc0c0543f86b0cb",
+    "stage28PlanSha256": "6c21e9bff5cc117ef0e78f8c5eb63b009f8d2979570de0999ae8ad472e494683",
+    "factorySha256AtActualCapture": "29c4ee2bb13d484af87dcb2b6cafa6a14d5b32d99a31b7b3fc3a47497bf1ef06",
+    "checkedAt": "2026-12-02T16:27:35.438600Z",
+    "beforeModelSha256": "36696f7365e4a4029ea10e89b6cdc4e8890dc6462b9352fcf4612f31a2ef1ac1"
+  }
+}

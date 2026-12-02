@@ -2264,6 +2264,27 @@
         "module": "lilygo-sources",
         "path": "models/lilygo-watch-keyboard-c3-v1-0/model-plan.json"
       }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck/build-check.json",
+      "addedAfterImport": true,
+      "sha256": "313ae003c54b3e1a125a5a24c8dec9beed2eba6ca167d6d3e20e8b6830448f4b",
+      "bytes": 2045,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/31/313ae003c54b3e1a125a5a24c8dec9beed2eba6ca167d6d3e20e8b6830448f4b.json"
+      },
+      "updateProvenance": [
+        {
+          "kind": "round13-three-role-source-bound-intake",
+          "preparedAgainstCore": "dc2be2a3d4d46e01e6bb58b3e1b4acdf4bc2dc61",
+          "originalFrozenIntakeSha256": "55da7436305aca01b929ad2e8d18fcdba1e877a94e622c22139e69eaf5719591",
+          "canonicalSourceOwnerPlanSha256": "9d0dd6b1e2fc3dbe82cf33361de81a25b3e9a985fc67db94da06b99b85388a31",
+          "sourceArtifactSha256": "313ae003c54b3e1a125a5a24c8dec9beed2eba6ca167d6d3e20e8b6830448f4b",
+          "newRuntimeOrElectricalPermissions": false
+        }
+      ]
     }
   ],
   "dependencies": [
@@ -2457,8 +2478,8 @@
     },
     {
       "path": "controllers/lilygo-t-deck/index.json",
-      "sha256": "7be1fa857a4002c0be26a33574b8c53446d49c1c9cfe78a60f2a43e70febf7bd",
-      "bytes": 1511
+      "sha256": "c3a477bff0b88e7f39dbd6ae474554bf9bdf374ffaa0fb6748a710f08fc0a15f",
+      "bytes": 3662
     },
     {
       "path": "controllers/lilygo-t-display-amoled-lite/index.json",
@@ -2949,6 +2970,11 @@
       "path": "shared/source-archives-round11-seven-role.json",
       "sha256": "892fb1041e8137503882b7a54c684f8a3430a109293896c7f462761786e2b548",
       "bytes": 36773
+    },
+    {
+      "path": "shared/source-archives-round13-three-role.json",
+      "sha256": "b353e12f5781322f15ce1249fbbff06fb5509373df9b5404b18556ef50786e21",
+      "bytes": 85619
     }
   ]
 }
