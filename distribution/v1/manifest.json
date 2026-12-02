@@ -1,0 +1,3619 @@
+{
+  "schemaVersion": 1,
+  "encoderSha256": "dc8a735316bf8d60dd67778d3a89092f5c94ff4d575c3878d4975b8623b57373",
+  "objects": [
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/062ad2539b84663b25e77c53a36b94bff6d5a1ce0de9e843ad9677e770a73f12.bin.gz",
+      "wire": {
+        "sha256": "062ad2539b84663b25e77c53a36b94bff6d5a1ce0de9e843ad9677e770a73f12",
+        "bytes": 494281,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "7aedd0fc2a18a0f1da97cf1b7597ff013c2be35f44c412d9107610a39db1bc01",
+        "bytes": 6246576
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t5-v2-3-1/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "062ad2539b84663b25e77c53a36b94bff6d5a1ce0de9e843ad9677e770a73f12",
+            "bytes": 494281,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/d3/d354edc503e709ffa21cfe51699b5f5f945b96ad4f50694edce6d99f83484f65.bin.gz",
+            "sha256": "d354edc503e709ffa21cfe51699b5f5f945b96ad4f50694edce6d99f83484f65",
+            "bytes": 1161276
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/09eb7da2cc27e56505dff2dcdf67454227294dac99b81feb7e5748b181d14af8.bin.gz",
+      "wire": {
+        "sha256": "09eb7da2cc27e56505dff2dcdf67454227294dac99b81feb7e5748b181d14af8",
+        "bytes": 41654,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "5795e7cc98855f7600798cde575ca57a2033e6a2cd9092849ed6df496f194579",
+        "bytes": 312048
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-mini-e-paper-core/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "09eb7da2cc27e56505dff2dcdf67454227294dac99b81feb7e5748b181d14af8",
+            "bytes": 41654,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/57/5795e7cc98855f7600798cde575ca57a2033e6a2cd9092849ed6df496f194579.bin",
+            "sha256": "5795e7cc98855f7600798cde575ca57a2033e6a2cd9092849ed6df496f194579",
+            "bytes": 312048
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/0c569c0537e3e277aa2ef614cc5579eeb213ca34ab1b56f6d9638468ebc042ef.bin.gz",
+      "wire": {
+        "sha256": "0c569c0537e3e277aa2ef614cc5579eeb213ca34ab1b56f6d9638468ebc042ef",
+        "bytes": 16620,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "db886d285a7e9a0d2283e4cab80f74e733fbd916a23c5e378708622f4eaa2d65",
+        "bytes": 230688
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-watch-s3/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "0c569c0537e3e277aa2ef614cc5579eeb213ca34ab1b56f6d9638468ebc042ef",
+            "bytes": 16620,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/db/db886d285a7e9a0d2283e4cab80f74e733fbd916a23c5e378708622f4eaa2d65.bin",
+            "sha256": "db886d285a7e9a0d2283e4cab80f74e733fbd916a23c5e378708622f4eaa2d65",
+            "bytes": 230688
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/0f20c4bce574a4b32b16eb72f79b1f0ec09bbb3bedf78580a93ceb1f6504bba5.bin.gz",
+      "wire": {
+        "sha256": "0f20c4bce574a4b32b16eb72f79b1f0ec09bbb3bedf78580a93ceb1f6504bba5",
+        "bytes": 2824341,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "47fa8c6b337c0778581e5405149edf7e49686e8b4bb574cd4169df9b71ef2ca4",
+        "bytes": 31016592
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-display-amoled-lite/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "0f20c4bce574a4b32b16eb72f79b1f0ec09bbb3bedf78580a93ceb1f6504bba5",
+            "bytes": 2824341,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/a2/a2d3cd2a0bb2c974175a0de54ed6e6411d196fe5c11380ad19c978b2fcbca8c6.bin.gz",
+            "sha256": "a2d3cd2a0bb2c974175a0de54ed6e6411d196fe5c11380ad19c978b2fcbca8c6",
+            "bytes": 6303025
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/15d80585a9cadaef9a286fd7fc5796b10ff725117fb014917f9b11a9ddadbe59.bin.gz",
+      "wire": {
+        "sha256": "15d80585a9cadaef9a286fd7fc5796b10ff725117fb014917f9b11a9ddadbe59",
+        "bytes": 313385,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "2d8cfbf62934f11276537a93cfe392492f40e808b240cdc1230d6ed4d957c0b0",
+        "bytes": 2114640
+      },
+      "sources": [
+        {
+          "logicalPath": "_pages-geometry/gzip-split-indexed-12/15d80585a9cadaef9a286fd7fc5796b10ff725117fb014917f9b11a9ddadbe59.pages.gz",
+          "logicalSource": {
+            "sha256": "15d80585a9cadaef9a286fd7fc5796b10ff725117fb014917f9b11a9ddadbe59",
+            "bytes": 313385,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/59/598c4d7a455a5d32d0bf51541f1e9c16f248c8c29b14c2afc1f6af3129f50c79.bin.gz",
+            "sha256": "598c4d7a455a5d32d0bf51541f1e9c16f248c8c29b14c2afc1f6af3129f50c79",
+            "bytes": 476242
+          }
+        },
+        {
+          "logicalPath": "_pages-geometry/gzip-split-indexed-12/15d80585a9cadaef9a286fd7fc5796b10ff725117fb014917f9b11a9ddadbe59.pages.gz",
+          "logicalSource": {
+            "sha256": "15d80585a9cadaef9a286fd7fc5796b10ff725117fb014917f9b11a9ddadbe59",
+            "bytes": 313385,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/59/598c4d7a455a5d32d0bf51541f1e9c16f248c8c29b14c2afc1f6af3129f50c79.bin.gz",
+            "sha256": "598c4d7a455a5d32d0bf51541f1e9c16f248c8c29b14c2afc1f6af3129f50c79",
+            "bytes": 476242
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/17e37d9636aaa292294e86edbecf4be4ac30d71a7f32b41e7a321f6f1129b4a7.bin.gz",
+      "wire": {
+        "sha256": "17e37d9636aaa292294e86edbecf4be4ac30d71a7f32b41e7a321f6f1129b4a7",
+        "bytes": 34923,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "c51e12955bb30e0a6b0c556feb22fdb7ff71bb49c5553887a22184eb48d6276a",
+        "bytes": 254736
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-mini-epaper-s3/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "17e37d9636aaa292294e86edbecf4be4ac30d71a7f32b41e7a321f6f1129b4a7",
+            "bytes": 34923,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/72/72d51b99fbb2f237bed97de21424145ccc04ddf9d9890905b89d0e76e1c00eed.bin.gz",
+            "sha256": "72d51b99fbb2f237bed97de21424145ccc04ddf9d9890905b89d0e76e1c00eed",
+            "bytes": 48588
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/2436d043975bfebb6171344dc7117a73248c67d0b141d8a18213d3e9f8609b82.bin.gz",
+      "wire": {
+        "sha256": "2436d043975bfebb6171344dc7117a73248c67d0b141d8a18213d3e9f8609b82",
+        "bytes": 147866,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "54e3fd1ff4879c894ec65de8cee74f20a304871cfe4db8804c6f44832adb7a72",
+        "bytes": 4546296
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-display-s3-pro-external/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "2436d043975bfebb6171344dc7117a73248c67d0b141d8a18213d3e9f8609b82",
+            "bytes": 147866,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/54/54e3fd1ff4879c894ec65de8cee74f20a304871cfe4db8804c6f44832adb7a72.bin",
+            "sha256": "54e3fd1ff4879c894ec65de8cee74f20a304871cfe4db8804c6f44832adb7a72",
+            "bytes": 4546296
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/26626dbe4ab5f99f5128cad5f473e7adc0e96260fa19faddba179f94ef4bcbe0.bin.gz",
+      "wire": {
+        "sha256": "26626dbe4ab5f99f5128cad5f473e7adc0e96260fa19faddba179f94ef4bcbe0",
+        "bytes": 1072246,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "15e59fbcc288232e9d056b06a7c1e8d9b64cf346c7a6b45c100ace17786a13ac",
+        "bytes": 6227424
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-deck-pro/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "26626dbe4ab5f99f5128cad5f473e7adc0e96260fa19faddba179f94ef4bcbe0",
+            "bytes": 1072246,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/66/66b6d14c92a11b7be1795f995f8857f306edce6d0a53c34957108142f829e03c.bin.gz",
+            "sha256": "66b6d14c92a11b7be1795f995f8857f306edce6d0a53c34957108142f829e03c",
+            "bytes": 1786666
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/32b7ccaa28c28b37359ef4148f84d3a737768d66984b4c0d34c6531ec8d2564b.bin.gz",
+      "wire": {
+        "sha256": "32b7ccaa28c28b37359ef4148f84d3a737768d66984b4c0d34c6531ec8d2564b",
+        "bytes": 125676,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "4403bddf864bb14ca4f4365acf5db601f58f514f2da1d476188d3a76c00bb445",
+        "bytes": 1109088
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-wrist-e-paper-1-54-inch-display/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "32b7ccaa28c28b37359ef4148f84d3a737768d66984b4c0d34c6531ec8d2564b",
+            "bytes": 125676,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/30/30c40cfaa03323e4b8dbf627dde1c3e6ff464945d6e5219a51126724ff51708b.bin.gz",
+            "sha256": "30c40cfaa03323e4b8dbf627dde1c3e6ff464945d6e5219a51126724ff51708b",
+            "bytes": 213712
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/3e4daaa81a3b13151fc0aa01621db79a54c2fac8198af5e4aac714d5bee6f286.bin.gz",
+      "wire": {
+        "sha256": "3e4daaa81a3b13151fc0aa01621db79a54c2fac8198af5e4aac714d5bee6f286",
+        "bytes": 248933,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "4d3af527e5d7c822ab67bb00861c74bb2f0008c6edefcf55fe5a9bdaabc49566",
+        "bytes": 2046960
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t8-c3/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "3e4daaa81a3b13151fc0aa01621db79a54c2fac8198af5e4aac714d5bee6f286",
+            "bytes": 248933,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/75/751ce641f8a5882c0510d5a19fe1b7b9cd1762e031b56ebd47dc2342cc6912dd.bin.gz",
+            "sha256": "751ce641f8a5882c0510d5a19fe1b7b9cd1762e031b56ebd47dc2342cc6912dd",
+            "bytes": 410629
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/409ed942e3b95d803a9a5d2cd1aa029db230158d0352eff975e4ffc46540e900.bin.gz",
+      "wire": {
+        "sha256": "409ed942e3b95d803a9a5d2cd1aa029db230158d0352eff975e4ffc46540e900",
+        "bytes": 329739,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "6ff170ee156b6d388d493eab2b75327413eae37076af15f792fb63700772088e",
+        "bytes": 2781648
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-rs-s3/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "409ed942e3b95d803a9a5d2cd1aa029db230158d0352eff975e4ffc46540e900",
+            "bytes": 329739,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/6e/6e605ab0e83e3827e312952e3f2abb0546a6f84141d70aa8582253a9f69ef734.bin.gz",
+            "sha256": "6e605ab0e83e3827e312952e3f2abb0546a6f84141d70aa8582253a9f69ef734",
+            "bytes": 548979
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/417be75959586b2862e5113cb1039eff2e7e76cd4096751c0a849fd9c1b0fe29.bin.gz",
+      "wire": {
+        "sha256": "417be75959586b2862e5113cb1039eff2e7e76cd4096751c0a849fd9c1b0fe29",
+        "bytes": 38768,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "3b47353c77820908bf22ca62a5b91896e5c3f919bfb3be7a6650004fa9bddbbd",
+        "bytes": 460800
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-display-s3-amoled/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "417be75959586b2862e5113cb1039eff2e7e76cd4096751c0a849fd9c1b0fe29",
+            "bytes": 38768,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/3b/3b47353c77820908bf22ca62a5b91896e5c3f919bfb3be7a6650004fa9bddbbd.bin",
+            "sha256": "3b47353c77820908bf22ca62a5b91896e5c3f919bfb3be7a6650004fa9bddbbd",
+            "bytes": 460800
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/44d701b4857b137ecd8c8395c22898243a69830d964115262d5d64f5b840afc8.bin.gz",
+      "wire": {
+        "sha256": "44d701b4857b137ecd8c8395c22898243a69830d964115262d5d64f5b840afc8",
+        "bytes": 54217,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "a809dbc8c08bfd44ffac6ddcf5012f9b29c04f1b325b6609a0e02d1500ad8311",
+        "bytes": 424800
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-twr-plus/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "44d701b4857b137ecd8c8395c22898243a69830d964115262d5d64f5b840afc8",
+            "bytes": 54217,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/d0/d0684a45cb528fb2e8932451d996969f0a3a3b5534ffab81ab8ce77fd5140b29.bin.gz",
+            "sha256": "d0684a45cb528fb2e8932451d996969f0a3a3b5534ffab81ab8ce77fd5140b29",
+            "bytes": 82645
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/493a28b45ada173746f8fbd99003be1d8cc38262228e079b7057c97dcb41cda8.bin.gz",
+      "wire": {
+        "sha256": "493a28b45ada173746f8fbd99003be1d8cc38262228e079b7057c97dcb41cda8",
+        "bytes": 490919,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "c20a1ddf380714bccde6eff20576960501e0d49caa69a5207d353b926ebbefc5",
+        "bytes": 3843072
+      },
+      "sources": [
+        {
+          "logicalPath": "_pages-geometry/gzip-split-indexed-12/493a28b45ada173746f8fbd99003be1d8cc38262228e079b7057c97dcb41cda8.pages.gz",
+          "logicalSource": {
+            "sha256": "493a28b45ada173746f8fbd99003be1d8cc38262228e079b7057c97dcb41cda8",
+            "bytes": 490919,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/fe/fe87b9cf1d4ec41682b79e1952990a6bd87f11027a85eadb44ed19566ecf2b22.bin.gz",
+            "sha256": "fe87b9cf1d4ec41682b79e1952990a6bd87f11027a85eadb44ed19566ecf2b22",
+            "bytes": 888231
+          }
+        },
+        {
+          "logicalPath": "_pages-geometry/gzip-split-indexed-12/493a28b45ada173746f8fbd99003be1d8cc38262228e079b7057c97dcb41cda8.pages.gz",
+          "logicalSource": {
+            "sha256": "493a28b45ada173746f8fbd99003be1d8cc38262228e079b7057c97dcb41cda8",
+            "bytes": 490919,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/fe/fe87b9cf1d4ec41682b79e1952990a6bd87f11027a85eadb44ed19566ecf2b22.bin.gz",
+            "sha256": "fe87b9cf1d4ec41682b79e1952990a6bd87f11027a85eadb44ed19566ecf2b22",
+            "bytes": 888231
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/49fedb55fb28fde7f31fd28f9e9e0a5b9b19ae9aec2c29c22d9dbdf9ebbb6936.bin.gz",
+      "wire": {
+        "sha256": "49fedb55fb28fde7f31fd28f9e9e0a5b9b19ae9aec2c29c22d9dbdf9ebbb6936",
+        "bytes": 1071464,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "f314f43334c314cdc6eb7bdba3dbc58b28d9992f7fdff9ff953ea7e60ee7ec17",
+        "bytes": 6227424
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-deck-pro-meshtastic/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "49fedb55fb28fde7f31fd28f9e9e0a5b9b19ae9aec2c29c22d9dbdf9ebbb6936",
+            "bytes": 1071464,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/fb/fb06c765cab5ab7d950ce4faef6c36a6ccbdbd26efc086240b993cf3e83cb3e0.bin.gz",
+            "sha256": "fb06c765cab5ab7d950ce4faef6c36a6ccbdbd26efc086240b993cf3e83cb3e0",
+            "bytes": 1786481
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/4a0002c788e7f890f85a5df20044d3b8a2b6c13977b25203b392257991bc570a.bin.gz",
+      "wire": {
+        "sha256": "4a0002c788e7f890f85a5df20044d3b8a2b6c13977b25203b392257991bc570a",
+        "bytes": 113000,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "9cf2cab2f25c5a03360d51b747cb0940109bce5253bffbb27726e256121c1b34",
+        "bytes": 1482048
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-sim-7670g-s3/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "4a0002c788e7f890f85a5df20044d3b8a2b6c13977b25203b392257991bc570a",
+            "bytes": 113000,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/a3/a3c7ad77717d0d75daacf4d6965366dbad11c95a77064ce254352737e9993c87.bin.gz",
+            "sha256": "a3c7ad77717d0d75daacf4d6965366dbad11c95a77064ce254352737e9993c87",
+            "bytes": 195523
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/4f525c759cfb34d111bc543c92f664fc20eede1cb0c07d28515d8cf79e3ec035.bin.gz",
+      "wire": {
+        "sha256": "4f525c759cfb34d111bc543c92f664fc20eede1cb0c07d28515d8cf79e3ec035",
+        "bytes": 350114,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "91d67b14a4a294ce108c07e8c4b4a9cc910613cb46e88df3cee52cee9f304730",
+        "bytes": 8949024
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-camera-plus-s3/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "4f525c759cfb34d111bc543c92f664fc20eede1cb0c07d28515d8cf79e3ec035",
+            "bytes": 350114,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/be/be5a5212bd882999cdee0ed39476d522048bd2e0e50f8d7c9c0443dfff75a5c8.bin.gz",
+            "sha256": "be5a5212bd882999cdee0ed39476d522048bd2e0e50f8d7c9c0443dfff75a5c8",
+            "bytes": 1185422
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/5667bd5462518bfd104058e88445a55bde3a8a445216819019c316f4a5104737.bin.gz",
+      "wire": {
+        "sha256": "5667bd5462518bfd104058e88445a55bde3a8a445216819019c316f4a5104737",
+        "bytes": 1429205,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "948b1d20a472820588dc17818399bcee30167da42b3bef0850129828b23295a8",
+        "bytes": 16515648
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-panel-s3/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "5667bd5462518bfd104058e88445a55bde3a8a445216819019c316f4a5104737",
+            "bytes": 1429205,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/11/11a5900b6d88395394b61fcc08c4d53272beb468d4a72cc246f9053db59df523.bin.gz",
+            "sha256": "11a5900b6d88395394b61fcc08c4d53272beb468d4a72cc246f9053db59df523",
+            "bytes": 3655380
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/5b426cc19eb416c278b2d43722d3b090ca04209ba49b8cb2c6c80c77ec8ac364.bin.gz",
+      "wire": {
+        "sha256": "5b426cc19eb416c278b2d43722d3b090ca04209ba49b8cb2c6c80c77ec8ac364",
+        "bytes": 176638,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "67cc14a391c427fd85fb87c079fb266fcb1413e8ea86407a9bfc13ebea083964",
+        "bytes": 4379832
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-display-s3-pro/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "5b426cc19eb416c278b2d43722d3b090ca04209ba49b8cb2c6c80c77ec8ac364",
+            "bytes": 176638,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/67/67cc14a391c427fd85fb87c079fb266fcb1413e8ea86407a9bfc13ebea083964.bin",
+            "sha256": "67cc14a391c427fd85fb87c079fb266fcb1413e8ea86407a9bfc13ebea083964",
+            "bytes": 4379832
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/641a13a13432f1816c25aaa94902cc633a1a6ca8ef78837c4306dc887aa4538b.bin.gz",
+      "wire": {
+        "sha256": "641a13a13432f1816c25aaa94902cc633a1a6ca8ef78837c4306dc887aa4538b",
+        "bytes": 743535,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "1958450808c4ede815b004ba98e23f3d447ba8206294db88daa35806347437ac",
+        "bytes": 5392368
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-embed/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "641a13a13432f1816c25aaa94902cc633a1a6ca8ef78837c4306dc887aa4538b",
+            "bytes": 743535,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/19/1958450808c4ede815b004ba98e23f3d447ba8206294db88daa35806347437ac.bin",
+            "sha256": "1958450808c4ede815b004ba98e23f3d447ba8206294db88daa35806347437ac",
+            "bytes": 5392368
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/6918d58125e31f29ddc5d4a3379dcb10016108a1dd25478d569b04a2eedd6954.bin.gz",
+      "wire": {
+        "sha256": "6918d58125e31f29ddc5d4a3379dcb10016108a1dd25478d569b04a2eedd6954",
+        "bytes": 86076,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "e08af48cd866c56acc47e7dfdf5f49a32c5ff8f387d60b4ad40353d9e64d9144",
+        "bytes": 854352
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-encoder-esp32/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "6918d58125e31f29ddc5d4a3379dcb10016108a1dd25478d569b04a2eedd6954",
+            "bytes": 86076,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/5c/5c45d5f6aef604bd9d8c264eae0c46e860e778a3943860fc7e5cb9e44ad1590f.bin.gz",
+            "sha256": "5c45d5f6aef604bd9d8c264eae0c46e860e778a3943860fc7e5cb9e44ad1590f",
+            "bytes": 170973
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/6e31e5e45786f874a9ee30ac50aff36b662d327e9944030ea05d3a84597be7d4.bin.gz",
+      "wire": {
+        "sha256": "6e31e5e45786f874a9ee30ac50aff36b662d327e9944030ea05d3a84597be7d4",
+        "bytes": 4397420,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "d9f0488fe8fed1199fa8bfc3a7b62b3d78abab821a0dd73532725d4281a57e9b",
+        "bytes": 44445600
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-display-bar/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "6e31e5e45786f874a9ee30ac50aff36b662d327e9944030ea05d3a84597be7d4",
+            "bytes": 4397420,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/0d/0d35b669e02cf4f070e8171f25d6e22e7f53b4514e1c9d655db9c49634445ef2.gz",
+            "sha256": "0d35b669e02cf4f070e8171f25d6e22e7f53b4514e1c9d655db9c49634445ef2",
+            "bytes": 9664557
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/6f662761bc6bcb6c21e0af1e2d56e13617a687b38e572d59bae3e19e36ca7f59.bin.gz",
+      "wire": {
+        "sha256": "6f662761bc6bcb6c21e0af1e2d56e13617a687b38e572d59bae3e19e36ca7f59",
+        "bytes": 733391,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "1ba0f70cbb4384b36ff07ab3e333d02b2ff16acc32d02cbbe96210c51c970592",
+        "bytes": 6066144
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t4-s3/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "6f662761bc6bcb6c21e0af1e2d56e13617a687b38e572d59bae3e19e36ca7f59",
+            "bytes": 733391,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/4d/4d6e76ac647f9c5f390be04347c57c2522518fb389e66c36c6cf6ab6ce1e7af2.bin.gz",
+            "sha256": "4d6e76ac647f9c5f390be04347c57c2522518fb389e66c36c6cf6ab6ce1e7af2",
+            "bytes": 1291998
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/712bc1b3512ffe811653e1a70e24afd6fe6aeee9b52a72e28a5d2bffd8e74ebd.bin.gz",
+      "wire": {
+        "sha256": "712bc1b3512ffe811653e1a70e24afd6fe6aeee9b52a72e28a5d2bffd8e74ebd",
+        "bytes": 170513,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "c44e1ef425179f1214a0191ba07446110e237187b880d36847e30ec2766ece47",
+        "bytes": 1864800
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-twr-rev2-1/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "712bc1b3512ffe811653e1a70e24afd6fe6aeee9b52a72e28a5d2bffd8e74ebd",
+            "bytes": 170513,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/20/207a5568f4a280407752eba9b2d868d1291432d7c442affaad279fdd43e4dd9f.bin.gz",
+            "sha256": "207a5568f4a280407752eba9b2d868d1291432d7c442affaad279fdd43e4dd9f",
+            "bytes": 373070
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/8af3fe36877491e0ff9840250f2cdd41c794a137269cfd946693a4f5b8f19d81.bin.gz",
+      "wire": {
+        "sha256": "8af3fe36877491e0ff9840250f2cdd41c794a137269cfd946693a4f5b8f19d81",
+        "bytes": 5093,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "4d719ce78b444b931095264952870afb3c7d6738815ffc6572efb8997f45ae83",
+        "bytes": 99648
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-dongle-c5/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "8af3fe36877491e0ff9840250f2cdd41c794a137269cfd946693a4f5b8f19d81",
+            "bytes": 5093,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/4d/4d719ce78b444b931095264952870afb3c7d6738815ffc6572efb8997f45ae83.bin",
+            "sha256": "4d719ce78b444b931095264952870afb3c7d6738815ffc6572efb8997f45ae83",
+            "bytes": 99648
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/8f5c2f4a01607603b974b885b6257a4f6be4558c137a370fb2a434a7324fe0f8.bin.gz",
+      "wire": {
+        "sha256": "8f5c2f4a01607603b974b885b6257a4f6be4558c137a370fb2a434a7324fe0f8",
+        "bytes": 40988,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "80e7ee6dc4bc15da822aa98796c3d8bbd69a07d200c331e34b32891703f3ee1c",
+        "bytes": 1213920
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-connect/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "8f5c2f4a01607603b974b885b6257a4f6be4558c137a370fb2a434a7324fe0f8",
+            "bytes": 40988,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/be/be1c0732eb6547caa11afc408d57f48e5d86e3626412b33a4c338a378967fc5d.bin.gz",
+            "sha256": "be1c0732eb6547caa11afc408d57f48e5d86e3626412b33a4c338a378967fc5d",
+            "bytes": 150047
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/91944207389de4da55e2a0f9c685ad3af8afc0abad3379b4463a3d990232f240.bin.gz",
+      "wire": {
+        "sha256": "91944207389de4da55e2a0f9c685ad3af8afc0abad3379b4463a3d990232f240",
+        "bytes": 703675,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "8e659a98693e95480e8104fb4c3055ea72272c6016bc8b4772734f21c1555b98",
+        "bytes": 5806512
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-embed-cc1101/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "91944207389de4da55e2a0f9c685ad3af8afc0abad3379b4463a3d990232f240",
+            "bytes": 703675,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/8e/8e659a98693e95480e8104fb4c3055ea72272c6016bc8b4772734f21c1555b98.bin",
+            "sha256": "8e659a98693e95480e8104fb4c3055ea72272c6016bc8b4772734f21c1555b98",
+            "bytes": 5806512
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/9618cac1059d554fa5f075bed5b22e9174ee60583366e95698c0543b4b6db9b0.bin.gz",
+      "wire": {
+        "sha256": "9618cac1059d554fa5f075bed5b22e9174ee60583366e95698c0543b4b6db9b0",
+        "bytes": 1961195,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "8550d4feefd5470647c9fed3c634679be6e4fbc98464622de20a013d32e1372a",
+        "bytes": 20020680
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-ttgo-t-display/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "9618cac1059d554fa5f075bed5b22e9174ee60583366e95698c0543b4b6db9b0",
+            "bytes": 1961195,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/88/88c14692bf3227f220dbf81b4a742f296e76e8625991a910e3eec0714d2e6c9d.bin.gz",
+            "sha256": "88c14692bf3227f220dbf81b4a742f296e76e8625991a910e3eec0714d2e6c9d",
+            "bytes": 4162766
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/978d7778ed13908b51f991a094d5297788fb1afd0c432bcc2f9b1544d24cdb3f.bin.gz",
+      "wire": {
+        "sha256": "978d7778ed13908b51f991a094d5297788fb1afd0c432bcc2f9b1544d24cdb3f",
+        "bytes": 27966,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "2abc175d18c162b70559b06fc45f0525abb5977f9c9c56e02c0a9b88f240bb55",
+        "bytes": 671904
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-2can/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "978d7778ed13908b51f991a094d5297788fb1afd0c432bcc2f9b1544d24cdb3f",
+            "bytes": 27966,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/be/be71e1881ca9b823e15cb8e4f578ad88a222834f18d82419c6ae863f9dc65a17.bin.gz",
+            "sha256": "be71e1881ca9b823e15cb8e4f578ad88a222834f18d82419c6ae863f9dc65a17",
+            "bytes": 80140
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/97de2e3257c5c838f6597959dc553827afc685a5ae3d9f48e1fa8883f64149fa.bin.gz",
+      "wire": {
+        "sha256": "97de2e3257c5c838f6597959dc553827afc685a5ae3d9f48e1fa8883f64149fa",
+        "bytes": 2857515,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "7dc60a38f68f044350acb66f3f4bf9a98572306b8beed361855adc5a343e3f56",
+        "bytes": 17125344
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t5-e-paper-s3-pro/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "97de2e3257c5c838f6597959dc553827afc685a5ae3d9f48e1fa8883f64149fa",
+            "bytes": 2857515,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/5d/5d32aee48e008c31ac6e95aad76da8d74e88feaae275f4f0fd8375016b8a0525.bin.gz",
+            "sha256": "5d32aee48e008c31ac6e95aad76da8d74e88feaae275f4f0fd8375016b8a0525",
+            "bytes": 5086222
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/a871d53dcd4ccfa0727757ee55cb14406df1202854206cc018446b5d833fe88a.bin.gz",
+      "wire": {
+        "sha256": "a871d53dcd4ccfa0727757ee55cb14406df1202854206cc018446b5d833fe88a",
+        "bytes": 64849,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "23a9f65ac5a1610874f67e4463d0f4a042badc9485209ebbbe253bff7042366f",
+        "bytes": 552384
+      },
+      "sources": [
+        {
+          "logicalPath": "_pages-geometry/gzip-split-indexed-12/a871d53dcd4ccfa0727757ee55cb14406df1202854206cc018446b5d833fe88a.pages.gz",
+          "logicalSource": {
+            "sha256": "a871d53dcd4ccfa0727757ee55cb14406df1202854206cc018446b5d833fe88a",
+            "bytes": 64849,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/23/23a9f65ac5a1610874f67e4463d0f4a042badc9485209ebbbe253bff7042366f.bin",
+            "sha256": "23a9f65ac5a1610874f67e4463d0f4a042badc9485209ebbbe253bff7042366f",
+            "bytes": 552384
+          }
+        },
+        {
+          "logicalPath": "_pages-geometry/gzip-split-indexed-12/a871d53dcd4ccfa0727757ee55cb14406df1202854206cc018446b5d833fe88a.pages.gz",
+          "logicalSource": {
+            "sha256": "a871d53dcd4ccfa0727757ee55cb14406df1202854206cc018446b5d833fe88a",
+            "bytes": 64849,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/41/4182e6ec1293b6e23853f94959ea44bfdcf5d710b8b99fd6bc9a586b7ca3cea1.bin.gz",
+            "sha256": "4182e6ec1293b6e23853f94959ea44bfdcf5d710b8b99fd6bc9a586b7ca3cea1",
+            "bytes": 94595
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/a95ad419b8de0e2cb524d99f10594bbaa51f74cccf5daba7c916c4a6f2a84e18.bin.gz",
+      "wire": {
+        "sha256": "a95ad419b8de0e2cb524d99f10594bbaa51f74cccf5daba7c916c4a6f2a84e18",
+        "bytes": 3945,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "fc734eb79161cf5237dbdd212f987ed8457a113259608c6fc0d359d1b574d551",
+        "bytes": 114048
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-watch-ultra/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "a95ad419b8de0e2cb524d99f10594bbaa51f74cccf5daba7c916c4a6f2a84e18",
+            "bytes": 3945,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/fc/fc734eb79161cf5237dbdd212f987ed8457a113259608c6fc0d359d1b574d551.bin",
+            "sha256": "fc734eb79161cf5237dbdd212f987ed8457a113259608c6fc0d359d1b574d551",
+            "bytes": 114048
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/ad09e5a367a2f901ee220a3d811d5719091fc5fd0cc3f11f17287c2faab051ec.bin.gz",
+      "wire": {
+        "sha256": "ad09e5a367a2f901ee220a3d811d5719091fc5fd0cc3f11f17287c2faab051ec",
+        "bytes": 236350,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "f6afbec0c3571e54716cc1037f9eacb3d696a9f808602a4b76c760a98e1faaa4",
+        "bytes": 1750536
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-encoder-pro/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "ad09e5a367a2f901ee220a3d811d5719091fc5fd0cc3f11f17287c2faab051ec",
+            "bytes": 236350,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/f6/f6afbec0c3571e54716cc1037f9eacb3d696a9f808602a4b76c760a98e1faaa4.bin",
+            "sha256": "f6afbec0c3571e54716cc1037f9eacb3d696a9f808602a4b76c760a98e1faaa4",
+            "bytes": 1750536
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/afcca0b787b9e16e3bf95cd86922922494b213bec46b6bc1ecd8994d9258afd9.bin.gz",
+      "wire": {
+        "sha256": "afcca0b787b9e16e3bf95cd86922922494b213bec46b6bc1ecd8994d9258afd9",
+        "bytes": 104669,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "e4dea8a4af7b0d48f9ebb97ee10297c47d4759090b8ccf85b18278e6c6ad66e0",
+        "bytes": 1236096
+      },
+      "sources": [
+        {
+          "logicalPath": "_pages-geometry/gzip-split-indexed-12/afcca0b787b9e16e3bf95cd86922922494b213bec46b6bc1ecd8994d9258afd9.pages.gz",
+          "logicalSource": {
+            "sha256": "afcca0b787b9e16e3bf95cd86922922494b213bec46b6bc1ecd8994d9258afd9",
+            "bytes": 104669,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/6d/6dcc554e1a31a645972679ceb90f827de28c73ec46fccdce732581daca688120.bin.gz",
+            "sha256": "6dcc554e1a31a645972679ceb90f827de28c73ec46fccdce732581daca688120",
+            "bytes": 168294
+          }
+        },
+        {
+          "logicalPath": "_pages-geometry/gzip-split-indexed-12/afcca0b787b9e16e3bf95cd86922922494b213bec46b6bc1ecd8994d9258afd9.pages.gz",
+          "logicalSource": {
+            "sha256": "afcca0b787b9e16e3bf95cd86922922494b213bec46b6bc1ecd8994d9258afd9",
+            "bytes": 104669,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/6d/6dcc554e1a31a645972679ceb90f827de28c73ec46fccdce732581daca688120.bin.gz",
+            "sha256": "6dcc554e1a31a645972679ceb90f827de28c73ec46fccdce732581daca688120",
+            "bytes": 168294
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/b0f51f7afde32f804b1f705d5c8e5dd5d5570f685e3dc872ba5693c2b05d32b2.bin.gz",
+      "wire": {
+        "sha256": "b0f51f7afde32f804b1f705d5c8e5dd5d5570f685e3dc872ba5693c2b05d32b2",
+        "bytes": 126256,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "d88ef0c70420a2a03c04a5395d3f8c94225cb5fbb1fe3b14cf2f44be8f021a7c",
+        "bytes": 1320192
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-display-s3/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "b0f51f7afde32f804b1f705d5c8e5dd5d5570f685e3dc872ba5693c2b05d32b2",
+            "bytes": 126256,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/d8/d88ef0c70420a2a03c04a5395d3f8c94225cb5fbb1fe3b14cf2f44be8f021a7c.bin",
+            "sha256": "d88ef0c70420a2a03c04a5395d3f8c94225cb5fbb1fe3b14cf2f44be8f021a7c",
+            "bytes": 1320192
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/b63326d10af8dc1271b8d41e10a57181c081eba6c36db54e4cba3d333ef502bd.bin.gz",
+      "wire": {
+        "sha256": "b63326d10af8dc1271b8d41e10a57181c081eba6c36db54e4cba3d333ef502bd",
+        "bytes": 3391886,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "1d223ffc046e4f87fd5e4f2664d8805905cae3009c08fe81b2e6cb85c43e9a61",
+        "bytes": 38575296
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-display-s3-amoled-plus/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "b63326d10af8dc1271b8d41e10a57181c081eba6c36db54e4cba3d333ef502bd",
+            "bytes": 3391886,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/3a/3a6eb65826a7432447a2b4afd659fc429d85c8a614cddd81c961012dde481715.bin.gz",
+            "sha256": "3a6eb65826a7432447a2b4afd659fc429d85c8a614cddd81c961012dde481715",
+            "bytes": 8224453
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/b713e5bdeb739d07fb8a2fdf89339a186da7d2e3a62b22a2f1c86c1cfff95cac.bin.gz",
+      "wire": {
+        "sha256": "b713e5bdeb739d07fb8a2fdf89339a186da7d2e3a62b22a2f1c86c1cfff95cac",
+        "bytes": 634245,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "e2354f1d8cbaea5ae32bc99fcb938514653874f93370117b2063958edb00083c",
+        "bytes": 6265728
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t7-c6/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "b713e5bdeb739d07fb8a2fdf89339a186da7d2e3a62b22a2f1c86c1cfff95cac",
+            "bytes": 634245,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/6b/6bda4a957d89e4c3a06a13193470c8228a799704a26769699ae1ec9f63ee370a.bin.gz",
+            "sha256": "6bda4a957d89e4c3a06a13193470c8228a799704a26769699ae1ec9f63ee370a",
+            "bytes": 1400648
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/bc0a9c85cac39b0facdcd98aeacd1771d8d34426aaca49c1a854179234d6083a.bin.gz",
+      "wire": {
+        "sha256": "bc0a9c85cac39b0facdcd98aeacd1771d8d34426aaca49c1a854179234d6083a",
+        "bytes": 625673,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "95b6ba683a40ed4ca23047839ea454045d2cdddfecaa32dee43ca49251ec4b75",
+        "bytes": 6453504
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t7-c5/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "bc0a9c85cac39b0facdcd98aeacd1771d8d34426aaca49c1a854179234d6083a",
+            "bytes": 625673,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/bd/bd93ec6a9ad193e137a32f4ff08812428d0f1188ea6a4919648a234c62eccf1b.bin.gz",
+            "sha256": "bd93ec6a9ad193e137a32f4ff08812428d0f1188ea6a4919648a234c62eccf1b",
+            "bytes": 1447560
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/bc7f55f2a8b309d80ae604b1b306d8c61609540c541186c972fa23da7390ce8e.bin.gz",
+      "wire": {
+        "sha256": "bc7f55f2a8b309d80ae604b1b306d8c61609540c541186c972fa23da7390ce8e",
+        "bytes": 412403,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "ac6ea436e799cd571e4c40726a979b892b9aca4235c30498cb35828eada40b87",
+        "bytes": 3583080
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-display-s3-amoled-1-64/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "bc7f55f2a8b309d80ae604b1b306d8c61609540c541186c972fa23da7390ce8e",
+            "bytes": 412403,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/ac/ac6ea436e799cd571e4c40726a979b892b9aca4235c30498cb35828eada40b87.bin",
+            "sha256": "ac6ea436e799cd571e4c40726a979b892b9aca4235c30498cb35828eada40b87",
+            "bytes": 3583080
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/c103ba88cb5f8ecfc3e49ccb39047c7f14e3f7035555dbd8f9f572d9f550e33b.bin.gz",
+      "wire": {
+        "sha256": "c103ba88cb5f8ecfc3e49ccb39047c7f14e3f7035555dbd8f9f572d9f550e33b",
+        "bytes": 514683,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "bb88425d49d4be1f25c3db76be27e3b831518924b78d62294e51734716b077e0",
+        "bytes": 4529952
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-internet-com/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "c103ba88cb5f8ecfc3e49ccb39047c7f14e3f7035555dbd8f9f572d9f550e33b",
+            "bytes": 514683,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/b1/b1179416bedf222913ae05e4fa077ccf42ab503aac1c782769625c859b9562d1.bin.gz",
+            "sha256": "b1179416bedf222913ae05e4fa077ccf42ab503aac1c782769625c859b9562d1",
+            "bytes": 884708
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/c25c9da57cde22bdc0f001a9444a77e316a7fbeb57cd40507ec2096775b00bb3.bin.gz",
+      "wire": {
+        "sha256": "c25c9da57cde22bdc0f001a9444a77e316a7fbeb57cd40507ec2096775b00bb3",
+        "bytes": 98003,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "06ace269f50b59bda96a5e2eb97d123d42991542e4322d703da53512130dbf72",
+        "bytes": 1233792
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-a-t-pcie/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "c25c9da57cde22bdc0f001a9444a77e316a7fbeb57cd40507ec2096775b00bb3",
+            "bytes": 98003,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/a1/a156de05a578985dfdd82b83f5709df70779ad98a16e4246343e388a3a45a493.bin.gz",
+            "sha256": "a156de05a578985dfdd82b83f5709df70779ad98a16e4246343e388a3a45a493",
+            "bytes": 169632
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/c99adff8913c17d69ce8952d5e39f5aafea87cd13994bbe936e608e3be9de94c.bin.gz",
+      "wire": {
+        "sha256": "c99adff8913c17d69ce8952d5e39f5aafea87cd13994bbe936e608e3be9de94c",
+        "bytes": 179631,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "045be11ee8873d14f5c8ea201d6aee4d05f97d2501cf67b1bc26659e09062d1f",
+        "bytes": 1568592
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-touch-bar/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "c99adff8913c17d69ce8952d5e39f5aafea87cd13994bbe936e608e3be9de94c",
+            "bytes": 179631,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/02/0259153e10edfd2436b796c2c8802fb1917b5b23b470d1ba20b068555723fed9.bin.gz",
+            "sha256": "0259153e10edfd2436b796c2c8802fb1917b5b23b470d1ba20b068555723fed9",
+            "bytes": 295133
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/cea06fc2a514c8b7c9c3ea21afd5e10f6d7bc436ee504690fe08ca366c216acc.bin.gz",
+      "wire": {
+        "sha256": "cea06fc2a514c8b7c9c3ea21afd5e10f6d7bc436ee504690fe08ca366c216acc",
+        "bytes": 89678,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "d6d9042eceba80f9099576c82cb77fc18bc5232d45c458b66cb9cf15ea395cf9",
+        "bytes": 715104
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-connect-pro/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "cea06fc2a514c8b7c9c3ea21afd5e10f6d7bc436ee504690fe08ca366c216acc",
+            "bytes": 89678,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/9c/9c412c912233dbc0ce602981001de35c95c0c01e1cb856ed426030fabfba591b.bin.gz",
+            "sha256": "9c412c912233dbc0ce602981001de35c95c0c01e1cb856ed426030fabfba591b",
+            "bytes": 121128
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/ceb07ad1a5d83746d228295a756df3bd843cce12ad0ddd5546e11df2041b96dc.bin.gz",
+      "wire": {
+        "sha256": "ceb07ad1a5d83746d228295a756df3bd843cce12ad0ddd5546e11df2041b96dc",
+        "bytes": 407569,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "bc12627ff4b6280f61f07708d0a000f4398649dd80c9949a83b30644e545abf4",
+        "bytes": 5970456
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-display-s3-pro-lr1121/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "ceb07ad1a5d83746d228295a756df3bd843cce12ad0ddd5546e11df2041b96dc",
+            "bytes": 407569,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/bc/bc12627ff4b6280f61f07708d0a000f4398649dd80c9949a83b30644e545abf4.bin",
+            "sha256": "bc12627ff4b6280f61f07708d0a000f4398649dd80c9949a83b30644e545abf4",
+            "bytes": 5970456
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/d20f6d37e8968af7d5adead99a99fa86943680115c22fc4e34421be614dd151e.bin.gz",
+      "wire": {
+        "sha256": "d20f6d37e8968af7d5adead99a99fa86943680115c22fc4e34421be614dd151e",
+        "bytes": 1170286,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "0ad468a1f1fac2f5821f467f7ee2353749aaeebd5f89db9af424f5851f64d76b",
+        "bytes": 8892432
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-display-p4/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "d20f6d37e8968af7d5adead99a99fa86943680115c22fc4e34421be614dd151e",
+            "bytes": 1170286,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/0a/0ad468a1f1fac2f5821f467f7ee2353749aaeebd5f89db9af424f5851f64d76b.bin",
+            "sha256": "0ad468a1f1fac2f5821f467f7ee2353749aaeebd5f89db9af424f5851f64d76b",
+            "bytes": 8892432
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/e0a135c39466263e05beb49ad56aa0e989aba13c76f7ec2c3ea0c7484d0e1a3a.bin.gz",
+      "wire": {
+        "sha256": "e0a135c39466263e05beb49ad56aa0e989aba13c76f7ec2c3ea0c7484d0e1a3a",
+        "bytes": 47045,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "af710f3fac2438a9ff6e242f6e631b5ec162ae3ab0dba1664799ca9e568c04e9",
+        "bytes": 576864
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-qt-pro/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "e0a135c39466263e05beb49ad56aa0e989aba13c76f7ec2c3ea0c7484d0e1a3a",
+            "bytes": 47045,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/af/af710f3fac2438a9ff6e242f6e631b5ec162ae3ab0dba1664799ca9e568c04e9.bin",
+            "sha256": "af710f3fac2438a9ff6e242f6e631b5ec162ae3ab0dba1664799ca9e568c04e9",
+            "bytes": 576864
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/e36144bb1d8d6d687419d2597c6559614c0b4869773447837d0a1d79767bab6b.bin.gz",
+      "wire": {
+        "sha256": "e36144bb1d8d6d687419d2597c6559614c0b4869773447837d0a1d79767bab6b",
+        "bytes": 499807,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "ffdac042042c60a963faa8370400a7bf132891888e8729b8b307416169a28551",
+        "bytes": 4368096
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-knob/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "e36144bb1d8d6d687419d2597c6559614c0b4869773447837d0a1d79767bab6b",
+            "bytes": 499807,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/e1/e129de9d917fc80a2a5e09637a4d1dbe30d1d08b05862699053d5d7a72779d8e.bin.gz",
+            "sha256": "e129de9d917fc80a2a5e09637a4d1dbe30d1d08b05862699053d5d7a72779d8e",
+            "bytes": 911318
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/e3b8d668da22c15cd77fef920bac20cc20426a10fb3f5c79476089cfdb9efc84.bin.gz",
+      "wire": {
+        "sha256": "e3b8d668da22c15cd77fef920bac20cc20426a10fb3f5c79476089cfdb9efc84",
+        "bytes": 98508,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "1ac12fb155603b0a142c0e5d2dcaf7bf9fad8b83ff3b4ca604a3783059bbd28e",
+        "bytes": 1241280
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-sim7000g/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "e3b8d668da22c15cd77fef920bac20cc20426a10fb3f5c79476089cfdb9efc84",
+            "bytes": 98508,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/10/106c491b2537d85c4da3ad1fb10db9c6dfd024e9eb848e27922c3b27d41f3335.bin.gz",
+            "sha256": "106c491b2537d85c4da3ad1fb10db9c6dfd024e9eb848e27922c3b27d41f3335",
+            "bytes": 169632
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/eabf6cdf7f12ef885bd042fb252007690b6ac2ed6638579dba6f90ee2f1d335d.bin.gz",
+      "wire": {
+        "sha256": "eabf6cdf7f12ef885bd042fb252007690b6ac2ed6638579dba6f90ee2f1d335d",
+        "bytes": 124706,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "4f5386ef28d5bd3fa6acd1ab2ca96470f78625d93dce77239964235b4a980b88",
+        "bytes": 1493136
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-sim-a7670e/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "eabf6cdf7f12ef885bd042fb252007690b6ac2ed6638579dba6f90ee2f1d335d",
+            "bytes": 124706,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/ef/efe7f06afadf3db3350a6bd962e8350d53293434dd1d7e57b74f312d1a64c1e0.bin.gz",
+            "sha256": "efe7f06afadf3db3350a6bd962e8350d53293434dd1d7e57b74f312d1a64c1e0",
+            "bytes": 234710
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/ee37d42d39dfa25e604b3e2e1a1d0b4acdf73ea0b6f31905967119af6876ea88.bin.gz",
+      "wire": {
+        "sha256": "ee37d42d39dfa25e604b3e2e1a1d0b4acdf73ea0b6f31905967119af6876ea88",
+        "bytes": 3783211,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "8dc714415f0024825476950e92aeac321312918a0201f7791d6499eef0961bb9",
+        "bytes": 29878272
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-display-s3-long/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "ee37d42d39dfa25e604b3e2e1a1d0b4acdf73ea0b6f31905967119af6876ea88",
+            "bytes": 3783211,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/b7/b73a17931f38bf34e288867ccc1c0cbd5e31b5226ac9a607a2a04227c920cd29.gz",
+            "sha256": "b73a17931f38bf34e288867ccc1c0cbd5e31b5226ac9a607a2a04227c920cd29",
+            "bytes": 8162353
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/f126a447f4f831d8ac8f56c9dd3fb9fa7934c2349ab898d7f541b2a2334d9b78.bin.gz",
+      "wire": {
+        "sha256": "f126a447f4f831d8ac8f56c9dd3fb9fa7934c2349ab898d7f541b2a2334d9b78",
+        "bytes": 22918,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "cebf12565250345e51c1e87605679e3e57d5821f2a6b248f3d2b18a4a3efe267",
+        "bytes": 462816
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-watch-2021/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "f126a447f4f831d8ac8f56c9dd3fb9fa7934c2349ab898d7f541b2a2334d9b78",
+            "bytes": 22918,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/ce/cebf12565250345e51c1e87605679e3e57d5821f2a6b248f3d2b18a4a3efe267.bin",
+            "sha256": "cebf12565250345e51c1e87605679e3e57d5821f2a6b248f3d2b18a4a3efe267",
+            "bytes": 462816
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/f3fd0c4dc18aa0f00f866fc7f2c56b776324985d337ae49deba0e876b1f9b0d6.bin.gz",
+      "wire": {
+        "sha256": "f3fd0c4dc18aa0f00f866fc7f2c56b776324985d337ae49deba0e876b1f9b0d6",
+        "bytes": 15403,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "380c6c63efb793914b1c06ad1c221d8c849aa096d0eb7ba3285b1aa615df319e",
+        "bytes": 529056
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t3-s3-mvsr/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "f3fd0c4dc18aa0f00f866fc7f2c56b776324985d337ae49deba0e876b1f9b0d6",
+            "bytes": 15403,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/e5/e574459d37a3afdcb102b419a6460960e2a4705be983e0144721574d2c852729.bin.gz",
+            "sha256": "e574459d37a3afdcb102b419a6460960e2a4705be983e0144721574d2c852729",
+            "bytes": 63508
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/f460840b76bbe880dfcc2c5f344d1b56a537567eb93548c19a10c6803bbd6dfb.bin.gz",
+      "wire": {
+        "sha256": "f460840b76bbe880dfcc2c5f344d1b56a537567eb93548c19a10c6803bbd6dfb",
+        "bytes": 61985,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "aaccde7606ca873d56013e075cf5039d2fd66c59f2fdc6b5e7263647033b97f7",
+        "bytes": 833472
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t7-s3/geometry.bin.gz.pages.gz",
+          "logicalSource": {
+            "sha256": "f460840b76bbe880dfcc2c5f344d1b56a537567eb93548c19a10c6803bbd6dfb",
+            "bytes": 61985,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/83/8364652b5aad8c1d98326714f78e61881dbf28632e2bfc5002702181d69d2309.bin.gz",
+            "sha256": "8364652b5aad8c1d98326714f78e61881dbf28632e2bfc5002702181d69d2309",
+            "bytes": 102776
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-split-indexed-12/ff7f8ad7f0dd65db2fc8425b2f62246cee20cb8397646ab92bfa9af0094c9870.bin.gz",
+      "wire": {
+        "sha256": "ff7f8ad7f0dd65db2fc8425b2f62246cee20cb8397646ab92bfa9af0094c9870",
+        "bytes": 130211,
+        "compression": "gzip-split-indexed-12"
+      },
+      "decoded": {
+        "sha256": "bf81c6abe8ff44ddd50d10ac90c4ca0fb18b5006c066a9d82d61c7254bed62bb",
+        "bytes": 684360
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-glass/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "ff7f8ad7f0dd65db2fc8425b2f62246cee20cb8397646ab92bfa9af0094c9870",
+            "bytes": 130211,
+            "compression": "gzip-split-indexed-12"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/bf/bf81c6abe8ff44ddd50d10ac90c4ca0fb18b5006c066a9d82d61c7254bed62bb.bin",
+            "sha256": "bf81c6abe8ff44ddd50d10ac90c4ca0fb18b5006c066a9d82d61c7254bed62bb",
+            "bytes": 684360
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-xor-shuffle-24/12a46517b7c939811fe5a59ce401ab0646a7640d27656bce2111e583bc1b028f.bin.gz",
+      "wire": {
+        "sha256": "12a46517b7c939811fe5a59ce401ab0646a7640d27656bce2111e583bc1b028f",
+        "bytes": 7714,
+        "compression": "gzip-xor-shuffle-24"
+      },
+      "decoded": {
+        "sha256": "4b5b938e1caab38331e12f402201e8f1f61b78c6d81ee60dd180588f59120918",
+        "bytes": 91584
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-keyboard-s3-pro/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "12a46517b7c939811fe5a59ce401ab0646a7640d27656bce2111e583bc1b028f",
+            "bytes": 7714,
+            "compression": "gzip-xor-shuffle-24"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/4b/4b5b938e1caab38331e12f402201e8f1f61b78c6d81ee60dd180588f59120918.bin",
+            "sha256": "4b5b938e1caab38331e12f402201e8f1f61b78c6d81ee60dd180588f59120918",
+            "bytes": 91584
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-xor-shuffle-24/1392f12dabb697726aac0112c6718adff7620a63c7c01ebcbf0663c7fa80c0ad.bin.gz",
+      "wire": {
+        "sha256": "1392f12dabb697726aac0112c6718adff7620a63c7c01ebcbf0663c7fa80c0ad",
+        "bytes": 6921,
+        "compression": "gzip-xor-shuffle-24"
+      },
+      "decoded": {
+        "sha256": "a050da8b79108e7adbd245717d22ade02350a0c4812f8cb1a7e7be1ae65cc2ef",
+        "bytes": 65664
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t5s-2-7inch-e-paper/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "1392f12dabb697726aac0112c6718adff7620a63c7c01ebcbf0663c7fa80c0ad",
+            "bytes": 6921,
+            "compression": "gzip-xor-shuffle-24"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/a0/a050da8b79108e7adbd245717d22ade02350a0c4812f8cb1a7e7be1ae65cc2ef.bin",
+            "sha256": "a050da8b79108e7adbd245717d22ade02350a0c4812f8cb1a7e7be1ae65cc2ef",
+            "bytes": 65664
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-xor-shuffle-24/41904b476dabd5662fb8962cccfbedc1406ed28d2c7b22445b76769c8403f8cc.bin.gz",
+      "wire": {
+        "sha256": "41904b476dabd5662fb8962cccfbedc1406ed28d2c7b22445b76769c8403f8cc",
+        "bytes": 8630,
+        "compression": "gzip-xor-shuffle-24"
+      },
+      "decoded": {
+        "sha256": "cb4ce17c1bd7161b578972f88797f6d205af3ec9512ec46d815d63f719a0952f",
+        "bytes": 90432
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-track/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "41904b476dabd5662fb8962cccfbedc1406ed28d2c7b22445b76769c8403f8cc",
+            "bytes": 8630,
+            "compression": "gzip-xor-shuffle-24"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/cb/cb4ce17c1bd7161b578972f88797f6d205af3ec9512ec46d815d63f719a0952f.bin",
+            "sha256": "cb4ce17c1bd7161b578972f88797f6d205af3ec9512ec46d815d63f719a0952f",
+            "bytes": 90432
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-xor-shuffle-24/45481d7f94b72dd1e7f1abe6abe6c237977fae2f102a9dcb18e9f88c458fc2ae.bin.gz",
+      "wire": {
+        "sha256": "45481d7f94b72dd1e7f1abe6abe6c237977fae2f102a9dcb18e9f88c458fc2ae",
+        "bytes": 7920,
+        "compression": "gzip-xor-shuffle-24"
+      },
+      "decoded": {
+        "sha256": "c45aba0c1b549b5ec2f7f154adbb797e36afcf00d6b517b80af1f5202f4d5bd1",
+        "bytes": 78624
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-twr/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "45481d7f94b72dd1e7f1abe6abe6c237977fae2f102a9dcb18e9f88c458fc2ae",
+            "bytes": 7920,
+            "compression": "gzip-xor-shuffle-24"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/c4/c45aba0c1b549b5ec2f7f154adbb797e36afcf00d6b517b80af1f5202f4d5bd1.bin",
+            "sha256": "c45aba0c1b549b5ec2f7f154adbb797e36afcf00d6b517b80af1f5202f4d5bd1",
+            "bytes": 78624
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-xor-shuffle-24/7786971b9a0bad858bb704aa0fa1db6d02ee4521a283784ab964686ceb763e51.bin.gz",
+      "wire": {
+        "sha256": "7786971b9a0bad858bb704aa0fa1db6d02ee4521a283784ab964686ceb763e51",
+        "bytes": 3116,
+        "compression": "gzip-xor-shuffle-24"
+      },
+      "decoded": {
+        "sha256": "7e504c4196b3868a15839367ef6252511ccacb3ddb550829ff85b4e5207b0886",
+        "bytes": 27648
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-higrow/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "7786971b9a0bad858bb704aa0fa1db6d02ee4521a283784ab964686ceb763e51",
+            "bytes": 3116,
+            "compression": "gzip-xor-shuffle-24"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/7e/7e504c4196b3868a15839367ef6252511ccacb3ddb550829ff85b4e5207b0886.bin",
+            "sha256": "7e504c4196b3868a15839367ef6252511ccacb3ddb550829ff85b4e5207b0886",
+            "bytes": 27648
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-xor-shuffle-24/cdbf0d910f7221daf2d5b8222404f1d46ffce4e41f57ea0216f8753c7b197e6e.bin.gz",
+      "wire": {
+        "sha256": "cdbf0d910f7221daf2d5b8222404f1d46ffce4e41f57ea0216f8753c7b197e6e",
+        "bytes": 8950,
+        "compression": "gzip-xor-shuffle-24"
+      },
+      "decoded": {
+        "sha256": "8832a222649fceb5fcb8b5ac58cb78c34717b079e0172100057d40eff04b3fd9",
+        "bytes": 91296
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-lion/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "cdbf0d910f7221daf2d5b8222404f1d46ffce4e41f57ea0216f8753c7b197e6e",
+            "bytes": 8950,
+            "compression": "gzip-xor-shuffle-24"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/88/8832a222649fceb5fcb8b5ac58cb78c34717b079e0172100057d40eff04b3fd9.bin",
+            "sha256": "8832a222649fceb5fcb8b5ac58cb78c34717b079e0172100057d40eff04b3fd9",
+            "bytes": 91296
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip-xor-shuffle-24/def23a9d201b963d818b2846b553774f7cec4e9e1a72717bdb2f0636746bab8f.bin.gz",
+      "wire": {
+        "sha256": "def23a9d201b963d818b2846b553774f7cec4e9e1a72717bdb2f0636746bab8f",
+        "bytes": 471,
+        "compression": "gzip-xor-shuffle-24"
+      },
+      "decoded": {
+        "sha256": "e54cf135e4a4133302709168be0122870991a02d0c507c250c636a581258ffd5",
+        "bytes": 6912
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-beam-v1-2/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "def23a9d201b963d818b2846b553774f7cec4e9e1a72717bdb2f0636746bab8f",
+            "bytes": 471,
+            "compression": "gzip-xor-shuffle-24"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/e5/e54cf135e4a4133302709168be0122870991a02d0c507c250c636a581258ffd5.bin",
+            "sha256": "e54cf135e4a4133302709168be0122870991a02d0c507c250c636a581258ffd5",
+            "bytes": 6912
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/018916efbb46a0eae7135fb3531653c50cbe966391d171cc493d014a014d9b9e.bin.gz",
+      "wire": {
+        "sha256": "018916efbb46a0eae7135fb3531653c50cbe966391d171cc493d014a014d9b9e",
+        "bytes": 3375,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "d2c74f19cb733e68b18290bb165a14396c17b0207441b78f5f77bb8126dd3643",
+        "bytes": 27936
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-lora3/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "018916efbb46a0eae7135fb3531653c50cbe966391d171cc493d014a014d9b9e",
+            "bytes": 3375,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/d2/d2c74f19cb733e68b18290bb165a14396c17b0207441b78f5f77bb8126dd3643.bin",
+            "sha256": "d2c74f19cb733e68b18290bb165a14396c17b0207441b78f5f77bb8126dd3643",
+            "bytes": 27936
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/03d1dc2b3cfb275ad1226633f351d4e914842e8e4b8766b6ea04f3ef29920bcf.bin.gz",
+      "wire": {
+        "sha256": "03d1dc2b3cfb275ad1226633f351d4e914842e8e4b8766b6ea04f3ef29920bcf",
+        "bytes": 5155,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "8b27000dea5264795980489e381041b04bafbcc27d6828edae8a919cb7402775",
+        "bytes": 43200
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-circle-s3/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "03d1dc2b3cfb275ad1226633f351d4e914842e8e4b8766b6ea04f3ef29920bcf",
+            "bytes": 5155,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/8b/8b27000dea5264795980489e381041b04bafbcc27d6828edae8a919cb7402775.bin",
+            "sha256": "8b27000dea5264795980489e381041b04bafbcc27d6828edae8a919cb7402775",
+            "bytes": 43200
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/040a766b079ed2f0cc1b8431e4c8124ee2242e8af3a3380c6926471f2c5a20d2.bin.gz",
+      "wire": {
+        "sha256": "040a766b079ed2f0cc1b8431e4c8124ee2242e8af3a3380c6926471f2c5a20d2",
+        "bytes": 4758,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "35e236da8847ab827f5c4712c9dfc8bd9678a2c36cf222f172d3c32d0f128ab2",
+        "bytes": 40608
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-camera-s3/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "040a766b079ed2f0cc1b8431e4c8124ee2242e8af3a3380c6926471f2c5a20d2",
+            "bytes": 4758,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/35/35e236da8847ab827f5c4712c9dfc8bd9678a2c36cf222f172d3c32d0f128ab2.bin",
+            "sha256": "35e236da8847ab827f5c4712c9dfc8bd9678a2c36cf222f172d3c32d0f128ab2",
+            "bytes": 40608
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/0b00d19e020369fd4baecf653515f6123b89c7bc28785682f96c4d689a997b72.bin.gz",
+      "wire": {
+        "sha256": "0b00d19e020369fd4baecf653515f6123b89c7bc28785682f96c4d689a997b72",
+        "bytes": 5137,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "485464010b0a7c6fa9200306ef7a14758db782e46648182f7aa3fb31d74cc5e1",
+        "bytes": 43200
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-embed-si4732/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "0b00d19e020369fd4baecf653515f6123b89c7bc28785682f96c4d689a997b72",
+            "bytes": 5137,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/48/485464010b0a7c6fa9200306ef7a14758db782e46648182f7aa3fb31d74cc5e1.bin",
+            "sha256": "485464010b0a7c6fa9200306ef7a14758db782e46648182f7aa3fb31d74cc5e1",
+            "bytes": 43200
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/13ee1f0077dadbe114596add18d6004d5c3a71ceef65e0208fc6081cfe558943.bin.gz",
+      "wire": {
+        "sha256": "13ee1f0077dadbe114596add18d6004d5c3a71ceef65e0208fc6081cfe558943",
+        "bytes": 4781,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "54d2d19a4cb33fce066609f28f6f4a8241cbbeb8062edc3a745f653f36eac120",
+        "bytes": 40608
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-dongle-esp32-s2-1-14-inch-lcd-board/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "13ee1f0077dadbe114596add18d6004d5c3a71ceef65e0208fc6081cfe558943",
+            "bytes": 4781,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/54/54d2d19a4cb33fce066609f28f6f4a8241cbbeb8062edc3a745f653f36eac120.bin",
+            "sha256": "54d2d19a4cb33fce066609f28f6f4a8241cbbeb8062edc3a745f653f36eac120",
+            "bytes": 40608
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/1486d62e2aaf0b1d31647e40d0dd8df5831ef5df532c87d900fc59e8fb13d5ec.bin.gz",
+      "wire": {
+        "sha256": "1486d62e2aaf0b1d31647e40d0dd8df5831ef5df532c87d900fc59e8fb13d5ec",
+        "bytes": 1894,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "b2ec134d7862ce4cf3c0b0a49576cd584f779a605546ef3444c2d0d49f22fcaa",
+        "bytes": 15264
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-esp32-s2/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "1486d62e2aaf0b1d31647e40d0dd8df5831ef5df532c87d900fc59e8fb13d5ec",
+            "bytes": 1894,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/b2/b2ec134d7862ce4cf3c0b0a49576cd584f779a605546ef3444c2d0d49f22fcaa.bin",
+            "sha256": "b2ec134d7862ce4cf3c0b0a49576cd584f779a605546ef3444c2d0d49f22fcaa",
+            "bytes": 15264
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/17185819be79bcfb5c9adfe5047fbccf66e5e02555383fd1fda974208cf56626.bin.gz",
+      "wire": {
+        "sha256": "17185819be79bcfb5c9adfe5047fbccf66e5e02555383fd1fda974208cf56626",
+        "bytes": 6524,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "a2b4b5ba173548c721eb65d3885e567d9b1f4850291fb0c89657d95405b762b3",
+        "bytes": 55872
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-embed-cc1101-plus/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "17185819be79bcfb5c9adfe5047fbccf66e5e02555383fd1fda974208cf56626",
+            "bytes": 6524,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/a2/a2b4b5ba173548c721eb65d3885e567d9b1f4850291fb0c89657d95405b762b3.bin",
+            "sha256": "a2b4b5ba173548c721eb65d3885e567d9b1f4850291fb0c89657d95405b762b3",
+            "bytes": 55872
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/1bf57de48b2acb0be7b2818b6c479bae6672a9829b79e17a5f429919240a1cda.bin.gz",
+      "wire": {
+        "sha256": "1bf57de48b2acb0be7b2818b6c479bae6672a9829b79e17a5f429919240a1cda",
+        "bytes": 1854,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "daa45aefaefc3ac14cb7a2fb92acef0d240d2c26745550b1edf566eed4610481",
+        "bytes": 14976
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t7-v1-3-mini-32-esp32/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "1bf57de48b2acb0be7b2818b6c479bae6672a9829b79e17a5f429919240a1cda",
+            "bytes": 1854,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/da/daa45aefaefc3ac14cb7a2fb92acef0d240d2c26745550b1edf566eed4610481.bin",
+            "sha256": "daa45aefaefc3ac14cb7a2fb92acef0d240d2c26745550b1edf566eed4610481",
+            "bytes": 14976
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/1d90d23c8d3c2029973dfc84f13ac57c1a898ebe2a76fb3285015c2ef1c27050.bin.gz",
+      "wire": {
+        "sha256": "1d90d23c8d3c2029973dfc84f13ac57c1a898ebe2a76fb3285015c2ef1c27050",
+        "bytes": 4744,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "9153c9d65d2a1310fa00991f45c43947c1667631347b1552446742b39648e941",
+        "bytes": 40320
+      },
+      "sources": [
+        {
+          "logicalPath": "_pages-geometry/gzip/1d90d23c8d3c2029973dfc84f13ac57c1a898ebe2a76fb3285015c2ef1c27050.pages.gz",
+          "logicalSource": {
+            "sha256": "1d90d23c8d3c2029973dfc84f13ac57c1a898ebe2a76fb3285015c2ef1c27050",
+            "bytes": 4744,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/91/9153c9d65d2a1310fa00991f45c43947c1667631347b1552446742b39648e941.bin",
+            "sha256": "9153c9d65d2a1310fa00991f45c43947c1667631347b1552446742b39648e941",
+            "bytes": 40320
+          }
+        },
+        {
+          "logicalPath": "_pages-geometry/gzip/1d90d23c8d3c2029973dfc84f13ac57c1a898ebe2a76fb3285015c2ef1c27050.pages.gz",
+          "logicalSource": {
+            "sha256": "1d90d23c8d3c2029973dfc84f13ac57c1a898ebe2a76fb3285015c2ef1c27050",
+            "bytes": 4744,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/91/9153c9d65d2a1310fa00991f45c43947c1667631347b1552446742b39648e941.bin",
+            "sha256": "9153c9d65d2a1310fa00991f45c43947c1667631347b1552446742b39648e941",
+            "bytes": 40320
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/1db23566eb3ae2bbc08ad6fac2846f3702617cd98be6dfed02146fc833f967ed.bin.gz",
+      "wire": {
+        "sha256": "1db23566eb3ae2bbc08ad6fac2846f3702617cd98be6dfed02146fc833f967ed",
+        "bytes": 434,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "d851c2a358bc8cf09a90cd653063933af06aee252a78ef10d45712b6a4f1a141",
+        "bytes": 2592
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-call-v1-4/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "1db23566eb3ae2bbc08ad6fac2846f3702617cd98be6dfed02146fc833f967ed",
+            "bytes": 434,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/d8/d851c2a358bc8cf09a90cd653063933af06aee252a78ef10d45712b6a4f1a141.bin",
+            "sha256": "d851c2a358bc8cf09a90cd653063933af06aee252a78ef10d45712b6a4f1a141",
+            "bytes": 2592
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/1ef44aa680ecb85fbcc9d965f9754d430cb6d8d8d48614a1b6707ba52ea92689.bin.gz",
+      "wire": {
+        "sha256": "1ef44aa680ecb85fbcc9d965f9754d430cb6d8d8d48614a1b6707ba52ea92689",
+        "bytes": 1882,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "27ef65722d44af39360512a3750efd722aecf108bba6ed7c6ec100b39196e6ae",
+        "bytes": 15264
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-energy-s3/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "1ef44aa680ecb85fbcc9d965f9754d430cb6d8d8d48614a1b6707ba52ea92689",
+            "bytes": 1882,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/27/27ef65722d44af39360512a3750efd722aecf108bba6ed7c6ec100b39196e6ae.bin",
+            "sha256": "27ef65722d44af39360512a3750efd722aecf108bba6ed7c6ec100b39196e6ae",
+            "bytes": 15264
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/1f6011b738bf2e9850c10ed801fa2f1b1b3fdea008bc3b570c34df7f18f5cd8a.bin.gz",
+      "wire": {
+        "sha256": "1f6011b738bf2e9850c10ed801fa2f1b1b3fdea008bc3b570c34df7f18f5cd8a",
+        "bytes": 4869,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "a355459aa2ea7de884c512dd08c7d533db1218317b36913b28b22fad7395044e",
+        "bytes": 41184
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-dongle-s3/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "1f6011b738bf2e9850c10ed801fa2f1b1b3fdea008bc3b570c34df7f18f5cd8a",
+            "bytes": 4869,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/a3/a355459aa2ea7de884c512dd08c7d533db1218317b36913b28b22fad7395044e.bin",
+            "sha256": "a355459aa2ea7de884c512dd08c7d533db1218317b36913b28b22fad7395044e",
+            "bytes": 41184
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/223bcc6faad906b78e0b781014796f973add3dd123f5751e8ea6e14484235e2e.bin.gz",
+      "wire": {
+        "sha256": "223bcc6faad906b78e0b781014796f973add3dd123f5751e8ea6e14484235e2e",
+        "bytes": 4783,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "e8a1d2d1df9bdc35e2bce526564813279e461ab48bb1bbeed3c980e095bc6aeb",
+        "bytes": 40896
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-ts-s3-epaper/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "223bcc6faad906b78e0b781014796f973add3dd123f5751e8ea6e14484235e2e",
+            "bytes": 4783,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/e8/e8a1d2d1df9bdc35e2bce526564813279e461ab48bb1bbeed3c980e095bc6aeb.bin",
+            "sha256": "e8a1d2d1df9bdc35e2bce526564813279e461ab48bb1bbeed3c980e095bc6aeb",
+            "bytes": 40896
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/23779d82ba7939d7fc3204c5361cdc1449a87eb56dc42d738686a5cfcf9722c2.bin.gz",
+      "wire": {
+        "sha256": "23779d82ba7939d7fc3204c5361cdc1449a87eb56dc42d738686a5cfcf9722c2",
+        "bytes": 4632,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "6fa5b1e91053de849baadf2b96591e9df3a8507406995c40db5e2893f6c7c3bd",
+        "bytes": 39744
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t5-4-7-inch-e-paper-v2-3/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "23779d82ba7939d7fc3204c5361cdc1449a87eb56dc42d738686a5cfcf9722c2",
+            "bytes": 4632,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/6f/6fa5b1e91053de849baadf2b96591e9df3a8507406995c40db5e2893f6c7c3bd.bin",
+            "sha256": "6fa5b1e91053de849baadf2b96591e9df3a8507406995c40db5e2893f6c7c3bd",
+            "bytes": 39744
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/23aebea91be884022b6dc97de68b3ccde0f5886809e62df995f8cfea7620b2e4.bin.gz",
+      "wire": {
+        "sha256": "23aebea91be884022b6dc97de68b3ccde0f5886809e62df995f8cfea7620b2e4",
+        "bytes": 485,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "729a6801db2129223747877ae517b65b4358f5c5dd509f1a68cf58c9717e1748",
+        "bytes": 2880
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-sim7070g/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "23aebea91be884022b6dc97de68b3ccde0f5886809e62df995f8cfea7620b2e4",
+            "bytes": 485,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/72/729a6801db2129223747877ae517b65b4358f5c5dd509f1a68cf58c9717e1748.bin",
+            "sha256": "729a6801db2129223747877ae517b65b4358f5c5dd509f1a68cf58c9717e1748",
+            "bytes": 2880
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/254b5ac2be2fcec5e5f2457fec7d2051b521a3f1a5db65ac33e258399e499358.bin.gz",
+      "wire": {
+        "sha256": "254b5ac2be2fcec5e5f2457fec7d2051b521a3f1a5db65ac33e258399e499358",
+        "bytes": 4915,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "ea1650470a9596ea519e2d33e66efd3aefd6941e7628a08c2ac7c28a0217f6b7",
+        "bytes": 41472
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-pico/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "254b5ac2be2fcec5e5f2457fec7d2051b521a3f1a5db65ac33e258399e499358",
+            "bytes": 4915,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/ea/ea1650470a9596ea519e2d33e66efd3aefd6941e7628a08c2ac7c28a0217f6b7.bin",
+            "sha256": "ea1650470a9596ea519e2d33e66efd3aefd6941e7628a08c2ac7c28a0217f6b7",
+            "bytes": 41472
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/29af9a24c2c719ef4b9fa844a5a57a927e5ac3c95095fe63b49d024d6b0f3500.bin.gz",
+      "wire": {
+        "sha256": "29af9a24c2c719ef4b9fa844a5a57a927e5ac3c95095fe63b49d024d6b0f3500",
+        "bytes": 403,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "b97c6a745b6339cd8ab1416bf868dba214e49f4bfda645ffa977951c4c360114",
+        "bytes": 2304
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-micro32-s3/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "29af9a24c2c719ef4b9fa844a5a57a927e5ac3c95095fe63b49d024d6b0f3500",
+            "bytes": 403,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/b9/b97c6a745b6339cd8ab1416bf868dba214e49f4bfda645ffa977951c4c360114.bin",
+            "sha256": "b97c6a745b6339cd8ab1416bf868dba214e49f4bfda645ffa977951c4c360114",
+            "bytes": 2304
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/2b0bccca07ecaf3461362e5a09c2b5e8c974f02e0cdff23af5a5831a68acf2a1.bin.gz",
+      "wire": {
+        "sha256": "2b0bccca07ecaf3461362e5a09c2b5e8c974f02e0cdff23af5a5831a68acf2a1",
+        "bytes": 4853,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "dbbd279e6680fb45d9c99b12dc89bd3163243af3db5a26bb80478d3bf11e039f",
+        "bytes": 41184
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t3-s3-meshtastic/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "2b0bccca07ecaf3461362e5a09c2b5e8c974f02e0cdff23af5a5831a68acf2a1",
+            "bytes": 4853,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/db/dbbd279e6680fb45d9c99b12dc89bd3163243af3db5a26bb80478d3bf11e039f.bin",
+            "sha256": "dbbd279e6680fb45d9c99b12dc89bd3163243af3db5a26bb80478d3bf11e039f",
+            "bytes": 41184
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/2bf31cf688981c4045e5bdc99c9303c48efe6df6dcd2edc603e3dbf714ea6459.bin.gz",
+      "wire": {
+        "sha256": "2bf31cf688981c4045e5bdc99c9303c48efe6df6dcd2edc603e3dbf714ea6459",
+        "bytes": 4859,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "635a54fd90d27d00e6c282fae1444c824bebb109d4b085ebfcdb02feb7697cfc",
+        "bytes": 40896
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-journal/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "2bf31cf688981c4045e5bdc99c9303c48efe6df6dcd2edc603e3dbf714ea6459",
+            "bytes": 4859,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/63/635a54fd90d27d00e6c282fae1444c824bebb109d4b085ebfcdb02feb7697cfc.bin",
+            "sha256": "635a54fd90d27d00e6c282fae1444c824bebb109d4b085ebfcdb02feb7697cfc",
+            "bytes": 40896
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/3f30018a916b31451e15d9d2e0bcf65a6f5ae5fd53a83f4730534fd34cd910e1.bin.gz",
+      "wire": {
+        "sha256": "3f30018a916b31451e15d9d2e0bcf65a6f5ae5fd53a83f4730534fd34cd910e1",
+        "bytes": 3283,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "739ad85f3cd0401430a0313637ab6882a288b6242cc73b8bccb2e3e106e1f282",
+        "bytes": 27360
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-esp32-oled-v3-0/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "3f30018a916b31451e15d9d2e0bcf65a6f5ae5fd53a83f4730534fd34cd910e1",
+            "bytes": 3283,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/73/739ad85f3cd0401430a0313637ab6882a288b6242cc73b8bccb2e3e106e1f282.bin",
+            "sha256": "739ad85f3cd0401430a0313637ab6882a288b6242cc73b8bccb2e3e106e1f282",
+            "bytes": 27360
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/3fb17007bf732a972507c6f4dc2510a5a599238b3d63e935cb073569b1453757.bin.gz",
+      "wire": {
+        "sha256": "3fb17007bf732a972507c6f4dc2510a5a599238b3d63e935cb073569b1453757",
+        "bytes": 1791,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "92ec99827029ded0314092cf822e59657c0765ec0969ac59463573e1fbb79002",
+        "bytes": 14688
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-relay-s3/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "3fb17007bf732a972507c6f4dc2510a5a599238b3d63e935cb073569b1453757",
+            "bytes": 1791,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/92/92ec99827029ded0314092cf822e59657c0765ec0969ac59463573e1fbb79002.bin",
+            "sha256": "92ec99827029ded0314092cf822e59657c0765ec0969ac59463573e1fbb79002",
+            "bytes": 14688
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/4cb51fdfcc4e25c6ad1b975551a3daa4f90b899db9905499b692907ddc2ce32c.bin.gz",
+      "wire": {
+        "sha256": "4cb51fdfcc4e25c6ad1b975551a3daa4f90b899db9905499b692907ddc2ce32c",
+        "bytes": 1867,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "77c892693cf73b89414ddd78f53d0654fffef8f68160d9baf483ba0fb2a030e4",
+        "bytes": 15264
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-sim7080-s3/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "4cb51fdfcc4e25c6ad1b975551a3daa4f90b899db9905499b692907ddc2ce32c",
+            "bytes": 1867,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/77/77c892693cf73b89414ddd78f53d0654fffef8f68160d9baf483ba0fb2a030e4.bin",
+            "sha256": "77c892693cf73b89414ddd78f53d0654fffef8f68160d9baf483ba0fb2a030e4",
+            "bytes": 15264
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/4d37a3d0dbe742cd05a7ed0bfdf01c0fd9d94d9cff415e7f04972e7b01c70fc8.bin.gz",
+      "wire": {
+        "sha256": "4d37a3d0dbe742cd05a7ed0bfdf01c0fd9d94d9cff415e7f04972e7b01c70fc8",
+        "bytes": 6202,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "4e7ee049fb4e8e3b0df91bf84681431c6efd8c3ced6c6ebca99a45ecf2cd5f40",
+        "bytes": 53856
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-hmi/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "4d37a3d0dbe742cd05a7ed0bfdf01c0fd9d94d9cff415e7f04972e7b01c70fc8",
+            "bytes": 6202,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/4e/4e7ee049fb4e8e3b0df91bf84681431c6efd8c3ced6c6ebca99a45ecf2cd5f40.bin",
+            "sha256": "4e7ee049fb4e8e3b0df91bf84681431c6efd8c3ced6c6ebca99a45ecf2cd5f40",
+            "bytes": 53856
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/4dd24246777130bebf3dae6c04307d394c6e9779f9360d4a86840dad34020006.bin.gz",
+      "wire": {
+        "sha256": "4dd24246777130bebf3dae6c04307d394c6e9779f9360d4a86840dad34020006",
+        "bytes": 1842,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "adf138657c6abc2db90a7da935e441398facd5e6e1d28716d1121909b7005783",
+        "bytes": 14976
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-vending/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "4dd24246777130bebf3dae6c04307d394c6e9779f9360d4a86840dad34020006",
+            "bytes": 1842,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/ad/adf138657c6abc2db90a7da935e441398facd5e6e1d28716d1121909b7005783.bin",
+            "sha256": "adf138657c6abc2db90a7da935e441398facd5e6e1d28716d1121909b7005783",
+            "bytes": 14976
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/4e658ba6d8f24921efd9c58ffcd6e2799fb312b63b470c5d84b211a4ea94a569.bin.gz",
+      "wire": {
+        "sha256": "4e658ba6d8f24921efd9c58ffcd6e2799fb312b63b470c5d84b211a4ea94a569",
+        "bytes": 6044,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "de337100b5e39e9ae3dfc12849f3c535ba2088252ea4f3bb7ebfe36c5ab84c6f",
+        "bytes": 52704
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-display-keyboard/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "4e658ba6d8f24921efd9c58ffcd6e2799fb312b63b470c5d84b211a4ea94a569",
+            "bytes": 6044,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/de/de337100b5e39e9ae3dfc12849f3c535ba2088252ea4f3bb7ebfe36c5ab84c6f.bin",
+            "sha256": "de337100b5e39e9ae3dfc12849f3c535ba2088252ea4f3bb7ebfe36c5ab84c6f",
+            "bytes": 52704
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/563604d270fdd9fd285689fc67707da4039b6b9e8a5edd8e206cca5072bf1ff3.bin.gz",
+      "wire": {
+        "sha256": "563604d270fdd9fd285689fc67707da4039b6b9e8a5edd8e206cca5072bf1ff3",
+        "bytes": 4814,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "e37e538acdfd7df16cb07cd1604e8d51f0e505280e620a8ce61413b14b3efe3a",
+        "bytes": 40896
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-beam-meshtastic/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "563604d270fdd9fd285689fc67707da4039b6b9e8a5edd8e206cca5072bf1ff3",
+            "bytes": 4814,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/e3/e37e538acdfd7df16cb07cd1604e8d51f0e505280e620a8ce61413b14b3efe3a.bin",
+            "sha256": "e37e538acdfd7df16cb07cd1604e8d51f0e505280e620a8ce61413b14b3efe3a",
+            "bytes": 40896
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/5fb9611cfdb2763f866a3727dbab9aec9d6eebe6e0938d89cc5a35c0f179923c.bin.gz",
+      "wire": {
+        "sha256": "5fb9611cfdb2763f866a3727dbab9aec9d6eebe6e0938d89cc5a35c0f179923c",
+        "bytes": 235,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "20dff02eaebebd3c3f5aaa5f1b793a792c7e0bd664a20d6bdd10a4f8a592f91a",
+        "bytes": 1152
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-watch-keyboard-c3-v1-0/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "5fb9611cfdb2763f866a3727dbab9aec9d6eebe6e0938d89cc5a35c0f179923c",
+            "bytes": 235,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/20/20dff02eaebebd3c3f5aaa5f1b793a792c7e0bd664a20d6bdd10a4f8a592f91a.bin",
+            "sha256": "20dff02eaebebd3c3f5aaa5f1b793a792c7e0bd664a20d6bdd10a4f8a592f91a",
+            "bytes": 1152
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/62fcc2ab7aba4441a2f17de0c8cf911edd0bd76962f927c71f1bd562f21e268b.bin.gz",
+      "wire": {
+        "sha256": "62fcc2ab7aba4441a2f17de0c8cf911edd0bd76962f927c71f1bd562f21e268b",
+        "bytes": 316,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "3b0f4b7ff6e4966a4e08981721695230d798df6a0f4df2dae4c5bb2bab204462",
+        "bytes": 1728
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-relay/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "62fcc2ab7aba4441a2f17de0c8cf911edd0bd76962f927c71f1bd562f21e268b",
+            "bytes": 316,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/3b/3b0f4b7ff6e4966a4e08981721695230d798df6a0f4df2dae4c5bb2bab204462.bin",
+            "sha256": "3b0f4b7ff6e4966a4e08981721695230d798df6a0f4df2dae4c5bb2bab204462",
+            "bytes": 1728
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/683220e95fd430ea844549c2081aee590312377167b4a43836b786935f9fe3ca.bin.gz",
+      "wire": {
+        "sha256": "683220e95fd430ea844549c2081aee590312377167b4a43836b786935f9fe3ca",
+        "bytes": 5038,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "7ee824977623ad9c2af5a0156ab90d6a0e77a24cfde7bf31f68bfe4b677a72a1",
+        "bytes": 42624
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-qt-c6/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "683220e95fd430ea844549c2081aee590312377167b4a43836b786935f9fe3ca",
+            "bytes": 5038,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/7e/7ee824977623ad9c2af5a0156ab90d6a0e77a24cfde7bf31f68bfe4b677a72a1.bin",
+            "sha256": "7ee824977623ad9c2af5a0156ab90d6a0e77a24cfde7bf31f68bfe4b677a72a1",
+            "bytes": 42624
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/6904cb88bdb54ddf0695683e09041855432f08e2e2fd705d13c14cca1b73b03b.bin.gz",
+      "wire": {
+        "sha256": "6904cb88bdb54ddf0695683e09041855432f08e2e2fd705d13c14cca1b73b03b",
+        "bytes": 296,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "e622a62736daa057b9f3a5b4b99705cd292e2edd27a8a951ee356722517ce597",
+        "bytes": 1440
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-01c3/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "6904cb88bdb54ddf0695683e09041855432f08e2e2fd705d13c14cca1b73b03b",
+            "bytes": 296,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/e6/e622a62736daa057b9f3a5b4b99705cd292e2edd27a8a951ee356722517ce597.bin",
+            "sha256": "e622a62736daa057b9f3a5b4b99705cd292e2edd27a8a951ee356722517ce597",
+            "bytes": 1440
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/6bab0e5c93c3d34dfb99be7558ba0269bf8953a9384ec5c7f96d7885fc0ca9bf.bin.gz",
+      "wire": {
+        "sha256": "6bab0e5c93c3d34dfb99be7558ba0269bf8953a9384ec5c7f96d7885fc0ca9bf",
+        "bytes": 4828,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "1a77bd51a788ed3b0e34289ee5f55717b354ca74b322d7648f3f15efaaba659a",
+        "bytes": 40896
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t3-tcxo/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "6bab0e5c93c3d34dfb99be7558ba0269bf8953a9384ec5c7f96d7885fc0ca9bf",
+            "bytes": 4828,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/1a/1a77bd51a788ed3b0e34289ee5f55717b354ca74b322d7648f3f15efaaba659a.bin",
+            "sha256": "1a77bd51a788ed3b0e34289ee5f55717b354ca74b322d7648f3f15efaaba659a",
+            "bytes": 40896
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/6fca8a806faafccba7d2de6ca2e16ffd6b67538d371b84cd6c4d761415c00973.bin.gz",
+      "wire": {
+        "sha256": "6fca8a806faafccba7d2de6ca2e16ffd6b67538d371b84cd6c4d761415c00973",
+        "bytes": 1993,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "8646f18ac30d4387200ac3460fe15b4d6008ffe64cd6e14cfc701b08ff8bb166",
+        "bytes": 16128
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-eth-lite/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "6fca8a806faafccba7d2de6ca2e16ffd6b67538d371b84cd6c4d761415c00973",
+            "bytes": 1993,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/86/8646f18ac30d4387200ac3460fe15b4d6008ffe64cd6e14cfc701b08ff8bb166.bin",
+            "sha256": "8646f18ac30d4387200ac3460fe15b4d6008ffe64cd6e14cfc701b08ff8bb166",
+            "bytes": 16128
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/6fdf5bf528b456094ae8bcde8239fc360549ff550542c84034f70f9affd926a7.bin.gz",
+      "wire": {
+        "sha256": "6fdf5bf528b456094ae8bcde8239fc360549ff550542c84034f70f9affd926a7",
+        "bytes": 1931,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "7b12f6ea947cb6f90d652f78dcf492f120d1b04c9346b912b90932ae43e394b9",
+        "bytes": 15552
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-eth-elite-1/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "6fdf5bf528b456094ae8bcde8239fc360549ff550542c84034f70f9affd926a7",
+            "bytes": 1931,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/7b/7b12f6ea947cb6f90d652f78dcf492f120d1b04c9346b912b90932ae43e394b9.bin",
+            "sha256": "7b12f6ea947cb6f90d652f78dcf492f120d1b04c9346b912b90932ae43e394b9",
+            "bytes": 15552
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/71f26a1c5db5cd52dd875e021970ea5ec68b04c1df5848266222af52cd909638.bin.gz",
+      "wire": {
+        "sha256": "71f26a1c5db5cd52dd875e021970ea5ec68b04c1df5848266222af52cd909638",
+        "bytes": 3227,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "0ef4987f4e01980d879d81e37d00f7ba1510cdb9731d14fc0a9f8db19273144a",
+        "bytes": 27072
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-lora-v1-3/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "71f26a1c5db5cd52dd875e021970ea5ec68b04c1df5848266222af52cd909638",
+            "bytes": 3227,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/0e/0ef4987f4e01980d879d81e37d00f7ba1510cdb9731d14fc0a9f8db19273144a.bin",
+            "sha256": "0ef4987f4e01980d879d81e37d00f7ba1510cdb9731d14fc0a9f8db19273144a",
+            "bytes": 27072
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/74fd6adf3d9466308f750991225b1d09e30d13bba2a02084d5e1a50c4f76352e.bin.gz",
+      "wire": {
+        "sha256": "74fd6adf3d9466308f750991225b1d09e30d13bba2a02084d5e1a50c4f76352e",
+        "bytes": 1758,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "cc2a0b2d60d7bd5a300010b22f048158ed9e09f600d9413094309bfaa599dfb8",
+        "bytes": 14400
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-poe-pro/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "74fd6adf3d9466308f750991225b1d09e30d13bba2a02084d5e1a50c4f76352e",
+            "bytes": 1758,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/cc/cc2a0b2d60d7bd5a300010b22f048158ed9e09f600d9413094309bfaa599dfb8.bin",
+            "sha256": "cc2a0b2d60d7bd5a300010b22f048158ed9e09f600d9413094309bfaa599dfb8",
+            "bytes": 14400
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/7b3f6bfc1387ad195d2ee939cb3418bd0d9f4848532f2cb715820f2517b5f991.bin.gz",
+      "wire": {
+        "sha256": "7b3f6bfc1387ad195d2ee939cb3418bd0d9f4848532f2cb715820f2517b5f991",
+        "bytes": 4788,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "7e93f6bf8d08e1eedc1bf60cd65d4328207ff3542dc2fc7f83240c7ae493b473",
+        "bytes": 40608
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t3-s3-lr1121/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "7b3f6bfc1387ad195d2ee939cb3418bd0d9f4848532f2cb715820f2517b5f991",
+            "bytes": 4788,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/7e/7e93f6bf8d08e1eedc1bf60cd65d4328207ff3542dc2fc7f83240c7ae493b473.bin",
+            "sha256": "7e93f6bf8d08e1eedc1bf60cd65d4328207ff3542dc2fc7f83240c7ae493b473",
+            "bytes": 40608
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/7ef3bd65f51d2b0b55ed96d9731719c2b7fa0df90b301c8fe5d027cbceec2bf7.bin.gz",
+      "wire": {
+        "sha256": "7ef3bd65f51d2b0b55ed96d9731719c2b7fa0df90b301c8fe5d027cbceec2bf7",
+        "bytes": 5083,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "a41d7ae3ca8339d36fdb92df4f3f5904195107fe15272fb0b215fdcfc7f3849c",
+        "bytes": 42624
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-watch-s3-plus/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "7ef3bd65f51d2b0b55ed96d9731719c2b7fa0df90b301c8fe5d027cbceec2bf7",
+            "bytes": 5083,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/a4/a41d7ae3ca8339d36fdb92df4f3f5904195107fe15272fb0b215fdcfc7f3849c.bin",
+            "sha256": "a41d7ae3ca8339d36fdb92df4f3f5904195107fe15272fb0b215fdcfc7f3849c",
+            "bytes": 42624
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/80ac5873646d3c75bf1f2582409efc691a58ee2deeaa678227776b698b5ab636.bin.gz",
+      "wire": {
+        "sha256": "80ac5873646d3c75bf1f2582409efc691a58ee2deeaa678227776b698b5ab636",
+        "bytes": 1762,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "ee7c5b7b14b3dac597868de552fd1db93a5363dbecdc6ab3cb5addd96802e2a8",
+        "bytes": 14400
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-simcam/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "80ac5873646d3c75bf1f2582409efc691a58ee2deeaa678227776b698b5ab636",
+            "bytes": 1762,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/ee/ee7c5b7b14b3dac597868de552fd1db93a5363dbecdc6ab3cb5addd96802e2a8.bin",
+            "sha256": "ee7c5b7b14b3dac597868de552fd1db93a5363dbecdc6ab3cb5addd96802e2a8",
+            "bytes": 14400
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/83bdc6f0e4fb7ae0b05decae428711d56379990f1b929cb546c910b6ade5f0d7.bin.gz",
+      "wire": {
+        "sha256": "83bdc6f0e4fb7ae0b05decae428711d56379990f1b929cb546c910b6ade5f0d7",
+        "bytes": 4751,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "5ae443b6f0fff213207c8aebd4dac3f7d2403231d8c16088327ca31e6b9e3ad4",
+        "bytes": 40320
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t3-s3-v1-3/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "83bdc6f0e4fb7ae0b05decae428711d56379990f1b929cb546c910b6ade5f0d7",
+            "bytes": 4751,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/5a/5ae443b6f0fff213207c8aebd4dac3f7d2403231d8c16088327ca31e6b9e3ad4.bin",
+            "sha256": "5ae443b6f0fff213207c8aebd4dac3f7d2403231d8c16088327ca31e6b9e3ad4",
+            "bytes": 40320
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/850c45099968b92697c941eea98e9984763004926db08fab03c85d352d38cd6f.bin.gz",
+      "wire": {
+        "sha256": "850c45099968b92697c941eea98e9984763004926db08fab03c85d352d38cd6f",
+        "bytes": 4716,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "606b37a558a9018ac19a1ce8c9e170d66c310b12d831d2990b79511566d31fb4",
+        "bytes": 40032
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t5-2-13inch-e-paper/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "850c45099968b92697c941eea98e9984763004926db08fab03c85d352d38cd6f",
+            "bytes": 4716,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/60/606b37a558a9018ac19a1ce8c9e170d66c310b12d831d2990b79511566d31fb4.bin",
+            "sha256": "606b37a558a9018ac19a1ce8c9e170d66c310b12d831d2990b79511566d31fb4",
+            "bytes": 40032
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/88fb5818533015ad2a369f61812ab8766827aad02527d790a9a184d10b02a4ca.bin.gz",
+      "wire": {
+        "sha256": "88fb5818533015ad2a369f61812ab8766827aad02527d790a9a184d10b02a4ca",
+        "bytes": 3380,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "ac26175a75c6ac84e051702d51bf72974550024c751631ff4f11bd41afc0ef32",
+        "bytes": 27936
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-lite-w5500/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "88fb5818533015ad2a369f61812ab8766827aad02527d790a9a184d10b02a4ca",
+            "bytes": 3380,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/ac/ac26175a75c6ac84e051702d51bf72974550024c751631ff4f11bd41afc0ef32.bin",
+            "sha256": "ac26175a75c6ac84e051702d51bf72974550024c751631ff4f11bd41afc0ef32",
+            "bytes": 27936
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/8bb175614b80202e4c435179b4e4b16c477a36402b1b69b18528493f6bb6e03e.bin.gz",
+      "wire": {
+        "sha256": "8bb175614b80202e4c435179b4e4b16c477a36402b1b69b18528493f6bb6e03e",
+        "bytes": 3434,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "8b6d74ad6345e64ec0607b2fee12943e7ef4dc09e35ed2b1df22663ed3d10739",
+        "bytes": 28224
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-tv/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "8bb175614b80202e4c435179b4e4b16c477a36402b1b69b18528493f6bb6e03e",
+            "bytes": 3434,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/8b/8b6d74ad6345e64ec0607b2fee12943e7ef4dc09e35ed2b1df22663ed3d10739.bin",
+            "sha256": "8b6d74ad6345e64ec0607b2fee12943e7ef4dc09e35ed2b1df22663ed3d10739",
+            "bytes": 28224
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/92c99235332c565635f42ad7f7f2850219b7332d1e0749e90115b2e784f8ee15.bin.gz",
+      "wire": {
+        "sha256": "92c99235332c565635f42ad7f7f2850219b7332d1e0749e90115b2e784f8ee15",
+        "bytes": 6067,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "dd7f51307d79cacfbcc0f47e459f78bc72cf398430fd5dd2db2bdc350089b967",
+        "bytes": 52992
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-beam-bpf/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "92c99235332c565635f42ad7f7f2850219b7332d1e0749e90115b2e784f8ee15",
+            "bytes": 6067,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/dd/dd7f51307d79cacfbcc0f47e459f78bc72cf398430fd5dd2db2bdc350089b967.bin",
+            "sha256": "dd7f51307d79cacfbcc0f47e459f78bc72cf398430fd5dd2db2bdc350089b967",
+            "bytes": 52992
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/9405dcad9e4b8c32afc0823d37f88a70de3a31262d29cbd40443e9b999657553.bin.gz",
+      "wire": {
+        "sha256": "9405dcad9e4b8c32afc0823d37f88a70de3a31262d29cbd40443e9b999657553",
+        "bytes": 1919,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "ab80ce7bb323de8f0d12ee939b68816c13297d690a55538d2f1ffafcf90fa9db",
+        "bytes": 15552
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-a7608e-h/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "9405dcad9e4b8c32afc0823d37f88a70de3a31262d29cbd40443e9b999657553",
+            "bytes": 1919,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/ab/ab80ce7bb323de8f0d12ee939b68816c13297d690a55538d2f1ffafcf90fa9db.bin",
+            "sha256": "ab80ce7bb323de8f0d12ee939b68816c13297d690a55538d2f1ffafcf90fa9db",
+            "bytes": 15552
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/950c270ff68bfb1f730bc5cdd7349343b6c6555b6019cac5c8f841a8aa7fb20d.bin.gz",
+      "wire": {
+        "sha256": "950c270ff68bfb1f730bc5cdd7349343b6c6555b6019cac5c8f841a8aa7fb20d",
+        "bytes": 4805,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "172019b6370e3eae67bcf4a3dfef94070514ff7ee64b5ecf883a0e0f97764539",
+        "bytes": 40896
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-beam-softrf/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "950c270ff68bfb1f730bc5cdd7349343b6c6555b6019cac5c8f841a8aa7fb20d",
+            "bytes": 4805,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/17/172019b6370e3eae67bcf4a3dfef94070514ff7ee64b5ecf883a0e0f97764539.bin",
+            "sha256": "172019b6370e3eae67bcf4a3dfef94070514ff7ee64b5ecf883a0e0f97764539",
+            "bytes": 40896
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/a7069db0a730e38ba446a804cd5d0eda7132cec50c2537234c4e75e8566f9cd4.bin.gz",
+      "wire": {
+        "sha256": "a7069db0a730e38ba446a804cd5d0eda7132cec50c2537234c4e75e8566f9cd4",
+        "bytes": 6148,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "2ce525019c84a55c691f2f11c75db8f9021631e25f4381801b29f09d03a508da",
+        "bytes": 53280
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-beam-1w/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "a7069db0a730e38ba446a804cd5d0eda7132cec50c2537234c4e75e8566f9cd4",
+            "bytes": 6148,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/2c/2ce525019c84a55c691f2f11c75db8f9021631e25f4381801b29f09d03a508da.bin",
+            "sha256": "2ce525019c84a55c691f2f11c75db8f9021631e25f4381801b29f09d03a508da",
+            "bytes": 53280
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/adcc8f81ea91d15590ba8f05123a4dbc998443169c0213da5e1c3e10762d5252.bin.gz",
+      "wire": {
+        "sha256": "adcc8f81ea91d15590ba8f05123a4dbc998443169c0213da5e1c3e10762d5252",
+        "bytes": 3443,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "6362970ce90c32fb5f84f8029371ca77289bb67b5b77824a84bb351b58f46f57",
+        "bytes": 28512
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-lora-v1-0-kit/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "adcc8f81ea91d15590ba8f05123a4dbc998443169c0213da5e1c3e10762d5252",
+            "bytes": 3443,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/63/6362970ce90c32fb5f84f8029371ca77289bb67b5b77824a84bb351b58f46f57.bin",
+            "sha256": "6362970ce90c32fb5f84f8029371ca77289bb67b5b77824a84bb351b58f46f57",
+            "bytes": 28512
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/aea04eef7e40fd692833df19524e3c279b5e73176ea0487c4c67caa5f9e8242c.bin.gz",
+      "wire": {
+        "sha256": "aea04eef7e40fd692833df19524e3c279b5e73176ea0487c4c67caa5f9e8242c",
+        "bytes": 490,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "f33d604c95eecf6c2b399bd525143bf889c7b41b6717c6d93c25bcd3707e8d7b",
+        "bytes": 2880
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-sim7600e/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "aea04eef7e40fd692833df19524e3c279b5e73176ea0487c4c67caa5f9e8242c",
+            "bytes": 490,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/f3/f33d604c95eecf6c2b399bd525143bf889c7b41b6717c6d93c25bcd3707e8d7b.bin",
+            "sha256": "f33d604c95eecf6c2b399bd525143bf889c7b41b6717c6d93c25bcd3707e8d7b",
+            "bytes": 2880
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/b16f0434890a7b16b7191909332437922f420bc15443b1bc2ba94c929e6cbb6f.bin.gz",
+      "wire": {
+        "sha256": "b16f0434890a7b16b7191909332437922f420bc15443b1bc2ba94c929e6cbb6f",
+        "bytes": 1721,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "47014088c49b46c5be7ea2c55994680e3a89fe0001b73cd9c51048c05d28291e",
+        "bytes": 14112
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-weigh/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "b16f0434890a7b16b7191909332437922f420bc15443b1bc2ba94c929e6cbb6f",
+            "bytes": 1721,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/47/47014088c49b46c5be7ea2c55994680e3a89fe0001b73cd9c51048c05d28291e.bin",
+            "sha256": "47014088c49b46c5be7ea2c55994680e3a89fe0001b73cd9c51048c05d28291e",
+            "bytes": 14112
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/b540c9b6919e044738e3ff60596a1fc29d4489c66b29ab77d7f52a3777a73ec8.bin.gz",
+      "wire": {
+        "sha256": "b540c9b6919e044738e3ff60596a1fc29d4489c66b29ab77d7f52a3777a73ec8",
+        "bytes": 1880,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "b79b3afc7808dacd2319509c82d001ed65230bf8903b5b4aaf6dc3481e47643b",
+        "bytes": 15264
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-esp32-s2-woor/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "b540c9b6919e044738e3ff60596a1fc29d4489c66b29ab77d7f52a3777a73ec8",
+            "bytes": 1880,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/b7/b79b3afc7808dacd2319509c82d001ed65230bf8903b5b4aaf6dc3481e47643b.bin",
+            "sha256": "b79b3afc7808dacd2319509c82d001ed65230bf8903b5b4aaf6dc3481e47643b",
+            "bytes": 15264
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/b6e110c966003bbc70250386984c1b0200a477387f3320cb1709ac5c0a7cf45f.bin.gz",
+      "wire": {
+        "sha256": "b6e110c966003bbc70250386984c1b0200a477387f3320cb1709ac5c0a7cf45f",
+        "bytes": 1850,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "00745a923c0817fd3ad3c33d33756c228cadf0855f046236bca349cd6cb6b51b",
+        "bytes": 14976
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-can485/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "b6e110c966003bbc70250386984c1b0200a477387f3320cb1709ac5c0a7cf45f",
+            "bytes": 1850,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/00/00745a923c0817fd3ad3c33d33756c228cadf0855f046236bca349cd6cb6b51b.bin",
+            "sha256": "00745a923c0817fd3ad3c33d33756c228cadf0855f046236bca349cd6cb6b51b",
+            "bytes": 14976
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/bef7b688e702de7edfdea3c5f257624b0502d36d3991b50e4e0fcbbfc03cd74f.bin.gz",
+      "wire": {
+        "sha256": "bef7b688e702de7edfdea3c5f257624b0502d36d3991b50e4e0fcbbfc03cd74f",
+        "bytes": 1922,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "934d675dd06f6f92c2825ce741d2c00c98865a206a64d4bbab628b4f973cfcd5",
+        "bytes": 15552
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-zigbee-esp32-c3-tlsr8258/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "bef7b688e702de7edfdea3c5f257624b0502d36d3991b50e4e0fcbbfc03cd74f",
+            "bytes": 1922,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/93/934d675dd06f6f92c2825ce741d2c00c98865a206a64d4bbab628b4f973cfcd5.bin",
+            "sha256": "934d675dd06f6f92c2825ce741d2c00c98865a206a64d4bbab628b4f973cfcd5",
+            "bytes": 15552
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/bf225e302d6317919ba7220b637bc0cf7df4edffad2a16fa9730b5396240c95a.bin.gz",
+      "wire": {
+        "sha256": "bf225e302d6317919ba7220b637bc0cf7df4edffad2a16fa9730b5396240c95a",
+        "bytes": 4824,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "fd2c856dd078502cce392151f20c96bd10a3041fc8865176ff30f654bb792ce2",
+        "bytes": 40896
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t3s3-v1-0/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "bf225e302d6317919ba7220b637bc0cf7df4edffad2a16fa9730b5396240c95a",
+            "bytes": 4824,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/fd/fd2c856dd078502cce392151f20c96bd10a3041fc8865176ff30f654bb792ce2.bin",
+            "sha256": "fd2c856dd078502cce392151f20c96bd10a3041fc8865176ff30f654bb792ce2",
+            "bytes": 40896
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/d82589f1af3cb0f6c2e30c7ab3306381e9070d3531e08ef10fede6a6add425e9.bin.gz",
+      "wire": {
+        "sha256": "d82589f1af3cb0f6c2e30c7ab3306381e9070d3531e08ef10fede6a6add425e9",
+        "bytes": 534,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "b8d860fb98ffad93348640444801f82f6a58ac3e2a95911294b26eb1413f4090",
+        "bytes": 3168
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-radar/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "d82589f1af3cb0f6c2e30c7ab3306381e9070d3531e08ef10fede6a6add425e9",
+            "bytes": 534,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/b8/b8d860fb98ffad93348640444801f82f6a58ac3e2a95911294b26eb1413f4090.bin",
+            "sha256": "b8d860fb98ffad93348640444801f82f6a58ac3e2a95911294b26eb1413f4090",
+            "bytes": 3168
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/dc5d1138fcac6485a48f7b0a361c726cfe130c478aaeab71f5fda689a63dd513.bin.gz",
+      "wire": {
+        "sha256": "dc5d1138fcac6485a48f7b0a361c726cfe130c478aaeab71f5fda689a63dd513",
+        "bytes": 1659,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "742cb2e036956ec987dc638a43c645df8860937be21fbdaca528f2103e9ada89",
+        "bytes": 13824
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-lora-dual/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "dc5d1138fcac6485a48f7b0a361c726cfe130c478aaeab71f5fda689a63dd513",
+            "bytes": 1659,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/74/742cb2e036956ec987dc638a43c645df8860937be21fbdaca528f2103e9ada89.bin",
+            "sha256": "742cb2e036956ec987dc638a43c645df8860937be21fbdaca528f2103e9ada89",
+            "bytes": 13824
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/dca983adc44e81420f91495b1c8010da3b69d9bc4ab73ade06c96fefa2523f90.bin.gz",
+      "wire": {
+        "sha256": "dca983adc44e81420f91495b1c8010da3b69d9bc4ab73ade06c96fefa2523f90",
+        "bytes": 1849,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "010bb78c6cbf7222671b3385af436a647a3818337cb6159ddb948e76f56b5a84",
+        "bytes": 14976
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-fpga/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "dca983adc44e81420f91495b1c8010da3b69d9bc4ab73ade06c96fefa2523f90",
+            "bytes": 1849,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/01/010bb78c6cbf7222671b3385af436a647a3818337cb6159ddb948e76f56b5a84.bin",
+            "sha256": "010bb78c6cbf7222671b3385af436a647a3818337cb6159ddb948e76f56b5a84",
+            "bytes": 14976
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/e687e230eda381cd2f55caaea0b3b0dcc1b33fcec0345c07ca7e4ed083661062.bin.gz",
+      "wire": {
+        "sha256": "e687e230eda381cd2f55caaea0b3b0dcc1b33fcec0345c07ca7e4ed083661062",
+        "bytes": 377,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "a373396204b27b976183404a8977d5f00a03822df8b321d53dfc21b0076fa62a",
+        "bytes": 2016
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-relay-5v-8-channel-relay/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "e687e230eda381cd2f55caaea0b3b0dcc1b33fcec0345c07ca7e4ed083661062",
+            "bytes": 377,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/a3/a373396204b27b976183404a8977d5f00a03822df8b321d53dfc21b0076fa62a.bin",
+            "sha256": "a373396204b27b976183404a8977d5f00a03822df8b321d53dfc21b0076fa62a",
+            "bytes": 2016
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/ecd6012e813786c97b244d51d59d0e645f9b98a146f8c8c902a21ca9c82c70ce.bin.gz",
+      "wire": {
+        "sha256": "ecd6012e813786c97b244d51d59d0e645f9b98a146f8c8c902a21ca9c82c70ce",
+        "bytes": 5380,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "117fa042daf587e30711b2d74c02998675779cb7d64cb36c92cafd83dab2975a",
+        "bytes": 44928
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-rgb/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "ecd6012e813786c97b244d51d59d0e645f9b98a146f8c8c902a21ca9c82c70ce",
+            "bytes": 5380,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/11/117fa042daf587e30711b2d74c02998675779cb7d64cb36c92cafd83dab2975a.bin",
+            "sha256": "117fa042daf587e30711b2d74c02998675779cb7d64cb36c92cafd83dab2975a",
+            "bytes": 44928
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/f30a618e62a03295f97febc8e5c5f0e346fc4c90c66da03621392c5e917abbda.bin.gz",
+      "wire": {
+        "sha256": "f30a618e62a03295f97febc8e5c5f0e346fc4c90c66da03621392c5e917abbda",
+        "bytes": 4813,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "b4a17bd85e94e6cbc1e175060ebcdfe63d57b2c11b665337e83b9c4f18c540bc",
+        "bytes": 40896
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-helium-t-beam/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "f30a618e62a03295f97febc8e5c5f0e346fc4c90c66da03621392c5e917abbda",
+            "bytes": 4813,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/b4/b4a17bd85e94e6cbc1e175060ebcdfe63d57b2c11b665337e83b9c4f18c540bc.bin",
+            "sha256": "b4a17bd85e94e6cbc1e175060ebcdfe63d57b2c11b665337e83b9c4f18c540bc",
+            "bytes": 40896
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/f61f68cef60f60a5d4443b3aeb90c3fdfe04459708c998f6c3cdf53ce300f70d.bin.gz",
+      "wire": {
+        "sha256": "f61f68cef60f60a5d4443b3aeb90c3fdfe04459708c998f6c3cdf53ce300f70d",
+        "bytes": 1751,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "0bdad3801b21ef9e40140d00845dc1edbee14e8bcc5b33cd4d7475cb1392314d",
+        "bytes": 14400
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-lora-c6/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "f61f68cef60f60a5d4443b3aeb90c3fdfe04459708c998f6c3cdf53ce300f70d",
+            "bytes": 1751,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/0b/0bdad3801b21ef9e40140d00845dc1edbee14e8bcc5b33cd4d7475cb1392314d.bin",
+            "sha256": "0bdad3801b21ef9e40140d00845dc1edbee14e8bcc5b33cd4d7475cb1392314d",
+            "bytes": 14400
+          }
+        }
+      ]
+    },
+    {
+      "path": "distribution/v1/geometry/gzip/f7c2437bb8f611669a3a070922b1016c76343f2d88d1d452229f12fdf4c175dc.bin.gz",
+      "wire": {
+        "sha256": "f7c2437bb8f611669a3a070922b1016c76343f2d88d1d452229f12fdf4c175dc",
+        "bytes": 3534,
+        "compression": "gzip"
+      },
+      "decoded": {
+        "sha256": "8c28e9a5bc742bdb5056409018c217bc8819902a44fa3d66505106131729bb02",
+        "bytes": 29088
+      },
+      "sources": [
+        {
+          "logicalPath": "lilygo-t-bao/geometry.bin.pages.gz",
+          "logicalSource": {
+            "sha256": "f7c2437bb8f611669a3a070922b1016c76343f2d88d1d452229f12fdf4c175dc",
+            "bytes": 3534,
+            "compression": "gzip"
+          },
+          "materialSource": {
+            "brand": "lilygo",
+            "commit": "dac6b5250090cab35d62e29cb7b9e8a4a77c636d",
+            "path": "runtime/objects/8c/8c28e9a5bc742bdb5056409018c217bc8819902a44fa3d66505106131729bb02.bin",
+            "sha256": "8c28e9a5bc742bdb5056409018c217bc8819902a44fa3d66505106131729bb02",
+            "bytes": 29088
+          }
+        }
+      ]
+    }
+  ]
+}
