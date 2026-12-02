@@ -2449,8 +2449,8 @@
     },
     {
       "path": "controllers/lilygo-t-display-keyboard/index.json",
-      "sha256": "5550d62ee046f873da90033fce6efb995174c15cdcd206db64d0dddc4f15e3f5",
-      "bytes": 1297
+      "sha256": "432a71e03cbb2604112f18eadc7bbbec358575d3e2e6e895d7f7bf3034a70679",
+      "bytes": 9820
     },
     {
       "path": "controllers/lilygo-t-display-p4/index.json",
@@ -2554,8 +2554,8 @@
     },
     {
       "path": "controllers/lilygo-t-eth-lite/index.json",
-      "sha256": "9d43d401dbffdf426a4e5a4d0e024a8d831893356ea8352c253ec8600d763e6f",
-      "bytes": 1213
+      "sha256": "5519858a47ecae550cb77ef0706b78eae581bb5fa7bf85dd93156da22b7334c9",
+      "bytes": 3141
     },
     {
       "path": "controllers/lilygo-t-fpga/index.json",
@@ -2916,6 +2916,11 @@
       "path": "shared/source-archives-round08-seven-role.json",
       "sha256": "31e441bd0dd42926964cf856e23878b11186df1c20744eaafc7ded0b97f408fc",
       "bytes": 34050
+    },
+    {
+      "path": "shared/source-archives-round09-nine-role.json",
+      "sha256": "e0ae8715bb5754a4702a51fb5d42e767ef1db75ec1867b308ee7a22db96ec785",
+      "bytes": 82029
     }
   ]
 }

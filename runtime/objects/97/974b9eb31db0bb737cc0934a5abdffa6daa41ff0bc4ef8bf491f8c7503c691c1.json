@@ -1,0 +1,75 @@
+{
+  "productId": "lilygo-t-display-keyboard",
+  "modelSha256": "6d944efe7ce14191eb88405ef194a323113e605b133c0513ca81221e5295dcb7",
+  "geometrySha256": "396bd988e585e7b33bc599389d1aec7c31f9ea870660a9834ad0b688c1fe7883",
+  "storedGeometrySha256": "d7161582b3ff3b6ba36756dee54dba1d53384bc65f4da0c0a42620f293866818",
+  "storedGeometryBytes": 4465898,
+  "expandedGeometryBytes": 23086728,
+  "binaryCompression": "gzip",
+  "mode": "sameSKU-photo-rebuilt-keyboard-case-and-visible-parts-plus-conditional-Classic-reference",
+  "partCount": 102,
+  "triangleCount": 320649,
+  "geometryBoundsMm": [
+    [
+      -29.75,
+      -55.0,
+      -14.0
+    ],
+    [
+      29.75,
+      55.54999923706055,
+      16.200000762939453
+    ]
+  ],
+  "finiteCoordinates": true,
+  "finiteBounds": true,
+  "partByteRangesCoverBinaryExactly": true,
+  "maxStoredNormalLengthError": 5.960464477539063e-08,
+  "exportPassed": true,
+  "runtimeValidation": false,
+  "historicalChecks": [
+    {
+      "sha256": "e20bfac01436714f124a46d1f12d543675e15be15610ccb07ea37664d96c10d4",
+      "record": {
+        "productId": "lilygo-t-display-keyboard",
+        "modelSha256": "5ad2429b7cd04d89ef83ce55ed22946de0f63e17bbc2ff9e071cc5a72a93ab55",
+        "geometrySha256": "de337100b5e39e9ae3dfc12849f3c535ba2088252ea4f3bb7ebfe36c5ab84c6f",
+        "storedGeometrySha256": "de337100b5e39e9ae3dfc12849f3c535ba2088252ea4f3bb7ebfe36c5ab84c6f",
+        "storedGeometryBytes": 52704,
+        "expandedGeometryBytes": 52704,
+        "binaryCompression": "none",
+        "mode": "photo-derived",
+        "partCount": 4,
+        "triangleCount": 732,
+        "maxFloat32ExportErrorMm": 1.8205216889555231e-06,
+        "geometryBoundsMm": [
+          [
+            -15.753646850585938,
+            -40.0,
+            -1.9371150732040405
+          ],
+          [
+            50.95512390136719,
+            30.0,
+            1.9371150732040405
+          ]
+        ],
+        "exportPassed": true,
+        "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
+        "runtimeValidation": false
+      },
+      "scope": "Exact original coarse model check retained as history; not precision evidence for current native model."
+    }
+  ],
+  "currentCheckScope": "Current immutable26 bytes/ranges/bounds/finite values independently recomputed. No inherited original export precision or physical/optical/mating/production/firmware certification.",
+  "physicalValidation": "Not implied by byte/range/finite checks. Same-SKU photo-rebuilt case/screen/visible keyboard with conditional frozen Classic reference. Hidden stack/AA/current production unknown; 62 source-open native pair Boolean failures, 2 original BAT contact positives and84 separate new surface-projection exclusions retained.",
+  "bindingEvidence": {
+    "beforeMainCommit": "e6977a60a28c5e2273d4c8bd27ea0b618b6bb609",
+    "beforeLilygoGitlink": "0a49cf8cae2b0ff5e5bf704a51493b2f88f5addc",
+    "stage26TarSha256": "3392ce1f88d53b5a30ff5b8f4065d59e6ea3fdeacedf32049635d3cd90108673",
+    "stage26PlanSha256": "28d57107f03d00e5ef7dc6b7a7cc933f6e2f8f9441452f6fc7d1ee31f85906d8",
+    "factorySha256": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036",
+    "checkedAt": "2026-12-02T12:45:42.603686Z",
+    "beforeModelSha256": "5ad2429b7cd04d89ef83ce55ed22946de0f63e17bbc2ff9e071cc5a72a93ab55"
+  }
+}

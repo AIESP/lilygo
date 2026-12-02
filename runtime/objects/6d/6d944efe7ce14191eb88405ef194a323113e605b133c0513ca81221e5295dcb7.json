@@ -1,0 +1,6649 @@
+{
+  "id": "lilygo-t-display-keyboard",
+  "dimensions": {
+    "width": 59.5,
+    "height": 110.55000305175781,
+    "depth": 30.200000762939453,
+    "basis": "Actual finite envelope, OEM nominal59.5x110x28 describes case body, visible caps protrude2.2/0.55 beyond body front and reset.55 beyond top; hidden wall/stack estimates remain uncalibrated."
+  },
+  "presentation": {
+    "screen": {
+      "sizeMm": [
+        14.2,
+        25.24
+      ],
+      "positionMm": [
+        -4.5,
+        40,
+        11.715
+      ],
+      "rotation": [
+        0,
+        0,
+        1.5707963267948966
+      ],
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Keyboard case real aperture,1.14in135:240nominalAA inference. Actual current-module AA/die/optical stack unknown; not a white-promotional-content fit.",
+      "notes": "AA size/centre±.5mm and screen depth±1.5 estimate. Reject blind Classic simplified box reuse; actual same-SKU case and live display fitted visibly."
+    },
+    "bodySizeMm": [
+      59.5,
+      110.55000305175781,
+      30.200000762939453
+    ],
+    "inspectionGroups": [
+      {
+        "id": "classic-module",
+        "parts": [
+          "classic-pcb-main",
+          "classic-battery-native-mount-1",
+          "classic-battery-native-mount-2",
+          "classic-battery-native-housing",
+          "classic-components-0",
+          "classic-components-1",
+          "classic-soic8-native-body",
+          "classic-soic8-native-leads",
+          "classic-components-2",
+          "classic-components-3",
+          "classic-soc-native-observed-body",
+          "classic-battery-native-pin-1",
+          "classic-battery-native-pin-2",
+          "classic-sod123-native-body",
+          "classic-sod123-native-leads",
+          "classic-usb-native-internal-703",
+          "classic-usb-native-internal-717",
+          "classic-usb-native-shell",
+          "classic-components-8",
+          "classic-button-695-base",
+          "classic-button-695-metal-frame",
+          "classic-button-695-round-actuator",
+          "classic-button-694-base",
+          "classic-button-694-metal-frame",
+          "classic-button-694-round-actuator",
+          "classic-reset-observed-housing",
+          "classic-reset-observed-actuator",
+          "classic-observed-metal-can-base",
+          "classic-observed-metal-can-cover",
+          "classic-usb-uart-observed-qfn-body",
+          "classic-usb-uart-observed-qfn-terminals",
+          "classic-button-695-estimated-bearing",
+          "classic-button-694-estimated-bearing",
+          "classic-reset-estimated-bearing",
+          "classic-gpio-pad-row-low-x-12p",
+          "classic-gpio-pad-row-high-x-12p",
+          "keyboard-lcd-estimated-bearing",
+          "keyboard-lcd-observed-backing",
+          "keyboard-lcd-black-border",
+          "keyboard-lcd-observed-cover",
+          "installed-header-0-0",
+          "installed-header-0-1",
+          "installed-header-0-2",
+          "installed-header-0-3",
+          "installed-header-0-4",
+          "installed-header-0-5",
+          "installed-header-0-6",
+          "installed-header-0-7",
+          "installed-header-0-8",
+          "installed-header-0-9",
+          "installed-header-0-10",
+          "installed-header-0-11",
+          "installed-header-1-0",
+          "installed-header-1-1",
+          "installed-header-1-2",
+          "installed-header-1-3",
+          "installed-header-1-4",
+          "installed-header-1-5",
+          "installed-header-1-6",
+          "installed-header-1-7",
+          "installed-header-1-8",
+          "installed-header-1-9",
+          "installed-header-1-10",
+          "installed-header-1-11",
+          "live-display"
+        ],
+        "offsetMm": [
+          -40,
+          0,
+          10
+        ],
+        "sourceIds": [
+          "lilygo-t-display-keyboard-official-photo-0",
+          "lilygo-t-display-keyboard-official-photo-2",
+          "keyboard-stage26-detail-full"
+        ],
+        "notes": "Rigid observation only, estimated hidden assembly and contact stacks remain unknown; not a certified service/disassembly path."
+      },
+      {
+        "id": "keyboard-expander",
+        "parts": [
+          "keyboard-expander-source-outline",
+          "keyboard-48p-observed-front-annuli",
+          "keyboard-48p-observed-back-annuli",
+          "installed-female-12p-0",
+          "installed-female-12p-1",
+          "numeric-keypad-observed-front-panel",
+          "numeric-keypad-estimated-backing",
+          "numeric-cap-1",
+          "numeric-cap-2",
+          "numeric-cap-3",
+          "numeric-cap-4",
+          "numeric-cap-5",
+          "numeric-cap-6",
+          "numeric-cap-7",
+          "numeric-cap-8",
+          "numeric-cap-9",
+          "numeric-cap-10",
+          "numeric-cap-11",
+          "numeric-cap-12",
+          "keypad-source-fastener-bearing-0",
+          "keypad-source-screw-head-0",
+          "keypad-source-fastener-bearing-1",
+          "keypad-source-screw-head-1",
+          "keypad-source-fastener-bearing-2",
+          "keypad-source-screw-head-2",
+          "keypad-source-fastener-bearing-3",
+          "keypad-source-screw-head-3",
+          "keyboard-tf-observed-metal-shell",
+          "keyboard-tf-observed-dark-base",
+          "keypad-observed-green-tail",
+          "keypad-nine-source-solder-sites"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -10
+        ],
+        "sourceIds": [
+          "lilygo-t-display-keyboard-official-photo-0",
+          "lilygo-t-display-keyboard-official-photo-2",
+          "keyboard-stage26-detail-full"
+        ],
+        "notes": "Rigid observation only, estimated hidden assembly and contact stacks remain unknown; not a certified service/disassembly path."
+      },
+      {
+        "id": "front-case",
+        "parts": [
+          "case-front-observed-openings",
+          "reset-observed-top-case-cap",
+          "boot-case-round-cap",
+          "user-case-round-cap"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          48
+        ],
+        "sourceIds": [
+          "lilygo-t-display-keyboard-official-photo-0",
+          "lilygo-t-display-keyboard-official-photo-2",
+          "keyboard-stage26-detail-full"
+        ],
+        "notes": "Rigid observation only, estimated hidden assembly and contact stacks remain unknown; not a certified service/disassembly path."
+      },
+      {
+        "id": "back-cover",
+        "parts": [
+          "case-back-cover",
+          "rear-source-screw-0",
+          "rear-source-screw-1"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -26
+        ],
+        "sourceIds": [
+          "lilygo-t-display-keyboard-official-photo-0",
+          "lilygo-t-display-keyboard-official-photo-2",
+          "keyboard-stage26-detail-full"
+        ],
+        "notes": "Rigid observation only, estimated hidden assembly and contact stacks remain unknown; not a certified service/disassembly path."
+      }
+    ]
+  },
+  "derivedParts": [],
+  "referencePhotos": [
+    {
+      "sourceId": "lilygo-t-display-keyboard-official-photo-0",
+      "file": "reference-0.jpg",
+      "view": "official gallery view 0",
+      "notes": "Original manufacturer image; no generated imagery."
+    },
+    {
+      "sourceId": "lilygo-t-display-keyboard-official-photo-1",
+      "file": "reference-1.jpg",
+      "view": "official gallery view 1",
+      "notes": "Original manufacturer image; no generated imagery."
+    },
+    {
+      "sourceId": "lilygo-t-display-keyboard-official-photo-2",
+      "file": "reference-2.jpg",
+      "view": "official gallery view 2",
+      "notes": "Original manufacturer image; no generated imagery."
+    }
+  ],
+  "provenance": {
+    "kind": "sameSKU-photo-rebuilt-keyboard-case-and-visible-parts-plus-conditional-Classic-reference",
+    "sources": [
+      {
+        "url": "https://wiki.lilygo.cc/products/t-display-series/t-display-keyboard/",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-display-series/t-display-keyboard/",
+        "sha256": "7ecfc4726fcd72be26bee857bac44303a37ddb39c1c04793981d90f76931eb20",
+        "bytes": 239612,
+        "mediaType": "text/html; charset=utf-8",
+        "fetchedAt": "2026-12-02T05:04:18.072307Z",
+        "id": "keyboard-stage26-official-wiki",
+        "kind": "manufacturer-document",
+        "title": "official-wiki",
+        "status": "fetched",
+        "archiveName": "official-wiki--index.html"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_8.jpg?v=1683885529",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_8.jpg?v=1683885529",
+        "sha256": "f70555d3f085979e1263029e278b9fcc419fc8eb152e1eaf5054f9c5ed09d11a",
+        "bytes": 69919,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-11-22T06:59:01Z",
+        "id": "lilygo-t-display-keyboard-official-photo-0",
+        "kind": "manufacturer-photo",
+        "title": "lilygo t display keyboard official photo 0",
+        "identityScope": "Original fetched identity, restored byteexact from fixed preflight.",
+        "status": "fetched",
+        "archiveName": "lilygo-t-display-keyboard-official-photo-0.jpg"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K136-lilygo_2.jpg?v=1683885530",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K136-lilygo_2.jpg?v=1683885530",
+        "sha256": "1c2b526e82179e32cdfedf3fe7d158482baa2d352cb0f96d16a5f51eeacfa35a",
+        "bytes": 37414,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-11-22T06:59:01Z",
+        "id": "lilygo-t-display-keyboard-official-photo-1",
+        "kind": "manufacturer-photo",
+        "title": "lilygo t display keyboard official photo 1",
+        "identityScope": "Original fetched identity, restored byteexact from fixed preflight.",
+        "status": "fetched",
+        "archiveName": "lilygo-t-display-keyboard-official-photo-1.jpg"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K136-lilygo_4.jpg?v=1683885530",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K136-lilygo_4.jpg?v=1683885530",
+        "sha256": "de24a524d7da9d032e06c30c8d96d905ea0e06bd172bc603a2502cfb30992d15",
+        "bytes": 60933,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-11-22T06:59:01Z",
+        "id": "lilygo-t-display-keyboard-official-photo-2",
+        "kind": "manufacturer-photo",
+        "title": "lilygo t display keyboard official photo 2",
+        "identityScope": "Original fetched identity, restored byteexact from fixed preflight.",
+        "status": "fetched",
+        "archiveName": "lilygo-t-display-keyboard-official-photo-2.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/README.MD",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/README.MD",
+        "sha256": "29fd27a03fa4e9f8fd80900552a41d8238d670e6b34cc53ac5f78a5deb01e491",
+        "bytes": 3183,
+        "mediaType": "text/plain; charset=utf-8",
+        "fetchedAt": "2026-11-22T08:15:33Z",
+        "id": "classic-ttgo-t-display-01e6d9ffed05",
+        "kind": "manufacturer-source",
+        "title": "TTGO-T-Display/README.MD",
+        "identityScope": "Original fetched identity, restored byteexact from fixed preflight.",
+        "status": "fetched",
+        "archiveName": "classic-ttgo-t-display-01e6d9ffed05.raw"
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-display-series/t-display-keyboard/index/image/t-display-keyboard-1.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-display-series/t-display-keyboard/index/image/t-display-keyboard-1.jpg",
+        "sha256": "5aaac858d205c4cef85bf2b087d314e87c0553feaec5938aaa0d169a5ad7c76e",
+        "bytes": 152491,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-02T05:05:48.913949Z",
+        "id": "keyboard-stage26-wiki-image-0",
+        "kind": "manufacturer-document",
+        "title": "wiki-image-0",
+        "status": "fetched",
+        "archiveName": "t-display-keyboard-1.jpg"
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-display-series/t-display-keyboard/index/image/t-display-keyboard-2.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-display-series/t-display-keyboard/index/image/t-display-keyboard-2.jpg",
+        "sha256": "3479981efa9d81b14027458950ff0fe58fd49f579566b9977cbfd6c5c1d7a4ed",
+        "bytes": 138848,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-02T05:05:48.956199Z",
+        "id": "keyboard-stage26-wiki-image-1",
+        "kind": "manufacturer-document",
+        "title": "wiki-image-1",
+        "status": "fetched",
+        "archiveName": "t-display-keyboard-2.jpg"
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-display-series/t-display-keyboard/index/image/t-display-keyboard-3.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-display-series/t-display-keyboard/index/image/t-display-keyboard-3.jpg",
+        "sha256": "9e7a1cf0903079e78e6f7569116233b58f837fb35bfa1df5a5ac5d1fba863b99",
+        "bytes": 131321,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-02T05:05:48.856584Z",
+        "id": "keyboard-stage26-wiki-image-2",
+        "kind": "manufacturer-document",
+        "title": "wiki-image-2",
+        "status": "fetched",
+        "archiveName": "t-display-keyboard-3.jpg"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_2_600x600.jpg?v=1683885860",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_2_600x600.jpg?v=1683885860",
+        "sha256": "ffd1bee1570e07c506c00aa383d9c168ecca49850e527b3932b500ed14c396d9",
+        "bytes": 30914,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-02T05:08:13.777892Z",
+        "id": "keyboard-stage26-keyboard-size",
+        "kind": "manufacturer-document",
+        "title": "keyboard-size",
+        "status": "fetched",
+        "archiveName": "keyboard-size.jpg"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_5_600x600.jpg?v=1683885902",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_5_600x600.jpg?v=1683885902",
+        "sha256": "ff5048c15d22ec416ffaa515acaff6d9f50bbcd424d3251d0db29d54b9028f46",
+        "bytes": 49551,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-02T05:08:13.916650Z",
+        "id": "keyboard-stage26-keyboard-pinmap",
+        "kind": "manufacturer-document",
+        "title": "keyboard-pinmap",
+        "status": "fetched",
+        "archiveName": "keyboard-pinmap.jpg"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_10_600x600.jpg?v=1683885922",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_10_600x600.jpg?v=1683885922",
+        "sha256": "d6ec77b45be231d2c2b07fd8a4b6c9289764cb00638a24a49f1cc15a0ca54d0e",
+        "bytes": 28477,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-02T05:08:13.739062Z",
+        "id": "keyboard-stage26-keyboard-detail",
+        "kind": "manufacturer-document",
+        "title": "keyboard-detail",
+        "status": "fetched",
+        "archiveName": "keyboard-detail.jpg"
+      },
+      {
+        "id": "keyboard-stage26-pinmap-full",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_5.jpg?v=1683885902",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_5.jpg?v=1683885902",
+        "status": "fetched",
+        "archiveName": "keyboard-pinmap-full.jpg",
+        "sha256": "b57c5e57a0b6b6b400acfbd393b7b20d5c1e1b93be4f47ce6c8280284724629d",
+        "bytes": 217141,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-02T11:49:49.523093Z",
+        "kind": "manufacturer-photo",
+        "title": "pinmap-full"
+      },
+      {
+        "id": "keyboard-stage26-detail-full",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_10.jpg?v=1683885922",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_10.jpg?v=1683885922",
+        "status": "fetched",
+        "archiveName": "keyboard-detail-full.jpg",
+        "sha256": "14b42fcf900a45319d9bf65749d8109ec6ef722bc36a85e21b1b8569e68e799e",
+        "bytes": 63922,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-02T11:49:50.322699Z",
+        "kind": "manufacturer-photo",
+        "title": "detail-full"
+      },
+      {
+        "id": "keyboard-stage26-size-full",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_2.jpg?v=1683885860",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_2.jpg?v=1683885860",
+        "status": "fetched",
+        "archiveName": "keyboard-size-full.jpg",
+        "sha256": "118aff047f7b6f50b7dd43004d143ce659d414d5fa9dd50829ad7118e6b95dd5",
+        "bytes": 69230,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-02T11:49:50.880768Z",
+        "kind": "manufacturer-photo",
+        "title": "size-full"
+      },
+      {
+        "id": "keyboard-stage26-classic-small-stl",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/3d_file/prt0003_23.stl",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/3d_file/prt0003_23.stl",
+        "status": "fetched",
+        "archiveName": "classic-prt0003_23.stl",
+        "sha256": "e7ea345036760db4909def3028cf8cff9fc259bed66681f1fcc572540c55d79f",
+        "bytes": 15484,
+        "mediaType": "application/octet-stream",
+        "fetchedAt": "2026-12-02T11:49:51.583771Z",
+        "kind": "manufacturer-cad",
+        "title": "classic-small-stl"
+      },
+      {
+        "id": "keyboard-stage26-classic-large-stl",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/3d_file/prt0005_14(2).stl",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/3d_file/prt0005_14(2).stl",
+        "status": "fetched",
+        "archiveName": "classic-prt0005_14.stl",
+        "sha256": "0c30f063d92a3129a13dda68fcd598b9e25d030ba49bf9c717add9718dc7342e",
+        "bytes": 95384,
+        "mediaType": "application/octet-stream",
+        "fetchedAt": "2026-12-02T11:49:51.969959Z",
+        "kind": "manufacturer-cad",
+        "title": "classic-large-stl"
+      },
+      {
+        "id": "source-fc9e0a64f860",
+        "path": "3d_file/T-Display.step",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/3d_file/T-Display.step",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/3d_file/T-Display.step",
+        "status": "fetched",
+        "fetchedAt": "2026-10-28T04:23:22.705224Z",
+        "mediaType": "text/plain",
+        "bytes": 13287160,
+        "sha256": "b9bd7ee06d32b3eeb841754cf1a1af987f69bad53bff365851a17e6381242264",
+        "repository": "https://github.com/Xinyuan-LilyGO/TTGO-T-Display",
+        "commit": "6f89cddcde7152b84f7afc1831b6a1dee1fc3206",
+        "kind": "manufacturer-cad",
+        "archiveName": "T-Display.step",
+        "retainedFrom": "existing exact manufacturer download retained in pinned material asset; acquisition timestamp not replaced by copy time",
+        "title": "source-fc9e0a64f860",
+        "scope": "Classic reference only; not manufacturer Keyboard assembly or guaranteed kit current production."
+      },
+      {
+        "id": "source-c693279643b8",
+        "path": "LICENSE",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/LICENSE",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/LICENSE",
+        "status": "fetched",
+        "fetchedAt": "2026-10-28T04:23:21.709670Z",
+        "mediaType": "text/plain",
+        "bytes": 1071,
+        "sha256": "a3cf9a727a86cc7167e449116d845c51d57e51fcd980b7dc342d1d4f0519809a",
+        "repository": "https://github.com/Xinyuan-LilyGO/TTGO-T-Display",
+        "commit": "6f89cddcde7152b84f7afc1831b6a1dee1fc3206",
+        "kind": "license",
+        "archiveName": "LICENSE",
+        "retainedFrom": "existing exact manufacturer download retained in pinned material asset; acquisition timestamp not replaced by copy time",
+        "title": "source-c693279643b8",
+        "scope": "Classic reference only; not manufacturer Keyboard assembly or guaranteed kit current production."
+      },
+      {
+        "id": "photo-e226f120ec34",
+        "url": "https://wiki.lilygo.cc/products/t-display-series/t-display/index/image/t-display-1.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-display-series/t-display/index/image/t-display-1.jpg",
+        "status": "fetched",
+        "fetchedAt": "2026-10-28T04:24:22.226452Z",
+        "mediaType": "image/jpeg",
+        "bytes": 353492,
+        "sha256": "52dcfa237ee3c376afec48c10ef55af4c55b1e72e986dc729d54489bd5ce41b1",
+        "kind": "product-photo",
+        "archiveName": "reference-t-display-1.jpg",
+        "retainedFrom": "existing exact manufacturer download retained in pinned material asset; acquisition timestamp not replaced by copy time",
+        "title": "photo-e226f120ec34",
+        "scope": "Classic reference only; not manufacturer Keyboard assembly or guaranteed kit current production."
+      },
+      {
+        "id": "photo-1a54bf9cf244",
+        "url": "https://wiki.lilygo.cc/products/t-display-series/t-display/index/image/t-display-info.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-display-series/t-display/index/image/t-display-info.jpg",
+        "status": "fetched",
+        "fetchedAt": "2026-10-28T04:24:22.492626Z",
+        "mediaType": "image/jpeg",
+        "bytes": 392648,
+        "sha256": "1373840d24fac0986ceeb8771f43901e214856eadb6d95415f85f7b8e8bf9c6e",
+        "kind": "product-photo",
+        "archiveName": "reference-t-display-info.jpg",
+        "retainedFrom": "existing exact manufacturer download retained in pinned material asset; acquisition timestamp not replaced by copy time",
+        "title": "photo-1a54bf9cf244",
+        "scope": "Classic reference only; not manufacturer Keyboard assembly or guaranteed kit current production."
+      },
+      {
+        "id": "ttgo-display-current-wiki",
+        "title": "Official T-Display product documentation",
+        "url": "https://wiki.lilygo.cc/products/t-display-series/t-display/",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-display-series/t-display/",
+        "archiveName": "official-wiki.html",
+        "status": "fetched",
+        "fetchedAt": "2026-12-01T21:25:15.826302Z",
+        "sha256": "f040b469fbc94e4a4b95d97a344255637ebc874c79f2724db93930168b0847d9",
+        "bytes": 239600,
+        "mediaType": "text/html; charset=utf-8",
+        "kind": "manufacturer-document",
+        "scope": "Classic reference only; not manufacturer Keyboard assembly or guaranteed kit current production."
+      },
+      {
+        "id": "ttgo-display-pinmap",
+        "url": "https://wiki.lilygo.cc/products/t-display-series/t-display/index/image/t-display-pinout.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-display-series/t-display/index/image/t-display-pinout.jpg",
+        "archiveName": "official-pinmap.jpg",
+        "status": "fetched",
+        "fetchedAt": "2026-12-01T21:27:02.312623Z",
+        "sha256": "fdea840f194a9a6c98bd39c25070b37c0c541a522f6b5f20a5eb6dd86336a142",
+        "bytes": 1923350,
+        "mediaType": "image/jpeg",
+        "kind": "manufacturer-document",
+        "title": "ttgo-display-pinmap",
+        "scope": "Classic reference only; not manufacturer Keyboard assembly or guaranteed kit current production."
+      },
+      {
+        "id": "ttgo-display-store",
+        "url": "https://lilygo.cc/products/t-display.js",
+        "resolvedUrl": "https://lilygo.cc/products/t-display.js",
+        "archiveName": "official-store.json",
+        "status": "fetched",
+        "fetchedAt": "2026-12-01T21:27:02.002520Z",
+        "sha256": "3bb84c2d5dfc8e7581f408cf605196175af568a1276ff27614c36d745d3fdb36",
+        "bytes": 20037,
+        "mediaType": "text/javascript; charset=utf-8",
+        "kind": "manufacturer-document",
+        "title": "ttgo-display-store",
+        "scope": "Classic reference only; not manufacturer Keyboard assembly or guaranteed kit current production."
+      },
+      {
+        "id": "ttgo-display-schematic-fixed",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/schematic/ESP32-TFT%286-26%29.pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/schematic/ESP32-TFT%286-26%29.pdf",
+        "archiveName": "fixed-schematic.pdf",
+        "status": "fetched",
+        "fetchedAt": "2026-12-01T21:27:02.251774Z",
+        "sha256": "aea09366b9e23c498d127363b73dc8211cd1cff9031b7482dbe521cb8b807121",
+        "bytes": 384845,
+        "mediaType": "application/octet-stream",
+        "kind": "manufacturer-document",
+        "title": "ttgo-display-schematic-fixed",
+        "scope": "Classic reference only; not manufacturer Keyboard assembly or guaranteed kit current production."
+      },
+      {
+        "id": "ttgo-display-readme-fixed",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/README.MD",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/README.MD",
+        "archiveName": "fixed-README.MD",
+        "status": "fetched",
+        "fetchedAt": "2026-12-01T21:27:02.079118Z",
+        "sha256": "29fd27a03fa4e9f8fd80900552a41d8238d670e6b34cc53ac5f78a5deb01e491",
+        "bytes": 3183,
+        "mediaType": "text/plain; charset=utf-8",
+        "kind": "manufacturer-document",
+        "title": "ttgo-display-readme-fixed",
+        "scope": "Classic reference only; not manufacturer Keyboard assembly or guaranteed kit current production."
+      },
+      {
+        "id": "ttgo-display-store-description-0",
+        "title": "Exact product manufacturer store image",
+        "url": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/T-display_1024x1024.jpg?v=1656915404",
+        "resolvedUrl": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/T-display_1024x1024.jpg?v=1656915404",
+        "archiveName": "store-description-0.jpg",
+        "status": "fetched",
+        "fetchedAt": "2026-12-01T21:30:35.630369Z",
+        "sha256": "637d6dce8f2194a0fb3469c554899355e6957b360d3c1736bb4253a7152c1ae3",
+        "bytes": 77802,
+        "mediaType": "image/jpeg",
+        "kind": "manufacturer-document",
+        "scope": "Classic reference only; not manufacturer Keyboard assembly or guaranteed kit current production."
+      },
+      {
+        "id": "ttgo-display-store-description-1",
+        "title": "Exact product manufacturer store image",
+        "url": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/T-display-size_1024x1024.jpg?v=1656915292",
+        "resolvedUrl": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/T-display-size_1024x1024.jpg?v=1656915292",
+        "archiveName": "store-description-1.jpg",
+        "status": "fetched",
+        "fetchedAt": "2026-12-01T21:30:35.251288Z",
+        "sha256": "4562b024e201a1369f1f156b9bcd71cb546694d91c64a59898f5b903bb1a00f3",
+        "bytes": 75613,
+        "mediaType": "image/jpeg",
+        "kind": "manufacturer-document",
+        "scope": "Classic reference only; not manufacturer Keyboard assembly or guaranteed kit current production."
+      },
+      {
+        "id": "ttgo-display-store-description-2",
+        "title": "Exact product manufacturer store image",
+        "url": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/T-display-pin-diagram_1024x1024.jpg?v=1656915470",
+        "resolvedUrl": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/T-display-pin-diagram_1024x1024.jpg?v=1656915470",
+        "archiveName": "store-description-2.jpg",
+        "status": "fetched",
+        "fetchedAt": "2026-12-01T21:30:35.516637Z",
+        "sha256": "3a1de7d106832c3d107f63655db7d6a3b3409d78658638f0f642d158cf49648c",
+        "bytes": 105775,
+        "mediaType": "image/jpeg",
+        "kind": "manufacturer-document",
+        "scope": "Classic reference only; not manufacturer Keyboard assembly or guaranteed kit current production."
+      },
+      {
+        "id": "ttgo-display-store-description-3",
+        "title": "Exact product manufacturer store image",
+        "url": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/shipping-list_1024x1024.png?v=1656915066",
+        "resolvedUrl": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/shipping-list_1024x1024.png?v=1656915066",
+        "archiveName": "store-description-3.png",
+        "status": "fetched",
+        "fetchedAt": "2026-12-01T21:30:35.789982Z",
+        "sha256": "176d4e70dfd02102dd3e4e559205ce4021c51ec2e8ea4bc60e40fbe9aafb36dd",
+        "bytes": 157923,
+        "mediaType": "image/png",
+        "kind": "manufacturer-document",
+        "scope": "Classic reference only; not manufacturer Keyboard assembly or guaranteed kit current production."
+      },
+      {
+        "id": "ttgo-display-store-gallery-1",
+        "title": "Exact product manufacturer store image",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K163-T-DISPLAY-LILYGO.jpg?v=1700812284",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K163-T-DISPLAY-LILYGO.jpg?v=1700812284",
+        "archiveName": "store-gallery-1.jpg",
+        "status": "fetched",
+        "fetchedAt": "2026-12-01T21:30:35.300889Z",
+        "sha256": "abcea8e828d89898fcb5e3d715ba0c74eca6596db9540307e02a079c6531b853",
+        "bytes": 26897,
+        "mediaType": "image/jpeg",
+        "kind": "manufacturer-document",
+        "scope": "Classic reference only; not manufacturer Keyboard assembly or guaranteed kit current production."
+      },
+      {
+        "id": "ttgo-display-store-gallery-0",
+        "title": "Manufacturer product gallery image",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISPLAY_5_cd0e2152-00a0-4403-a557-f96f6ba0d1e4.jpg?v=1700812284",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISPLAY_5_cd0e2152-00a0-4403-a557-f96f6ba0d1e4.jpg?v=1700812284",
+        "archiveName": "store-gallery-0.jpg",
+        "status": "fetched",
+        "fetchedAt": "2026-12-01T22:15:55.092047Z",
+        "bytes": 110590,
+        "sha256": "c606360820de110c4e2775cb4c486846516607a50498f2ffedc860d19cd447f8",
+        "mediaType": "image/jpeg",
+        "kind": "manufacturer-document",
+        "scope": "Classic reference only; not manufacturer Keyboard assembly or guaranteed kit current production."
+      },
+      {
+        "id": "ttgo-display-store-gallery-2",
+        "title": "Manufacturer product gallery image",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISPLAY_4_7412d565-6195-48cd-a0ca-92ea944b928b.jpg?v=1700812284",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISPLAY_4_7412d565-6195-48cd-a0ca-92ea944b928b.jpg?v=1700812284",
+        "archiveName": "store-gallery-2.jpg",
+        "status": "fetched",
+        "fetchedAt": "2026-12-01T22:15:55.523087Z",
+        "bytes": 55581,
+        "sha256": "0fb912d89ec9ccd0ef9e5a9e03114053b801adf21692353e79d86ce9a51efde5",
+        "mediaType": "image/jpeg",
+        "kind": "manufacturer-document",
+        "scope": "Classic reference only; not manufacturer Keyboard assembly or guaranteed kit current production."
+      },
+      {
+        "id": "ttgo-display-uart-package-reference",
+        "title": "WCH original CH9102F mechanical datasheet, official hardware vendor mirror",
+        "url": "https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/datasheet/Embedded/stamp%20isp/CH9102F.pdf",
+        "resolvedUrl": "https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/datasheet/Embedded/stamp%20isp/CH9102F.pdf",
+        "archiveName": "ch9102f-package-reference.pdf",
+        "status": "fetched",
+        "fetchedAt": "2026-12-01T22:19:31.678422Z",
+        "sha256": "f90947416da0a7ae060245b365bbb0664932d1d5d50d9072f8c72de731e1038d",
+        "bytes": 188115,
+        "mediaType": "application/pdf",
+        "notes": "Original WCH-authored component datasheet hosted by M5Stack. Use QFN24 mechanical dimensions corroborated by currentLILYGOCH9102store/photos; actual selected production revision/internal circuit not certified.",
+        "kind": "manufacturer-document",
+        "scope": "Classic reference only; not manufacturer Keyboard assembly or guaranteed kit current production."
+      }
+    ],
+    "classicReference": "Project-derived stage21 modeldd8b/geometry88c1, explicit part-level reference. Underlying manufacturer CAD alone is not the Keyboard assembly; actual kit module die/backside/current production unknown."
+  },
+  "limitations": [
+    "官方整机外壳110×59.5×28，12数字键；Wiki QWERTY文案冲突。键帽凸出另计，壳壁/隐藏承托/屏层厚度均估算。",
+    "Classic21仅条件参考；同SKU屏窗与简化CAD屏盒不能盲重合，本派生重建真实窗和屏幕承载。原21所有资产与负例原封保留，不声称整机厂家CAD。",
+    "实际模块当前版次/内部电路/芯片/屏AA图/光学层/制造插合未知。两已有GPIO键保留，12键仅物理外观、未实现矩阵传输，不扩充固件能力。",
+    "扩展PCB四排共48孔，外侧24已安装母座，内侧24裸孔；尾部9物理焊位，七内位可见走线，外二功能未知。隐藏针长/螺柱和母座厚度估算，不认证pin1。"
+  ],
+  "reviewViews": {
+    "front": {
+      "position": [
+        0,
+        0,
+        200
+      ],
+      "span": 117.11730145867098
+    },
+    "back": {
+      "position": [
+        0,
+        0,
+        -200
+      ],
+      "span": 117.11730145867098
+    },
+    "side": {
+      "position": [
+        200,
+        0,
+        0
+      ],
+      "span": 117.11730145867098
+    }
+  },
+  "schemaVersion": "1",
+  "unit": "mm",
+  "strideFloats": 6,
+  "binary": "geometry.bin.gz",
+  "parts": [
+    {
+      "name": "classic-pcb-main",
+      "color": "#202522",
+      "role": "pcb",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0",
+        "ttgo-display-pinmap",
+        "ttgo-display-store-gallery-0"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "sourceFile": "T-Display.step",
+      "sourceComponents": [
+        0,
+        1,
+        2
+      ],
+      "byteOffset": 0,
+      "vertexCount": 23400,
+      "boundsMm": [
+        [
+          -26.142499923706055,
+          27.40400505065918,
+          6.3125
+        ],
+        [
+          25.342498779296875,
+          52.596004486083984,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "classic-battery-native-mount-1",
+      "color": "#b6bdb9",
+      "role": "metal",
+      "material": {
+        "roughness": 0.6,
+        "metalness": 0.55,
+        "opacity": 1
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0",
+        "ttgo-display-pinmap"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "sourceFile": "T-Display.step",
+      "sourceComponents": [
+        536
+      ],
+      "byteOffset": 561600,
+      "vertexCount": 1842,
+      "boundsMm": [
+        [
+          15.19306468963623,
+          42.897804260253906,
+          4.3125
+        ],
+        [
+          17.993064880371094,
+          44.597801208496094,
+          6.3125
+        ]
+      ]
+    },
+    {
+      "name": "classic-battery-native-mount-2",
+      "color": "#b6bdb9",
+      "role": "metal",
+      "material": {
+        "roughness": 0.6,
+        "metalness": 0.55,
+        "opacity": 1
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0",
+        "ttgo-display-pinmap"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "sourceFile": "T-Display.step",
+      "sourceComponents": [
+        537
+      ],
+      "byteOffset": 605808,
+      "vertexCount": 1842,
+      "boundsMm": [
+        [
+          15.193063735961914,
+          36.94780349731445,
+          4.3125
+        ],
+        [
+          17.99306297302246,
+          38.647804260253906,
+          6.3125
+        ]
+      ]
+    },
+    {
+      "name": "classic-battery-native-housing",
+      "color": "#e1dfce",
+      "role": "connector",
+      "material": {
+        "roughness": 0.6,
+        "metalness": 0,
+        "opacity": 1
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0",
+        "ttgo-display-pinmap"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "sourceFile": "T-Display.step",
+      "sourceComponents": [
+        538
+      ],
+      "byteOffset": 650016,
+      "vertexCount": 6456,
+      "boundsMm": [
+        [
+          14.79306411743164,
+          38.647804260253906,
+          2.9124996662139893
+        ],
+        [
+          18.993064880371094,
+          42.897804260253906,
+          6.3125
+        ]
+      ]
+    },
+    {
+      "name": "classic-components-0",
+      "color": "#6f7470",
+      "role": "component",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "sourceFile": "T-Display.step",
+      "sourceComponents": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        13,
+        14,
+        15,
+        16,
+        411,
+        412,
+        413,
+        429,
+        430,
+        431,
+        432,
+        433,
+        434,
+        435,
+        436,
+        437,
+        438,
+        439,
+        440,
+        441,
+        442,
+        443,
+        444,
+        445,
+        446,
+        447,
+        448,
+        449,
+        450,
+        451,
+        452,
+        453,
+        454,
+        455,
+        456,
+        457,
+        458,
+        459,
+        460,
+        461,
+        462,
+        463,
+        464,
+        465,
+        466,
+        467,
+        468,
+        469,
+        470,
+        471,
+        472,
+        473,
+        474,
+        475,
+        476,
+        477,
+        478,
+        479,
+        480,
+        481,
+        482,
+        483,
+        484,
+        485,
+        486,
+        487,
+        488,
+        489,
+        490,
+        491,
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500,
+        501,
+        502,
+        503,
+        504,
+        505,
+        506,
+        507,
+        508,
+        509,
+        510,
+        511,
+        512,
+        513,
+        514,
+        515,
+        516,
+        517,
+        518,
+        519,
+        522,
+        523,
+        524,
+        525,
+        526,
+        527,
+        528,
+        529,
+        530,
+        531,
+        532,
+        533,
+        534,
+        535,
+        549,
+        550,
+        551,
+        552,
+        553,
+        554,
+        555,
+        556,
+        557,
+        558,
+        559,
+        560,
+        561,
+        562,
+        563,
+        564,
+        565,
+        566,
+        567,
+        568,
+        569,
+        570,
+        571,
+        572,
+        593,
+        594,
+        595,
+        596,
+        597,
+        598,
+        599,
+        600,
+        601,
+        602,
+        603,
+        604,
+        605,
+        606,
+        607,
+        608,
+        609,
+        610,
+        611,
+        612,
+        613,
+        614,
+        615,
+        616,
+        617,
+        618,
+        619,
+        620,
+        623,
+        624,
+        625,
+        626,
+        630,
+        631,
+        632,
+        633,
+        634,
+        635,
+        636,
+        637,
+        640,
+        641,
+        642,
+        643,
+        644,
+        645,
+        646,
+        647,
+        648,
+        649,
+        650,
+        651,
+        653,
+        654,
+        655,
+        656,
+        657,
+        658,
+        659,
+        660,
+        661,
+        662,
+        663,
+        664,
+        666,
+        667,
+        668,
+        669,
+        670,
+        671,
+        672,
+        673,
+        674,
+        675,
+        676,
+        677,
+        679,
+        680,
+        681,
+        682,
+        683,
+        684,
+        685,
+        686,
+        687,
+        688,
+        689,
+        690,
+        691,
+        692,
+        696,
+        697,
+        698,
+        699
+      ],
+      "byteOffset": 804960,
+      "vertexCount": 297012,
+      "boundsMm": [
+        [
+          -19.580900192260742,
+          27.768569946289062,
+          5.112500190734863
+        ],
+        [
+          24.825298309326172,
+          52.02289962768555,
+          8.532500267028809
+        ]
+      ]
+    },
+    {
+      "name": "classic-components-1",
+      "color": "#bfbfbf",
+      "role": "component",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "sourceFile": "T-Display.step",
+      "sourceComponents": [
+        11,
+        410
+      ],
+      "byteOffset": 7933248,
+      "vertexCount": 20772,
+      "boundsMm": [
+        [
+          -5.947606086730957,
+          45.540401458740234,
+          5.212500095367432
+        ],
+        [
+          1.1517002582550049,
+          48.59326171875,
+          6.3125
+        ]
+      ]
+    },
+    {
+      "name": "classic-soic8-native-body",
+      "color": "#252b23",
+      "role": "component",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "sourceFile": "T-Display.step",
+      "sourceComponents": [
+        19
+      ],
+      "byteOffset": 8431776,
+      "vertexCount": 780,
+      "boundsMm": [
+        [
+          -0.9344603419303894,
+          29.746837615966797,
+          4.012500762939453
+        ],
+        [
+          4.020026206970215,
+          34.67132568359375,
+          6.0425004959106445
+        ]
+      ]
+    },
+    {
+      "name": "classic-soic8-native-leads",
+      "color": "#b3bcb4",
+      "role": "component",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "sourceFile": "T-Display.step",
+      "sourceComponents": [
+        19
+      ],
+      "byteOffset": 8450496,
+      "vertexCount": 6408,
+      "boundsMm": [
+        [
+          -2.6534945964813232,
+          29.519081115722656,
+          4.012500762939453
+        ],
+        [
+          5.739060401916504,
+          34.89908218383789,
+          6.332281589508057
+        ]
+      ]
+    },
+    {
+      "name": "classic-components-2",
+      "color": "#c0c0c0",
+      "role": "component",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "sourceFile": "T-Display.step",
+      "sourceComponents": [
+        12,
+        17,
+        18,
+        404,
+        405,
+        406,
+        407,
+        408,
+        414,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423,
+        424,
+        425,
+        426,
+        427,
+        539,
+        540,
+        541,
+        542,
+        543,
+        544,
+        545,
+        546,
+        547,
+        548,
+        573,
+        574,
+        575,
+        576,
+        577,
+        579,
+        580,
+        581,
+        621,
+        622,
+        627,
+        628,
+        629,
+        638,
+        639,
+        693,
+        700,
+        701
+      ],
+      "byteOffset": 8604288,
+      "vertexCount": 259380,
+      "boundsMm": [
+        [
+          -18.89949607849121,
+          28.375598907470703,
+          5.310500144958496
+        ],
+        [
+          24.732900619506836,
+          51.25439453125,
+          7.634500026702881
+        ]
+      ]
+    },
+    {
+      "name": "classic-components-3",
+      "color": "#404040",
+      "role": "component",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "sourceFile": "T-Display.step",
+      "sourceComponents": [
+        409,
+        578
+      ],
+      "byteOffset": 14829408,
+      "vertexCount": 25188,
+      "boundsMm": [
+        [
+          9.255144119262695,
+          38.22617721557617,
+          5.225724220275879
+        ],
+        [
+          21.833206176757812,
+          50.557151794433594,
+          6.325544357299805
+        ]
+      ]
+    },
+    {
+      "name": "classic-soc-native-observed-body",
+      "color": "#222820",
+      "role": "component",
+      "material": {
+        "roughness": 0.6,
+        "metalness": 0,
+        "opacity": 1
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0",
+        "ttgo-display-pinmap"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "sourceFile": "T-Display.step",
+      "sourceComponents": [
+        428
+      ],
+      "byteOffset": 15433920,
+      "vertexCount": 52878,
+      "boundsMm": [
+        [
+          -13.55766487121582,
+          36.59052276611328,
+          5.492499828338623
+        ],
+        [
+          -7.537665367126465,
+          42.61052322387695,
+          6.3125
+        ]
+      ]
+    },
+    {
+      "name": "classic-battery-native-pin-1",
+      "color": "#bac0b8",
+      "role": "metal",
+      "material": {
+        "roughness": 0.6,
+        "metalness": 0.55,
+        "opacity": 1
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0",
+        "ttgo-display-pinmap"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "sourceFile": "T-Display.step",
+      "sourceComponents": [
+        520
+      ],
+      "byteOffset": 16702992,
+      "vertexCount": 876,
+      "boundsMm": [
+        [
+          15.783063888549805,
+          41.23780059814453,
+          4.587500095367432
+        ],
+        [
+          19.983064651489258,
+          41.55780029296875,
+          6.3125
+        ]
+      ]
+    },
+    {
+      "name": "classic-battery-native-pin-2",
+      "color": "#bac0b8",
+      "role": "metal",
+      "material": {
+        "roughness": 0.6,
+        "metalness": 0.55,
+        "opacity": 1
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0",
+        "ttgo-display-pinmap"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "sourceFile": "T-Display.step",
+      "sourceComponents": [
+        521
+      ],
+      "byteOffset": 16724016,
+      "vertexCount": 876,
+      "boundsMm": [
+        [
+          15.783063888549805,
+          39.98780059814453,
+          4.587500095367432
+        ],
+        [
+          19.983064651489258,
+          40.30780029296875,
+          6.3125
+        ]
+      ]
+    },
+    {
+      "name": "classic-sod123-native-body",
+      "color": "#252b23",
+      "role": "component",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "sourceFile": "T-Display.step",
+      "sourceComponents": [
+        678
+      ],
+      "byteOffset": 16745040,
+      "vertexCount": 6552,
+      "boundsMm": [
+        [
+          13.49980354309082,
+          37.38060760498047,
+          7.382499694824219
+        ],
+        [
+          14.934762001037598,
+          39.91556167602539,
+          8.552499771118164
+        ]
+      ]
+    },
+    {
+      "name": "classic-sod123-native-leads",
+      "color": "#b3bcb4",
+      "role": "component",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "sourceFile": "T-Display.step",
+      "sourceComponents": [
+        678
+      ],
+      "byteOffset": 16902288,
+      "vertexCount": 1656,
+      "boundsMm": [
+        [
+          13.417283058166504,
+          36.7980842590332,
+          7.332499980926514
+        ],
+        [
+          15.017282485961914,
+          40.498085021972656,
+          8.552499771118164
+        ]
+      ]
+    },
+    {
+      "name": "classic-usb-native-internal-703",
+      "color": "#282e29",
+      "role": "connector",
+      "material": {
+        "roughness": 0.6,
+        "metalness": 0,
+        "opacity": 1
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0",
+        "ttgo-display-pinmap"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "sourceFile": "T-Display.step",
+      "sourceComponents": [
+        703
+      ],
+      "byteOffset": 16942032,
+      "vertexCount": 30168,
+      "boundsMm": [
+        [
+          19.119577407836914,
+          35.617835998535156,
+          6.6974945068359375
+        ],
+        [
+          26.41957664489746,
+          44.49783706665039,
+          10.267494201660156
+        ]
+      ]
+    },
+    {
+      "name": "classic-usb-native-internal-717",
+      "color": "#282e29",
+      "role": "connector",
+      "material": {
+        "roughness": 0.6,
+        "metalness": 0,
+        "opacity": 1
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0",
+        "ttgo-display-pinmap"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "sourceFile": "T-Display.step",
+      "sourceComponents": [
+        717
+      ],
+      "byteOffset": 17666064,
+      "vertexCount": 14616,
+      "boundsMm": [
+        [
+          19.369577407836914,
+          35.617835998535156,
+          7.4474945068359375
+        ],
+        [
+          26.319576263427734,
+          44.49783706665039,
+          10.267494201660156
+        ]
+      ]
+    },
+    {
+      "name": "classic-usb-native-shell",
+      "color": "#b9c0ba",
+      "role": "connector",
+      "material": {
+        "roughness": 0.6,
+        "metalness": 0.55,
+        "opacity": 1
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0",
+        "ttgo-display-pinmap"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "sourceFile": "T-Display.step",
+      "sourceComponents": [
+        721
+      ],
+      "byteOffset": 18016848,
+      "vertexCount": 25635,
+      "boundsMm": [
+        [
+          19.399578094482422,
+          35.58783721923828,
+          6.237494468688965
+        ],
+        [
+          26.6995792388916,
+          44.527835845947266,
+          10.587494850158691
+        ]
+      ]
+    },
+    {
+      "name": "classic-components-8",
+      "color": "#aeb3b5",
+      "role": "component",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "sourceFile": "T-Display.step",
+      "sourceComponents": [
+        704,
+        705,
+        706,
+        707,
+        708,
+        709,
+        710,
+        711,
+        712,
+        713,
+        714,
+        715,
+        716,
+        720,
+        724
+      ],
+      "byteOffset": 18632088,
+      "vertexCount": 5790,
+      "boundsMm": [
+        [
+          20.332969665527344,
+          35.88783645629883,
+          7.727494239807129
+        ],
+        [
+          25.619577407836914,
+          44.328834533691406,
+          10.587440490722656
+        ]
+      ]
+    },
+    {
+      "name": "classic-button-695-base",
+      "color": "#222a24",
+      "role": "component",
+      "material": {
+        "roughness": 0.75,
+        "metalness": 0,
+        "opacity": 1
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "byteOffset": 18771048,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          20.059301376342773,
+          30.228002548217773,
+          7.332499027252197
+        ],
+        [
+          24.047101974487305,
+          32.996604919433594,
+          8.032499313354492
+        ]
+      ]
+    },
+    {
+      "name": "classic-button-695-metal-frame",
+      "color": "#b5bcb5",
+      "role": "component",
+      "material": {
+        "roughness": 0.75,
+        "metalness": 0.6,
+        "opacity": 1
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "byteOffset": 18771912,
+      "vertexCount": 1584,
+      "boundsMm": [
+        [
+          20.05929946899414,
+          30.22800064086914,
+          8.032499313354492
+        ],
+        [
+          24.047100067138672,
+          32.99660110473633,
+          8.382498741149902
+        ]
+      ]
+    },
+    {
+      "name": "classic-button-695-round-actuator",
+      "color": "#e0dfbf",
+      "role": "button",
+      "material": {
+        "roughness": 0.75,
+        "metalness": 0,
+        "opacity": 1
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "byteOffset": 18809928,
+      "vertexCount": 768,
+      "boundsMm": [
+        [
+          21.103200912475586,
+          30.662303924560547,
+          8.032499313354492
+        ],
+        [
+          23.003202438354492,
+          32.56230163574219,
+          9.36449909210205
+        ]
+      ]
+    },
+    {
+      "name": "classic-button-694-base",
+      "color": "#222a24",
+      "role": "component",
+      "material": {
+        "roughness": 0.75,
+        "metalness": 0,
+        "opacity": 1
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "byteOffset": 18828360,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          19.90690040588379,
+          46.71260070800781,
+          7.332499027252197
+        ],
+        [
+          23.89470100402832,
+          49.481201171875,
+          8.032499313354492
+        ]
+      ]
+    },
+    {
+      "name": "classic-button-694-metal-frame",
+      "color": "#b5bcb5",
+      "role": "component",
+      "material": {
+        "roughness": 0.75,
+        "metalness": 0.6,
+        "opacity": 1
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "byteOffset": 18829224,
+      "vertexCount": 1584,
+      "boundsMm": [
+        [
+          19.90690040588379,
+          46.71260070800781,
+          8.032499313354492
+        ],
+        [
+          23.89470100402832,
+          49.481201171875,
+          8.382498741149902
+        ]
+      ]
+    },
+    {
+      "name": "classic-button-694-round-actuator",
+      "color": "#e0dfbf",
+      "role": "button",
+      "material": {
+        "roughness": 0.75,
+        "metalness": 0,
+        "opacity": 1
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "byteOffset": 18867240,
+      "vertexCount": 768,
+      "boundsMm": [
+        [
+          20.9507999420166,
+          47.14690017700195,
+          8.032499313354492
+        ],
+        [
+          22.850801467895508,
+          49.046897888183594,
+          9.36449909210205
+        ]
+      ]
+    },
+    {
+      "name": "classic-reset-observed-housing",
+      "color": "#bac0b7",
+      "role": "component",
+      "material": {
+        "roughness": 0.75,
+        "metalness": 0,
+        "opacity": 1
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "byteOffset": 18885672,
+      "vertexCount": 84,
+      "boundsMm": [
+        [
+          11.169300079345703,
+          49.78599548339844,
+          7.332499027252197
+        ],
+        [
+          15.766698837280273,
+          52.12279510498047,
+          9.36449909210205
+        ]
+      ]
+    },
+    {
+      "name": "classic-reset-observed-actuator",
+      "color": "#343a34",
+      "role": "component",
+      "material": {
+        "roughness": 0.75,
+        "metalness": 0,
+        "opacity": 1
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "byteOffset": 18887688,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          12.717999458312988,
+          51.42279815673828,
+          7.998498916625977
+        ],
+        [
+          14.217999458312988,
+          53.62279510498047,
+          8.698498725891113
+        ]
+      ]
+    },
+    {
+      "name": "classic-observed-metal-can-base",
+      "color": "#333a32",
+      "role": "component",
+      "material": {
+        "roughness": 0.75,
+        "metalness": 0,
+        "opacity": 1
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "byteOffset": 18888552,
+      "vertexCount": 804,
+      "boundsMm": [
+        [
+          -20.37649917602539,
+          31.88629913330078,
+          6.212500095367432
+        ],
+        [
+          -17.076499938964844,
+          34.38629913330078,
+          6.3125
+        ]
+      ]
+    },
+    {
+      "name": "classic-observed-metal-can-cover",
+      "color": "#b7bdb6",
+      "role": "component",
+      "material": {
+        "roughness": 0.75,
+        "metalness": 0.65,
+        "opacity": 1
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "byteOffset": 18907848,
+      "vertexCount": 804,
+      "boundsMm": [
+        [
+          -20.37649917602539,
+          31.88629913330078,
+          5.502499103546143
+        ],
+        [
+          -17.076499938964844,
+          34.38629913330078,
+          6.212500095367432
+        ]
+      ]
+    },
+    {
+      "name": "classic-usb-uart-observed-qfn-body",
+      "color": "#20261f",
+      "role": "component",
+      "material": {
+        "roughness": 0.75,
+        "metalness": 0,
+        "opacity": 1
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-gallery-0",
+        "ttgo-display-store",
+        "ttgo-display-uart-package-reference"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "byteOffset": 18927144,
+      "vertexCount": 1188,
+      "boundsMm": [
+        [
+          18.675569534301758,
+          29.574277877807617,
+          5.512499809265137
+        ],
+        [
+          22.675569534301758,
+          33.57427978515625,
+          6.292500019073486
+        ]
+      ]
+    },
+    {
+      "name": "classic-usb-uart-observed-qfn-terminals",
+      "color": "#b7beb7",
+      "role": "component",
+      "material": {
+        "roughness": 0.75,
+        "metalness": 0.6,
+        "opacity": 1
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-gallery-0",
+        "ttgo-display-store",
+        "ttgo-display-uart-package-reference"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "byteOffset": 18955656,
+      "vertexCount": 864,
+      "boundsMm": [
+        [
+          18.57556915283203,
+          29.47427749633789,
+          6.212500095367432
+        ],
+        [
+          22.775569915771484,
+          33.674278259277344,
+          6.3125
+        ]
+      ]
+    },
+    {
+      "name": "classic-button-695-estimated-bearing",
+      "color": "#292e25",
+      "role": "component",
+      "material": {
+        "roughness": 0.75,
+        "metalness": 0,
+        "opacity": 1
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "byteOffset": 18976392,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          20.069299697875977,
+          30.237998962402344,
+          7.322660446166992
+        ],
+        [
+          24.037099838256836,
+          32.98659896850586,
+          7.332499027252197
+        ]
+      ]
+    },
+    {
+      "name": "classic-button-694-estimated-bearing",
+      "color": "#292e25",
+      "role": "component",
+      "material": {
+        "roughness": 0.75,
+        "metalness": 0,
+        "opacity": 1
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "byteOffset": 18977256,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          19.916900634765625,
+          46.722599029541016,
+          7.322660446166992
+        ],
+        [
+          23.884700775146484,
+          49.47119903564453,
+          7.332499027252197
+        ]
+      ]
+    },
+    {
+      "name": "classic-reset-estimated-bearing",
+      "color": "#292e25",
+      "role": "component",
+      "material": {
+        "roughness": 0.75,
+        "metalness": 0,
+        "opacity": 1
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "byteOffset": 18978120,
+      "vertexCount": 3084,
+      "boundsMm": [
+        [
+          11.179300308227539,
+          49.795997619628906,
+          7.322660446166992
+        ],
+        [
+          15.75670051574707,
+          52.11280059814453,
+          7.332499027252197
+        ]
+      ]
+    },
+    {
+      "name": "classic-gpio-pad-row-low-x-12p",
+      "color": "#bca76b",
+      "role": "connector",
+      "material": {
+        "metalness": 0.55,
+        "roughness": 0.65,
+        "opacity": 1,
+        "polygonOffset": {
+          "factor": -1,
+          "units": -2
+        }
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0",
+        "ttgo-display-pinmap",
+        "ttgo-display-readme-fixed",
+        "ttgo-display-store-gallery-2"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "byteOffset": 19052136,
+      "vertexCount": 18432,
+      "boundsMm": [
+        [
+          -19.5010986328125,
+          50.535404205322266,
+          6.3125
+        ],
+        [
+          10.038899421691895,
+          52.13540267944336,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "classic-gpio-pad-row-high-x-12p",
+      "color": "#bca76b",
+      "role": "connector",
+      "material": {
+        "metalness": 0.55,
+        "roughness": 0.65,
+        "opacity": 1,
+        "polygonOffset": {
+          "factor": -1,
+          "units": -2
+        }
+      },
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0",
+        "ttgo-display-pinmap",
+        "ttgo-display-readme-fixed",
+        "ttgo-display-store-gallery-2"
+      ],
+      "basis": "Project-derived stage21 Classic-board conditional reference, properRz180 and translation only. Exact Keyboard module die/current production and unseen backside variant remain unconfirmed; this is not whole-Keyboard manufacturer CAD.",
+      "byteOffset": 19494504,
+      "vertexCount": 18432,
+      "boundsMm": [
+        [
+          -19.5010986328125,
+          27.624605178833008,
+          6.3125
+        ],
+        [
+          10.038899421691895,
+          29.224605560302734,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "case-front-observed-openings",
+      "color": "#292b2b",
+      "role": "shell",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Manufacturer110x59.5x28 body. Same-SKU side photos place USB and TF on right; real through openings and front screen/keypad/button cuts. Wall2±.5mm, inner rim and chamfer profiles estimated; no hidden manufacturing claim.",
+      "byteOffset": 19936872,
+      "vertexCount": 4452,
+      "boundsMm": [
+        [
+          -29.75,
+          -55.0,
+          -12.5
+        ],
+        [
+          29.75,
+          55.0,
+          14.0
+        ]
+      ]
+    },
+    {
+      "name": "case-back-cover",
+      "color": "#252727",
+      "role": "shell",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Two rear screws observed in same-SKU photos; outer110x59.5 body, .12mm edge seam and1.5±.4mm cover thickness estimated. Front shell rim overlaps behind seam, no daylight-open enclosure edge.",
+      "byteOffset": 20043720,
+      "vertexCount": 2940,
+      "boundsMm": [
+        [
+          -29.6299991607666,
+          -54.880001068115234,
+          -14.0
+        ],
+        [
+          29.6299991607666,
+          54.880001068115234,
+          -12.5
+        ]
+      ]
+    },
+    {
+      "name": "rear-source-screw-0",
+      "color": "#111514",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Only two observed rear screw heads. Cross recess estimate; hidden thread/length and size unknown.",
+      "byteOffset": 20114280,
+      "vertexCount": 714,
+      "boundsMm": [
+        [
+          -23.0,
+          -49.29999923706055,
+          -14.0
+        ],
+        [
+          -18.600000381469727,
+          -44.900001525878906,
+          -13.550000190734863
+        ]
+      ]
+    },
+    {
+      "name": "rear-source-screw-1",
+      "color": "#111514",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Only two observed rear screw heads. Cross recess estimate; hidden thread/length and size unknown.",
+      "byteOffset": 20131416,
+      "vertexCount": 714,
+      "boundsMm": [
+        [
+          18.600000381469727,
+          -49.29999923706055,
+          -14.0
+        ],
+        [
+          23.0,
+          -44.900001525878906,
+          -13.550000190734863
+        ]
+      ]
+    },
+    {
+      "name": "reset-observed-top-case-cap",
+      "color": "#2b302e",
+      "role": "component",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Same-SKU case front shows top bump atX~13.5mm, matching independently transformed native lateralRESET. Round1.7mm radius/hiddenbarrel estimated, reachesactual nativeactuator without moving it. Reset remains firmware-unbound.",
+      "byteOffset": 20148552,
+      "vertexCount": 576,
+      "boundsMm": [
+        [
+          11.767999649047852,
+          53.62279510498047,
+          6.648499965667725
+        ],
+        [
+          15.168000221252441,
+          55.54999923706055,
+          10.048500061035156
+        ]
+      ]
+    },
+    {
+      "name": "boot-case-round-cap",
+      "color": "#303332",
+      "role": "button",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Observed round front case cap. ExistingGPIO0/35 identities inherited from independently pinned Classic mapping; barrel depth/offset compensation estimated, no new matrix key runtime. LowerBOOT/upperGPIO35 follows properRz180 of source module.",
+      "controlId": "boot",
+      "byteOffset": 20162376,
+      "vertexCount": 576,
+      "boundsMm": [
+        [
+          21.049999237060547,
+          29.649999618530273,
+          9.36449909210205
+        ],
+        [
+          25.149999618530273,
+          33.75,
+          14.550000190734863
+        ]
+      ]
+    },
+    {
+      "name": "user-case-round-cap",
+      "color": "#303332",
+      "role": "button",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Observed round front case cap. ExistingGPIO0/35 identities inherited from independently pinned Classic mapping; barrel depth/offset compensation estimated, no new matrix key runtime. LowerBOOT/upperGPIO35 follows properRz180 of source module.",
+      "controlId": "user",
+      "byteOffset": 20176200,
+      "vertexCount": 576,
+      "boundsMm": [
+        [
+          21.149999618530273,
+          46.25,
+          9.36449909210205
+        ],
+        [
+          25.25,
+          50.349998474121094,
+          14.550000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keyboard-lcd-estimated-bearing",
+      "color": "#1d2522",
+      "role": "component",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Estimated support contacts actual native PCB front, excludes actual holes and projected original component footprints+.055mm. Real native parts are not moved or deleted; hidden adhesive/material unconfirmed.",
+      "byteOffset": 20190024,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -20.489999771118164,
+          31.209999084472656,
+          7.322660446166992
+        ],
+        [
+          11.489999771118164,
+          48.790000915527344,
+          8.899999618530273
+        ]
+      ]
+    },
+    {
+      "name": "keyboard-lcd-observed-backing",
+      "color": "#101813",
+      "role": "component",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Same-SKU visible screen module at case window; backing/thickness and hidden optics estimated. Classic source702 lumped box/nominal centred AA rejected as exact Keyboard assembly. Backing top11.7±1.5mm is a photo-derived depth allocation, not factory stack.",
+      "byteOffset": 20204712,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -20.5,
+          31.200000762939453,
+          8.899999618530273
+        ],
+        [
+          11.5,
+          48.79999923706055,
+          11.699999809265137
+        ]
+      ]
+    },
+    {
+      "name": "keyboard-lcd-black-border",
+      "color": "#070d0a",
+      "role": "component",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Nominal1.14in135:240 infers14.2x25.24AA. Source case inner aperture25.65x16.2 surrounds AA; ±.5mm centre/size, no fit to promotional white content and no manufacturer AA drawing.",
+      "byteOffset": 20219400,
+      "vertexCount": 168,
+      "boundsMm": [
+        [
+          -20.5,
+          31.200000762939453,
+          11.720000267028809
+        ],
+        [
+          11.5,
+          48.79999923706055,
+          11.720000267028809
+        ]
+      ]
+    },
+    {
+      "name": "keyboard-lcd-observed-cover",
+      "color": "#bdd1c8",
+      "role": "glass",
+      "material": {
+        "opacity": 0.14,
+        "metalness": 0,
+        "roughness": 0.15
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Actual case aperture and dark/recessed glass visible in same-SKU views; .25±.1mm cover allocation and position estimated. Source physical screen rather than external debug panel.",
+      "opticalLayer": {
+        "kind": "transmissive-cover",
+        "sourceIds": [
+          "lilygo-t-display-keyboard-official-photo-0",
+          "lilygo-t-display-keyboard-official-photo-2",
+          "keyboard-stage26-detail-full"
+        ],
+        "notes": "Estimated .25±.1mm cover and opacity; not an optical transfer or die-stack measurement.",
+        "rendering": {
+          "opacity": 0.14,
+          "basis": "visual-estimate"
+        }
+      },
+      "byteOffset": 20223432,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -20.5,
+          31.200000762939453,
+          11.729999542236328
+        ],
+        [
+          11.5,
+          48.79999923706055,
+          11.979999542236328
+        ]
+      ]
+    },
+    {
+      "name": "keyboard-expander-source-outline",
+      "color": "#111b18",
+      "role": "pcb",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Same-SKU bare front/rear PCB outline from independent2.54pitch registration; four12P rows48holes, four keypad fastener drills and nine tail solder sites. Source dimensions are photo estimates, thickness1.6±.2, no invented traces/layers/BOM.",
+      "byteOffset": 20238120,
+      "vertexCount": 37248,
+      "boundsMm": [
+        [
+          -25.79705047607422,
+          -41.980220794677734,
+          -8.5
+        ],
+        [
+          25.16895866394043,
+          52.40127944946289,
+          -6.900000095367432
+        ]
+      ],
+      "texture": {
+        "file": "keyboard-expander-observed-white-ink.svg",
+        "projection": "xy",
+        "side": "front",
+        "mode": "decal",
+        "boundsMm": [
+          -29.75,
+          -55,
+          29.75,
+          55
+        ],
+        "zPlanesMm": [
+          -6.9
+        ],
+        "zToleranceMm": 0.0001,
+        "minNormalZ": 0.99
+      }
+    },
+    {
+      "name": "keyboard-48p-observed-front-annuli",
+      "color": "#b6a269",
+      "role": "connector",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.6,
+        "roughness": 0.4,
+        "polygonOffset": {
+          "factor": -1,
+          "units": -2
+        }
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Forty-eight actual source-counted hole positions; zero-thickness copper on actual PCB front. Source outer24 are occupied by two sockets, inner24 bare. Visual bias only, no moved holes or invented pin ordinal.",
+      "byteOffset": 21132072,
+      "vertexCount": 16128,
+      "boundsMm": [
+        [
+          -19.60110092163086,
+          27.52460479736328,
+          -6.900000095367432
+        ],
+        [
+          10.138899803161621,
+          52.23540115356445,
+          -6.900000095367432
+        ]
+      ]
+    },
+    {
+      "name": "keyboard-48p-observed-back-annuli",
+      "color": "#b6a269",
+      "role": "connector",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.6,
+        "roughness": 0.4,
+        "polygonOffset": {
+          "factor": -1,
+          "units": -2
+        }
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Same48source holes on actualPCB rear; photo-based metal colour only, solder geometry/metallurgy unknown.",
+      "byteOffset": 21519144,
+      "vertexCount": 16128,
+      "boundsMm": [
+        [
+          -19.60110092163086,
+          27.52460479736328,
+          -8.5
+        ],
+        [
+          10.138899803161621,
+          52.23540115356445,
+          -8.5
+        ]
+      ]
+    },
+    {
+      "name": "installed-female-12p-0",
+      "color": "#202524",
+      "role": "connector",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Two installed12P female rows explicitly visible. True Classic source pitch/row gap kept; body8.5±1mm and contact insertion depth estimated. Cavities open, no connection permission/pin1/mating certification.",
+      "byteOffset": 21906216,
+      "vertexCount": 624,
+      "boundsMm": [
+        [
+          -19.951099395751953,
+          27.174604415893555,
+          -6.900000095367432
+        ],
+        [
+          10.488900184631348,
+          29.674604415893555,
+          1.600000023841858
+        ]
+      ]
+    },
+    {
+      "name": "installed-header-0-0",
+      "color": "#b9b7a8",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Bare12P sockets plus assembled Classic module imply installed header conductors; square.54±.1 width and hidden length estimates. Source native drill centres unchanged; bottom terminates inside actual socket cavity, no electrical ordinal assigned.",
+      "byteOffset": 21921192,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -18.971099853515625,
+          28.154605865478516,
+          -5.400000095367432
+        ],
+        [
+          -18.431100845336914,
+          28.694604873657227,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "installed-header-0-1",
+      "color": "#b9b7a8",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Bare12P sockets plus assembled Classic module imply installed header conductors; square.54±.1 width and hidden length estimates. Source native drill centres unchanged; bottom terminates inside actual socket cavity, no electrical ordinal assigned.",
+      "byteOffset": 21922056,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -16.431100845336914,
+          28.154605865478516,
+          -5.400000095367432
+        ],
+        [
+          -15.89109992980957,
+          28.694604873657227,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "installed-header-0-2",
+      "color": "#b9b7a8",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Bare12P sockets plus assembled Classic module imply installed header conductors; square.54±.1 width and hidden length estimates. Source native drill centres unchanged; bottom terminates inside actual socket cavity, no electrical ordinal assigned.",
+      "byteOffset": 21922920,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -13.89109992980957,
+          28.154605865478516,
+          -5.400000095367432
+        ],
+        [
+          -13.351099967956543,
+          28.694604873657227,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "installed-header-0-3",
+      "color": "#b9b7a8",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Bare12P sockets plus assembled Classic module imply installed header conductors; square.54±.1 width and hidden length estimates. Source native drill centres unchanged; bottom terminates inside actual socket cavity, no electrical ordinal assigned.",
+      "byteOffset": 21923784,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -11.351099967956543,
+          28.154605865478516,
+          -5.400000095367432
+        ],
+        [
+          -10.811100006103516,
+          28.694604873657227,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "installed-header-0-4",
+      "color": "#b9b7a8",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Bare12P sockets plus assembled Classic module imply installed header conductors; square.54±.1 width and hidden length estimates. Source native drill centres unchanged; bottom terminates inside actual socket cavity, no electrical ordinal assigned.",
+      "byteOffset": 21924648,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -8.811100006103516,
+          28.154605865478516,
+          -5.400000095367432
+        ],
+        [
+          -8.271100044250488,
+          28.694604873657227,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "installed-header-0-5",
+      "color": "#b9b7a8",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Bare12P sockets plus assembled Classic module imply installed header conductors; square.54±.1 width and hidden length estimates. Source native drill centres unchanged; bottom terminates inside actual socket cavity, no electrical ordinal assigned.",
+      "byteOffset": 21925512,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -6.271100044250488,
+          28.154605865478516,
+          -5.400000095367432
+        ],
+        [
+          -5.731100082397461,
+          28.694604873657227,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "installed-header-0-6",
+      "color": "#b9b7a8",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Bare12P sockets plus assembled Classic module imply installed header conductors; square.54±.1 width and hidden length estimates. Source native drill centres unchanged; bottom terminates inside actual socket cavity, no electrical ordinal assigned.",
+      "byteOffset": 21926376,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -3.731100082397461,
+          28.154605865478516,
+          -5.400000095367432
+        ],
+        [
+          -3.1911001205444336,
+          28.694604873657227,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "installed-header-0-7",
+      "color": "#b9b7a8",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Bare12P sockets plus assembled Classic module imply installed header conductors; square.54±.1 width and hidden length estimates. Source native drill centres unchanged; bottom terminates inside actual socket cavity, no electrical ordinal assigned.",
+      "byteOffset": 21927240,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -1.1911001205444336,
+          28.154605865478516,
+          -5.400000095367432
+        ],
+        [
+          -0.6511001586914062,
+          28.694604873657227,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "installed-header-0-8",
+      "color": "#b9b7a8",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Bare12P sockets plus assembled Classic module imply installed header conductors; square.54±.1 width and hidden length estimates. Source native drill centres unchanged; bottom terminates inside actual socket cavity, no electrical ordinal assigned.",
+      "byteOffset": 21928104,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          1.3488998413085938,
+          28.154605865478516,
+          -5.400000095367432
+        ],
+        [
+          1.888899803161621,
+          28.694604873657227,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "installed-header-0-9",
+      "color": "#b9b7a8",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Bare12P sockets plus assembled Classic module imply installed header conductors; square.54±.1 width and hidden length estimates. Source native drill centres unchanged; bottom terminates inside actual socket cavity, no electrical ordinal assigned.",
+      "byteOffset": 21928968,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          3.888899803161621,
+          28.154605865478516,
+          -5.400000095367432
+        ],
+        [
+          4.428899765014648,
+          28.694604873657227,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "installed-header-0-10",
+      "color": "#b9b7a8",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Bare12P sockets plus assembled Classic module imply installed header conductors; square.54±.1 width and hidden length estimates. Source native drill centres unchanged; bottom terminates inside actual socket cavity, no electrical ordinal assigned.",
+      "byteOffset": 21929832,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          6.428899765014648,
+          28.154605865478516,
+          -5.400000095367432
+        ],
+        [
+          6.968899726867676,
+          28.694604873657227,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "installed-header-0-11",
+      "color": "#b9b7a8",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Bare12P sockets plus assembled Classic module imply installed header conductors; square.54±.1 width and hidden length estimates. Source native drill centres unchanged; bottom terminates inside actual socket cavity, no electrical ordinal assigned.",
+      "byteOffset": 21930696,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          8.968899726867676,
+          28.154605865478516,
+          -5.400000095367432
+        ],
+        [
+          9.508899688720703,
+          28.694604873657227,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "installed-female-12p-1",
+      "color": "#202524",
+      "role": "connector",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Two installed12P female rows explicitly visible. True Classic source pitch/row gap kept; body8.5±1mm and contact insertion depth estimated. Cavities open, no connection permission/pin1/mating certification.",
+      "byteOffset": 21931560,
+      "vertexCount": 624,
+      "boundsMm": [
+        [
+          -19.951099395751953,
+          50.08540344238281,
+          -6.900000095367432
+        ],
+        [
+          10.488900184631348,
+          52.58540344238281,
+          1.600000023841858
+        ]
+      ]
+    },
+    {
+      "name": "installed-header-1-0",
+      "color": "#b9b7a8",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Bare12P sockets plus assembled Classic module imply installed header conductors; square.54±.1 width and hidden length estimates. Source native drill centres unchanged; bottom terminates inside actual socket cavity, no electrical ordinal assigned.",
+      "byteOffset": 21946536,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -18.971099853515625,
+          51.06540298461914,
+          -5.400000095367432
+        ],
+        [
+          -18.431100845336914,
+          51.605403900146484,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "installed-header-1-1",
+      "color": "#b9b7a8",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Bare12P sockets plus assembled Classic module imply installed header conductors; square.54±.1 width and hidden length estimates. Source native drill centres unchanged; bottom terminates inside actual socket cavity, no electrical ordinal assigned.",
+      "byteOffset": 21947400,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -16.431100845336914,
+          51.06540298461914,
+          -5.400000095367432
+        ],
+        [
+          -15.89109992980957,
+          51.605403900146484,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "installed-header-1-2",
+      "color": "#b9b7a8",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Bare12P sockets plus assembled Classic module imply installed header conductors; square.54±.1 width and hidden length estimates. Source native drill centres unchanged; bottom terminates inside actual socket cavity, no electrical ordinal assigned.",
+      "byteOffset": 21948264,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -13.89109992980957,
+          51.06540298461914,
+          -5.400000095367432
+        ],
+        [
+          -13.351099967956543,
+          51.605403900146484,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "installed-header-1-3",
+      "color": "#b9b7a8",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Bare12P sockets plus assembled Classic module imply installed header conductors; square.54±.1 width and hidden length estimates. Source native drill centres unchanged; bottom terminates inside actual socket cavity, no electrical ordinal assigned.",
+      "byteOffset": 21949128,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -11.351099967956543,
+          51.06540298461914,
+          -5.400000095367432
+        ],
+        [
+          -10.811100006103516,
+          51.605403900146484,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "installed-header-1-4",
+      "color": "#b9b7a8",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Bare12P sockets plus assembled Classic module imply installed header conductors; square.54±.1 width and hidden length estimates. Source native drill centres unchanged; bottom terminates inside actual socket cavity, no electrical ordinal assigned.",
+      "byteOffset": 21949992,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -8.811100006103516,
+          51.06540298461914,
+          -5.400000095367432
+        ],
+        [
+          -8.271100044250488,
+          51.605403900146484,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "installed-header-1-5",
+      "color": "#b9b7a8",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Bare12P sockets plus assembled Classic module imply installed header conductors; square.54±.1 width and hidden length estimates. Source native drill centres unchanged; bottom terminates inside actual socket cavity, no electrical ordinal assigned.",
+      "byteOffset": 21950856,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -6.271100044250488,
+          51.06540298461914,
+          -5.400000095367432
+        ],
+        [
+          -5.731100082397461,
+          51.605403900146484,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "installed-header-1-6",
+      "color": "#b9b7a8",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Bare12P sockets plus assembled Classic module imply installed header conductors; square.54±.1 width and hidden length estimates. Source native drill centres unchanged; bottom terminates inside actual socket cavity, no electrical ordinal assigned.",
+      "byteOffset": 21951720,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -3.731100082397461,
+          51.06540298461914,
+          -5.400000095367432
+        ],
+        [
+          -3.1911001205444336,
+          51.605403900146484,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "installed-header-1-7",
+      "color": "#b9b7a8",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Bare12P sockets plus assembled Classic module imply installed header conductors; square.54±.1 width and hidden length estimates. Source native drill centres unchanged; bottom terminates inside actual socket cavity, no electrical ordinal assigned.",
+      "byteOffset": 21952584,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -1.1911001205444336,
+          51.06540298461914,
+          -5.400000095367432
+        ],
+        [
+          -0.6511001586914062,
+          51.605403900146484,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "installed-header-1-8",
+      "color": "#b9b7a8",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Bare12P sockets plus assembled Classic module imply installed header conductors; square.54±.1 width and hidden length estimates. Source native drill centres unchanged; bottom terminates inside actual socket cavity, no electrical ordinal assigned.",
+      "byteOffset": 21953448,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          1.3488998413085938,
+          51.06540298461914,
+          -5.400000095367432
+        ],
+        [
+          1.888899803161621,
+          51.605403900146484,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "installed-header-1-9",
+      "color": "#b9b7a8",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Bare12P sockets plus assembled Classic module imply installed header conductors; square.54±.1 width and hidden length estimates. Source native drill centres unchanged; bottom terminates inside actual socket cavity, no electrical ordinal assigned.",
+      "byteOffset": 21954312,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          3.888899803161621,
+          51.06540298461914,
+          -5.400000095367432
+        ],
+        [
+          4.428899765014648,
+          51.605403900146484,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "installed-header-1-10",
+      "color": "#b9b7a8",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Bare12P sockets plus assembled Classic module imply installed header conductors; square.54±.1 width and hidden length estimates. Source native drill centres unchanged; bottom terminates inside actual socket cavity, no electrical ordinal assigned.",
+      "byteOffset": 21955176,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          6.428899765014648,
+          51.06540298461914,
+          -5.400000095367432
+        ],
+        [
+          6.968899726867676,
+          51.605403900146484,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "installed-header-1-11",
+      "color": "#b9b7a8",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Bare12P sockets plus assembled Classic module imply installed header conductors; square.54±.1 width and hidden length estimates. Source native drill centres unchanged; bottom terminates inside actual socket cavity, no electrical ordinal assigned.",
+      "byteOffset": 21956040,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          8.968899726867676,
+          51.06540298461914,
+          -5.400000095367432
+        ],
+        [
+          9.508899688720703,
+          51.605403900146484,
+          7.322660446166992
+        ]
+      ]
+    },
+    {
+      "name": "numeric-keypad-observed-front-panel",
+      "color": "#252b28",
+      "role": "component",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Twelve-key numeric module inset from exact cased/bare photos. Visible face only; no QWERTY layout, no fake membrane traces. Panel1.9±.5mm and hidden attachment span estimated.",
+      "byteOffset": 21956904,
+      "vertexCount": 8244,
+      "boundsMm": [
+        [
+          -23.700000762939453,
+          -35.900001525878906,
+          12.0
+        ],
+        [
+          24.299999237060547,
+          22.600000381469727,
+          13.899999618530273
+        ]
+      ]
+    },
+    {
+      "name": "numeric-keypad-estimated-backing",
+      "color": "#1b2420",
+      "role": "component",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Estimated backing closes key aperture sightlines, not claimed OEM membrane/contact electronics. Actual contact stack unknown, firmware key matrix unavailable.",
+      "byteOffset": 22154760,
+      "vertexCount": 1800,
+      "boundsMm": [
+        [
+          -24.100000381469727,
+          -36.29999923706055,
+          11.300000190734863
+        ],
+        [
+          24.700000762939453,
+          23.0,
+          12.0
+        ]
+      ]
+    },
+    {
+      "name": "numeric-cap-1",
+      "color": "#1a211e",
+      "role": "button",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Observed twelve physical caps1..9,*0#. Width8.8±.5, protrusion2.3±.5 estimates; deliberately no controlId or invented runtime matrix binding.",
+      "byteOffset": 22197960,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -17.700000762939453,
+          8.600000381469727,
+          13.899999618530273
+        ],
+        [
+          -8.899999618530273,
+          17.399999618530273,
+          16.200000762939453
+        ]
+      ],
+      "texture": {
+        "file": "keyboard-observed-key-legends.svg",
+        "projection": "xy",
+        "side": "front",
+        "mode": "decal",
+        "boundsMm": [
+          -29.75,
+          -55,
+          29.75,
+          55
+        ],
+        "zPlanesMm": [
+          16.2
+        ],
+        "zToleranceMm": 0.0001,
+        "minNormalZ": 0.99
+      }
+    },
+    {
+      "name": "numeric-cap-2",
+      "color": "#1a211e",
+      "role": "button",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Observed twelve physical caps1..9,*0#. Width8.8±.5, protrusion2.3±.5 estimates; deliberately no controlId or invented runtime matrix binding.",
+      "byteOffset": 22212648,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -3.9000000953674316,
+          8.600000381469727,
+          13.899999618530273
+        ],
+        [
+          4.900000095367432,
+          17.399999618530273,
+          16.200000762939453
+        ]
+      ],
+      "texture": {
+        "file": "keyboard-observed-key-legends.svg",
+        "projection": "xy",
+        "side": "front",
+        "mode": "decal",
+        "boundsMm": [
+          -29.75,
+          -55,
+          29.75,
+          55
+        ],
+        "zPlanesMm": [
+          16.2
+        ],
+        "zToleranceMm": 0.0001,
+        "minNormalZ": 0.99
+      }
+    },
+    {
+      "name": "numeric-cap-3",
+      "color": "#1a211e",
+      "role": "button",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Observed twelve physical caps1..9,*0#. Width8.8±.5, protrusion2.3±.5 estimates; deliberately no controlId or invented runtime matrix binding.",
+      "byteOffset": 22227336,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          9.899999618530273,
+          8.600000381469727,
+          13.899999618530273
+        ],
+        [
+          18.700000762939453,
+          17.399999618530273,
+          16.200000762939453
+        ]
+      ],
+      "texture": {
+        "file": "keyboard-observed-key-legends.svg",
+        "projection": "xy",
+        "side": "front",
+        "mode": "decal",
+        "boundsMm": [
+          -29.75,
+          -55,
+          29.75,
+          55
+        ],
+        "zPlanesMm": [
+          16.2
+        ],
+        "zToleranceMm": 0.0001,
+        "minNormalZ": 0.99
+      }
+    },
+    {
+      "name": "numeric-cap-4",
+      "color": "#1a211e",
+      "role": "button",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Observed twelve physical caps1..9,*0#. Width8.8±.5, protrusion2.3±.5 estimates; deliberately no controlId or invented runtime matrix binding.",
+      "byteOffset": 22242024,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -17.700000762939453,
+          -4.300000190734863,
+          13.899999618530273
+        ],
+        [
+          -8.899999618530273,
+          4.5,
+          16.200000762939453
+        ]
+      ],
+      "texture": {
+        "file": "keyboard-observed-key-legends.svg",
+        "projection": "xy",
+        "side": "front",
+        "mode": "decal",
+        "boundsMm": [
+          -29.75,
+          -55,
+          29.75,
+          55
+        ],
+        "zPlanesMm": [
+          16.2
+        ],
+        "zToleranceMm": 0.0001,
+        "minNormalZ": 0.99
+      }
+    },
+    {
+      "name": "numeric-cap-5",
+      "color": "#1a211e",
+      "role": "button",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Observed twelve physical caps1..9,*0#. Width8.8±.5, protrusion2.3±.5 estimates; deliberately no controlId or invented runtime matrix binding.",
+      "byteOffset": 22256712,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -3.9000000953674316,
+          -4.300000190734863,
+          13.899999618530273
+        ],
+        [
+          4.900000095367432,
+          4.5,
+          16.200000762939453
+        ]
+      ],
+      "texture": {
+        "file": "keyboard-observed-key-legends.svg",
+        "projection": "xy",
+        "side": "front",
+        "mode": "decal",
+        "boundsMm": [
+          -29.75,
+          -55,
+          29.75,
+          55
+        ],
+        "zPlanesMm": [
+          16.2
+        ],
+        "zToleranceMm": 0.0001,
+        "minNormalZ": 0.99
+      }
+    },
+    {
+      "name": "numeric-cap-6",
+      "color": "#1a211e",
+      "role": "button",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Observed twelve physical caps1..9,*0#. Width8.8±.5, protrusion2.3±.5 estimates; deliberately no controlId or invented runtime matrix binding.",
+      "byteOffset": 22271400,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          9.899999618530273,
+          -4.300000190734863,
+          13.899999618530273
+        ],
+        [
+          18.700000762939453,
+          4.5,
+          16.200000762939453
+        ]
+      ],
+      "texture": {
+        "file": "keyboard-observed-key-legends.svg",
+        "projection": "xy",
+        "side": "front",
+        "mode": "decal",
+        "boundsMm": [
+          -29.75,
+          -55,
+          29.75,
+          55
+        ],
+        "zPlanesMm": [
+          16.2
+        ],
+        "zToleranceMm": 0.0001,
+        "minNormalZ": 0.99
+      }
+    },
+    {
+      "name": "numeric-cap-7",
+      "color": "#1a211e",
+      "role": "button",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Observed twelve physical caps1..9,*0#. Width8.8±.5, protrusion2.3±.5 estimates; deliberately no controlId or invented runtime matrix binding.",
+      "byteOffset": 22286088,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -17.700000762939453,
+          -17.200000762939453,
+          13.899999618530273
+        ],
+        [
+          -8.899999618530273,
+          -8.399999618530273,
+          16.200000762939453
+        ]
+      ],
+      "texture": {
+        "file": "keyboard-observed-key-legends.svg",
+        "projection": "xy",
+        "side": "front",
+        "mode": "decal",
+        "boundsMm": [
+          -29.75,
+          -55,
+          29.75,
+          55
+        ],
+        "zPlanesMm": [
+          16.2
+        ],
+        "zToleranceMm": 0.0001,
+        "minNormalZ": 0.99
+      }
+    },
+    {
+      "name": "numeric-cap-8",
+      "color": "#1a211e",
+      "role": "button",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Observed twelve physical caps1..9,*0#. Width8.8±.5, protrusion2.3±.5 estimates; deliberately no controlId or invented runtime matrix binding.",
+      "byteOffset": 22300776,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -3.9000000953674316,
+          -17.200000762939453,
+          13.899999618530273
+        ],
+        [
+          4.900000095367432,
+          -8.399999618530273,
+          16.200000762939453
+        ]
+      ],
+      "texture": {
+        "file": "keyboard-observed-key-legends.svg",
+        "projection": "xy",
+        "side": "front",
+        "mode": "decal",
+        "boundsMm": [
+          -29.75,
+          -55,
+          29.75,
+          55
+        ],
+        "zPlanesMm": [
+          16.2
+        ],
+        "zToleranceMm": 0.0001,
+        "minNormalZ": 0.99
+      }
+    },
+    {
+      "name": "numeric-cap-9",
+      "color": "#1a211e",
+      "role": "button",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Observed twelve physical caps1..9,*0#. Width8.8±.5, protrusion2.3±.5 estimates; deliberately no controlId or invented runtime matrix binding.",
+      "byteOffset": 22315464,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          9.899999618530273,
+          -17.200000762939453,
+          13.899999618530273
+        ],
+        [
+          18.700000762939453,
+          -8.399999618530273,
+          16.200000762939453
+        ]
+      ],
+      "texture": {
+        "file": "keyboard-observed-key-legends.svg",
+        "projection": "xy",
+        "side": "front",
+        "mode": "decal",
+        "boundsMm": [
+          -29.75,
+          -55,
+          29.75,
+          55
+        ],
+        "zPlanesMm": [
+          16.2
+        ],
+        "zToleranceMm": 0.0001,
+        "minNormalZ": 0.99
+      }
+    },
+    {
+      "name": "numeric-cap-10",
+      "color": "#1a211e",
+      "role": "button",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Observed twelve physical caps1..9,*0#. Width8.8±.5, protrusion2.3±.5 estimates; deliberately no controlId or invented runtime matrix binding.",
+      "byteOffset": 22330152,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -17.700000762939453,
+          -30.100000381469727,
+          13.899999618530273
+        ],
+        [
+          -8.899999618530273,
+          -21.299999237060547,
+          16.200000762939453
+        ]
+      ],
+      "texture": {
+        "file": "keyboard-observed-key-legends.svg",
+        "projection": "xy",
+        "side": "front",
+        "mode": "decal",
+        "boundsMm": [
+          -29.75,
+          -55,
+          29.75,
+          55
+        ],
+        "zPlanesMm": [
+          16.2
+        ],
+        "zToleranceMm": 0.0001,
+        "minNormalZ": 0.99
+      }
+    },
+    {
+      "name": "numeric-cap-11",
+      "color": "#1a211e",
+      "role": "button",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Observed twelve physical caps1..9,*0#. Width8.8±.5, protrusion2.3±.5 estimates; deliberately no controlId or invented runtime matrix binding.",
+      "byteOffset": 22344840,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -3.9000000953674316,
+          -30.100000381469727,
+          13.899999618530273
+        ],
+        [
+          4.900000095367432,
+          -21.299999237060547,
+          16.200000762939453
+        ]
+      ],
+      "texture": {
+        "file": "keyboard-observed-key-legends.svg",
+        "projection": "xy",
+        "side": "front",
+        "mode": "decal",
+        "boundsMm": [
+          -29.75,
+          -55,
+          29.75,
+          55
+        ],
+        "zPlanesMm": [
+          16.2
+        ],
+        "zToleranceMm": 0.0001,
+        "minNormalZ": 0.99
+      }
+    },
+    {
+      "name": "numeric-cap-12",
+      "color": "#1a211e",
+      "role": "button",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Observed twelve physical caps1..9,*0#. Width8.8±.5, protrusion2.3±.5 estimates; deliberately no controlId or invented runtime matrix binding.",
+      "byteOffset": 22359528,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          9.899999618530273,
+          -30.100000381469727,
+          13.899999618530273
+        ],
+        [
+          18.700000762939453,
+          -21.299999237060547,
+          16.200000762939453
+        ]
+      ],
+      "texture": {
+        "file": "keyboard-observed-key-legends.svg",
+        "projection": "xy",
+        "side": "front",
+        "mode": "decal",
+        "boundsMm": [
+          -29.75,
+          -55,
+          29.75,
+          55
+        ],
+        "zPlanesMm": [
+          16.2
+        ],
+        "zToleranceMm": 0.0001,
+        "minNormalZ": 0.99
+      }
+    },
+    {
+      "name": "keypad-source-fastener-bearing-0",
+      "color": "#262c28",
+      "role": "component",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Four bare-module screw axes observed. Hidden attachment length/profile estimated from cased placement, not certified thread/standoff dimensions; no invented extra case screw.",
+      "byteOffset": 22374216,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          -25.65773582458496,
+          21.70930290222168,
+          -6.900000095367432
+        ],
+        [
+          -21.65773582458496,
+          25.70930290222168,
+          11.300000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keypad-source-screw-head-0",
+      "color": "#454c46",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Four source-observed bare keypad fastener heads under outer case. Recess/head dimensions estimated; only two different rear case screws modelled.",
+      "byteOffset": 22429512,
+      "vertexCount": 720,
+      "boundsMm": [
+        [
+          -25.65773582458496,
+          21.70930290222168,
+          11.300000190734863
+        ],
+        [
+          -21.65773582458496,
+          25.70930290222168,
+          11.800000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keypad-source-fastener-bearing-1",
+      "color": "#262c28",
+      "role": "component",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Four bare-module screw axes observed. Hidden attachment length/profile estimated from cased placement, not certified thread/standoff dimensions; no invented extra case screw.",
+      "byteOffset": 22446792,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          21.40717124938965,
+          21.70930290222168,
+          -6.900000095367432
+        ],
+        [
+          25.40717124938965,
+          25.70930290222168,
+          11.300000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keypad-source-screw-head-1",
+      "color": "#454c46",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Four source-observed bare keypad fastener heads under outer case. Recess/head dimensions estimated; only two different rear case screws modelled.",
+      "byteOffset": 22502088,
+      "vertexCount": 720,
+      "boundsMm": [
+        [
+          21.40717124938965,
+          21.70930290222168,
+          11.300000190734863
+        ],
+        [
+          25.40717124938965,
+          25.70930290222168,
+          11.800000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keypad-source-fastener-bearing-2",
+      "color": "#262c28",
+      "role": "component",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Four bare-module screw axes observed. Hidden attachment length/profile estimated from cased placement, not certified thread/standoff dimensions; no invented extra case screw.",
+      "byteOffset": 22519368,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          -25.65773582458496,
+          -38.56901550292969,
+          -6.900000095367432
+        ],
+        [
+          -21.65773582458496,
+          -34.56901550292969,
+          11.300000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keypad-source-screw-head-2",
+      "color": "#454c46",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Four source-observed bare keypad fastener heads under outer case. Recess/head dimensions estimated; only two different rear case screws modelled.",
+      "byteOffset": 22574664,
+      "vertexCount": 720,
+      "boundsMm": [
+        [
+          -25.65773582458496,
+          -38.56901550292969,
+          11.300000190734863
+        ],
+        [
+          -21.65773582458496,
+          -34.56901550292969,
+          11.800000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keypad-source-fastener-bearing-3",
+      "color": "#262c28",
+      "role": "component",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Four bare-module screw axes observed. Hidden attachment length/profile estimated from cased placement, not certified thread/standoff dimensions; no invented extra case screw.",
+      "byteOffset": 22591944,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          21.40717124938965,
+          -38.56901550292969,
+          -6.900000095367432
+        ],
+        [
+          25.40717124938965,
+          -34.56901550292969,
+          11.300000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keypad-source-screw-head-3",
+      "color": "#454c46",
+      "role": "metal",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Four source-observed bare keypad fastener heads under outer case. Recess/head dimensions estimated; only two different rear case screws modelled.",
+      "byteOffset": 22647240,
+      "vertexCount": 720,
+      "boundsMm": [
+        [
+          21.40717124938965,
+          -38.56901550292969,
+          11.300000190734863
+        ],
+        [
+          25.40717124938965,
+          -34.56901550292969,
+          11.800000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keyboard-tf-observed-metal-shell",
+      "color": "#b9c1ba",
+      "role": "connector",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.6,
+        "roughness": 0.35
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Own-SKU silverTF footprint at real right PCB edge and second side case slot. Hollow shell, estimated.17mm metal/2.8mm overall stack; actual mouth/contact depth not manufacturer-dimensioned. No demonstration card or solid plug substituted.",
+      "byteOffset": 22664520,
+      "vertexCount": 132,
+      "boundsMm": [
+        [
+          10.850000381469727,
+          31.700000762939453,
+          -6.5
+        ],
+        [
+          25.170000076293945,
+          47.20000076293945,
+          -4.099999904632568
+        ]
+      ]
+    },
+    {
+      "name": "keyboard-tf-observed-dark-base",
+      "color": "#1c2521",
+      "role": "connector",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Photo-correlatedTF dark carrier on actual expanderPCB. Hidden slot/guide construction estimated; no fabricated pin1/electrical ordinal.",
+      "byteOffset": 22667688,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          10.850000381469727,
+          31.700000762939453,
+          -6.900000095367432
+        ],
+        [
+          25.170000076293945,
+          47.20000076293945,
+          -6.5
+        ]
+      ]
+    },
+    {
+      "name": "keypad-observed-green-tail",
+      "color": "#3b5a36",
+      "role": "component",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Source-visible green nine-site tail, seven inner visible trace landings. Laminate/flex identity and hidden path uncertain; .15±.1mm visual thickness, no fake schematic routing.",
+      "byteOffset": 22668552,
+      "vertexCount": 5328,
+      "boundsMm": [
+        [
+          -18.5,
+          -43.20000076293945,
+          -6.900000095367432
+        ],
+        [
+          18.5,
+          -37.70000076293945,
+          -6.75
+        ]
+      ]
+    },
+    {
+      "name": "keypad-nine-source-solder-sites",
+      "color": "#b0bbb3",
+      "role": "connector",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.75
+      },
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "basis": "Nine physical source-counted solder sites; two outer functions unknown, seven electrical matrix signals not falsely equated to physical count. Simplified annular solder profile estimate.",
+      "byteOffset": 22796424,
+      "vertexCount": 12096,
+      "boundsMm": [
+        [
+          -11.029999732971191,
+          -40.72999954223633,
+          -6.75
+        ],
+        [
+          11.029999732971191,
+          -39.06999969482422,
+          -6.550000190734863
+        ]
+      ]
+    }
+  ],
+  "artifacts": {
+    "geometry.bin.gz": "d7161582b3ff3b6ba36756dee54dba1d53384bc65f4da0c0a42620f293866818",
+    "keyboard-observed-key-legends.svg": "0de768a051237c9bc6042e3ebd7fbe74f6e0ea4e467ecab71762e6ab680e4f7c",
+    "reference-0.jpg": "f70555d3f085979e1263029e278b9fcc419fc8eb152e1eaf5054f9c5ed09d11a",
+    "reference-1.jpg": "1c2b526e82179e32cdfedf3fe7d158482baa2d352cb0f96d16a5f51eeacfa35a",
+    "reference-2.jpg": "de24a524d7da9d032e06c30c8d96d905ea0e06bd172bc603a2502cfb30992d15",
+    "keyboard-expander-observed-white-ink.svg": "8873ca8f99138c6ab80a9e3c2766b69d5d4e8858ed4f9520fbb387af9422b8fa"
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "classic-usb-native-shell",
+      "positionMm": [
+        26.69947376728058,
+        40.05565221995907,
+        9.00736390684005
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "tangent": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          26.69957759857178,
+          41.11450384521484,
+          10.454161643981934
+        ],
+        [
+          26.699577956199647,
+          35.73475359344482,
+          8.29366683959961
+        ],
+        [
+          26.699577717781068,
+          44.20442961120605,
+          7.976583003997803
+        ],
+        [
+          26.699577956199647,
+          38.831438049316404,
+          7.494161605834961
+        ],
+        [
+          26.69957759857178,
+          43.625892623901365,
+          10.453395366668701
+        ],
+        [
+          26.699577717781068,
+          36.84536264801025,
+          10.518741607666016
+        ],
+        [
+          26.699577956199647,
+          42.089505180358884,
+          7.494161486625671
+        ],
+        [
+          26.69957759857178,
+          39.00116918945312,
+          10.520828247070312
+        ],
+        [
+          26.699577956199647,
+          35.72193621063232,
+          9.685551881790161
+        ],
+        [
+          26.69957759857178,
+          44.45731733703613,
+          9.365908861160278
+        ],
+        [
+          26.699577956199647,
+          36.846104606628415,
+          7.496228098869324
+        ],
+        [
+          26.699577956199647,
+          40.951169952392576,
+          7.56082820892334
+        ],
+        [
+          26.699577956199647,
+          43.270097717285154,
+          7.496253490447998
+        ],
+        [
+          26.699577956199647,
+          37.85977171325683,
+          7.56082820892334
+        ],
+        [
+          26.699577717781068,
+          44.457292541503904,
+          8.648820877075195
+        ],
+        [
+          26.699577717781068,
+          36.16847704315185,
+          10.287641525268555
+        ]
+      ],
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0",
+        "ttgo-display-pinmap",
+        "ttgo-display-readme-fixed",
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "allowConnections": false,
+      "basis": "Actual source outer metal front annulus at rawY−1.357; hollow aperture independently projected. Common source rigid transform, parent local-to-closedassembly identity, no scale or view fit. Keyboard actual own-SKU photo confirms right-side USB. Reference-local to closed assembly identity after baked properRz180 and translation; all other Classic carriers internal/occupied.",
+      "notes": "Actual native carrier surfaces only; exact production revision, pin1/polarity/contact ordinal and physical mating remain unverified. USB-UART/power or1.25mm battery function from manufacturer, no new electrical route or firmware validation. Conditional exact kit module/revision and hidden connections remain unknown. Stock case external reachability assessed separately; no new route."
+    },
+    {
+      "id": "battery-1-25-2p",
+      "type": "battery-1.25-2P",
+      "parentPart": "classic-battery-native-housing",
+      "positionMm": [
+        14.793063430786132,
+        40.77280233764648,
+        4.837499976158142
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "tangent": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          14.793063430786132,
+          38.781136497497556,
+          4.7791666984558105
+        ],
+        [
+          14.793063430786132,
+          42.71446894073486,
+          6.012500017881393
+        ],
+        [
+          14.793063430786132,
+          42.68113516235351,
+          3.612499952316284
+        ],
+        [
+          14.793063430786132,
+          40.19780157470703,
+          6.012500017881393
+        ],
+        [
+          14.793063430786132,
+          38.8311357345581,
+          6.012500017881393
+        ],
+        [
+          14.793063430786132,
+          38.86446951293945,
+          3.612499952316284
+        ],
+        [
+          14.793063430786132,
+          42.76446817779541,
+          4.7791666984558105
+        ],
+        [
+          14.793063430786132,
+          41.34780214691162,
+          6.012500017881393
+        ],
+        [
+          14.793063430786132,
+          39.63946817779541,
+          5.9625000059604645
+        ],
+        [
+          14.793063430786132,
+          41.90613459014892,
+          5.9625000059604645
+        ],
+        [
+          14.793063430786132,
+          38.86446951293945,
+          4.129166603088379
+        ],
+        [
+          14.793063430786132,
+          42.68113516235351,
+          4.129166603088379
+        ],
+        [
+          14.793063430786132,
+          39.18113516235351,
+          6.22916666418314
+        ],
+        [
+          14.793063430786132,
+          38.86446951293945,
+          5.629166662693024
+        ],
+        [
+          14.793063430786132,
+          42.68113516235351,
+          5.629166662693024
+        ],
+        [
+          14.793063430786132,
+          42.36446951293945,
+          6.14583332836628
+        ]
+      ],
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0",
+        "ttgo-display-pinmap",
+        "ttgo-display-readme-fixed",
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "allowConnections": false,
+      "basis": "Actual source front prongs at rawY10.549, contact ends520/521recessedY9.559; manufacturer backphoto mouth towardantenna+Y, soldertails towardUSB−Y. Housingtop is not mouth. Common source rigid transform, parent local-to-closedassembly identity, no scale or view fit. Keyboard actual own-SKU photo confirms right-side USB. Reference-local to closed assembly identity after baked properRz180 and translation; all other Classic carriers internal/occupied.",
+      "notes": "Actual native carrier surfaces only; exact production revision, pin1/polarity/contact ordinal and physical mating remain unverified. USB-UART/power or1.25mm battery function from manufacturer, no new electrical route or firmware validation. Conditional exact kit module/revision and hidden connections remain unknown. Stock case external reachability assessed separately; no new route."
+    },
+    {
+      "id": "gpio-pad-row-low-x-12p",
+      "type": "PTH-12P-2.54mm",
+      "parentPart": "classic-gpio-pad-row-low-x-12p",
+      "positionMm": [
+        -4.731100149964091,
+        51.33540318048699,
+        7.322660445421934
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tangent": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -19.376099039720007,
+          51.33540318048699,
+          7.322660445421934
+        ],
+        [
+          -18.026099039720005,
+          51.33540318048699,
+          7.322660445421934
+        ],
+        [
+          -18.701099039720006,
+          50.660403180486995,
+          7.322660445421934
+        ],
+        [
+          -18.701099039720006,
+          52.010403180486996,
+          7.322660445421934
+        ],
+        [
+          -16.83609924159001,
+          51.33540318048699,
+          7.322660445421934
+        ],
+        [
+          -15.48609924159001,
+          51.33540318048699,
+          7.322660445421934
+        ],
+        [
+          -16.16109924159001,
+          50.660403180486995,
+          7.322660445421934
+        ],
+        [
+          -16.16109924159001,
+          52.010403180486996,
+          7.322660445421934
+        ],
+        [
+          -14.296099443451004,
+          51.33540318048699,
+          7.322660445421934
+        ],
+        [
+          -12.946099443451002,
+          51.33540318048699,
+          7.322660445421934
+        ],
+        [
+          -13.621099443451003,
+          50.660403180486995,
+          7.322660445421934
+        ],
+        [
+          -13.621099443451003,
+          52.010403180486996,
+          7.322660445421934
+        ],
+        [
+          -11.75609964531201,
+          51.33540318048699,
+          7.322660445421934
+        ],
+        [
+          -10.40609964531201,
+          51.33540318048699,
+          7.322660445421934
+        ],
+        [
+          -11.08109964531201,
+          50.660403180486995,
+          7.322660445421934
+        ],
+        [
+          -11.08109964531201,
+          52.010403180486996,
+          7.322660445421934
+        ],
+        [
+          -9.216099847173004,
+          51.33540318048699,
+          7.322660445421934
+        ],
+        [
+          -7.866099847173003,
+          51.33540318048699,
+          7.322660445421934
+        ],
+        [
+          -8.541099847173003,
+          50.660403180486995,
+          7.322660445421934
+        ],
+        [
+          -8.541099847173003,
+          52.010403180486996,
+          7.322660445421934
+        ],
+        [
+          -6.67610004903401,
+          51.33540318048699,
+          7.322660445421934
+        ],
+        [
+          -5.32610004903401,
+          51.33540318048699,
+          7.322660445421934
+        ],
+        [
+          -6.00110004903401,
+          50.660403180486995,
+          7.322660445421934
+        ],
+        [
+          -6.00110004903401,
+          52.010403180486996,
+          7.322660445421934
+        ],
+        [
+          -4.136100250895002,
+          51.33540318048699,
+          7.322660445421934
+        ],
+        [
+          -2.7861002508950024,
+          51.33540318048699,
+          7.322660445421934
+        ],
+        [
+          -3.461100250895002,
+          50.660403180486995,
+          7.322660445421934
+        ],
+        [
+          -3.461100250895002,
+          52.010403180486996,
+          7.322660445421934
+        ],
+        [
+          -1.5961004527560094,
+          51.33540318048699,
+          7.322660445421934
+        ],
+        [
+          -0.24610045275600922,
+          51.33540318048699,
+          7.322660445421934
+        ],
+        [
+          -0.9211004527560093,
+          50.660403180486995,
+          7.322660445421934
+        ],
+        [
+          -0.9211004527560093,
+          52.010403180486996,
+          7.322660445421934
+        ],
+        [
+          0.9438993453820032,
+          51.33540318048699,
+          7.322660445421934
+        ],
+        [
+          2.293899345382003,
+          51.33540318048699,
+          7.322660445421934
+        ],
+        [
+          1.6188993453820033,
+          50.660403180486995,
+          7.322660445421934
+        ],
+        [
+          1.6188993453820033,
+          52.010403180486996,
+          7.322660445421934
+        ],
+        [
+          3.4838991435209965,
+          51.33540318048699,
+          7.322660445421934
+        ],
+        [
+          4.833899143520996,
+          51.33540318048699,
+          7.322660445421934
+        ],
+        [
+          4.158899143520996,
+          50.660403180486995,
+          7.322660445421934
+        ],
+        [
+          4.158899143520996,
+          52.010403180486996,
+          7.322660445421934
+        ],
+        [
+          6.023898941659989,
+          51.33540318048699,
+          7.322660445421934
+        ],
+        [
+          7.373898941659989,
+          51.33540318048699,
+          7.322660445421934
+        ],
+        [
+          6.698898941659989,
+          50.660403180486995,
+          7.322660445421934
+        ],
+        [
+          6.698898941659989,
+          52.010403180486996,
+          7.322660445421934
+        ],
+        [
+          8.563898739798995,
+          51.33540318048699,
+          7.322660445421934
+        ],
+        [
+          9.913898739798997,
+          51.33540318048699,
+          7.322660445421934
+        ],
+        [
+          9.238898739798996,
+          50.660403180486995,
+          7.322660445421934
+        ],
+        [
+          9.238898739798996,
+          52.010403180486996,
+          7.322660445421934
+        ]
+      ],
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0",
+        "ttgo-display-pinmap",
+        "ttgo-display-readme-fixed",
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "allowConnections": false,
+      "basis": "Actual native unique12drill centres, common rigid frame, real PCB front copper surface; native repeated seam cylinder faces deduplicated by source centre only. Keyboard actual own-SKU photo confirms right-side USB. Reference-local to closed assembly identity after baked properRz180 and translation; all other Classic carriers internal/occupied.",
+      "notes": "Bare solder-pad row, optional kit male strips are not fitted by default. Published pin diagram provides physical labels but not plug mating/contact ordinal certification. Zero-thickness copper and outerradius are appearance estimate; optical depth bias pending shared renderer, no coordinate shift. Conditional exact kit module/revision and hidden connections remain unknown. Stock case external reachability assessed separately; no new route."
+    },
+    {
+      "id": "gpio-pad-row-high-x-12p",
+      "type": "PTH-12P-2.54mm",
+      "parentPart": "classic-gpio-pad-row-high-x-12p",
+      "positionMm": [
+        -4.731100149964091,
+        28.42460500128,
+        7.322660445421934
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tangent": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -19.376099039720007,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          -18.026099039720005,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          -18.701099039720006,
+          27.749605001280003,
+          7.322660445421934
+        ],
+        [
+          -18.701099039720006,
+          29.099605001280004,
+          7.322660445421934
+        ],
+        [
+          -16.83609924159001,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          -15.48609924159001,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          -16.16109924159001,
+          27.749605001280003,
+          7.322660445421934
+        ],
+        [
+          -16.16109924159001,
+          29.099605001280004,
+          7.322660445421934
+        ],
+        [
+          -14.296099443451004,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          -12.946099443451002,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          -13.621099443451003,
+          27.749605001280003,
+          7.322660445421934
+        ],
+        [
+          -13.621099443451003,
+          29.099605001280004,
+          7.322660445421934
+        ],
+        [
+          -11.75609964531201,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          -10.40609964531201,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          -11.08109964531201,
+          27.749605001280003,
+          7.322660445421934
+        ],
+        [
+          -11.08109964531201,
+          29.099605001280004,
+          7.322660445421934
+        ],
+        [
+          -9.216099847173004,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          -7.866099847173003,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          -8.541099847173003,
+          27.749605001280003,
+          7.322660445421934
+        ],
+        [
+          -8.541099847173003,
+          29.099605001280004,
+          7.322660445421934
+        ],
+        [
+          -6.67610004903401,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          -5.32610004903401,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          -6.00110004903401,
+          27.749605001280003,
+          7.322660445421934
+        ],
+        [
+          -6.00110004903401,
+          29.099605001280004,
+          7.322660445421934
+        ],
+        [
+          -4.136100250895002,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          -2.7861002508950024,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          -3.461100250895002,
+          27.749605001280003,
+          7.322660445421934
+        ],
+        [
+          -3.461100250895002,
+          29.099605001280004,
+          7.322660445421934
+        ],
+        [
+          -1.5961004527560094,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          -0.24610045275600922,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          -0.9211004527560093,
+          27.749605001280003,
+          7.322660445421934
+        ],
+        [
+          -0.9211004527560093,
+          29.099605001280004,
+          7.322660445421934
+        ],
+        [
+          0.9438993453820032,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          2.293899345382003,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          1.6188993453820033,
+          27.749605001280003,
+          7.322660445421934
+        ],
+        [
+          1.6188993453820033,
+          29.099605001280004,
+          7.322660445421934
+        ],
+        [
+          3.4838991435209965,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          4.833899143520996,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          4.158899143520996,
+          27.749605001280003,
+          7.322660445421934
+        ],
+        [
+          4.158899143520996,
+          29.099605001280004,
+          7.322660445421934
+        ],
+        [
+          6.023898941659989,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          7.373898941659989,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          6.698898941659989,
+          27.749605001280003,
+          7.322660445421934
+        ],
+        [
+          6.698898941659989,
+          29.099605001280004,
+          7.322660445421934
+        ],
+        [
+          8.563898739798995,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          9.913898739798997,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          9.238898739798996,
+          27.749605001280003,
+          7.322660445421934
+        ],
+        [
+          9.238898739798996,
+          29.099605001280004,
+          7.322660445421934
+        ]
+      ],
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0",
+        "ttgo-display-pinmap",
+        "ttgo-display-readme-fixed",
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "allowConnections": false,
+      "basis": "Actual native unique12drill centres, common rigid frame, real PCB front copper surface; native repeated seam cylinder faces deduplicated by source centre only. Keyboard actual own-SKU photo confirms right-side USB. Reference-local to closed assembly identity after baked properRz180 and translation; all other Classic carriers internal/occupied.",
+      "notes": "Bare solder-pad row, optional kit male strips are not fitted by default. Published pin diagram provides physical labels but not plug mating/contact ordinal certification. Zero-thickness copper and outerradius are appearance estimate; optical depth bias pending shared renderer, no coordinate shift. Conditional exact kit module/revision and hidden connections remain unknown. Stock case external reachability assessed separately; no new route."
+    },
+    {
+      "id": "i2c-header",
+      "type": "GPIO",
+      "parentPart": "classic-gpio-pad-row-high-x-12p",
+      "positionMm": [
+        -12.351099544381507,
+        28.42460500128,
+        7.322660445421934
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tangent": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -14.296099443451004,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          -12.946099443451002,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          -13.621099443451003,
+          27.749605001280003,
+          7.322660445421934
+        ],
+        [
+          -13.621099443451003,
+          29.099605001280004,
+          7.322660445421934
+        ],
+        [
+          -11.75609964531201,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          -10.40609964531201,
+          28.42460500128,
+          7.322660445421934
+        ],
+        [
+          -11.08109964531201,
+          27.749605001280003,
+          7.322660445421934
+        ],
+        [
+          -11.08109964531201,
+          29.099605001280004,
+          7.322660445421934
+        ]
+      ],
+      "sourceIds": [
+        "source-fc9e0a64f860",
+        "ttgo-display-store-description-0",
+        "ttgo-display-pinmap",
+        "ttgo-display-readme-fixed",
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "allowConnections": false,
+      "basis": "Manufacturerfrontpinmap: leftrow top-to-bottom GND/GND/21/22, nativehighrawX row; exactlythethird/fourthactualpad carriers, not a fictional2/4pinI2Csocket. Keyboard actual own-SKU photo confirms right-side USB. Reference-local to closed assembly identity after baked properRz180 and translation; all other Classic carriers internal/occupied.",
+      "notes": "Existinglogical SDA21/SCL22 mapping only; shares real pad geometry with12Prow, no duplicated copper, no new electrical or physical registry permission. Published photo V1.1 and codeV18 pinmap do not prove all current production revisions. Conditional exact kit module/revision and hidden connections remain unknown. Stock case external reachability assessed separately; no new route."
+    },
+    {
+      "id": "micro-sd",
+      "type": "microSD",
+      "parentPart": "keyboard-tf-observed-metal-shell",
+      "positionMm": [
+        25.17,
+        39.55,
+        -4.185
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          25.17,
+          33.2,
+          -4.185
+        ],
+        [
+          25.17,
+          36,
+          -4.185
+        ],
+        [
+          25.17,
+          39.5,
+          -4.185
+        ],
+        [
+          25.17,
+          43,
+          -4.185
+        ],
+        [
+          25.17,
+          45.9,
+          -4.185
+        ]
+      ],
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "allowConnections": false,
+      "basis": "Exact-SKU visible carrier photo reconstruction with independently registered board coordinates. Parent local-to-closed assembly identity; hidden depths/profile estimated, not CAD precision.",
+      "notes": "Real right-sideTF slot, source shell front roof lip surface, not empty-cavity axis. Shape/depth estimated from exact-SKU photos; no solid plug/card inserted. No pin1, mating, contact ordinal or electrical connection permission; firmware remains unchanged."
+    },
+    {
+      "id": "expander-inner-bare-12p-0",
+      "type": "PTH-12P-2.54mm",
+      "parentPart": "keyboard-48p-observed-front-annuli",
+      "positionMm": [
+        -18.00110015,
+        31.08505601310831,
+        -6.9
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -18.00110015,
+          31.08505601310831,
+          -6.9
+        ],
+        [
+          -19.401100149999998,
+          31.08505601310831,
+          -6.9
+        ],
+        [
+          -18.70110015,
+          31.78505601310831,
+          -6.9
+        ],
+        [
+          -18.70110015,
+          30.38505601310831,
+          -6.9
+        ],
+        [
+          -15.46110015,
+          31.08505601310831,
+          -6.9
+        ],
+        [
+          -16.86110015,
+          31.08505601310831,
+          -6.9
+        ],
+        [
+          -16.16110015,
+          31.78505601310831,
+          -6.9
+        ],
+        [
+          -16.16110015,
+          30.38505601310831,
+          -6.9
+        ],
+        [
+          -12.921100150000001,
+          31.08505601310831,
+          -6.9
+        ],
+        [
+          -14.32110015,
+          31.08505601310831,
+          -6.9
+        ],
+        [
+          -13.62110015,
+          31.78505601310831,
+          -6.9
+        ],
+        [
+          -13.62110015,
+          30.38505601310831,
+          -6.9
+        ],
+        [
+          -10.38110015,
+          31.08505601310831,
+          -6.9
+        ],
+        [
+          -11.781100149999999,
+          31.08505601310831,
+          -6.9
+        ],
+        [
+          -11.08110015,
+          31.78505601310831,
+          -6.9
+        ],
+        [
+          -11.08110015,
+          30.38505601310831,
+          -6.9
+        ],
+        [
+          -7.84110015,
+          31.08505601310831,
+          -6.9
+        ],
+        [
+          -9.24110015,
+          31.08505601310831,
+          -6.9
+        ],
+        [
+          -8.54110015,
+          31.78505601310831,
+          -6.9
+        ],
+        [
+          -8.54110015,
+          30.38505601310831,
+          -6.9
+        ],
+        [
+          -5.301100150000001,
+          31.08505601310831,
+          -6.9
+        ],
+        [
+          -6.701100150000001,
+          31.08505601310831,
+          -6.9
+        ],
+        [
+          -6.001100150000001,
+          31.78505601310831,
+          -6.9
+        ],
+        [
+          -6.001100150000001,
+          30.38505601310831,
+          -6.9
+        ],
+        [
+          -2.76110015,
+          31.08505601310831,
+          -6.9
+        ],
+        [
+          -4.16110015,
+          31.08505601310831,
+          -6.9
+        ],
+        [
+          -3.46110015,
+          31.78505601310831,
+          -6.9
+        ],
+        [
+          -3.46110015,
+          30.38505601310831,
+          -6.9
+        ],
+        [
+          -0.22110015000000094,
+          31.08505601310831,
+          -6.9
+        ],
+        [
+          -1.6211001500000009,
+          31.08505601310831,
+          -6.9
+        ],
+        [
+          -0.9211001500000009,
+          31.78505601310831,
+          -6.9
+        ],
+        [
+          -0.9211001500000009,
+          30.38505601310831,
+          -6.9
+        ],
+        [
+          2.3188998499999984,
+          31.08505601310831,
+          -6.9
+        ],
+        [
+          0.9188998499999983,
+          31.08505601310831,
+          -6.9
+        ],
+        [
+          1.6188998499999983,
+          31.78505601310831,
+          -6.9
+        ],
+        [
+          1.6188998499999983,
+          30.38505601310831,
+          -6.9
+        ],
+        [
+          4.858899849999998,
+          31.08505601310831,
+          -6.9
+        ],
+        [
+          3.4588998499999972,
+          31.08505601310831,
+          -6.9
+        ],
+        [
+          4.158899849999997,
+          31.78505601310831,
+          -6.9
+        ],
+        [
+          4.158899849999997,
+          30.38505601310831,
+          -6.9
+        ],
+        [
+          7.398899849999997,
+          31.08505601310831,
+          -6.9
+        ],
+        [
+          5.998899849999996,
+          31.08505601310831,
+          -6.9
+        ],
+        [
+          6.6988998499999965,
+          31.78505601310831,
+          -6.9
+        ],
+        [
+          6.6988998499999965,
+          30.38505601310831,
+          -6.9
+        ],
+        [
+          9.938899849999999,
+          31.08505601310831,
+          -6.9
+        ],
+        [
+          8.53889985,
+          31.08505601310831,
+          -6.9
+        ],
+        [
+          9.23889985,
+          31.78505601310831,
+          -6.9
+        ],
+        [
+          9.23889985,
+          30.38505601310831,
+          -6.9
+        ]
+      ],
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "allowConnections": false,
+      "basis": "Exact-SKU visible carrier photo reconstruction with independently registered board coordinates. Parent local-to-closed assembly identity; hidden depths/profile estimated, not CAD precision.",
+      "notes": "Uninstalled inner12hole row, actual annular surfaces, internal behind fittedClassic/case. Two rows24inner bare holes distinct from installed outer socket rows. No pin1, mating, contact ordinal or electrical connection permission; firmware remains unchanged."
+    },
+    {
+      "id": "expander-inner-bare-12p-1",
+      "type": "PTH-12P-2.54mm",
+      "parentPart": "keyboard-48p-observed-front-annuli",
+      "positionMm": [
+        -18.00110015,
+        48.67494398689169,
+        -6.9
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -18.00110015,
+          48.67494398689169,
+          -6.9
+        ],
+        [
+          -19.401100149999998,
+          48.67494398689169,
+          -6.9
+        ],
+        [
+          -18.70110015,
+          49.374943986891694,
+          -6.9
+        ],
+        [
+          -18.70110015,
+          47.97494398689169,
+          -6.9
+        ],
+        [
+          -15.46110015,
+          48.67494398689169,
+          -6.9
+        ],
+        [
+          -16.86110015,
+          48.67494398689169,
+          -6.9
+        ],
+        [
+          -16.16110015,
+          49.374943986891694,
+          -6.9
+        ],
+        [
+          -16.16110015,
+          47.97494398689169,
+          -6.9
+        ],
+        [
+          -12.921100150000001,
+          48.67494398689169,
+          -6.9
+        ],
+        [
+          -14.32110015,
+          48.67494398689169,
+          -6.9
+        ],
+        [
+          -13.62110015,
+          49.374943986891694,
+          -6.9
+        ],
+        [
+          -13.62110015,
+          47.97494398689169,
+          -6.9
+        ],
+        [
+          -10.38110015,
+          48.67494398689169,
+          -6.9
+        ],
+        [
+          -11.781100149999999,
+          48.67494398689169,
+          -6.9
+        ],
+        [
+          -11.08110015,
+          49.374943986891694,
+          -6.9
+        ],
+        [
+          -11.08110015,
+          47.97494398689169,
+          -6.9
+        ],
+        [
+          -7.84110015,
+          48.67494398689169,
+          -6.9
+        ],
+        [
+          -9.24110015,
+          48.67494398689169,
+          -6.9
+        ],
+        [
+          -8.54110015,
+          49.374943986891694,
+          -6.9
+        ],
+        [
+          -8.54110015,
+          47.97494398689169,
+          -6.9
+        ],
+        [
+          -5.301100150000001,
+          48.67494398689169,
+          -6.9
+        ],
+        [
+          -6.701100150000001,
+          48.67494398689169,
+          -6.9
+        ],
+        [
+          -6.001100150000001,
+          49.374943986891694,
+          -6.9
+        ],
+        [
+          -6.001100150000001,
+          47.97494398689169,
+          -6.9
+        ],
+        [
+          -2.76110015,
+          48.67494398689169,
+          -6.9
+        ],
+        [
+          -4.16110015,
+          48.67494398689169,
+          -6.9
+        ],
+        [
+          -3.46110015,
+          49.374943986891694,
+          -6.9
+        ],
+        [
+          -3.46110015,
+          47.97494398689169,
+          -6.9
+        ],
+        [
+          -0.22110015000000094,
+          48.67494398689169,
+          -6.9
+        ],
+        [
+          -1.6211001500000009,
+          48.67494398689169,
+          -6.9
+        ],
+        [
+          -0.9211001500000009,
+          49.374943986891694,
+          -6.9
+        ],
+        [
+          -0.9211001500000009,
+          47.97494398689169,
+          -6.9
+        ],
+        [
+          2.3188998499999984,
+          48.67494398689169,
+          -6.9
+        ],
+        [
+          0.9188998499999983,
+          48.67494398689169,
+          -6.9
+        ],
+        [
+          1.6188998499999983,
+          49.374943986891694,
+          -6.9
+        ],
+        [
+          1.6188998499999983,
+          47.97494398689169,
+          -6.9
+        ],
+        [
+          4.858899849999998,
+          48.67494398689169,
+          -6.9
+        ],
+        [
+          3.4588998499999972,
+          48.67494398689169,
+          -6.9
+        ],
+        [
+          4.158899849999997,
+          49.374943986891694,
+          -6.9
+        ],
+        [
+          4.158899849999997,
+          47.97494398689169,
+          -6.9
+        ],
+        [
+          7.398899849999997,
+          48.67494398689169,
+          -6.9
+        ],
+        [
+          5.998899849999996,
+          48.67494398689169,
+          -6.9
+        ],
+        [
+          6.6988998499999965,
+          49.374943986891694,
+          -6.9
+        ],
+        [
+          6.6988998499999965,
+          47.97494398689169,
+          -6.9
+        ],
+        [
+          9.938899849999999,
+          48.67494398689169,
+          -6.9
+        ],
+        [
+          8.53889985,
+          48.67494398689169,
+          -6.9
+        ],
+        [
+          9.23889985,
+          49.374943986891694,
+          -6.9
+        ],
+        [
+          9.23889985,
+          47.97494398689169,
+          -6.9
+        ]
+      ],
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "allowConnections": false,
+      "basis": "Exact-SKU visible carrier photo reconstruction with independently registered board coordinates. Parent local-to-closed assembly identity; hidden depths/profile estimated, not CAD precision.",
+      "notes": "Uninstalled inner12hole row, actual annular surfaces, internal behind fittedClassic/case. Two rows24inner bare holes distinct from installed outer socket rows. No pin1, mating, contact ordinal or electrical connection permission; firmware remains unchanged."
+    },
+    {
+      "id": "expander-installed-female-12p-0",
+      "type": "female-12P-2.54mm",
+      "parentPart": "installed-female-12p-0",
+      "positionMm": [
+        -17.70110015,
+        28.424605,
+        1.6
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -17.70110015,
+          28.424605,
+          1.6
+        ],
+        [
+          -19.70110015,
+          28.424605,
+          1.6
+        ],
+        [
+          -18.70110015,
+          29.424605,
+          1.6
+        ],
+        [
+          -18.70110015,
+          27.424605,
+          1.6
+        ],
+        [
+          -15.16110015,
+          28.424605,
+          1.6
+        ],
+        [
+          -17.16110015,
+          28.424605,
+          1.6
+        ],
+        [
+          -16.16110015,
+          29.424605,
+          1.6
+        ],
+        [
+          -16.16110015,
+          27.424605,
+          1.6
+        ],
+        [
+          -12.62110015,
+          28.424605,
+          1.6
+        ],
+        [
+          -14.62110015,
+          28.424605,
+          1.6
+        ],
+        [
+          -13.62110015,
+          29.424605,
+          1.6
+        ],
+        [
+          -13.62110015,
+          27.424605,
+          1.6
+        ],
+        [
+          -10.08110015,
+          28.424605,
+          1.6
+        ],
+        [
+          -12.08110015,
+          28.424605,
+          1.6
+        ],
+        [
+          -11.08110015,
+          29.424605,
+          1.6
+        ],
+        [
+          -11.08110015,
+          27.424605,
+          1.6
+        ],
+        [
+          -7.54110015,
+          28.424605,
+          1.6
+        ],
+        [
+          -9.54110015,
+          28.424605,
+          1.6
+        ],
+        [
+          -8.54110015,
+          29.424605,
+          1.6
+        ],
+        [
+          -8.54110015,
+          27.424605,
+          1.6
+        ],
+        [
+          -5.001100150000001,
+          28.424605,
+          1.6
+        ],
+        [
+          -7.001100150000001,
+          28.424605,
+          1.6
+        ],
+        [
+          -6.001100150000001,
+          29.424605,
+          1.6
+        ],
+        [
+          -6.001100150000001,
+          27.424605,
+          1.6
+        ],
+        [
+          -2.46110015,
+          28.424605,
+          1.6
+        ],
+        [
+          -4.46110015,
+          28.424605,
+          1.6
+        ],
+        [
+          -3.46110015,
+          29.424605,
+          1.6
+        ],
+        [
+          -3.46110015,
+          27.424605,
+          1.6
+        ],
+        [
+          0.0788998499999991,
+          28.424605,
+          1.6
+        ],
+        [
+          -1.921100150000001,
+          28.424605,
+          1.6
+        ],
+        [
+          -0.9211001500000009,
+          29.424605,
+          1.6
+        ],
+        [
+          -0.9211001500000009,
+          27.424605,
+          1.6
+        ],
+        [
+          2.6188998499999983,
+          28.424605,
+          1.6
+        ],
+        [
+          0.6188998499999983,
+          28.424605,
+          1.6
+        ],
+        [
+          1.6188998499999983,
+          29.424605,
+          1.6
+        ],
+        [
+          1.6188998499999983,
+          27.424605,
+          1.6
+        ],
+        [
+          5.158899849999997,
+          28.424605,
+          1.6
+        ],
+        [
+          3.1588998499999974,
+          28.424605,
+          1.6
+        ],
+        [
+          4.158899849999997,
+          29.424605,
+          1.6
+        ],
+        [
+          4.158899849999997,
+          27.424605,
+          1.6
+        ],
+        [
+          7.6988998499999965,
+          28.424605,
+          1.6
+        ],
+        [
+          5.6988998499999965,
+          28.424605,
+          1.6
+        ],
+        [
+          6.6988998499999965,
+          29.424605,
+          1.6
+        ],
+        [
+          6.6988998499999965,
+          27.424605,
+          1.6
+        ],
+        [
+          10.23889985,
+          28.424605,
+          1.6
+        ],
+        [
+          8.23889985,
+          28.424605,
+          1.6
+        ],
+        [
+          9.23889985,
+          29.424605,
+          1.6
+        ],
+        [
+          9.23889985,
+          27.424605,
+          1.6
+        ]
+      ],
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "allowConnections": false,
+      "basis": "Exact-SKU visible carrier photo reconstruction with independently registered board coordinates. Parent local-to-closed assembly identity; hidden depths/profile estimated, not CAD precision.",
+      "notes": "Installed outer12P socket occupied by Classic maleheader in stock assembly. Surface rim observed only after rigid expansion; do not call externally accessible. No pin1, mating, contact ordinal or electrical connection permission; firmware remains unchanged."
+    },
+    {
+      "id": "expander-installed-female-12p-1",
+      "type": "female-12P-2.54mm",
+      "parentPart": "installed-female-12p-1",
+      "positionMm": [
+        -17.70110015,
+        51.335403,
+        1.6
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -17.70110015,
+          51.335403,
+          1.6
+        ],
+        [
+          -19.70110015,
+          51.335403,
+          1.6
+        ],
+        [
+          -18.70110015,
+          52.335403,
+          1.6
+        ],
+        [
+          -18.70110015,
+          50.335403,
+          1.6
+        ],
+        [
+          -15.16110015,
+          51.335403,
+          1.6
+        ],
+        [
+          -17.16110015,
+          51.335403,
+          1.6
+        ],
+        [
+          -16.16110015,
+          52.335403,
+          1.6
+        ],
+        [
+          -16.16110015,
+          50.335403,
+          1.6
+        ],
+        [
+          -12.62110015,
+          51.335403,
+          1.6
+        ],
+        [
+          -14.62110015,
+          51.335403,
+          1.6
+        ],
+        [
+          -13.62110015,
+          52.335403,
+          1.6
+        ],
+        [
+          -13.62110015,
+          50.335403,
+          1.6
+        ],
+        [
+          -10.08110015,
+          51.335403,
+          1.6
+        ],
+        [
+          -12.08110015,
+          51.335403,
+          1.6
+        ],
+        [
+          -11.08110015,
+          52.335403,
+          1.6
+        ],
+        [
+          -11.08110015,
+          50.335403,
+          1.6
+        ],
+        [
+          -7.54110015,
+          51.335403,
+          1.6
+        ],
+        [
+          -9.54110015,
+          51.335403,
+          1.6
+        ],
+        [
+          -8.54110015,
+          52.335403,
+          1.6
+        ],
+        [
+          -8.54110015,
+          50.335403,
+          1.6
+        ],
+        [
+          -5.001100150000001,
+          51.335403,
+          1.6
+        ],
+        [
+          -7.001100150000001,
+          51.335403,
+          1.6
+        ],
+        [
+          -6.001100150000001,
+          52.335403,
+          1.6
+        ],
+        [
+          -6.001100150000001,
+          50.335403,
+          1.6
+        ],
+        [
+          -2.46110015,
+          51.335403,
+          1.6
+        ],
+        [
+          -4.46110015,
+          51.335403,
+          1.6
+        ],
+        [
+          -3.46110015,
+          52.335403,
+          1.6
+        ],
+        [
+          -3.46110015,
+          50.335403,
+          1.6
+        ],
+        [
+          0.0788998499999991,
+          51.335403,
+          1.6
+        ],
+        [
+          -1.921100150000001,
+          51.335403,
+          1.6
+        ],
+        [
+          -0.9211001500000009,
+          52.335403,
+          1.6
+        ],
+        [
+          -0.9211001500000009,
+          50.335403,
+          1.6
+        ],
+        [
+          2.6188998499999983,
+          51.335403,
+          1.6
+        ],
+        [
+          0.6188998499999983,
+          51.335403,
+          1.6
+        ],
+        [
+          1.6188998499999983,
+          52.335403,
+          1.6
+        ],
+        [
+          1.6188998499999983,
+          50.335403,
+          1.6
+        ],
+        [
+          5.158899849999997,
+          51.335403,
+          1.6
+        ],
+        [
+          3.1588998499999974,
+          51.335403,
+          1.6
+        ],
+        [
+          4.158899849999997,
+          52.335403,
+          1.6
+        ],
+        [
+          4.158899849999997,
+          50.335403,
+          1.6
+        ],
+        [
+          7.6988998499999965,
+          51.335403,
+          1.6
+        ],
+        [
+          5.6988998499999965,
+          51.335403,
+          1.6
+        ],
+        [
+          6.6988998499999965,
+          52.335403,
+          1.6
+        ],
+        [
+          6.6988998499999965,
+          50.335403,
+          1.6
+        ],
+        [
+          10.23889985,
+          51.335403,
+          1.6
+        ],
+        [
+          8.23889985,
+          51.335403,
+          1.6
+        ],
+        [
+          9.23889985,
+          52.335403,
+          1.6
+        ],
+        [
+          9.23889985,
+          50.335403,
+          1.6
+        ]
+      ],
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "allowConnections": false,
+      "basis": "Exact-SKU visible carrier photo reconstruction with independently registered board coordinates. Parent local-to-closed assembly identity; hidden depths/profile estimated, not CAD precision.",
+      "notes": "Installed outer12P socket occupied by Classic maleheader in stock assembly. Surface rim observed only after rigid expansion; do not call externally accessible. No pin1, mating, contact ordinal or electrical connection permission; firmware remains unchanged."
+    },
+    {
+      "id": "keypad-nine-solder-sites",
+      "type": "internal-solder-9sites",
+      "parentPart": "keypad-nine-source-solder-sites",
+      "positionMm": [
+        -9.549999999999999,
+        -39.9,
+        -6.55
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -9.549999999999999,
+          -39.9,
+          -6.55
+        ],
+        [
+          -10.85,
+          -39.9,
+          -6.55
+        ],
+        [
+          -10.2,
+          -39.25,
+          -6.55
+        ],
+        [
+          -10.2,
+          -40.55,
+          -6.55
+        ],
+        [
+          -6.999999999999999,
+          -39.9,
+          -6.55
+        ],
+        [
+          -8.299999999999999,
+          -39.9,
+          -6.55
+        ],
+        [
+          -7.6499999999999995,
+          -39.25,
+          -6.55
+        ],
+        [
+          -7.6499999999999995,
+          -40.55,
+          -6.55
+        ],
+        [
+          -4.449999999999999,
+          -39.9,
+          -6.55
+        ],
+        [
+          -5.75,
+          -39.9,
+          -6.55
+        ],
+        [
+          -5.1,
+          -39.25,
+          -6.55
+        ],
+        [
+          -5.1,
+          -40.55,
+          -6.55
+        ],
+        [
+          -1.9,
+          -39.9,
+          -6.55
+        ],
+        [
+          -3.1999999999999997,
+          -39.9,
+          -6.55
+        ],
+        [
+          -2.55,
+          -39.25,
+          -6.55
+        ],
+        [
+          -2.55,
+          -40.55,
+          -6.55
+        ],
+        [
+          0.65,
+          -39.9,
+          -6.55
+        ],
+        [
+          -0.65,
+          -39.9,
+          -6.55
+        ],
+        [
+          0.0,
+          -39.25,
+          -6.55
+        ],
+        [
+          0.0,
+          -40.55,
+          -6.55
+        ],
+        [
+          3.2000000000000006,
+          -39.9,
+          -6.55
+        ],
+        [
+          1.9000000000000008,
+          -39.9,
+          -6.55
+        ],
+        [
+          2.5500000000000007,
+          -39.25,
+          -6.55
+        ],
+        [
+          2.5500000000000007,
+          -40.55,
+          -6.55
+        ],
+        [
+          5.75,
+          -39.9,
+          -6.55
+        ],
+        [
+          4.449999999999999,
+          -39.9,
+          -6.55
+        ],
+        [
+          5.1,
+          -39.25,
+          -6.55
+        ],
+        [
+          5.1,
+          -40.55,
+          -6.55
+        ],
+        [
+          8.299999999999999,
+          -39.9,
+          -6.55
+        ],
+        [
+          6.999999999999998,
+          -39.9,
+          -6.55
+        ],
+        [
+          7.649999999999999,
+          -39.25,
+          -6.55
+        ],
+        [
+          7.649999999999999,
+          -40.55,
+          -6.55
+        ],
+        [
+          10.85,
+          -39.9,
+          -6.55
+        ],
+        [
+          9.549999999999999,
+          -39.9,
+          -6.55
+        ],
+        [
+          10.2,
+          -39.25,
+          -6.55
+        ],
+        [
+          10.2,
+          -40.55,
+          -6.55
+        ]
+      ],
+      "sourceIds": [
+        "lilygo-t-display-keyboard-official-photo-0",
+        "lilygo-t-display-keyboard-official-photo-2",
+        "keyboard-stage26-detail-full"
+      ],
+      "allowConnections": false,
+      "basis": "Exact-SKU visible carrier photo reconstruction with independently registered board coordinates. Parent local-to-closed assembly identity; hidden depths/profile estimated, not CAD precision.",
+      "notes": "Nine physical solder sites, seven inner trace landings visible, two outer functions unknown. Internal service/assembly identity, no invented nine-signal matrix. No pin1, mating, contact ordinal or electrical connection permission; firmware remains unchanged."
+    }
+  ],
+  "binaryCompression": "gzip",
+  "sourceTransform": {
+    "matrixRows": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "unit": "mm",
+    "basis": "Final source-constrained assembly millimetres. Classic referenceRz180+T baked rigidly; own-SKU reconstructed case/visible components separately identified."
+  },
+  "textures": [],
+  "representationScope": "Source-constrained visible Keyboard physical draft: real numeric case/side openings/screen and independently registered48-hole expander reconstructed from same-SKU sources. Classic module is a conditional reference, display stack and unseen supports are estimates. Two external visual carriers, nine internal/occupied groups; allconnection-disabled. Actual kit die/revision, full optics/manufacturing/pin1/mating/firmware remain unverified; independent exact-asset validation records required."
+}

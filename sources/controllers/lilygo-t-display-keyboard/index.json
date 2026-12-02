@@ -31,6 +31,204 @@
       "title": "LILYGO Spark 固定提交产品目录",
       "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
       "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "keyboard-stage26-official-wiki",
+      "title": "official-wiki",
+      "url": "https://wiki.lilygo.cc/products/t-display-series/t-display-keyboard/",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "lilygo-t-display-keyboard-official-photo-0",
+      "title": "lilygo t display keyboard official photo 0",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_8.jpg?v=1683885529",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "lilygo-t-display-keyboard-official-photo-1",
+      "title": "lilygo t display keyboard official photo 1",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K136-lilygo_2.jpg?v=1683885530",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "lilygo-t-display-keyboard-official-photo-2",
+      "title": "lilygo t display keyboard official photo 2",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K136-lilygo_4.jpg?v=1683885530",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "classic-ttgo-t-display-01e6d9ffed05",
+      "title": "TTGO-T-Display/README.MD",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/README.MD",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "keyboard-stage26-wiki-image-0",
+      "title": "wiki-image-0",
+      "url": "https://wiki.lilygo.cc/products/t-display-series/t-display-keyboard/index/image/t-display-keyboard-1.jpg",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "keyboard-stage26-wiki-image-1",
+      "title": "wiki-image-1",
+      "url": "https://wiki.lilygo.cc/products/t-display-series/t-display-keyboard/index/image/t-display-keyboard-2.jpg",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "keyboard-stage26-wiki-image-2",
+      "title": "wiki-image-2",
+      "url": "https://wiki.lilygo.cc/products/t-display-series/t-display-keyboard/index/image/t-display-keyboard-3.jpg",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "keyboard-stage26-keyboard-size",
+      "title": "keyboard-size",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_2_600x600.jpg?v=1683885860",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "keyboard-stage26-keyboard-pinmap",
+      "title": "keyboard-pinmap",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_5_600x600.jpg?v=1683885902",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "keyboard-stage26-keyboard-detail",
+      "title": "keyboard-detail",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_10_600x600.jpg?v=1683885922",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "keyboard-stage26-pinmap-full",
+      "title": "pinmap-full",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_5.jpg?v=1683885902",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "keyboard-stage26-detail-full",
+      "title": "detail-full",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_10.jpg?v=1683885922",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "keyboard-stage26-size-full",
+      "title": "size-full",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K138-LILYGO_2.jpg?v=1683885860",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "keyboard-stage26-classic-small-stl",
+      "title": "classic-small-stl",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/3d_file/prt0003_23.stl",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "keyboard-stage26-classic-large-stl",
+      "title": "classic-large-stl",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/3d_file/prt0005_14(2).stl",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "source-fc9e0a64f860",
+      "title": "source-fc9e0a64f860",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/3d_file/T-Display.step",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "source-c693279643b8",
+      "title": "source-c693279643b8",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/LICENSE",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "photo-e226f120ec34",
+      "title": "photo-e226f120ec34",
+      "url": "https://wiki.lilygo.cc/products/t-display-series/t-display/index/image/t-display-1.jpg",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "photo-1a54bf9cf244",
+      "title": "photo-1a54bf9cf244",
+      "url": "https://wiki.lilygo.cc/products/t-display-series/t-display/index/image/t-display-info.jpg",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "ttgo-display-current-wiki",
+      "title": "Official T-Display product documentation",
+      "url": "https://wiki.lilygo.cc/products/t-display-series/t-display/",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "ttgo-display-pinmap",
+      "title": "ttgo-display-pinmap",
+      "url": "https://wiki.lilygo.cc/products/t-display-series/t-display/index/image/t-display-pinout.jpg",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "ttgo-display-store",
+      "title": "ttgo-display-store",
+      "url": "https://lilygo.cc/products/t-display.js",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "ttgo-display-schematic-fixed",
+      "title": "ttgo-display-schematic-fixed",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/schematic/ESP32-TFT%286-26%29.pdf",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "ttgo-display-readme-fixed",
+      "title": "ttgo-display-readme-fixed",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/TTGO-T-Display/6f89cddcde7152b84f7afc1831b6a1dee1fc3206/README.MD",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "ttgo-display-store-description-0",
+      "title": "Exact product manufacturer store image",
+      "url": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/T-display_1024x1024.jpg?v=1656915404",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "ttgo-display-store-description-1",
+      "title": "Exact product manufacturer store image",
+      "url": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/T-display-size_1024x1024.jpg?v=1656915292",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "ttgo-display-store-description-2",
+      "title": "Exact product manufacturer store image",
+      "url": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/T-display-pin-diagram_1024x1024.jpg?v=1656915470",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "ttgo-display-store-description-3",
+      "title": "Exact product manufacturer store image",
+      "url": "https://cdn.shopifycdn.net/s/files/1/0617/7190/7253/files/shipping-list_1024x1024.png?v=1656915066",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "ttgo-display-store-gallery-1",
+      "title": "Exact product manufacturer store image",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/K163-T-DISPLAY-LILYGO.jpg?v=1700812284",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "ttgo-display-store-gallery-0",
+      "title": "Manufacturer product gallery image",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISPLAY_5_cd0e2152-00a0-4403-a557-f96f6ba0d1e4.jpg?v=1700812284",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "ttgo-display-store-gallery-2",
+      "title": "Manufacturer product gallery image",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DISPLAY_4_7412d565-6195-48cd-a0ca-92ea944b928b.jpg?v=1700812284",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "ttgo-display-uart-package-reference",
+      "title": "WCH original CH9102F mechanical datasheet, official hardware vendor mirror",
+      "url": "https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/datasheet/Embedded/stamp%20isp/CH9102F.pdf",
+      "checkedAt": "2026-12-01"
     }
   ],
   "model": {
@@ -39,6 +237,6 @@
     "status": "partial",
     "basis": "photo-derived",
     "mode": "photo-derived",
-    "notes": "官方多视图照片轮廓粗模；厚度、绝对尺度及实体屏幕位置未标定。"
+    "notes": "本型号110×59.5×28带壳12数字键按官方多视图重建；Classic原板仅条件参考，不是整机厂家CAD。屏/壳/内部承托/插座深度估算，当前模块版次和芯片未知。仅USB/TF源视觉外口，内部母座/裸孔/焊位保留内部身份；全部连接禁用，原GPIO0/35与135×240显示及固件保持，12键矩阵传输未实现。"
   }
 }

@@ -30,14 +30,50 @@
       "title": "LILYGO Spark 固定提交产品目录",
       "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
       "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "LilyGO-T-ETH-Series-README.md",
+      "title": "Xinyuan-LilyGO/LilyGO-T-ETH-Series / README.md",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-ETH-Series/060292e3afad51e8707c60f9f6c932696990568a/README.md",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "LilyGO-T-ETH-Series-schematic-T-ETH-Lite-ESP32S3.pdf",
+      "title": "Xinyuan-LilyGO/LilyGO-T-ETH-Series / schematic/T-ETH-Lite-ESP32S3.pdf",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-ETH-Series/060292e3afad51e8707c60f9f6c932696990568a/schematic/T-ETH-Lite-ESP32S3.pdf",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "ethlite-stage25-native-archive",
+      "title": "ethlite-stage25-native-archive",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-ETH-Series/060292e3afad51e8707c60f9f6c932696990568a/shell/3D/T-ETH-Lite-ESP32S3.7z",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "ethlite-stage25-native-dxf",
+      "title": "ethlite-stage25-native-dxf",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-ETH-Series/060292e3afad51e8707c60f9f6c932696990568a/shell/T-ETH-Lite-ESP32S3.DXF",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "ethlite-stage25-wiki-image-0",
+      "title": "wiki-image-0",
+      "url": "https://wiki.lilygo.cc/products/t-eth-series/t-eth-lite-s3/index/image/t-eth-lite-s3-1.jpg",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "lilygo-t-eth-lite-official-photo-0",
+      "title": "lilygo t eth lite official photo 0",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-ETH-Lite-ESP32-S3-LILYGO_2.jpg?v=1694238624",
+      "checkedAt": "2026-11-22"
     }
   ],
   "model": {
     "type": "source-derived",
     "url": "./assets/lilygo-t-eth-lite/model.json",
     "status": "partial",
-    "basis": "photo-derived",
-    "mode": "photo-derived",
-    "notes": "官方多视图照片轮廓粗模；厚度、绝对尺度及实体屏幕位置未标定。"
+    "basis": "manufacturer-cad",
+    "mode": "manufacturer-cad",
+    "notes": "同型号S3厂家STEP与DXF裸板装配：保留1197选定原生实体，按实拍排除未装GPIO/PoE排针和示范MicroSD卡；42裸铜环取DXF，PCB局部白色印刷取本SKU实拍。旧ESP32/WROVER图仅留历史，针序/插合/内部层叠/当前量产和完整固件未知。"
   }
 }

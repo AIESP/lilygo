@@ -2584,13 +2584,27 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-display-keyboard/build-check.json",
-      "sha256": "e20bfac01436714f124a46d1f12d543675e15be15610ccb07ea37664d96c10d4",
-      "bytes": 858,
+      "sha256": "974b9eb31db0bb737cc0934a5abdffa6daa41ff0bc4ef8bf491f8c7503c691c1",
+      "bytes": 3342,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "models/lilygo-t-display-keyboard/build-check.json"
-      }
+        "path": "objects/97/974b9eb31db0bb737cc0934a5abdffa6daa41ff0bc4ef8bf491f8c7503c691c1.json"
+      },
+      "migrationSource": {
+        "sha256": "e20bfac01436714f124a46d1f12d543675e15be15610ccb07ea37664d96c10d4",
+        "bytes": 858,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round09-nine-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "974b9eb31db0bb737cc0934a5abdffa6daa41ff0bc4ef8bf491f8c7503c691c1",
+          "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-display-keyboard/geometry.bin",
@@ -2603,14 +2617,88 @@
       }
     },
     {
+      "path": "web/platform/assets/lilygo-t-display-keyboard/geometry.bin.gz",
+      "addedAfterImport": true,
+      "sha256": "d7161582b3ff3b6ba36756dee54dba1d53384bc65f4da0c0a42620f293866818",
+      "bytes": 4465898,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round09-nine-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "d7161582b3ff3b6ba36756dee54dba1d53384bc65f4da0c0a42620f293866818",
+          "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/d7/d7161582b3ff3b6ba36756dee54dba1d53384bc65f4da0c0a42620f293866818.bin.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-keyboard/keyboard-expander-observed-white-ink.svg",
+      "addedAfterImport": true,
+      "sha256": "8873ca8f99138c6ab80a9e3c2766b69d5d4e8858ed4f9520fbb387af9422b8fa",
+      "bytes": 10294,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round09-nine-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "8873ca8f99138c6ab80a9e3c2766b69d5d4e8858ed4f9520fbb387af9422b8fa",
+          "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/88/8873ca8f99138c6ab80a9e3c2766b69d5d4e8858ed4f9520fbb387af9422b8fa.svg"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-keyboard/keyboard-observed-key-legends.svg",
+      "addedAfterImport": true,
+      "sha256": "0de768a051237c9bc6042e3ebd7fbe74f6e0ea4e467ecab71762e6ab680e4f7c",
+      "bytes": 1769,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round09-nine-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "0de768a051237c9bc6042e3ebd7fbe74f6e0ea4e467ecab71762e6ab680e4f7c",
+          "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/0d/0de768a051237c9bc6042e3ebd7fbe74f6e0ea4e467ecab71762e6ab680e4f7c.svg"
+      }
+    },
+    {
       "path": "web/platform/assets/lilygo-t-display-keyboard/model.json",
-      "sha256": "5ad2429b7cd04d89ef83ce55ed22946de0f63e17bbc2ff9e071cc5a72a93ab55",
-      "bytes": 17718,
+      "sha256": "6d944efe7ce14191eb88405ef194a323113e605b133c0513ca81221e5295dcb7",
+      "bytes": 187589,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "models/lilygo-t-display-keyboard/model.json"
-      }
+        "path": "objects/6d/6d944efe7ce14191eb88405ef194a323113e605b133c0513ca81221e5295dcb7.json"
+      },
+      "migrationSource": {
+        "sha256": "5ad2429b7cd04d89ef83ce55ed22946de0f63e17bbc2ff9e071cc5a72a93ab55",
+        "bytes": 17718,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round09-nine-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "6d944efe7ce14191eb88405ef194a323113e605b133c0513ca81221e5295dcb7",
+          "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-display-keyboard/reference-0.jpg",
@@ -4390,13 +4478,27 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-eth-lite/build-check.json",
-      "sha256": "902076a3b4b3298e2703707d2a110af33152a98093354614a2214b6fac04bd1d",
-      "bytes": 851,
+      "sha256": "787467ddd58f8f7ed61e6864b0f3c6125f5489329048aafc55f4043692c161a4",
+      "bytes": 3243,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "models/lilygo-t-eth-lite/build-check.json"
-      }
+        "path": "objects/78/787467ddd58f8f7ed61e6864b0f3c6125f5489329048aafc55f4043692c161a4.json"
+      },
+      "migrationSource": {
+        "sha256": "902076a3b4b3298e2703707d2a110af33152a98093354614a2214b6fac04bd1d",
+        "bytes": 851,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round09-nine-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "787467ddd58f8f7ed61e6864b0f3c6125f5489329048aafc55f4043692c161a4",
+          "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-eth-lite/geometry.bin",
@@ -4409,14 +4511,48 @@
       }
     },
     {
+      "path": "web/platform/assets/lilygo-t-eth-lite/geometry.bin.gz",
+      "addedAfterImport": true,
+      "sha256": "effb285eb31045e0248484185bd2c9a7be6ad206f77f27d2bdce2ac56a12d878",
+      "bytes": 7567537,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round09-nine-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "effb285eb31045e0248484185bd2c9a7be6ad206f77f27d2bdce2ac56a12d878",
+          "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/ef/effb285eb31045e0248484185bd2c9a7be6ad206f77f27d2bdce2ac56a12d878.bin.gz"
+      }
+    },
+    {
       "path": "web/platform/assets/lilygo-t-eth-lite/model.json",
-      "sha256": "acb0bf29f1ea434fec32197216b76f992ac86443e097bd2631fbcec9c68c2142",
-      "bytes": 21547,
+      "sha256": "7174786ed1f5afbaac6195d16fcf0092fbf036e64244ebf25bb267f2d5f39038",
+      "bytes": 73810,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "models/lilygo-t-eth-lite/model.json"
-      }
+        "path": "objects/71/7174786ed1f5afbaac6195d16fcf0092fbf036e64244ebf25bb267f2d5f39038.json"
+      },
+      "migrationSource": {
+        "sha256": "acb0bf29f1ea434fec32197216b76f992ac86443e097bd2631fbcec9c68c2142",
+        "bytes": 21547,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round09-nine-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "7174786ed1f5afbaac6195d16fcf0092fbf036e64244ebf25bb267f2d5f39038",
+          "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-eth-lite/reference-0.jpg",
@@ -4446,6 +4582,46 @@
       "storage": {
         "module": "lilygo-runtime",
         "path": "objects/50/50adaf48545bf99160524bbb811200efc0c8eb71cb335cfa5e24b521f89d019f.jpg"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-eth-lite/source-observed-back-pcb-ink.svg",
+      "addedAfterImport": true,
+      "sha256": "e84cb76f474f851dda395b69d7cc8fb6efaf80ebc0af24d083b278257d229448",
+      "bytes": 152543,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round09-nine-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "e84cb76f474f851dda395b69d7cc8fb6efaf80ebc0af24d083b278257d229448",
+          "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/e8/e84cb76f474f851dda395b69d7cc8fb6efaf80ebc0af24d083b278257d229448.svg"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-eth-lite/source-observed-front-pcb-ink.svg",
+      "addedAfterImport": true,
+      "sha256": "4d698937a3b9bbcf38d3009ceaa3731f77f1cb564bd2cdf03c980b72ddc0a83c",
+      "bytes": 87227,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round09-nine-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "4d698937a3b9bbcf38d3009ceaa3731f77f1cb564bd2cdf03c980b72ddc0a83c",
+          "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/4d/4d698937a3b9bbcf38d3009ceaa3731f77f1cb564bd2cdf03c980b72ddc0a83c.svg"
       }
     },
     {
@@ -9561,13 +9737,27 @@
     },
     {
       "path": "web/platform/knowledge/lilygo-t-display-keyboard.json",
-      "sha256": "81f4612ce2ec89b4e8476966425d4f138e5669e5baa66ce67ed66416937ac58a",
-      "bytes": 22431,
+      "sha256": "67679fa8227f5d1a043d825a523ac7306d4025ea16e60e4facff7a33ef2b956d",
+      "bytes": 50587,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "knowledge/lilygo-t-display-keyboard.json"
-      }
+        "path": "objects/67/67679fa8227f5d1a043d825a523ac7306d4025ea16e60e4facff7a33ef2b956d.json"
+      },
+      "migrationSource": {
+        "sha256": "81f4612ce2ec89b4e8476966425d4f138e5669e5baa66ce67ed66416937ac58a",
+        "bytes": 22431,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round09-nine-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "67679fa8227f5d1a043d825a523ac7306d4025ea16e60e4facff7a33ef2b956d",
+          "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/lilygo-t-display-p4.json",
@@ -9879,13 +10069,27 @@
     },
     {
       "path": "web/platform/knowledge/lilygo-t-eth-lite.json",
-      "sha256": "c22cb62518c287a3253017e79c9a7cfee67d5e79bdcf7c34142d227369a4e84d",
-      "bytes": 31502,
+      "sha256": "998db3cc899b9c77d0abddb60bd931b0b53a29ef8a368eb3dfbd8a6bfabd2b4a",
+      "bytes": 45759,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "knowledge/lilygo-t-eth-lite.json"
-      }
+        "path": "objects/99/998db3cc899b9c77d0abddb60bd931b0b53a29ef8a368eb3dfbd8a6bfabd2b4a.json"
+      },
+      "migrationSource": {
+        "sha256": "c22cb62518c287a3253017e79c9a7cfee67d5e79bdcf7c34142d227369a4e84d",
+        "bytes": 31502,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round09-nine-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "998db3cc899b9c77d0abddb60bd931b0b53a29ef8a368eb3dfbd8a6bfabd2b4a",
+          "inputFreezeSha256": "83a80f7e9b7e768e78ad786242ff878fdb48ba597863f412797e42081dfcea12",
+          "newFirmwareOrElectricalPermissions": false
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/lilygo-t-fpga.json",
@@ -10818,8 +11022,8 @@
     },
     {
       "path": "controllers/lilygo-t-display-keyboard/index.json",
-      "sha256": "5550d62ee046f873da90033fce6efb995174c15cdcd206db64d0dddc4f15e3f5",
-      "bytes": 1297
+      "sha256": "432a71e03cbb2604112f18eadc7bbbec358575d3e2e6e895d7f7bf3034a70679",
+      "bytes": 9820
     },
     {
       "path": "controllers/lilygo-t-display-p4/index.json",
@@ -10923,8 +11127,8 @@
     },
     {
       "path": "controllers/lilygo-t-eth-lite/index.json",
-      "sha256": "9d43d401dbffdf426a4e5a4d0e024a8d831893356ea8352c253ec8600d763e6f",
-      "bytes": 1213
+      "sha256": "5519858a47ecae550cb77ef0706b78eae581bb5fa7bf85dd93156da22b7334c9",
+      "bytes": 3141
     },
     {
       "path": "controllers/lilygo-t-fpga/index.json",

@@ -1,0 +1,3002 @@
+{
+  "id": "lilygo-t-eth-lite",
+  "dimensions": {
+    "width": 28.215999603271484,
+    "height": 60.81999206542969,
+    "depth": 12.670190811157227,
+    "basis": "Actual finite bounds of selected S3 native stock bareboard geometry plus visual copper surfaces; original ESP32/WROVER28×59×11 photograph is not inherited as targetS3 envelope."
+  },
+  "presentation": {
+    "bodySizeMm": [
+      28.215999603271484,
+      60.81999206542969,
+      12.670190811157227
+    ],
+    "inspectionGroups": [
+      {
+        "id": "board",
+        "parts": [
+          "pcb-native-front",
+          "pcb-native-back",
+          "pcb-native-edge",
+          "native-appearance-b4bbb5",
+          "native-appearance-292d27",
+          "native-appearance-919b91",
+          "native-appearance-d4d0b5",
+          "native-appearance-a3916d",
+          "w5500-native-body",
+          "module-native-pcb",
+          "tf-native-housing",
+          "tf-native-metal-cover",
+          "boot-native-switch-body",
+          "boot-native-top-cap",
+          "reset-native-switch-body",
+          "reset-native-top-cap",
+          "native-appearance-242a24",
+          "rj45-native-metal-shell",
+          "rj45-native-housing",
+          "lan-transformer-native-body",
+          "gpio-15p-native-front-copper",
+          "gpio-15p-native-back-copper",
+          "gpio-16p-native-front-copper",
+          "gpio-16p-native-back-copper",
+          "inner-3p-native-front-copper",
+          "inner-3p-native-back-copper",
+          "poe-2x4-native-front-copper",
+          "poe-2x4-native-back-copper"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -14
+        ],
+        "sourceIds": [
+          "ethlite-stage25-native-archive"
+        ],
+        "notes": "All actual bareboard components and source copper remain rigid; no source physical port movement. RFcover observation is a visual separation, not certified physical shield desoldering."
+      },
+      {
+        "id": "module-cover",
+        "parts": [
+          "module-native-cover",
+          "module-native-cover-library-markings"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          14
+        ],
+        "sourceIds": [
+          "ethlite-stage25-native-archive"
+        ],
+        "notes": "Native RFcover and its native library markings remain rigid together. Source inner components/layers/actual module BOM under the cover are not certified."
+      }
+    ]
+  },
+  "derivedParts": [],
+  "referencePhotos": [
+    {
+      "sourceId": "lilygo-t-eth-lite-official-photo-0",
+      "file": "reference-0.jpg",
+      "view": "official gallery view 0",
+      "notes": "Original manufacturer image; no generated imagery."
+    }
+  ],
+  "provenance": {
+    "kind": "manufacturer-native-selected-S3-bareboard",
+    "sources": [
+      {
+        "url": "https://wiki.lilygo.cc/products/t-eth-series/t-eth-lite-s3/",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-eth-series/t-eth-lite-s3/",
+        "sha256": "4fac99977f7da92365fae52cecb82833268b98e80c1c55363e6e60791e790360",
+        "bytes": 239097,
+        "mediaType": "text/html; charset=utf-8",
+        "fetchedAt": "2026-12-02T05:04:17.190772Z",
+        "id": "ethlite-stage25-official-wiki",
+        "kind": "manufacturer-document",
+        "title": "official-wiki",
+        "status": "fetched",
+        "archiveName": "official-wiki--index.html"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-ETH-Lite-ESP32-S3-LILYGO_2.jpg?v=1694238624",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-ETH-Lite-ESP32-S3-LILYGO_2.jpg?v=1694238624",
+        "sha256": "c10e05e118cf6c99469d4a6ba1dfd39734a280bc631abfd61da960a0b7f9bee7",
+        "bytes": 112339,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-11-22T06:58:26Z",
+        "id": "lilygo-t-eth-lite-official-photo-0",
+        "kind": "manufacturer-photo",
+        "title": "lilygo t eth lite official photo 0",
+        "identityScope": "Original historical acquisition identity preserved; preflight restoration does not create a new historical fetchedAt.",
+        "status": "fetched",
+        "archiveName": "lilygo-t-eth-lite-official-photo-0.jpg"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/H673_-9.jpg?v=1694238624",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/H673_-9.jpg?v=1694238624",
+        "sha256": "c4ce41341ef2e61b77760368213b2f4cd72bba7da7f43b073483854b61ea9416",
+        "bytes": 66311,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-11-22T06:58:32Z",
+        "id": "lilygo-t-eth-lite-official-photo-1",
+        "kind": "manufacturer-photo",
+        "title": "lilygo t eth lite official photo 1",
+        "identityScope": "Original historical acquisition identity preserved; preflight restoration does not create a new historical fetchedAt.",
+        "status": "fetched",
+        "archiveName": "lilygo-t-eth-lite-official-photo-1.jpg"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/H673_-2.jpg?v=1694238624",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/H673_-2.jpg?v=1694238624",
+        "sha256": "50adaf48545bf99160524bbb811200efc0c8eb71cb335cfa5e24b521f89d019f",
+        "bytes": 58977,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-11-22T06:58:32Z",
+        "id": "lilygo-t-eth-lite-official-photo-2",
+        "kind": "manufacturer-photo",
+        "title": "lilygo t eth lite official photo 2",
+        "identityScope": "Original historical acquisition identity preserved; preflight restoration does not create a new historical fetchedAt.",
+        "status": "fetched",
+        "archiveName": "lilygo-t-eth-lite-official-photo-2.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-ETH-Series/060292e3afad51e8707c60f9f6c932696990568a/README.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-ETH-Series/060292e3afad51e8707c60f9f6c932696990568a/README.md",
+        "sha256": "8a7054df2ab12e41565fd1ab8640255b6c7fe5543ef5f00e7489d202ebc0bce6",
+        "bytes": 21113,
+        "mediaType": "text/plain; charset=utf-8",
+        "fetchedAt": "2026-11-22T08:14:02Z",
+        "id": "LilyGO-T-ETH-Series-README.md",
+        "kind": "manufacturer-source",
+        "title": "Xinyuan-LilyGO/LilyGO-T-ETH-Series / README.md",
+        "identityScope": "Original historical acquisition identity preserved; preflight restoration does not create a new historical fetchedAt.",
+        "status": "fetched",
+        "archiveName": "LilyGO-T-ETH-Series-README.md.raw"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-ETH-Series/060292e3afad51e8707c60f9f6c932696990568a/schematic/T-ETH-Lite-ESP32S3.pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-ETH-Series/060292e3afad51e8707c60f9f6c932696990568a/schematic/T-ETH-Lite-ESP32S3.pdf",
+        "sha256": "019f6470a6af341ebe248953e0852bceea8c33b4ab7f6285cc7bad3a0bcb2996",
+        "bytes": 520399,
+        "mediaType": "application/octet-stream",
+        "fetchedAt": "2026-11-22T08:14:08Z",
+        "id": "LilyGO-T-ETH-Series-schematic-T-ETH-Lite-ESP32S3.pdf",
+        "kind": "manufacturer-source",
+        "title": "Xinyuan-LilyGO/LilyGO-T-ETH-Series / schematic/T-ETH-Lite-ESP32S3.pdf",
+        "identityScope": "Original historical acquisition identity preserved; preflight restoration does not create a new historical fetchedAt.",
+        "status": "fetched",
+        "archiveName": "LilyGO-T-ETH-Series-schematic-T-ETH-Lite-ESP32S3.pdf.raw"
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-eth-series/t-eth-lite-s3/index/image/t-eth-lite-s3-1.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-eth-series/t-eth-lite-s3/index/image/t-eth-lite-s3-1.jpg",
+        "sha256": "8859601b75337b5a40688505755be97bc2a14040cbdf490b0220aa69627cba0a",
+        "bytes": 207779,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-02T05:05:48.131104Z",
+        "id": "ethlite-stage25-wiki-image-0",
+        "kind": "manufacturer-document",
+        "title": "wiki-image-0",
+        "status": "fetched",
+        "archiveName": "t-eth-lite-s3-1.jpg"
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-eth-series/t-eth-lite-s3/index/image/t-eth-lite-s3-2.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-eth-series/t-eth-lite-s3/index/image/t-eth-lite-s3-2.jpg",
+        "sha256": "4ec6d738ce80e1d906f6776e86348b67b830819a0384cbc0a308443c775e5f9e",
+        "bytes": 187830,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-02T05:05:48.371071Z",
+        "id": "ethlite-stage25-wiki-image-1",
+        "kind": "manufacturer-document",
+        "title": "wiki-image-1",
+        "status": "fetched",
+        "archiveName": "t-eth-lite-s3-2.jpg"
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-eth-series/t-eth-lite-s3/index/image/t-eth-lite-s3-pin-en.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-eth-series/t-eth-lite-s3/index/image/t-eth-lite-s3-pin-en.jpg",
+        "sha256": "04106bf67e6e6bdce2776483e998751446139ddc93e6b5b4428995e872f8fcdc",
+        "bytes": 1171279,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-02T05:05:48.939946Z",
+        "id": "ethlite-stage25-wiki-image-2",
+        "kind": "manufacturer-document",
+        "title": "wiki-image-2",
+        "status": "fetched",
+        "archiveName": "t-eth-lite-s3-pin-en.jpg"
+      },
+      {
+        "id": "ethlite-stage25-fixed-tree",
+        "url": "https://api.github.com/repos/Xinyuan-LilyGO/LilyGO-T-ETH-Series/git/trees/060292e3afad51e8707c60f9f6c932696990568a?recursive=1",
+        "resolvedUrl": "https://api.github.com/repos/Xinyuan-LilyGO/LilyGO-T-ETH-Series/git/trees/060292e3afad51e8707c60f9f6c932696990568a?recursive=1",
+        "fetchedAt": "2026-12-02T08:31:03.727560Z",
+        "sha256": "a3fe265c689986f3a6169fbf5ea749535504437643a1a249d8b16c583d66bcd2",
+        "bytes": 656881,
+        "archiveName": "official-fixed-tree.json",
+        "status": "fetched",
+        "mediaType": "application/json; charset=utf-8",
+        "title": "ethlite-stage25-fixed-tree",
+        "kind": "manufacturer-document"
+      },
+      {
+        "id": "ethlite-stage25-native-archive",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-ETH-Series/060292e3afad51e8707c60f9f6c932696990568a/shell/3D/T-ETH-Lite-ESP32S3.7z",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-ETH-Series/060292e3afad51e8707c60f9f6c932696990568a/shell/3D/T-ETH-Lite-ESP32S3.7z",
+        "fetchedAt": "2026-12-02T08:32:12.281937Z",
+        "sha256": "7474db8945d7d135f1be4ecd5aab1ff5eed0497ef93bc64f1a92f340b05b018f",
+        "bytes": 3834443,
+        "archiveName": "T-ETH-Lite-ESP32S3.7z",
+        "status": "fetched",
+        "mediaType": "application/octet-stream",
+        "gitBlobSha": "ecc0a513307961dac23743b42aed9c86de71fc01",
+        "sourceFixedRevision": "060292e3afad51e8707c60f9f6c932696990568a",
+        "title": "ethlite-stage25-native-archive",
+        "kind": "manufacturer-cad"
+      },
+      {
+        "id": "ethlite-stage25-native-dxf",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-ETH-Series/060292e3afad51e8707c60f9f6c932696990568a/shell/T-ETH-Lite-ESP32S3.DXF",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGO-T-ETH-Series/060292e3afad51e8707c60f9f6c932696990568a/shell/T-ETH-Lite-ESP32S3.DXF",
+        "fetchedAt": "2026-12-02T08:32:12.773783Z",
+        "sha256": "3147874550c3b6d526bd77e8a467d587bf3ada4e592f1a6e786748d04085cb06",
+        "bytes": 397436,
+        "archiveName": "T-ETH-Lite-ESP32S3.DXF",
+        "status": "fetched",
+        "mediaType": "text/plain; charset=utf-8",
+        "gitBlobSha": "e4c6998850e9da63c4d02051c03ab2a6fa5740cd",
+        "sourceFixedRevision": "060292e3afad51e8707c60f9f6c932696990568a",
+        "title": "ethlite-stage25-native-dxf",
+        "kind": "manufacturer-cad"
+      }
+    ],
+    "license": "Generated debug geometry follows repository code license. Source documents and manufacturer photographs retain their original rights.",
+    "sourcePolicy": "Official CAD candidates are recorded independently in the model source audit; an uncalibrated model is not silently substituted for another SKU."
+  },
+  "limitations": [
+    "按本SKU实际裸板排除原生供料的GPIO15/16、内部3P、PoE2×4安装排针及示范MicroSD卡；完整供料保留独立raw预览。",
+    "原生PCB/器件与真实顶帽保留源三角，42铜环来自作者DXF；仅局部白色PCB印刷取同SKU实拍，未把整板/器件照片压平。",
+    "原生库颜色/字样不证明当前生产BOM、器件料值/合金或模块内部层叠；PCB孔位与DXF脚位有约亚微米作者精度差，保持两者原坐标。",
+    "没有USB接口或外置屏幕；旧ESP32/WROVER照片reference1/2保留原raw身份，退出当前S3参考画廊。",
+    "原厂内部安装面/焊脚与器件库的交叠保持原状，源件未为通过验收而移动；口沿可视、空腔样点和字节保留不等于完整插合、制造配合、当前量产版或固件认证。"
+  ],
+  "schemaVersion": "1",
+  "unit": "mm",
+  "strideFloats": 6,
+  "binary": "geometry.bin.gz",
+  "parts": [
+    {
+      "name": "pcb-native-front",
+      "role": "board",
+      "color": "#171d19",
+      "sourceComponents": [
+        0
+      ],
+      "sourceFile": "PCB.step",
+      "sourceIds": [
+        "ethlite-stage25-native-archive",
+        "lilygo-t-eth-lite-official-photo-0"
+      ],
+      "basis": "Selected actualS3 source entity triangles/normals retained in one rigid recentered mm frame, no scale/geometry deformation. Stock unpopulated header/card variant independently selected from sameSKU photo; original whole supply retained separately. Only observed whitePCB printing projected on actual native face; all component and copper footprints masked. No whole-board photograph or component image flattening.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "texture": {
+        "file": "source-observed-front-pcb-ink.svg",
+        "projection": "xy",
+        "side": "front",
+        "mode": "decal",
+        "boundsMm": [
+          -14.108000341114062,
+          -29.540002502437503,
+          14.10800034111406,
+          29.5400025024375
+        ],
+        "zPlanesMm": [
+          0.0
+        ],
+        "zToleranceMm": 1e-05,
+        "minNormalZ": 0.99
+      },
+      "byteOffset": 0,
+      "vertexCount": 9909,
+      "boundsMm": [
+        [
+          -14.107999801635742,
+          -29.540000915527344,
+          0.0
+        ],
+        [
+          14.108000755310059,
+          29.540000915527344,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "pcb-native-back",
+      "role": "board",
+      "color": "#171d19",
+      "sourceComponents": [
+        0
+      ],
+      "sourceFile": "PCB.step",
+      "sourceIds": [
+        "ethlite-stage25-native-archive",
+        "lilygo-t-eth-lite-official-photo-0"
+      ],
+      "basis": "Selected actualS3 source entity triangles/normals retained in one rigid recentered mm frame, no scale/geometry deformation. Stock unpopulated header/card variant independently selected from sameSKU photo; original whole supply retained separately. Only observed whitePCB printing projected on actual native face; all component and copper footprints masked. No whole-board photograph or component image flattening.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "texture": {
+        "file": "source-observed-back-pcb-ink.svg",
+        "projection": "xy",
+        "side": "back",
+        "mode": "decal",
+        "boundsMm": [
+          -14.108000341114062,
+          -29.540002502437503,
+          14.10800034111406,
+          29.5400025024375
+        ],
+        "zPlanesMm": [
+          -0.9201912
+        ],
+        "zToleranceMm": 1e-05,
+        "minNormalZ": 0.99
+      },
+      "byteOffset": 237816,
+      "vertexCount": 9909,
+      "boundsMm": [
+        [
+          -14.107999801635742,
+          -29.540000915527344,
+          -0.92019122838974
+        ],
+        [
+          14.108000755310059,
+          29.540000915527344,
+          -0.92019122838974
+        ]
+      ]
+    },
+    {
+      "name": "pcb-native-edge",
+      "role": "board",
+      "color": "#171d19",
+      "sourceComponents": [
+        0
+      ],
+      "sourceFile": "PCB.step",
+      "sourceIds": [
+        "ethlite-stage25-native-archive",
+        "lilygo-t-eth-lite-official-photo-0"
+      ],
+      "basis": "Selected actualS3 source entity triangles/normals retained in one rigid recentered mm frame, no scale/geometry deformation. Stock unpopulated header/card variant independently selected from sameSKU photo; original whole supply retained separately.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "byteOffset": 475632,
+      "vertexCount": 19230,
+      "boundsMm": [
+        [
+          -14.107999801635742,
+          -29.540000915527344,
+          -0.92019122838974
+        ],
+        [
+          14.108000755310059,
+          29.540000915527344,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "native-appearance-b4bbb5",
+      "role": "component",
+      "color": "#b4bbb5",
+      "sourceComponents": [
+        1,
+        2,
+        19,
+        20,
+        24,
+        25,
+        41,
+        42,
+        58,
+        59,
+        75,
+        76,
+        92,
+        93,
+        143,
+        144,
+        160,
+        161,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277,
+        278,
+        279,
+        280,
+        281,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        311,
+        394,
+        395,
+        396,
+        397,
+        398,
+        399,
+        400,
+        401,
+        402,
+        403,
+        404,
+        405,
+        406,
+        407,
+        408,
+        409,
+        410,
+        411,
+        412,
+        413,
+        414,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423,
+        424,
+        425,
+        426,
+        427,
+        428,
+        429,
+        432,
+        433,
+        434,
+        435,
+        436,
+        437,
+        438,
+        439,
+        440,
+        441,
+        442,
+        443,
+        460,
+        461,
+        511,
+        512,
+        513,
+        533,
+        534,
+        550,
+        551,
+        552,
+        553,
+        572,
+        573,
+        574,
+        575,
+        576,
+        577,
+        578,
+        579,
+        580,
+        581,
+        582,
+        583,
+        584,
+        586,
+        587,
+        588,
+        589,
+        590,
+        591,
+        592,
+        593,
+        594,
+        595,
+        596,
+        597,
+        598,
+        668,
+        669,
+        686,
+        687,
+        703,
+        704,
+        720,
+        721,
+        737,
+        738,
+        754,
+        755,
+        771,
+        772,
+        789,
+        790,
+        791,
+        805,
+        807,
+        808,
+        809,
+        810,
+        811,
+        812,
+        813,
+        814,
+        815,
+        816,
+        817,
+        818,
+        819,
+        820,
+        821,
+        822,
+        823,
+        925,
+        926,
+        927,
+        942,
+        943,
+        944,
+        945,
+        946,
+        962,
+        963,
+        996,
+        997,
+        1013,
+        1014,
+        1030,
+        1031,
+        1047,
+        1048,
+        1064,
+        1065,
+        1081,
+        1082,
+        1098,
+        1099,
+        1100,
+        1204,
+        1205,
+        1206,
+        1207,
+        1208,
+        1209,
+        1210,
+        1211,
+        1212,
+        1213,
+        1214,
+        1215,
+        1216
+      ],
+      "sourceFile": "PCB.step",
+      "sourceIds": [
+        "ethlite-stage25-native-archive",
+        "lilygo-t-eth-lite-official-photo-0"
+      ],
+      "basis": "Selected actualS3 source entity triangles/normals retained in one rigid recentered mm frame, no scale/geometry deformation. Stock unpopulated header/card variant independently selected from sameSKU photo; original whole supply retained separately.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "byteOffset": 937152,
+      "vertexCount": 368634,
+      "boundsMm": [
+        [
+          -13.149127006530762,
+          -24.188058853149414,
+          -1.7301908731460571
+        ],
+        [
+          10.21988582611084,
+          22.22982406616211,
+          4.856553554534912
+        ]
+      ]
+    },
+    {
+      "name": "native-appearance-292d27",
+      "role": "component",
+      "color": "#292d27",
+      "sourceComponents": [
+        3,
+        26,
+        43,
+        60,
+        77,
+        94,
+        145,
+        162,
+        444,
+        535,
+        670,
+        705,
+        722,
+        739,
+        756,
+        773,
+        947,
+        964,
+        998,
+        1015,
+        1032,
+        1049,
+        1066,
+        1083
+      ],
+      "sourceFile": "PCB.step",
+      "sourceIds": [
+        "ethlite-stage25-native-archive",
+        "lilygo-t-eth-lite-official-photo-0"
+      ],
+      "basis": "Selected actualS3 source entity triangles/normals retained in one rigid recentered mm frame, no scale/geometry deformation. Stock unpopulated header/card variant independently selected from sameSKU photo; original whole supply retained separately.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "byteOffset": 9784368,
+      "vertexCount": 61920,
+      "boundsMm": [
+        [
+          -10.116083145141602,
+          -19.157958984375,
+          -1.2211908102035522
+        ],
+        [
+          7.547924518585205,
+          17.851978302001953,
+          0.3009999990463257
+        ]
+      ]
+    },
+    {
+      "name": "native-appearance-919b91",
+      "role": "component",
+      "color": "#919b91",
+      "sourceComponents": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        445,
+        446,
+        447,
+        448,
+        449,
+        450,
+        451,
+        452,
+        453,
+        454,
+        455,
+        456,
+        457,
+        458,
+        463,
+        464,
+        465,
+        466,
+        467,
+        468,
+        469,
+        470,
+        471,
+        472,
+        473,
+        474,
+        475,
+        476,
+        480,
+        481,
+        482,
+        483,
+        484,
+        485,
+        486,
+        487,
+        488,
+        489,
+        490,
+        491,
+        492,
+        493,
+        497,
+        498,
+        499,
+        500,
+        501,
+        502,
+        503,
+        504,
+        505,
+        506,
+        507,
+        508,
+        509,
+        510,
+        536,
+        537,
+        538,
+        539,
+        540,
+        541,
+        542,
+        543,
+        544,
+        545,
+        546,
+        547,
+        548,
+        549,
+        554,
+        555,
+        556,
+        557,
+        558,
+        559,
+        560,
+        561,
+        562,
+        563,
+        564,
+        565,
+        566,
+        567,
+        599,
+        600,
+        601,
+        602,
+        603,
+        604,
+        605,
+        606,
+        607,
+        608,
+        609,
+        610,
+        611,
+        612,
+        616,
+        617,
+        618,
+        619,
+        620,
+        621,
+        622,
+        623,
+        624,
+        625,
+        626,
+        627,
+        628,
+        629,
+        633,
+        634,
+        635,
+        636,
+        637,
+        638,
+        639,
+        640,
+        641,
+        642,
+        643,
+        644,
+        645,
+        646,
+        650,
+        651,
+        652,
+        653,
+        654,
+        655,
+        656,
+        657,
+        658,
+        659,
+        660,
+        661,
+        662,
+        663,
+        671,
+        672,
+        673,
+        674,
+        675,
+        676,
+        677,
+        678,
+        679,
+        680,
+        681,
+        682,
+        683,
+        684,
+        690,
+        691,
+        692,
+        693,
+        694,
+        695,
+        696,
+        697,
+        698,
+        699,
+        700,
+        701,
+        702,
+        706,
+        707,
+        708,
+        709,
+        710,
+        711,
+        712,
+        713,
+        714,
+        715,
+        716,
+        717,
+        718,
+        719,
+        723,
+        724,
+        725,
+        726,
+        727,
+        728,
+        729,
+        730,
+        731,
+        732,
+        733,
+        734,
+        735,
+        736,
+        740,
+        741,
+        742,
+        743,
+        744,
+        745,
+        746,
+        747,
+        748,
+        749,
+        750,
+        751,
+        752,
+        753,
+        757,
+        758,
+        759,
+        760,
+        761,
+        762,
+        763,
+        764,
+        765,
+        766,
+        767,
+        768,
+        769,
+        770,
+        774,
+        775,
+        776,
+        777,
+        778,
+        779,
+        780,
+        781,
+        782,
+        783,
+        784,
+        785,
+        786,
+        787,
+        792,
+        793,
+        794,
+        795,
+        796,
+        797,
+        798,
+        799,
+        800,
+        801,
+        802,
+        803,
+        804,
+        826,
+        827,
+        828,
+        829,
+        830,
+        831,
+        832,
+        833,
+        834,
+        835,
+        836,
+        837,
+        838,
+        839,
+        843,
+        844,
+        845,
+        846,
+        847,
+        848,
+        849,
+        850,
+        851,
+        852,
+        853,
+        854,
+        855,
+        856,
+        860,
+        861,
+        862,
+        863,
+        864,
+        865,
+        866,
+        867,
+        868,
+        869,
+        870,
+        871,
+        872,
+        873,
+        877,
+        878,
+        879,
+        880,
+        881,
+        882,
+        883,
+        884,
+        885,
+        886,
+        887,
+        888,
+        889,
+        890,
+        894,
+        895,
+        896,
+        897,
+        898,
+        899,
+        900,
+        901,
+        902,
+        903,
+        904,
+        905,
+        906,
+        907,
+        911,
+        912,
+        913,
+        914,
+        915,
+        916,
+        917,
+        918,
+        919,
+        920,
+        921,
+        922,
+        923,
+        924,
+        928,
+        929,
+        930,
+        931,
+        932,
+        933,
+        934,
+        935,
+        936,
+        937,
+        938,
+        939,
+        940,
+        941,
+        948,
+        949,
+        950,
+        951,
+        952,
+        953,
+        954,
+        955,
+        956,
+        957,
+        958,
+        959,
+        960,
+        961,
+        965,
+        966,
+        967,
+        968,
+        969,
+        970,
+        971,
+        972,
+        973,
+        974,
+        975,
+        976,
+        977,
+        978,
+        979,
+        980,
+        981,
+        982,
+        983,
+        984,
+        985,
+        986,
+        987,
+        988,
+        989,
+        990,
+        991,
+        992,
+        999,
+        1000,
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1011,
+        1012,
+        1016,
+        1017,
+        1018,
+        1019,
+        1020,
+        1021,
+        1022,
+        1023,
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029,
+        1033,
+        1034,
+        1035,
+        1036,
+        1037,
+        1038,
+        1039,
+        1040,
+        1041,
+        1042,
+        1043,
+        1044,
+        1045,
+        1046,
+        1050,
+        1051,
+        1052,
+        1053,
+        1054,
+        1055,
+        1056,
+        1057,
+        1058,
+        1059,
+        1060,
+        1061,
+        1062,
+        1063,
+        1067,
+        1068,
+        1069,
+        1070,
+        1071,
+        1072,
+        1073,
+        1074,
+        1075,
+        1076,
+        1077,
+        1078,
+        1079,
+        1080,
+        1084,
+        1085,
+        1086,
+        1087,
+        1088,
+        1089,
+        1090,
+        1091,
+        1092,
+        1093,
+        1094,
+        1095,
+        1096,
+        1097,
+        1101,
+        1102,
+        1103,
+        1104,
+        1105,
+        1106,
+        1107,
+        1108,
+        1109,
+        1110,
+        1111,
+        1112,
+        1113,
+        1114,
+        1115,
+        1116,
+        1117,
+        1118,
+        1119,
+        1120,
+        1121,
+        1122,
+        1123,
+        1124,
+        1125,
+        1126,
+        1127,
+        1128,
+        1132,
+        1133,
+        1134,
+        1135,
+        1136,
+        1137,
+        1138,
+        1139,
+        1140,
+        1141,
+        1142,
+        1143,
+        1144,
+        1145,
+        1149,
+        1150,
+        1151,
+        1152,
+        1153,
+        1154,
+        1155,
+        1156,
+        1157,
+        1158,
+        1159,
+        1160,
+        1161,
+        1162,
+        1166,
+        1167,
+        1168,
+        1169,
+        1170,
+        1171,
+        1172,
+        1173,
+        1174,
+        1175,
+        1176,
+        1177,
+        1178,
+        1179,
+        1183,
+        1184,
+        1185,
+        1186,
+        1187,
+        1188,
+        1189,
+        1190,
+        1191,
+        1192,
+        1193,
+        1194,
+        1195,
+        1196
+      ],
+      "sourceFile": "PCB.step",
+      "sourceIds": [
+        "ethlite-stage25-native-archive",
+        "lilygo-t-eth-lite-official-photo-0"
+      ],
+      "basis": "Selected actualS3 source entity triangles/normals retained in one rigid recentered mm frame, no scale/geometry deformation. Stock unpopulated header/card variant independently selected from sameSKU photo; original whole supply retained separately.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "byteOffset": 11270448,
+      "vertexCount": 249012,
+      "boundsMm": [
+        [
+          -10.542803764343262,
+          -18.88749885559082,
+          -1.9680569171905518
+        ],
+        [
+          7.278383731842041,
+          21.473941802978516,
+          1.175615906715393
+        ]
+      ]
+    },
+    {
+      "name": "native-appearance-d4d0b5",
+      "role": "component",
+      "color": "#d4d0b5",
+      "sourceComponents": [
+        18,
+        21,
+        459,
+        462,
+        685,
+        688
+      ],
+      "sourceFile": "PCB.step",
+      "sourceIds": [
+        "ethlite-stage25-native-archive",
+        "lilygo-t-eth-lite-official-photo-0"
+      ],
+      "basis": "Selected actualS3 source entity triangles/normals retained in one rigid recentered mm frame, no scale/geometry deformation. Stock unpopulated header/card variant independently selected from sameSKU photo; original whole supply retained separately.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "byteOffset": 17246736,
+      "vertexCount": 25596,
+      "boundsMm": [
+        [
+          -12.433104515075684,
+          -24.19805908203125,
+          -1.3302428722381592
+        ],
+        [
+          -10.832901000976562,
+          -17.67296028137207,
+          -0.9301919937133789
+        ]
+      ]
+    },
+    {
+      "name": "native-appearance-a3916d",
+      "role": "component",
+      "color": "#a3916d",
+      "sourceComponents": [
+        123,
+        124,
+        125,
+        140,
+        141,
+        142,
+        191,
+        192,
+        193,
+        208,
+        209,
+        210,
+        225,
+        226,
+        227,
+        242,
+        243,
+        244,
+        259,
+        260,
+        261,
+        430,
+        431,
+        477,
+        478,
+        479,
+        494,
+        495,
+        496,
+        568,
+        569,
+        570,
+        613,
+        614,
+        615,
+        630,
+        631,
+        632,
+        647,
+        648,
+        649,
+        664,
+        665,
+        666,
+        840,
+        841,
+        842,
+        857,
+        858,
+        859,
+        874,
+        875,
+        876,
+        891,
+        892,
+        893,
+        908,
+        909,
+        910,
+        993,
+        994,
+        995,
+        1129,
+        1130,
+        1131,
+        1146,
+        1147,
+        1148,
+        1163,
+        1164,
+        1165,
+        1180,
+        1181,
+        1182,
+        1197,
+        1198,
+        1199
+      ],
+      "sourceFile": "PCB.step",
+      "sourceIds": [
+        "ethlite-stage25-native-archive",
+        "lilygo-t-eth-lite-official-photo-0"
+      ],
+      "basis": "Selected actualS3 source entity triangles/normals retained in one rigid recentered mm frame, no scale/geometry deformation. Stock unpopulated header/card variant independently selected from sameSKU photo; original whole supply retained separately.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "byteOffset": 17861040,
+      "vertexCount": 235356,
+      "boundsMm": [
+        [
+          -10.6881685256958,
+          -16.9799747467041,
+          -1.7301908731460571
+        ],
+        [
+          3.420851230621338,
+          21.568038940429688,
+          0.8499994874000549
+        ]
+      ]
+    },
+    {
+      "name": "w5500-native-body",
+      "role": "component",
+      "color": "#171a17",
+      "sourceComponents": [
+        310
+      ],
+      "sourceFile": "PCB.step",
+      "sourceIds": [
+        "ethlite-stage25-native-archive",
+        "lilygo-t-eth-lite-official-photo-0"
+      ],
+      "basis": "Selected actualS3 source entity triangles/normals retained in one rigid recentered mm frame, no scale/geometry deformation. Stock unpopulated header/card variant independently selected from sameSKU photo; original whole supply retained separately.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "byteOffset": 23509584,
+      "vertexCount": 18432,
+      "boundsMm": [
+        [
+          -2.6229701042175293,
+          -0.5008146166801453,
+          -2.3695011138916016
+        ],
+        [
+          4.372711658477783,
+          6.494869232177734,
+          -0.969365119934082
+        ]
+      ]
+    },
+    {
+      "name": "module-native-cover",
+      "role": "metal",
+      "color": "#b6b5a1",
+      "sourceComponents": [
+        312
+      ],
+      "sourceFile": "PCB.step",
+      "sourceIds": [
+        "ethlite-stage25-native-archive",
+        "lilygo-t-eth-lite-official-photo-0"
+      ],
+      "basis": "Selected actualS3 source entity triangles/normals retained in one rigid recentered mm frame, no scale/geometry deformation. Stock unpopulated header/card variant independently selected from sameSKU photo; original whole supply retained separately.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.55
+      },
+      "byteOffset": 23951952,
+      "vertexCount": 4428,
+      "boundsMm": [
+        [
+          -7.749311923980713,
+          4.81982421875,
+          0.799999475479126
+        ],
+        [
+          8.050690650939941,
+          22.41982650756836,
+          3.1000001430511475
+        ]
+      ]
+    },
+    {
+      "name": "module-native-cover-library-markings",
+      "role": "component",
+      "color": "#797f72",
+      "sourceComponents": [
+        313,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319,
+        320,
+        321,
+        322,
+        323,
+        324,
+        325,
+        326,
+        327,
+        328,
+        329,
+        330,
+        331,
+        332,
+        333,
+        334,
+        335,
+        336,
+        337,
+        338,
+        339,
+        340,
+        341,
+        342,
+        343,
+        344,
+        345,
+        346,
+        347,
+        348,
+        349,
+        350,
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        361,
+        362,
+        363,
+        364,
+        365,
+        366,
+        367,
+        368,
+        369,
+        370,
+        371,
+        372,
+        373,
+        374,
+        375,
+        376,
+        377,
+        378,
+        379,
+        380,
+        381,
+        382,
+        383,
+        384,
+        385,
+        386,
+        387,
+        388,
+        389,
+        390,
+        391,
+        392
+      ],
+      "sourceFile": "PCB.step",
+      "sourceIds": [
+        "ethlite-stage25-native-archive",
+        "lilygo-t-eth-lite-official-photo-0"
+      ],
+      "basis": "Selected actualS3 source entity triangles/normals retained in one rigid recentered mm frame, no scale/geometry deformation. Stock unpopulated header/card variant independently selected from sameSKU photo; original whole supply retained separately.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "byteOffset": 24058224,
+      "vertexCount": 116034,
+      "boundsMm": [
+        [
+          -5.783316135406494,
+          7.509342193603516,
+          3.0999996662139893
+        ],
+        [
+          6.2956013679504395,
+          18.303646087646484,
+          3.1100001335144043
+        ]
+      ]
+    },
+    {
+      "name": "module-native-pcb",
+      "role": "board",
+      "color": "#1b251e",
+      "sourceComponents": [
+        393
+      ],
+      "sourceFile": "PCB.step",
+      "sourceIds": [
+        "ethlite-stage25-native-archive",
+        "lilygo-t-eth-lite-official-photo-0"
+      ],
+      "basis": "Selected actualS3 source entity triangles/normals retained in one rigid recentered mm frame, no scale/geometry deformation. Stock unpopulated header/card variant independently selected from sameSKU photo; original whole supply retained separately.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "byteOffset": 26843040,
+      "vertexCount": 22752,
+      "boundsMm": [
+        [
+          -8.849312782287598,
+          3.7698209285736084,
+          -5.573204475695093e-07
+        ],
+        [
+          9.150691032409668,
+          29.269824981689453,
+          0.8200005292892456
+        ]
+      ]
+    },
+    {
+      "name": "tf-native-housing",
+      "role": "connector",
+      "color": "#20251f",
+      "sourceComponents": [
+        514
+      ],
+      "sourceFile": "PCB.step",
+      "sourceIds": [
+        "ethlite-stage25-native-archive",
+        "lilygo-t-eth-lite-official-photo-0"
+      ],
+      "basis": "Selected actualS3 source entity triangles/normals retained in one rigid recentered mm frame, no scale/geometry deformation. Stock unpopulated header/card variant independently selected from sameSKU photo; original whole supply retained separately.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "byteOffset": 27389088,
+      "vertexCount": 32982,
+      "boundsMm": [
+        [
+          -2.9326300621032715,
+          15.105426788330078,
+          -3.4901912212371826
+        ],
+        [
+          8.46737003326416,
+          20.405426025390625,
+          -0.8701909184455872
+        ]
+      ]
+    },
+    {
+      "name": "tf-native-metal-cover",
+      "role": "metal",
+      "color": "#b4bab5",
+      "sourceComponents": [
+        515
+      ],
+      "sourceFile": "PCB.step",
+      "sourceIds": [
+        "ethlite-stage25-native-archive",
+        "lilygo-t-eth-lite-official-photo-0"
+      ],
+      "basis": "Selected actualS3 source entity triangles/normals retained in one rigid recentered mm frame, no scale/geometry deformation. Stock unpopulated header/card variant independently selected from sameSKU photo; original whole supply retained separately.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.55
+      },
+      "byteOffset": 28180656,
+      "vertexCount": 8088,
+      "boundsMm": [
+        [
+          -2.9326300621032715,
+          14.905426025390625,
+          -3.720191240310669
+        ],
+        [
+          8.46737003326416,
+          20.405426025390625,
+          -0.8701909184455872
+        ]
+      ]
+    },
+    {
+      "name": "boot-native-switch-body",
+      "role": "component",
+      "color": "#b2b9b3",
+      "sourceComponents": [
+        571
+      ],
+      "sourceFile": "PCB.step",
+      "sourceIds": [
+        "ethlite-stage25-native-archive",
+        "lilygo-t-eth-lite-official-photo-0"
+      ],
+      "basis": "Selected actualS3 source entity triangles/normals retained in one rigid recentered mm frame, no scale/geometry deformation. Stock unpopulated header/card variant independently selected from sameSKU photo; original whole supply retained separately.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "byteOffset": 28374768,
+      "vertexCount": 9564,
+      "boundsMm": [
+        [
+          10.219883918762207,
+          -24.90296745300293,
+          -6.8833827526759706e-15
+        ],
+        [
+          13.119885444641113,
+          -19.90296745300293,
+          1.5100572109222412
+        ]
+      ]
+    },
+    {
+      "name": "boot-native-top-cap",
+      "role": "button",
+      "color": "#252b25",
+      "sourceComponents": [
+        571
+      ],
+      "controlId": "boot",
+      "sourceFile": "PCB.step",
+      "sourceIds": [
+        "ethlite-stage25-native-archive",
+        "lilygo-t-eth-lite-official-photo-0"
+      ],
+      "basis": "Selected actualS3 source entity triangles/normals retained in one rigid recentered mm frame, no scale/geometry deformation. Stock unpopulated header/card variant independently selected from sameSKU photo; original whole supply retained separately.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "byteOffset": 28604304,
+      "vertexCount": 6714,
+      "boundsMm": [
+        [
+          10.71988582611084,
+          -23.35296630859375,
+          1.5099999904632568
+        ],
+        [
+          12.619885444641113,
+          -21.452966690063477,
+          2.009999990463257
+        ]
+      ]
+    },
+    {
+      "name": "reset-native-switch-body",
+      "role": "component",
+      "color": "#b2b9b3",
+      "sourceComponents": [
+        585
+      ],
+      "sourceFile": "PCB.step",
+      "sourceIds": [
+        "ethlite-stage25-native-archive",
+        "lilygo-t-eth-lite-official-photo-0"
+      ],
+      "basis": "Selected actualS3 source entity triangles/normals retained in one rigid recentered mm frame, no scale/geometry deformation. Stock unpopulated header/card variant independently selected from sameSKU photo; original whole supply retained separately.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "byteOffset": 28765440,
+      "vertexCount": 9564,
+      "boundsMm": [
+        [
+          -13.148126602172852,
+          -24.90296745300293,
+          -6.8833827526759706e-15
+        ],
+        [
+          -10.248126983642578,
+          -19.90296745300293,
+          1.5100572109222412
+        ]
+      ]
+    },
+    {
+      "name": "reset-native-top-cap",
+      "role": "button",
+      "color": "#252b25",
+      "sourceComponents": [
+        585
+      ],
+      "sourceFile": "PCB.step",
+      "sourceIds": [
+        "ethlite-stage25-native-archive",
+        "lilygo-t-eth-lite-official-photo-0"
+      ],
+      "basis": "Selected actualS3 source entity triangles/normals retained in one rigid recentered mm frame, no scale/geometry deformation. Stock unpopulated header/card variant independently selected from sameSKU photo; original whole supply retained separately.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "byteOffset": 28994976,
+      "vertexCount": 6714,
+      "boundsMm": [
+        [
+          -12.648126602172852,
+          -23.35296630859375,
+          1.5099999904632568
+        ],
+        [
+          -10.748126983642578,
+          -21.452966690063477,
+          2.009999990463257
+        ]
+      ]
+    },
+    {
+      "name": "native-appearance-242a24",
+      "role": "component",
+      "color": "#242a24",
+      "sourceComponents": [
+        689,
+        788,
+        806,
+        824,
+        825,
+        1217
+      ],
+      "sourceFile": "PCB.step",
+      "sourceIds": [
+        "ethlite-stage25-native-archive",
+        "lilygo-t-eth-lite-official-photo-0"
+      ],
+      "basis": "Selected actualS3 source entity triangles/normals retained in one rigid recentered mm frame, no scale/geometry deformation. Stock unpopulated header/card variant independently selected from sameSKU photo; original whole supply retained separately.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "byteOffset": 29156112,
+      "vertexCount": 101214,
+      "boundsMm": [
+        [
+          -10.734659194946289,
+          -12.499530792236328,
+          -2.3701908588409424
+        ],
+        [
+          4.831993579864502,
+          12.287006378173828,
+          1.1746163368225098
+        ]
+      ]
+    },
+    {
+      "name": "rj45-native-metal-shell",
+      "role": "metal",
+      "color": "#b1b8b4",
+      "sourceComponents": [
+        1200
+      ],
+      "sourceFile": "PCB.step",
+      "sourceIds": [
+        "ethlite-stage25-native-archive",
+        "lilygo-t-eth-lite-official-photo-0"
+      ],
+      "basis": "Selected actualS3 source entity triangles/normals retained in one rigid recentered mm frame, no scale/geometry deformation. Stock unpopulated header/card variant independently selected from sameSKU photo; original whole supply retained separately.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.55
+      },
+      "byteOffset": 31585248,
+      "vertexCount": 17892,
+      "boundsMm": [
+        [
+          -8.48712158203125,
+          -28.201702117919922,
+          -1.3999998569488525
+        ],
+        [
+          8.712878227233887,
+          -23.464200973510742,
+          8.949999809265137
+        ]
+      ]
+    },
+    {
+      "name": "rj45-native-housing",
+      "role": "connector",
+      "color": "#1b201b",
+      "sourceComponents": [
+        1201
+      ],
+      "sourceFile": "PCB.step",
+      "sourceIds": [
+        "ethlite-stage25-native-archive",
+        "lilygo-t-eth-lite-official-photo-0"
+      ],
+      "basis": "Selected actualS3 source entity triangles/normals retained in one rigid recentered mm frame, no scale/geometry deformation. Stock unpopulated header/card variant independently selected from sameSKU photo; original whole supply retained separately.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "byteOffset": 32014656,
+      "vertexCount": 105990,
+      "boundsMm": [
+        [
+          -8.687122344970703,
+          -31.27998924255371,
+          -2.5999999046325684
+        ],
+        [
+          8.91287899017334,
+          -18.2299861907959,
+          8.75
+        ]
+      ]
+    },
+    {
+      "name": "lan-transformer-native-body",
+      "role": "component",
+      "color": "#191c19",
+      "sourceComponents": [
+        1203
+      ],
+      "sourceFile": "PCB.step",
+      "sourceIds": [
+        "ethlite-stage25-native-archive",
+        "lilygo-t-eth-lite-official-photo-0"
+      ],
+      "basis": "Selected actualS3 source entity triangles/normals retained in one rigid recentered mm frame, no scale/geometry deformation. Stock unpopulated header/card variant independently selected from sameSKU photo; original whole supply retained separately.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.55
+      },
+      "byteOffset": 34558416,
+      "vertexCount": 28980,
+      "boundsMm": [
+        [
+          -6.872130870819092,
+          -15.3569917678833,
+          2.9802311729554276e-09
+        ],
+        [
+          5.827866077423096,
+          -5.826993942260742,
+          6.5499982833862305
+        ]
+      ]
+    },
+    {
+      "name": "gpio-15p-native-front-copper",
+      "role": "connector",
+      "color": "#b8a365",
+      "sourceIds": [
+        "ethlite-stage25-native-dxf",
+        "ethlite-stage25-native-archive",
+        "ethlite-stage25-wiki-image-0"
+      ],
+      "basis": "Actual MultiLayer DXF copper-minus-drill profiles at actual nativePCB surface Z; sourcePCB drill centres are authored to0.001mm while footprint centres retain full precision, both preserved with explicit submicron residual. Zero-thickness visual surface, no guessed inserted pins, plating thickness, alloy, pin1 or wire route.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.55,
+        "roughness": 0.65,
+        "polygonOffset": {
+          "factor": -1,
+          "units": -2
+        }
+      },
+      "byteOffset": 35253936,
+      "vertexCount": 11484,
+      "boundsMm": [
+        [
+          -13.464122772216797,
+          -14.187980651855469,
+          0.0
+        ],
+        [
+          -11.964123725891113,
+          22.87201690673828,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "gpio-15p-native-back-copper",
+      "role": "connector",
+      "color": "#b8a365",
+      "sourceIds": [
+        "ethlite-stage25-native-dxf",
+        "ethlite-stage25-native-archive",
+        "ethlite-stage25-wiki-image-0"
+      ],
+      "basis": "Actual MultiLayer DXF copper-minus-drill profiles at actual nativePCB surface Z; sourcePCB drill centres are authored to0.001mm while footprint centres retain full precision, both preserved with explicit submicron residual. Zero-thickness visual surface, no guessed inserted pins, plating thickness, alloy, pin1 or wire route.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.55,
+        "roughness": 0.65,
+        "polygonOffset": {
+          "factor": -1,
+          "units": -2
+        }
+      },
+      "byteOffset": 35529552,
+      "vertexCount": 11484,
+      "boundsMm": [
+        [
+          -13.464122772216797,
+          -14.187980651855469,
+          -0.92019122838974
+        ],
+        [
+          -11.964123725891113,
+          22.87201690673828,
+          -0.92019122838974
+        ]
+      ]
+    },
+    {
+      "name": "gpio-16p-native-front-copper",
+      "role": "connector",
+      "color": "#b8a365",
+      "sourceIds": [
+        "ethlite-stage25-native-dxf",
+        "ethlite-stage25-native-archive",
+        "ethlite-stage25-wiki-image-0"
+      ],
+      "basis": "Actual MultiLayer DXF copper-minus-drill profiles at actual nativePCB surface Z; sourcePCB drill centres are authored to0.001mm while footprint centres retain full precision, both preserved with explicit submicron residual. Zero-thickness visual surface, no guessed inserted pins, plating thickness, alloy, pin1 or wire route.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.55,
+        "roughness": 0.65,
+        "polygonOffset": {
+          "factor": -1,
+          "units": -2
+        }
+      },
+      "byteOffset": 35805168,
+      "vertexCount": 12276,
+      "boundsMm": [
+        [
+          11.935876846313477,
+          -16.72797966003418,
+          0.0
+        ],
+        [
+          13.435876846313477,
+          22.87201690673828,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "gpio-16p-native-back-copper",
+      "role": "connector",
+      "color": "#b8a365",
+      "sourceIds": [
+        "ethlite-stage25-native-dxf",
+        "ethlite-stage25-native-archive",
+        "ethlite-stage25-wiki-image-0"
+      ],
+      "basis": "Actual MultiLayer DXF copper-minus-drill profiles at actual nativePCB surface Z; sourcePCB drill centres are authored to0.001mm while footprint centres retain full precision, both preserved with explicit submicron residual. Zero-thickness visual surface, no guessed inserted pins, plating thickness, alloy, pin1 or wire route.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.55,
+        "roughness": 0.65,
+        "polygonOffset": {
+          "factor": -1,
+          "units": -2
+        }
+      },
+      "byteOffset": 36099792,
+      "vertexCount": 12276,
+      "boundsMm": [
+        [
+          11.935876846313477,
+          -16.72797966003418,
+          -0.92019122838974
+        ],
+        [
+          13.435876846313477,
+          22.87201690673828,
+          -0.92019122838974
+        ]
+      ]
+    },
+    {
+      "name": "inner-3p-native-front-copper",
+      "role": "connector",
+      "color": "#b8a365",
+      "sourceIds": [
+        "ethlite-stage25-native-dxf",
+        "ethlite-stage25-native-archive",
+        "ethlite-stage25-wiki-image-0"
+      ],
+      "basis": "Actual MultiLayer DXF copper-minus-drill profiles at actual nativePCB surface Z; sourcePCB drill centres are authored to0.001mm while footprint centres retain full precision, both preserved with explicit submicron residual. Zero-thickness visual surface, no guessed inserted pins, plating thickness, alloy, pin1 or wire route.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.55,
+        "roughness": 0.65,
+        "polygonOffset": {
+          "factor": -1,
+          "units": -2
+        }
+      },
+      "byteOffset": 36394416,
+      "vertexCount": 1980,
+      "boundsMm": [
+        [
+          9.39587688446045,
+          -3.9759817123413086,
+          0.0
+        ],
+        [
+          10.89587688446045,
+          2.6040165424346924,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "inner-3p-native-back-copper",
+      "role": "connector",
+      "color": "#b8a365",
+      "sourceIds": [
+        "ethlite-stage25-native-dxf",
+        "ethlite-stage25-native-archive",
+        "ethlite-stage25-wiki-image-0"
+      ],
+      "basis": "Actual MultiLayer DXF copper-minus-drill profiles at actual nativePCB surface Z; sourcePCB drill centres are authored to0.001mm while footprint centres retain full precision, both preserved with explicit submicron residual. Zero-thickness visual surface, no guessed inserted pins, plating thickness, alloy, pin1 or wire route.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.55,
+        "roughness": 0.65,
+        "polygonOffset": {
+          "factor": -1,
+          "units": -2
+        }
+      },
+      "byteOffset": 36441936,
+      "vertexCount": 1980,
+      "boundsMm": [
+        [
+          9.39587688446045,
+          -3.9759817123413086,
+          -0.92019122838974
+        ],
+        [
+          10.89587688446045,
+          2.6040165424346924,
+          -0.92019122838974
+        ]
+      ]
+    },
+    {
+      "name": "poe-2x4-native-front-copper",
+      "role": "connector",
+      "color": "#b8a365",
+      "sourceIds": [
+        "ethlite-stage25-native-dxf",
+        "ethlite-stage25-native-archive",
+        "ethlite-stage25-wiki-image-0"
+      ],
+      "basis": "Actual MultiLayer DXF copper-minus-drill profiles at actual nativePCB surface Z; sourcePCB drill centres are authored to0.001mm while footprint centres retain full precision, both preserved with explicit submicron residual. Zero-thickness visual surface, no guessed inserted pins, plating thickness, alloy, pin1 or wire route.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.55,
+        "roughness": 0.65,
+        "polygonOffset": {
+          "factor": -1,
+          "units": -2
+        }
+      },
+      "byteOffset": 36489456,
+      "vertexCount": 6612,
+      "boundsMm": [
+        [
+          6.805878639221191,
+          -14.185979843139648,
+          0.0
+        ],
+        [
+          10.94587516784668,
+          -4.9659833908081055,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "poe-2x4-native-back-copper",
+      "role": "connector",
+      "color": "#b8a365",
+      "sourceIds": [
+        "ethlite-stage25-native-dxf",
+        "ethlite-stage25-native-archive",
+        "ethlite-stage25-wiki-image-0"
+      ],
+      "basis": "Actual MultiLayer DXF copper-minus-drill profiles at actual nativePCB surface Z; sourcePCB drill centres are authored to0.001mm while footprint centres retain full precision, both preserved with explicit submicron residual. Zero-thickness visual surface, no guessed inserted pins, plating thickness, alloy, pin1 or wire route.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.55,
+        "roughness": 0.65,
+        "polygonOffset": {
+          "factor": -1,
+          "units": -2
+        }
+      },
+      "byteOffset": 36648144,
+      "vertexCount": 6612,
+      "boundsMm": [
+        [
+          6.805878639221191,
+          -14.185979843139648,
+          -0.92019122838974
+        ],
+        [
+          10.94587516784668,
+          -4.9659833908081055,
+          -0.92019122838974
+        ]
+      ]
+    }
+  ],
+  "artifacts": {
+    "geometry.bin.gz": "effb285eb31045e0248484185bd2c9a7be6ad206f77f27d2bdce2ac56a12d878",
+    "source-observed-front-pcb-ink.svg": "4d698937a3b9bbcf38d3009ceaa3731f77f1cb564bd2cdf03c980b72ddc0a83c",
+    "source-observed-back-pcb-ink.svg": "e84cb76f474f851dda395b69d7cc8fb6efaf80ebc0af24d083b278257d229448",
+    "reference-0.jpg": "c10e05e118cf6c99469d4a6ba1dfd39734a280bc631abfd61da960a0b7f9bee7"
+  },
+  "connectorAnchors": [
+    {
+      "id": "ethernet-native",
+      "type": "RJ45",
+      "parentPart": "rj45-native-housing",
+      "positionMm": [
+        0.11287811386793756,
+        -31.279987115660553,
+        3.3
+      ],
+      "normal": [
+        1.7484555314689735e-07,
+        -0.9999999999999848,
+        -0.0
+      ],
+      "tangent": [
+        0.9999999999999848,
+        1.7484555314689737e-07,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -5.0871218861320635,
+          -31.27998802485743,
+          0.5
+        ],
+        [
+          -5.0871218861320635,
+          -31.27998802485743,
+          3.3
+        ],
+        [
+          -5.0871218861320635,
+          -31.27998802485743,
+          6.1
+        ],
+        [
+          0.11287811386793756,
+          -31.279987115660553,
+          0.5
+        ],
+        [
+          0.11287811386793756,
+          -31.279987115660553,
+          3.3
+        ],
+        [
+          0.11287811386793756,
+          -31.279987115660553,
+          6.1
+        ],
+        [
+          5.312878113867939,
+          -31.27998620646368,
+          0.5
+        ],
+        [
+          5.312878113867939,
+          -31.27998620646368,
+          3.3
+        ],
+        [
+          5.312878113867939,
+          -31.27998620646368,
+          6.1
+        ]
+      ],
+      "sourceIds": [
+        "ethlite-stage25-native-archive",
+        "ethlite-stage25-wiki-image-0",
+        "lilygo-t-eth-lite-official-photo-0"
+      ],
+      "allowConnections": false,
+      "basis": "Actual native front lip plane and inner wall/cavity geometry; independently classified .05mm inward samples all outside both source solids. Rigid recentered mm frame already baked; actual parent-local to closedassembly identity.",
+      "notes": "ExactSKU photo confirms outward−Y RJ45. Source MicroSDcard is an uninstalled demonstration card, not the slot lip; all source solids retained unaltered for selected stock variant. No mating, contact ordinal/pin1 or firmwarePHY validation."
+    },
+    {
+      "id": "micro-sd-native",
+      "type": "microSD",
+      "parentPart": "tf-native-housing",
+      "positionMm": [
+        2.7673700138679393,
+        20.405425466527145,
+        -3.12
+      ],
+      "normal": [
+        8.742277657347959e-08,
+        0.9999999999999953,
+        4.37114091299598e-08
+      ],
+      "tangent": [
+        0.9999999999999962,
+        -8.742277657347952e-08,
+        -3.8213727540804464e-15
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -1.632629986132061,
+          20.405425859929647,
+          -3.3200000000000003
+        ],
+        [
+          -1.632629986132061,
+          20.405425851187363,
+          -3.12
+        ],
+        [
+          -1.632629986132061,
+          20.40542584244508,
+          -2.92
+        ],
+        [
+          2.7673700138679393,
+          20.40542547526943,
+          -3.3200000000000003
+        ],
+        [
+          2.7673700138679393,
+          20.405425466527145,
+          -3.12
+        ],
+        [
+          2.7673700138679393,
+          20.40542545778486,
+          -2.92
+        ],
+        [
+          7.1673700138679415,
+          20.40542509060921,
+          -3.3200000000000003
+        ],
+        [
+          7.1673700138679415,
+          20.405425081866927,
+          -3.12
+        ],
+        [
+          7.1673700138679415,
+          20.405425073124643,
+          -2.92
+        ]
+      ],
+      "sourceIds": [
+        "ethlite-stage25-native-archive",
+        "ethlite-stage25-wiki-image-0",
+        "lilygo-t-eth-lite-official-photo-0"
+      ],
+      "allowConnections": false,
+      "basis": "Actual native front lip plane and inner wall/cavity geometry; independently classified .05mm inward samples all outside both source solids. Rigid recentered mm frame already baked; actual parent-local to closedassembly identity.",
+      "notes": "ExactSKU photo confirms outward+Y emptyTF socket. Source MicroSDcard is an uninstalled demonstration card, not the slot lip; all source solids retained unaltered for selected stock variant. No mating, contact ordinal/pin1 or firmwarePHY validation."
+    },
+    {
+      "id": "gpio-15p-bare-native",
+      "type": "PTH-15P-2.54mm",
+      "parentPart": "gpio-15p-native-front-copper",
+      "positionMm": [
+        -13.313938338954587,
+        4.351698118718961,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -12.114270095141203,
+          -13.42640233354669,
+          0.0
+        ],
+        [
+          -12.11430795330954,
+          -10.888301881281034,
+          0.0
+        ],
+        [
+          -13.31393833895459,
+          -8.348301881281031,
+          0.0
+        ],
+        [
+          -12.114307953309538,
+          -5.808301881281032,
+          0.0
+        ],
+        [
+          -13.313938338954587,
+          -3.2683018812810296,
+          0.0
+        ],
+        [
+          -13.313938338954587,
+          -0.7283018812810305,
+          0.0
+        ],
+        [
+          -12.114307953309538,
+          1.8116981187189687,
+          0.0
+        ],
+        [
+          -13.313938338954587,
+          4.351698118718961,
+          0.0
+        ],
+        [
+          -13.313938338954587,
+          6.891698118718967,
+          0.0
+        ],
+        [
+          -12.114307953309538,
+          9.431698118718973,
+          0.0
+        ],
+        [
+          -13.313938338954587,
+          11.971698118718965,
+          0.0
+        ],
+        [
+          -13.313938338954587,
+          14.511698118718957,
+          0.0
+        ],
+        [
+          -12.114307953309538,
+          17.051698118718964,
+          0.0
+        ],
+        [
+          -13.313938338954586,
+          19.59169811871897,
+          0.0
+        ],
+        [
+          -12.114307953309538,
+          22.131698118718962,
+          0.0
+        ]
+      ],
+      "sourceIds": [
+        "ethlite-stage25-native-dxf",
+        "ethlite-stage25-native-archive",
+        "ethlite-stage25-wiki-image-0"
+      ],
+      "allowConnections": false,
+      "basis": "Real authored DXF copper-minus-drill profiles on actual nativePCB frontplane. All samples lie strictly on copper annuli, not empty hole axes. Source footprint/pad count and native drills independently crosschecked, no fitted header geometry invented.",
+      "notes": "Actual unpopulated15pad group; source footprint first square/order does not certify electrical pin1/ordinal or wire mating. PoE shield and filled header variants are optional, not stock assembly. All existing runtime/pins preserved."
+    },
+    {
+      "id": "gpio-16p-bare-native",
+      "type": "PTH-16P-2.54mm",
+      "parentPart": "gpio-16p-native-front-copper",
+      "positionMm": [
+        12.086061661045417,
+        4.351698118718975,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          12.086023802877076,
+          -15.96640233354669,
+          0.0
+        ],
+        [
+          12.086061661045417,
+          -13.428301881281033,
+          0.0
+        ],
+        [
+          12.086061661045417,
+          -10.88830188128103,
+          0.0
+        ],
+        [
+          12.086061661045417,
+          -8.348301881281031,
+          0.0
+        ],
+        [
+          12.086061661045417,
+          -5.808301881281029,
+          0.0
+        ],
+        [
+          12.086061661045417,
+          -3.2683018812810296,
+          0.0
+        ],
+        [
+          12.086061661045417,
+          -0.7283018812810305,
+          0.0
+        ],
+        [
+          12.086061661045417,
+          1.8116981187189687,
+          0.0
+        ],
+        [
+          12.086061661045417,
+          4.351698118718975,
+          0.0
+        ],
+        [
+          12.086061661045413,
+          6.891698118718967,
+          0.0
+        ],
+        [
+          12.086061661045417,
+          9.431698118718973,
+          0.0
+        ],
+        [
+          12.086061661045413,
+          11.971698118718965,
+          0.0
+        ],
+        [
+          12.086061661045417,
+          14.511698118718972,
+          0.0
+        ],
+        [
+          12.086061661045413,
+          17.051698118718964,
+          0.0
+        ],
+        [
+          12.086061661045413,
+          19.59169811871897,
+          0.0
+        ],
+        [
+          12.086061661045413,
+          22.131698118718962,
+          0.0
+        ]
+      ],
+      "sourceIds": [
+        "ethlite-stage25-native-dxf",
+        "ethlite-stage25-native-archive",
+        "ethlite-stage25-wiki-image-0"
+      ],
+      "allowConnections": false,
+      "basis": "Real authored DXF copper-minus-drill profiles on actual nativePCB frontplane. All samples lie strictly on copper annuli, not empty hole axes. Source footprint/pad count and native drills independently crosschecked, no fitted header geometry invented.",
+      "notes": "Actual unpopulated16pad group; source footprint first square/order does not certify electrical pin1/ordinal or wire mating. PoE shield and filled header variants are optional, not stock assembly. All existing runtime/pins preserved."
+    },
+    {
+      "id": "inner-3p-bare-native",
+      "type": "PTH-3P-2.54mm",
+      "parentPart": "inner-3p-native-front-copper",
+      "positionMm": [
+        9.546061661045417,
+        -0.6763030012810312,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          9.546023802877077,
+          -3.2375603475463137,
+          0.0
+        ],
+        [
+          9.546061661045417,
+          -0.6763030012810312,
+          0.0
+        ],
+        [
+          9.546061661045417,
+          1.863696998718968,
+          0.0
+        ]
+      ],
+      "sourceIds": [
+        "ethlite-stage25-native-dxf",
+        "ethlite-stage25-native-archive",
+        "ethlite-stage25-wiki-image-0"
+      ],
+      "allowConnections": false,
+      "basis": "Real authored DXF copper-minus-drill profiles on actual nativePCB frontplane. All samples lie strictly on copper annuli, not empty hole axes. Source footprint/pad count and native drills independently crosschecked, no fitted header geometry invented.",
+      "notes": "Actual unpopulated3pad group; source footprint first square/order does not certify electrical pin1/ordinal or wire mating. PoE shield and filled header variants are optional, not stock assembly. All existing runtime/pins preserved."
+    },
+    {
+      "id": "poe-2x4-bare-native",
+      "type": "PTH-2x4-2.54mm",
+      "parentPart": "poe-2x4-native-front-copper",
+      "positionMm": [
+        9.471050771788175,
+        -13.371830138554351,
+        0.0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          6.9310677015239115,
+          -13.375657741330002,
+          0.0
+        ],
+        [
+          6.9310677015239115,
+          -10.83565774133,
+          0.0
+        ],
+        [
+          6.9310677015239115,
+          -8.29565774133,
+          0.0
+        ],
+        [
+          6.9310677015239115,
+          -5.755657741330001,
+          0.0
+        ],
+        [
+          9.471050771788175,
+          -13.371830138554351,
+          0.0
+        ],
+        [
+          9.47106770152391,
+          -10.83565774133,
+          0.0
+        ],
+        [
+          9.47106770152391,
+          -8.29565774133,
+          0.0
+        ],
+        [
+          9.47106770152391,
+          -5.755657741330001,
+          0.0
+        ]
+      ],
+      "sourceIds": [
+        "ethlite-stage25-native-dxf",
+        "ethlite-stage25-native-archive",
+        "ethlite-stage25-wiki-image-0"
+      ],
+      "allowConnections": false,
+      "basis": "Real authored DXF copper-minus-drill profiles on actual nativePCB frontplane. All samples lie strictly on copper annuli, not empty hole axes. Source footprint/pad count and native drills independently crosschecked, no fitted header geometry invented.",
+      "notes": "Actual unpopulated8pad group; source footprint first square/order does not certify electrical pin1/ordinal or wire mating. PoE shield and filled header variants are optional, not stock assembly. All existing runtime/pins preserved."
+    }
+  ],
+  "binaryCompression": "gzip",
+  "sourceTransform": {
+    "matrixRows": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -13.919000086132062
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        -29.2490007205465
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "unit": "mm",
+    "basis": "Proper source recenter only, already baked into all part geometry and source anchors. No scale or reflection."
+  },
+  "representationScope": "Source-backed nativeS3 stock-bareboard visual draft. Exact sameSKU photo and42sourcecopper profiles constrain variant selection; source internal fabrication, current revision, mating, PHY/PoE/USB and fullfirmware remain unverified."
+}

@@ -1,0 +1,75 @@
+{
+  "productId": "lilygo-t-eth-lite",
+  "modelSha256": "7174786ed1f5afbaac6195d16fcf0092fbf036e64244ebf25bb267f2d5f39038",
+  "geometrySha256": "9aa6f464624028d8b6e701b628d9fea6eae78999c655d7cb8869a73f564c40ef",
+  "storedGeometrySha256": "effb285eb31045e0248484185bd2c9a7be6ad206f77f27d2bdce2ac56a12d878",
+  "storedGeometryBytes": 7567537,
+  "expandedGeometryBytes": 36806832,
+  "binaryCompression": "gzip",
+  "mode": "manufacturer-native-selected-S3-bareboard",
+  "partCount": 30,
+  "triangleCount": 511206,
+  "geometryBoundsMm": [
+    [
+      -14.107999801635742,
+      -31.27998924255371,
+      -3.720191240310669
+    ],
+    [
+      14.108000755310059,
+      29.540000915527344,
+      8.949999809265137
+    ]
+  ],
+  "finiteCoordinates": true,
+  "finiteBounds": true,
+  "partByteRangesCoverBinaryExactly": true,
+  "maxStoredNormalLengthError": 5.960464477539063e-08,
+  "exportPassed": true,
+  "runtimeValidation": false,
+  "historicalChecks": [
+    {
+      "sha256": "902076a3b4b3298e2703707d2a110af33152a98093354614a2214b6fac04bd1d",
+      "record": {
+        "productId": "lilygo-t-eth-lite",
+        "modelSha256": "acb0bf29f1ea434fec32197216b76f992ac86443e097bd2631fbcec9c68c2142",
+        "geometrySha256": "8646f18ac30d4387200ac3460fe15b4d6008ffe64cd6e14cfc701b08ff8bb166",
+        "storedGeometrySha256": "8646f18ac30d4387200ac3460fe15b4d6008ffe64cd6e14cfc701b08ff8bb166",
+        "storedGeometryBytes": 16128,
+        "expandedGeometryBytes": 16128,
+        "binaryCompression": "none",
+        "mode": "photo-derived",
+        "partCount": 2,
+        "triangleCount": 224,
+        "maxFloat32ExportErrorMm": 1.8138378621301854e-06,
+        "geometryBoundsMm": [
+          [
+            -13.878504753112793,
+            -40.0,
+            -1.6654205322265625
+          ],
+          [
+            13.785046577453613,
+            30.0,
+            1.6654205322265625
+          ]
+        ],
+        "exportPassed": true,
+        "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
+        "runtimeValidation": false
+      },
+      "scope": "Exact original coarse model check retained as history; not precision evidence for current native model."
+    }
+  ],
+  "currentCheckScope": "Current immutable24 bytes/ranges/bounds/finite values independently recomputed. No inherited original export precision or physical/optical/mating/production/firmware certification.",
+  "physicalValidation": "Not implied by byte/range/finite checks; selected native source overlaps and source appearance estimates, stock bare pads/emptyTF selection and preserved internal intersections and mechanical variant differences remain explicit.",
+  "bindingEvidence": {
+    "beforeMainCommit": "e6977a60a28c5e2273d4c8bd27ea0b618b6bb609",
+    "beforeLilygoGitlink": "0a49cf8cae2b0ff5e5bf704a51493b2f88f5addc",
+    "stage25TarSha256": "0a80fdbbdea90f50cc50e439544109d5e7e40a426275419d3f2040cd877fe179",
+    "stage25PlanSha256": "47355ed2416fc92ed883d93db47a50f63ddfe4c9ca8a9765e2916f4c241c47a1",
+    "factorySha256": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036",
+    "checkedAt": "2026-12-02T09:42:40.818426Z",
+    "beforeModelSha256": "acb0bf29f1ea434fec32197216b76f992ac86443e097bd2631fbcec9c68c2142"
+  }
+}
