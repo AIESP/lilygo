@@ -1,0 +1,3549 @@
+{
+  "id": "lilygo-t-beam-supreme",
+  "dimensions": {
+    "width": 36.14668273925781,
+    "height": 114.77999877929688,
+    "depth": 29.450000762939453,
+    "basis": "Actual finite bounds of native bracket and explicitly estimated physical bodies; envelope~114.78×33.75×29.45 versus source114.6×33×28 retains depth-allocation uncertainty, not manufacturing validation. Loose insulated wires are included in bounds; source nominal depth allocation remains uncertain, not calibrated manufacturing dimensions."
+  },
+  "presentation": {
+    "screen": {
+      "sizeMm": [
+        29.533985846817217,
+        14.766992923408608
+      ],
+      "positionMm": [
+        0.0,
+        27.15,
+        7.5025
+      ],
+      "rotation": [
+        0,
+        0,
+        1.5707963267948966
+      ],
+      "sourceIds": [
+        "supreme-stage24-wiki-image-2",
+        "supreme-stage24-wiki-image-3",
+        "lilygo-t-beam-supreme-official-photo-0"
+      ],
+      "basis": "Estimated1.3inch diagonal and128:64 square pixels, source portrait mount; physicalAA not independently dimensioned. Actual native pocket floor supplies support."
+    },
+    "bodySizeMm": [
+      36.14668273925781,
+      114.77999877929688,
+      29.450000762939453
+    ],
+    "inspectionGroups": [
+      {
+        "id": "source-bracket",
+        "parts": [
+          "bracket-native-transparent",
+          "gps-photo-patch-pcb",
+          "gps-photo-ceramic-upright",
+          "rf-photo-threaded-outer",
+          "rf-photo-tip-insulator",
+          "rf-photo-centre-socket",
+          "rf-photo-retainer-hex-nut",
+          "core-lora-occupied-photo-plug",
+          "stock-lora-photo-coax-insulation",
+          "core-gps-occupied-photo-plug",
+          "stock-gps-photo-coax-insulation"
+        ],
+        "offsetMm": [
+          22,
+          0,
+          0
+        ],
+        "sourceIds": [
+          "supreme-stage24-bracket-native"
+        ],
+        "notes": "Rigid visual observation of provisional physical source assembly; not a certified disassembly, flex/battery route or hidden structure."
+      },
+      {
+        "id": "oled-module",
+        "parts": [
+          "oled-board-photo-rebuilt",
+          "oled-dark-backing",
+          "oled-glass-black-border",
+          "oled-front-cover-estimated",
+          "live-display",
+          "oled-photo-visible-polyimide-fold",
+          "oled-flex-photo-black-surface"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          18
+        ],
+        "sourceIds": [
+          "lilygo-t-beam-supreme-official-photo-0"
+        ],
+        "notes": "Rigid visual observation of provisional physical source assembly; not a certified disassembly, flex/battery route or hidden structure."
+      },
+      {
+        "id": "main-pcb",
+        "parts": [
+          "pcb-base-source-outer-shape",
+          "gpio-two-13p-top-copper",
+          "gpio-two-13p-back-copper",
+          "m2-reference-occupied-housing-0",
+          "m2-reference-occupied-housing-1",
+          "battery-holder-photo-empty",
+          "battery-contact-photo-leaf-0",
+          "battery-contact-photo-leaf-1",
+          "usb-c-photo-reference-shell",
+          "usb-c-photo-reference-tongue",
+          "tf-base-photo-reference-metal",
+          "base-reset-photo-housing",
+          "base-reset-photo-cap",
+          "base-power-photo-housing",
+          "base-power-photo-cap",
+          "base-boot-photo-housing",
+          "base-boot-photo-cap",
+          "uart-4p-back-photo-reference-housing",
+          "uart-4p-back-photo-reference-contact-tips",
+          "corner-rear-photo-phillips-0",
+          "corner-front-metal-witness-0",
+          "corner-rear-photo-phillips-1",
+          "corner-front-metal-witness-1",
+          "corner-rear-photo-phillips-2",
+          "corner-front-metal-witness-2",
+          "corner-rear-photo-phillips-3",
+          "corner-front-metal-witness-3",
+          "middle-core-front-photo-phillips",
+          "middle-base-rear-photo-phillips",
+          "oled-internal-photo-fpc-carrier",
+          "pcb-internal-unknown"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -18
+        ],
+        "sourceIds": [
+          "lilygo-t-beam-supreme-official-photo-0"
+        ],
+        "notes": "Rigid visual observation of provisional physical source assembly; not a certified disassembly, flex/battery route or hidden structure."
+      },
+      {
+        "id": "core",
+        "parts": [
+          "core-pcb-source-outline-draft",
+          "core-photo-radio-module-base",
+          "core-photo-radio-cover",
+          "core-photo-black-qfn",
+          "micro-usb-core-photo-reference-shell",
+          "micro-usb-core-photo-reference-tongue",
+          "core-wifi-coax-photo-metal",
+          "core-lora-coax-photo-metal",
+          "core-gps-coax-photo-metal"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          8
+        ],
+        "sourceIds": [
+          "lilygo-t-beam-supreme-official-photo-0"
+        ],
+        "notes": "Rigid visual observation of provisional physical source assembly; not a certified disassembly, flex/battery route or hidden structure."
+      }
+    ]
+  },
+  "derivedParts": [
+    {
+      "id": "pcb-internal-unknown",
+      "kind": "printed-marking",
+      "lines": [
+        "UNKNOWN",
+        "LAYERS"
+      ],
+      "color": "#c1c7b4",
+      "geometry": {
+        "sizeMm": [
+          10,
+          3
+        ],
+        "centerMm": [
+          0,
+          -19,
+          1.002
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "sourceIds": [
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Unknown internal PCB stack/traces and hidden component heights; explicit project annotation under fitted Core, visible when expanded. Not manufacturer silkscreen."
+    }
+  ],
+  "referencePhotos": [
+    {
+      "sourceId": "lilygo-t-beam-supreme-official-photo-0",
+      "file": "reference-0.jpg",
+      "view": "official gallery view 0",
+      "notes": "Original manufacturer image; no generated imagery."
+    },
+    {
+      "sourceId": "lilygo-t-beam-supreme-official-photo-1",
+      "file": "reference-1.jpg",
+      "view": "official gallery view 1",
+      "notes": "Original manufacturer image; no generated imagery."
+    },
+    {
+      "sourceId": "lilygo-t-beam-supreme-official-photo-2",
+      "file": "reference-2.jpg",
+      "view": "official gallery view 2",
+      "notes": "Original manufacturer image; no generated imagery."
+    }
+  ],
+  "provenance": {
+    "kind": "manufacturer-native-bracket-plus-source-photo-reference-assembly",
+    "sources": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-BEAM_10_3bb84be5-da09-4626-8b93-99be997d49b8.jpg?v=1739257071",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-BEAM_10_3bb84be5-da09-4626-8b93-99be997d49b8.jpg?v=1739257071",
+        "sha256": "04e92a71bfc69e7faf16584068f6939c9cd7d772f82b8b1428872aa567123f4f",
+        "bytes": 79075,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-11-22T06:58:31Z",
+        "id": "lilygo-t-beam-supreme-official-photo-0",
+        "kind": "manufacturer-photo",
+        "title": "lilygo t beam supreme official photo 0",
+        "identityScope": "Historical original record restored from byte-identical independently fetched preflight; no new fetch time substituted.",
+        "status": "fetched",
+        "archiveName": "lilygo-t-beam-supreme-official-photo-0.jpg"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-BEAM_9_ba74dead-43f0-49db-968d-c6246a9df49c.jpg?v=1690875988",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-BEAM_9_ba74dead-43f0-49db-968d-c6246a9df49c.jpg?v=1690875988",
+        "sha256": "b6d4007e11b6a787d8cbfc5067057c9510798590394366c23c111c6f9d057335",
+        "bytes": 49768,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-11-22T06:58:31Z",
+        "id": "lilygo-t-beam-supreme-official-photo-1",
+        "kind": "manufacturer-photo",
+        "title": "lilygo t beam supreme official photo 1",
+        "identityScope": "Historical original record restored from byte-identical independently fetched preflight; no new fetch time substituted.",
+        "status": "fetched",
+        "archiveName": "lilygo-t-beam-supreme-official-photo-1.jpg"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-BEAM_4_b5f383bb-e443-4145-8fd0-1c27de044df5.jpg?v=1690875988",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-BEAM_4_b5f383bb-e443-4145-8fd0-1c27de044df5.jpg?v=1690875988",
+        "sha256": "9d27e3b10992fc74ff932110349be33dcfe91b7f173a570b91f5d1af5b289228",
+        "bytes": 62095,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-11-22T06:58:31Z",
+        "id": "lilygo-t-beam-supreme-official-photo-2",
+        "kind": "manufacturer-photo",
+        "title": "lilygo t beam supreme official photo 2",
+        "identityScope": "Historical original record restored from byte-identical independently fetched preflight; no new fetch time substituted.",
+        "status": "fetched",
+        "archiveName": "lilygo-t-beam-supreme-official-photo-2.jpg"
+      },
+      {
+        "id": "lora-boards",
+        "repository": "Xinyuan-LilyGO/LilyGo-LoRa-Series",
+        "path": "examples/Factory/LoRaBoards.cpp",
+        "revision": "5f537f1783933eae79723478c80b69d8c1530b99",
+        "gitBlobSha": "5cdae340f582fcfb2fe1379f4082fa13c73d9367",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/examples/Factory/LoRaBoards.cpp",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/LilyGo-LoRa-Series/examples/Factory/LoRaBoards.cpp",
+        "kind": "official-source",
+        "fetchedAt": "2026-11-22T08:21:21Z",
+        "sha256": "b5ab071a1b3946f435f8d324f317cc550e7ba48a398b047ddf099a341aac5174",
+        "bytes": 42023,
+        "mediaType": "text/plain; charset=utf-8",
+        "archiveName": "lora-boards.source",
+        "archiveStorage": "Ignored target/lilygo-additional-sources source cache; pinned public URL and SHA-256 permit re-fetch."
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/docs/en/t_beam_supreme/t_beam_supreme_hw.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/docs/en/t_beam_supreme/t_beam_supreme_hw.md",
+        "sha256": "5e6dd0ab2390cedc1db3360f7e42beef7f7ebdcbd7a4c274bf3f4820e8199967",
+        "bytes": 17088,
+        "mediaType": "text/plain; charset=utf-8",
+        "fetchedAt": "2026-11-22T08:21:17Z",
+        "id": "lora-supreme-hardware",
+        "kind": "official-documentation",
+        "title": "Xinyuan-LilyGO/LilyGo-LoRa-Series/docs/en/t_beam_supreme/t_beam_supreme_hw.md",
+        "identityScope": "Historical original record restored from byte-identical independently fetched preflight; no new fetch time substituted.",
+        "status": "fetched",
+        "archiveName": "lora-supreme-hardware.source"
+      },
+      {
+        "id": "lora-utilities",
+        "repository": "Xinyuan-LilyGO/LilyGo-LoRa-Series",
+        "path": "examples/Factory/utilities.h",
+        "revision": "5f537f1783933eae79723478c80b69d8c1530b99",
+        "gitBlobSha": "bf37221526ccc6143995d1e495d65cdec0dc407c",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/examples/Factory/utilities.h",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/LilyGo-LoRa-Series/examples/Factory/utilities.h",
+        "kind": "official-source",
+        "fetchedAt": "2026-11-22T08:08:57Z",
+        "sha256": "1f234017d45099f90e3a5cb7fb6ed16b78dfe11fa57f2b82a58f9d1b9411f733",
+        "bytes": 28783,
+        "mediaType": "text/plain; charset=utf-8",
+        "archiveName": "lora-utilities.source",
+        "archiveStorage": "Ignored source cache; pinned public URL and hash permit re-fetch."
+      },
+      {
+        "id": "supreme-stage24-bracket-commit",
+        "title": "supreme-stage24-bracket-commit",
+        "kind": "manufacturer-document",
+        "url": "https://api.github.com/repos/Xinyuan-LilyGO/LilyGo-LoRa-Series/commits/83dd32ad95fe6a19c67065f4d33bbb72004d3360",
+        "resolvedUrl": "https://api.github.com/repos/Xinyuan-LilyGO/LilyGo-LoRa-Series/commits/83dd32ad95fe6a19c67065f4d33bbb72004d3360",
+        "status": "fetched",
+        "fetchedAt": "2026-12-02T06:11:44.357261Z",
+        "sha256": "62f2aaf5455a252bfb31577f7973161c2583ffc8442af915fd66574857b7c649",
+        "bytes": 4100,
+        "mediaType": "application/json",
+        "archiveName": "manufacturer-bracket-commit.json"
+      },
+      {
+        "id": "supreme-stage24-bracket-native",
+        "title": "supreme-stage24-bracket-native",
+        "kind": "manufacturer-cad",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/83dd32ad95fe6a19c67065f4d33bbb72004d3360/dimensions/T-Beam-Supreme-Bracket.zip",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/83dd32ad95fe6a19c67065f4d33bbb72004d3360/dimensions/T-Beam-Supreme-Bracket.zip",
+        "status": "fetched",
+        "fetchedAt": "2026-12-02T06:11:43.299171Z",
+        "sha256": "9ad6265d7f99e26588c753f00e05888b21e21bd45f6cc207bfecc3cc58c89179",
+        "bytes": 52314,
+        "mediaType": "application/zip",
+        "archiveName": "T-Beam-Supreme-Bracket.zip"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/dimensions/T-Beam-S3-Supreme-M2-footprint.zip",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/dimensions/T-Beam-S3-Supreme-M2-footprint.zip",
+        "sha256": "bff6df574ba19388916371948ab1e787fe6daea61007c40546c224adeb4e8997",
+        "bytes": 13903,
+        "mediaType": "application/zip",
+        "fetchedAt": "2026-12-02T05:06:05.838812Z",
+        "id": "supreme-stage24-document-linked-cad-0",
+        "kind": "manufacturer-cad",
+        "title": "document-linked-cad-0",
+        "status": "fetched",
+        "archiveName": "T-Beam-S3-Supreme-M2-footprint.zip"
+      },
+      {
+        "id": "supreme-stage24-lotes-m2-drawing",
+        "title": "supreme-stage24-lotes-m2-drawing",
+        "kind": "manufacturer-document",
+        "url": "https://datasheet.lcsc.com/datasheet/pdf/3d829983dfb56b8e57195a1e083d9b49.pdf?productCode=C841663",
+        "resolvedUrl": "https://datasheet.lcsc.com/datasheet/pdf/3d829983dfb56b8e57195a1e083d9b49.pdf?productCode=C841663",
+        "status": "fetched",
+        "fetchedAt": "2026-12-02T06:32:31.248653Z",
+        "sha256": "3f6c044d51d837732d465d75ca312ae9d9ac946c7be6aae46822af48ffb6d46a",
+        "bytes": 937707,
+        "mediaType": "application/pdf",
+        "archiveName": "LOTES-APCI0161-P001A.pdf"
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-supreme/",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-supreme/",
+        "sha256": "a6aeae1f373e9686d407a439b378a5ac9a0bbcc313e10bb91e7eca82cc3ce967",
+        "bytes": 252393,
+        "mediaType": "text/html; charset=utf-8",
+        "fetchedAt": "2026-12-02T05:04:16.630421Z",
+        "id": "supreme-stage24-official-wiki",
+        "kind": "manufacturer-document",
+        "title": "official-wiki",
+        "status": "fetched",
+        "archiveName": "official-wiki--index.html"
+      },
+      {
+        "id": "supreme-stage24-rokland-case-assembly",
+        "title": "supreme-stage24-rokland-case-assembly",
+        "kind": "independent-assembly-photo-guide",
+        "url": "https://rokland.com/support/manuals/cases/T-Beam%20Supreme%20Case%20Assembly%20Guide.pdf",
+        "resolvedUrl": "https://rokland.com/support/manuals/cases/T-Beam%20Supreme%20Case%20Assembly%20Guide.pdf",
+        "status": "fetched",
+        "fetchedAt": "2026-12-02T06:36:18.650784Z",
+        "sha256": "2b37934ea99ad74e9e2c61e5d1d92d9fb26c6b3943c14f77a4b02d33789a7a05",
+        "bytes": 49655203,
+        "mediaType": "application/pdf",
+        "archiveName": "Rokland-T-Beam-Supreme-Case-Assembly-Guide.pdf"
+      },
+      {
+        "id": "supreme-stage24-t-beam-s3-core",
+        "title": "supreme-stage24-t-beam-s3-core",
+        "kind": "manufacturer-document",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/schematic/T-Beam-S3-Supreme/T-Beam-S3-Core.pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/schematic/T-Beam-S3-Supreme/T-Beam-S3-Core.pdf",
+        "status": "fetched",
+        "fetchedAt": "2026-12-02T06:11:41.397397Z",
+        "sha256": "f1ae1e2b7e06525c19b34f1e7bf0588f84cabe6125cc9504fbf33d7f4ae60e66",
+        "bytes": 273619,
+        "mediaType": "application/octet-stream",
+        "archiveName": "T-Beam-S3-Core.pdf"
+      },
+      {
+        "id": "supreme-stage24-t-beam-s3-supreme-v3.0",
+        "title": "supreme-stage24-t-beam-s3-supreme-v3.0",
+        "kind": "manufacturer-document",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/schematic/T-Beam-S3-Supreme/T-Beam-S3-Supreme-V3.0.pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/schematic/T-Beam-S3-Supreme/T-Beam-S3-Supreme-V3.0.pdf",
+        "status": "fetched",
+        "fetchedAt": "2026-12-02T06:11:41.881151Z",
+        "sha256": "f5c201ff8d2add86c65dfe0f41c288854ae4e397ebd7e84eda5a16b887cd143c",
+        "bytes": 380728,
+        "mediaType": "application/octet-stream",
+        "archiveName": "T-Beam-S3-Supreme-V3.0.pdf"
+      },
+      {
+        "id": "supreme-stage24-t-beam-s3-supreme-v3.1",
+        "title": "supreme-stage24-t-beam-s3-supreme-v3.1",
+        "kind": "manufacturer-document",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/schematic/T-Beam-S3-Supreme/T-Beam-S3-Supreme-V3.1.pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/schematic/T-Beam-S3-Supreme/T-Beam-S3-Supreme-V3.1.pdf",
+        "status": "fetched",
+        "fetchedAt": "2026-12-02T06:11:42.834881Z",
+        "sha256": "42d79201cc38ce1eea7cbc9f26035029fcb14c72a9a8e328ce1d96e4380e8ec2",
+        "bytes": 329664,
+        "mediaType": "application/octet-stream",
+        "archiveName": "T-Beam-S3-Supreme-V3.1.pdf"
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-supreme/index/image/t-beam-supreme-1.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-supreme/index/image/t-beam-supreme-1.jpg",
+        "sha256": "67640e782d868a492173e7bfa4c5ba5d2189e7b9c927aa94e8e409223b2403c0",
+        "bytes": 218085,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-02T05:05:47.673118Z",
+        "id": "supreme-stage24-wiki-image-0",
+        "kind": "manufacturer-document",
+        "title": "wiki-image-0",
+        "status": "fetched",
+        "archiveName": "t-beam-supreme-1.jpg"
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-supreme/index/image/t-beam-supreme-2.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-supreme/index/image/t-beam-supreme-2.jpg",
+        "sha256": "89bd8e279a7a976ed7020fa10e095f34baadaf0fca5adff8fc44bbe0af876775",
+        "bytes": 196022,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-02T05:05:47.176310Z",
+        "id": "supreme-stage24-wiki-image-1",
+        "kind": "manufacturer-document",
+        "title": "wiki-image-1",
+        "status": "fetched",
+        "archiveName": "t-beam-supreme-2.jpg"
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-supreme/index/image/t-beam-supreme-info-en.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-supreme/index/image/t-beam-supreme-info-en.jpg",
+        "sha256": "019e883dfa69828ab929f78a47c57eb6c046493d834b895007a8b731e7645c8a",
+        "bytes": 546583,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-02T05:05:48.315984Z",
+        "id": "supreme-stage24-wiki-image-2",
+        "kind": "manufacturer-document",
+        "title": "wiki-image-2",
+        "status": "fetched",
+        "archiveName": "t-beam-supreme-info-en.jpg"
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-supreme/index/image/t-beam-supreme-pin-en.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-supreme/index/image/t-beam-supreme-pin-en.jpg",
+        "sha256": "0327955191f4a863bbc31da8ced5eb8ce444aabc53302aed09972f9de70dd750",
+        "bytes": 821570,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-02T05:05:48.412706Z",
+        "id": "supreme-stage24-wiki-image-3",
+        "kind": "manufacturer-document",
+        "title": "wiki-image-3",
+        "status": "fetched",
+        "archiveName": "t-beam-supreme-pin-en.jpg"
+      }
+    ],
+    "license": "Generated debug geometry follows repository code license. Source documents and manufacturer photographs retain their original rights.",
+    "sourcePolicy": "Official CAD candidates are recorded independently in the model source audit; an uncalibrated model is not silently substituted for another SKU."
+  },
+  "limitations": [
+    "原厂支架完整保留；PCB/OLED、电池架、竖GPS、两个占用同轴插头、可见绝缘线、OLED柔性连接及6枚源确认螺钉按来源补建。除支架外均为明确估算，不认证制造配合或隐藏电路。",
+    "屏幕1.3英寸/128:64推算AA，厚度/安装高度估算；真实OLED模组图纸和当前生产版未知。",
+    "原厂家支架位置和三角经刚性Rz180保留，没有拿整机114.6mm强缩放；旧运行/电气身份保留。"
+  ],
+  "reviewViews": {
+    "front": {
+      "position": [
+        0,
+        0,
+        200
+      ],
+      "span": 108.49421265141318
+    },
+    "back": {
+      "position": [
+        0,
+        0,
+        -200
+      ],
+      "span": 108.49421265141318
+    },
+    "side": {
+      "position": [
+        200,
+        0,
+        0
+      ],
+      "span": 108.49421265141318
+    }
+  },
+  "schemaVersion": "1",
+  "unit": "mm",
+  "strideFloats": 6,
+  "binary": "geometry.bin.gz",
+  "parts": [
+    {
+      "name": "bracket-native-transparent",
+      "role": "shell",
+      "color": "#d7dfdd",
+      "material": {
+        "opacity": 0.45,
+        "metalness": 0,
+        "roughness": 0.45
+      },
+      "sourceIds": [
+        "supreme-stage24-bracket-native"
+      ],
+      "basis": "Complete original one-solid manufacturer bracket STEP. Original source positions/normals after proper Rz180; no scale, crop, deformation or substituted geometry.",
+      "byteOffset": 0,
+      "vertexCount": 15492,
+      "boundsMm": [
+        [
+          -16.44499969482422,
+          -50.81999969482422,
+          1.0
+        ],
+        [
+          16.44499969482422,
+          54.20000076293945,
+          9.5
+        ]
+      ]
+    },
+    {
+      "name": "pcb-base-source-outer-shape",
+      "role": "pcb",
+      "color": "#151c19",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-2"
+      ],
+      "basis": "Width33mm from annotated manufacturer photo; source native mounts fixed; customM2 host through-hole0 drill2.4mm at native middle axis added, not a made-up extra fastener. PCB Y[-50.82,50] estimated from independently registered photo (measured~101.05mm); thickness1.6±.2 and radius2.6±.3 are explicit estimates. Thirteen holes each row counted from exact pin image, 2.54mm nominal pitch photo-supported, not manufacturing drill certification.",
+      "byteOffset": 371808,
+      "vertexCount": 20568,
+      "boundsMm": [
+        [
+          -16.5,
+          -50.81999969482422,
+          -0.6000000238418579
+        ],
+        [
+          16.5,
+          50.0,
+          1.0
+        ]
+      ],
+      "texture": {
+        "file": "pcb-base-source-outer-shape-observed-marking.svg",
+        "projection": "xy",
+        "side": "back",
+        "mode": "decal",
+        "boundsMm": [
+          -16.5,
+          -50.82,
+          16.5,
+          50
+        ],
+        "zPlanesMm": [
+          -0.6
+        ],
+        "zToleranceMm": 1e-05,
+        "minNormalZ": 0.99
+      }
+    },
+    {
+      "name": "gpio-two-13p-top-copper",
+      "role": "connector",
+      "color": "#c4aa55",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.6,
+        "roughness": 0.35
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-2"
+      ],
+      "basis": "26 photo-counted plated holes; visible annular top copper only, .015mm visual layer estimate; no pin1/polarity/contact metallurgy certification.",
+      "byteOffset": 865440,
+      "vertexCount": 39936,
+      "boundsMm": [
+        [
+          -14.300000190734863,
+          11.270000457763672,
+          1.0
+        ],
+        [
+          14.300000190734863,
+          43.650001525878906,
+          1.0149999856948853
+        ]
+      ]
+    },
+    {
+      "name": "gpio-two-13p-back-copper",
+      "role": "connector",
+      "color": "#c4aa55",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.6,
+        "roughness": 0.35
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-2"
+      ],
+      "basis": "Back annuli at same source-supported holes; no guessed full trace/inner routing.",
+      "byteOffset": 1823904,
+      "vertexCount": 39936,
+      "boundsMm": [
+        [
+          -14.300000190734863,
+          11.270000457763672,
+          -0.6150000095367432
+        ],
+        [
+          14.300000190734863,
+          43.650001525878906,
+          -0.6000000238418579
+        ]
+      ]
+    },
+    {
+      "name": "oled-board-photo-rebuilt",
+      "role": "pcb",
+      "color": "#181e19",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-2"
+      ],
+      "basis": "Photo visible OLED module against original native bracket Z6.1 pocket floor;22×34.3mm outline and .8±.2mm PCB are estimates, source bracket not moved.",
+      "byteOffset": 2782368,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -10.949999809265137,
+          10.0,
+          6.099999904632568
+        ],
+        [
+          10.949999809265137,
+          44.29999923706055,
+          6.900000095367432
+        ]
+      ]
+    },
+    {
+      "name": "oled-dark-backing",
+      "role": "component",
+      "color": "#10140f",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-2"
+      ],
+      "basis": "Photo-observed black display backing on estimated module PCB; .6±.25mm allocation, no die/optical-layer certification.",
+      "byteOffset": 2797056,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -10.5,
+          10.449999809265137,
+          6.900000095367432
+        ],
+        [
+          10.5,
+          43.849998474121094,
+          7.5
+        ]
+      ]
+    },
+    {
+      "name": "oled-glass-black-border",
+      "role": "component",
+      "color": "#080b08",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-2"
+      ],
+      "basis": "Source image black bezel, estimated AA from nominal1.3inch diagonal and128:64 square-pixel ratio; rectangular hole preserves live pixels, not a static photo.",
+      "byteOffset": 2811744,
+      "vertexCount": 1440,
+      "boundsMm": [
+        [
+          -10.5,
+          10.449999809265137,
+          7.505000114440918
+        ],
+        [
+          10.5,
+          43.849998474121094,
+          7.510000228881836
+        ]
+      ]
+    },
+    {
+      "name": "oled-front-cover-estimated",
+      "role": "glass",
+      "color": "#a3b6ad",
+      "material": {
+        "opacity": 0.14,
+        "metalness": 0,
+        "roughness": 0.2
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-2"
+      ],
+      "basis": "Visible glass cover estimated .30±.15mm; optical opacity visual only, no manufacturer optical calibration.",
+      "opticalLayer": {
+        "kind": "transmissive-cover",
+        "sourceIds": [
+          "supreme-stage24-wiki-image-0",
+          "supreme-stage24-wiki-image-1"
+        ],
+        "notes": "Photo-visible OLED cover; estimated physical depth/opacity; no sensor or refraction certification.",
+        "rendering": {
+          "opacity": 0.14,
+          "basis": "visual-estimate"
+        }
+      },
+      "byteOffset": 2846304,
+      "vertexCount": 612,
+      "boundsMm": [
+        [
+          -10.5,
+          10.449999809265137,
+          7.510000228881836
+        ],
+        [
+          10.5,
+          43.849998474121094,
+          7.809999942779541
+        ]
+      ]
+    },
+    {
+      "name": "core-pcb-source-outline-draft",
+      "role": "pcb",
+      "color": "#141a18",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "supreme-stage24-document-linked-cad-0",
+        "supreme-stage24-bracket-native",
+        "lilygo-t-beam-supreme-official-photo-0"
+      ],
+      "basis": "Manufacturer customM2 footprint full authored outline/key slots and2.4mm mounting notch; join original endpoint gaps≤.01695mm. Registered exactly to independent native middle mount/source planeZ7.45. F.SilkSoutline is not fabricationEdge.Cuts; PCBthickness.8±.2mm and current production dimensions unknown. Photo-only first rectangle and height correction superseded with source-backed actual shape, not source geometry movement.",
+      "byteOffset": 2860992,
+      "vertexCount": 1896,
+      "boundsMm": [
+        [
+          -13.408029556274414,
+          -39.96556854248047,
+          7.449999809265137
+        ],
+        [
+          16.44342041015625,
+          6.625430107116699,
+          8.25
+        ]
+      ],
+      "texture": {
+        "file": "core-pcb-source-outline-draft-observed-marking.svg",
+        "projection": "xy",
+        "side": "front",
+        "mode": "decal",
+        "boundsMm": [
+          -2.25,
+          -14.4,
+          10.0,
+          5.25
+        ],
+        "zPlanesMm": [
+          8.25
+        ],
+        "zToleranceMm": 1e-05,
+        "minNormalZ": 0.99
+      }
+    },
+    {
+      "name": "m2-reference-occupied-housing-0",
+      "role": "component",
+      "color": "#171a17",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "supreme-stage24-document-linked-cad-0",
+        "supreme-stage24-lotes-m2-drawing",
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-2",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "ExactSKU custom footprint two socket positions; LOTES maker drawing21.85×5.90×8.50 envelope. Simplified occupied slot follows actual source core outline with .08clearance. CoreZ/source-post and maker nominal slot differ~.2mm within reference height tolerance; no real mating/pin ordinal certification. No invented134-contact census from104 authored footprint records.",
+      "dimensionUncertaintyMm": {
+        "housingRegistration": 0.3,
+        "simplifiedSlot": 0.2
+      },
+      "byteOffset": 2906496,
+      "vertexCount": 420,
+      "boundsMm": [
+        [
+          10.149999618530273,
+          -15.511429786682129,
+          1.0
+        ],
+        [
+          16.049999237060547,
+          6.3385701179504395,
+          9.5
+        ]
+      ]
+    },
+    {
+      "name": "m2-reference-occupied-housing-1",
+      "role": "component",
+      "color": "#171a17",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "supreme-stage24-document-linked-cad-0",
+        "supreme-stage24-lotes-m2-drawing",
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-2",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "ExactSKU custom footprint two socket positions; LOTES maker drawing21.85×5.90×8.50 envelope. Simplified occupied slot follows actual source core outline with .08clearance. CoreZ/source-post and maker nominal slot differ~.2mm within reference height tolerance; no real mating/pin ordinal certification. No invented134-contact census from104 authored footprint records.",
+      "dimensionUncertaintyMm": {
+        "housingRegistration": 0.3,
+        "simplifiedSlot": 0.2
+      },
+      "byteOffset": 2916576,
+      "vertexCount": 420,
+      "boundsMm": [
+        [
+          10.149999618530273,
+          -39.711429595947266,
+          1.0
+        ],
+        [
+          16.049999237060547,
+          -17.86142921447754,
+          9.5
+        ]
+      ]
+    },
+    {
+      "name": "core-photo-radio-module-base",
+      "role": "component",
+      "color": "#9c8b51",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-2",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Independent source photo component outline registered via actual four mount holes and full custom core outline; metal cover/QFN dimensions inXY~±.4mm, height allocation±.4mm. Printed label/BOM identity not proof of hidden die/PCB routing; not manufacturer solid CAD. RadioXY refined to actual registered pixelcorners; first misregistered cover/croppedSX1262 is retainednegative.",
+      "actualPhotoPixelCorners": [
+        [
+          257,
+          741
+        ],
+        [
+          392,
+          741
+        ],
+        [
+          392,
+          877
+        ],
+        [
+          257,
+          877
+        ]
+      ],
+      "byteOffset": 2926656,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -9.018773078918457,
+          -40.28617477416992,
+          8.25
+        ],
+        [
+          7.594925403594971,
+          -23.498558044433594,
+          8.5
+        ]
+      ]
+    },
+    {
+      "name": "core-photo-radio-cover",
+      "role": "component",
+      "color": "#bfc2b8",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-2",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Independent source photo component outline registered via actual four mount holes and full custom core outline; metal cover/QFN dimensions inXY~±.4mm, height allocation±.4mm. Printed label/BOM identity not proof of hidden die/PCB routing; not manufacturer solid CAD. RadioXY refined to actual registered pixelcorners; first misregistered cover/croppedSX1262 is retainednegative.",
+      "actualPhotoPixelCorners": [
+        [
+          270,
+          751
+        ],
+        [
+          380,
+          751
+        ],
+        [
+          380,
+          869
+        ],
+        [
+          270,
+          869
+        ]
+      ],
+      "byteOffset": 2927520,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -7.419432640075684,
+          -39.29823684692383,
+          8.5
+        ],
+        [
+          6.118412494659424,
+          -24.733003616333008,
+          9.75
+        ]
+      ],
+      "texture": {
+        "file": "core-photo-radio-cover-observed-marking.svg",
+        "projection": "xy",
+        "side": "front",
+        "mode": "decal",
+        "boundsMm": [
+          -7.419432467411726,
+          -39.298236145361194,
+          6.118412371384107,
+          -24.73300393225978
+        ],
+        "zPlanesMm": [
+          9.75
+        ],
+        "zToleranceMm": 1e-05,
+        "minNormalZ": 0.99
+      }
+    },
+    {
+      "name": "core-photo-black-qfn",
+      "role": "component",
+      "color": "#171a18",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-2",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Independent source photo component outline registered via actual four mount holes and full custom core outline; metal cover/QFN dimensions inXY~±.4mm, height allocation±.4mm. Printed label/BOM identity not proof of hidden die/PCB routing; not manufacturer solid CAD.",
+      "byteOffset": 2928384,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -1.899999976158142,
+          -22.0,
+          8.25
+        ],
+        [
+          5.599999904632568,
+          -14.5,
+          9.149999618530273
+        ]
+      ]
+    },
+    {
+      "name": "battery-holder-photo-empty",
+      "role": "component",
+      "color": "#151815",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-2",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "SameSKU rear photo/independent disassemblyP3 confirms empty18650 holder. Width22.4±.8,length76±1,open-channelR9.4±.3 and depth17±.8mm estimated; four actual visible clip-lugs. Centre17.4±.8×61±3mm open region exposes observed flatPCB printing; no solid fake curved floor. Metal receiving relief is an explicit simplified holder feature, not OEM internalCAD. No 18650 cell or battery capacity inferred.",
+      "byteOffset": 2929248,
+      "vertexCount": 2544,
+      "boundsMm": [
+        [
+          -13.199999809265137,
+          -38.0,
+          -17.600000381469727
+        ],
+        [
+          13.199999809265137,
+          38.0,
+          -0.6000000238418579
+        ]
+      ]
+    },
+    {
+      "name": "battery-contact-photo-leaf-0",
+      "role": "component",
+      "color": "#b7a45a",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.35
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-2",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Two physically observed bent brass leaves, sameSKU rear photo and disassemblyP3. Visible contactwidth6.2±.7,sheetthickness.25±.1,bendpath±1mm estimates. Terminal polarity/pin route not granted by this geometry.",
+      "byteOffset": 2990304,
+      "vertexCount": 108,
+      "boundsMm": [
+        [
+          -3.0999999046325684,
+          -34.92499923706055,
+          -12.009587287902832
+        ],
+        [
+          3.0999999046325684,
+          -31.67536735534668,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "name": "battery-contact-photo-leaf-1",
+      "role": "component",
+      "color": "#b7a45a",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.35
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-2",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Two physically observed bent brass leaves, sameSKU rear photo and disassemblyP3. Visible contactwidth6.2±.7,sheetthickness.25±.1,bendpath±1mm estimates. Terminal polarity/pin route not granted by this geometry.",
+      "byteOffset": 2992896,
+      "vertexCount": 108,
+      "boundsMm": [
+        [
+          -3.0999999046325684,
+          31.67536735534668,
+          -12.009587287902832
+        ],
+        [
+          3.0999999046325684,
+          34.92499923706055,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "name": "gps-photo-patch-pcb",
+      "role": "component",
+      "color": "#245837",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-2",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Independent sourceP3 shows upright GPS patch substrate adhered to holder endwall. Square18±1mm and PCB.8±.2mm estimated; hidden ceramic feed/ground/adhesive not certified.",
+      "byteOffset": 2995488,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -9.0,
+          38.0,
+          -18.600000381469727
+        ],
+        [
+          9.0,
+          38.79999923706055,
+          -0.6000000238418579
+        ]
+      ]
+    },
+    {
+      "name": "gps-photo-ceramic-upright",
+      "role": "component",
+      "color": "#c0a16c",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-2",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Observed upright tan square ceramic on GPS substrate;17±1mm square/3.4±.5mm thickness visual estimate, normal+Y; exact antenna vendor/dielectric/feed/RF gain unverified.",
+      "byteOffset": 2996352,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -8.5,
+          38.79999923706055,
+          -18.100000381469727
+        ],
+        [
+          8.5,
+          42.20000076293945,
+          -1.100000023841858
+        ]
+      ]
+    },
+    {
+      "name": "rf-photo-threaded-outer",
+      "role": "component",
+      "color": "#b9a25d",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.35
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-2",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "ExactSKU photo actual threadedRF outward+Y, independently registered photoSMA tip length114.36mm matches annotated114.6mm overall. Reference6.35mm threaddiameter, datumZ2.5±.8 from native open underside/nut channel and obliquephoto; hollow reference tip and visible helical relief at1/4-36 reference pitch/0.30radialdepth; exact vendor threadform/tolerance/contact gender/polarity/mating remain unverified.",
+      "byteOffset": 2997216,
+      "vertexCount": 56448,
+      "boundsMm": [
+        [
+          6.610000133514404,
+          50.099998474121094,
+          -0.675000011920929
+        ],
+        [
+          12.960000038146973,
+          63.779998779296875,
+          5.675000190734863
+        ]
+      ]
+    },
+    {
+      "name": "rf-photo-tip-insulator",
+      "role": "component",
+      "color": "#dedbc3",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.35
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-2",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "ExactSKU photo actual threadedRF outward+Y, independently registered photoSMA tip length114.36mm matches annotated114.6mm overall. Reference6.35mm threaddiameter, datumZ2.5±.8 from native open underside/nut channel and obliquephoto; hollow reference tip and visible helical relief at1/4-36 reference pitch/0.30radialdepth; exact vendor threadform/tolerance/contact gender/polarity/mating remain unverified.",
+      "byteOffset": 4351968,
+      "vertexCount": 1536,
+      "boundsMm": [
+        [
+          7.684999942779541,
+          63.22999954223633,
+          0.4000000059604645
+        ],
+        [
+          11.885000228881836,
+          63.72999954223633,
+          4.599999904632568
+        ]
+      ]
+    },
+    {
+      "name": "rf-photo-centre-socket",
+      "role": "component",
+      "color": "#ac9758",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.35
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-2",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "ExactSKU photo actual threadedRF outward+Y, independently registered photoSMA tip length114.36mm matches annotated114.6mm overall. Reference6.35mm threaddiameter, datumZ2.5±.8 from native open underside/nut channel and obliquephoto; hollow reference tip and visible helical relief at1/4-36 reference pitch/0.30radialdepth; exact vendor threadform/tolerance/contact gender/polarity/mating remain unverified.",
+      "byteOffset": 4388832,
+      "vertexCount": 1536,
+      "boundsMm": [
+        [
+          9.085000038146973,
+          63.029998779296875,
+          1.7999999523162842
+        ],
+        [
+          10.484999656677246,
+          63.72999954223633,
+          3.200000047683716
+        ]
+      ]
+    },
+    {
+      "name": "rf-photo-retainer-hex-nut",
+      "role": "component",
+      "color": "#b6a05c",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.4
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-2",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Source observed actual hex nut in bracket groove; simplified8mm across flats/1.8±.3mm thickness, inferred clamp not a threaded mating CAD certificate.",
+      "byteOffset": 4425696,
+      "vertexCount": 2376,
+      "boundsMm": [
+        [
+          5.801283359527588,
+          50.099998474121094,
+          -2.0999999046325684
+        ],
+        [
+          13.768716812133789,
+          51.900001525878906,
+          7.099999904632568
+        ]
+      ]
+    },
+    {
+      "name": "usb-c-photo-reference-shell",
+      "role": "connector",
+      "color": "#a9b0a8",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.35
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-wiki-image-3",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Actual mainUSB-C outward−Y in official front/oblique photos; native bracket full U-notch fixesXYsite. Simplified hollow9.0×3.2mm reference shell,8.4×2.6 cavity, depth7.5±.5mm and datumZ2.6±.3 estimated; exact part/pin1/contact geometry/mating unverified.",
+      "byteOffset": 4482720,
+      "vertexCount": 1620,
+      "boundsMm": [
+        [
+          2.9600000381469727,
+          -50.81999969482422,
+          1.0
+        ],
+        [
+          11.960000038146973,
+          -43.31999969482422,
+          4.199999809265137
+        ]
+      ]
+    },
+    {
+      "name": "usb-c-photo-reference-tongue",
+      "role": "connector",
+      "color": "#242b24",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-wiki-image-3",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Actual mainUSB-C outward−Y in official front/oblique photos; native bracket full U-notch fixesXYsite. Simplified hollow9.0×3.2mm reference shell,8.4×2.6 cavity, depth7.5±.5mm and datumZ2.6±.3 estimated; exact part/pin1/contact geometry/mating unverified.",
+      "byteOffset": 4521600,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          4.159999847412109,
+          -49.81999969482422,
+          2.25
+        ],
+        [
+          10.760000228881836,
+          -43.81999969482422,
+          2.950000047683716
+        ]
+      ]
+    },
+    {
+      "name": "tf-base-photo-reference-metal",
+      "role": "connector",
+      "color": "#b6bdb5",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.6,
+        "roughness": 0.4
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-wiki-image-3",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Independent disassemblyP5/P6 shows TF on baseboard adjacent to mainUSB, not on S3Core. Native bracket rawX[−1,12.5] underside pocket/outward+Y fixes site; afterRz180 outward−Y. Reference13.4×14.3×1.8mm hollow socket,11.5×1.2 cavity; exact manufacturer/hidden springs/latch/card stop/datum~±.4mm remain estimates.",
+      "byteOffset": 4522464,
+      "vertexCount": 84,
+      "boundsMm": [
+        [
+          -12.449999809265137,
+          -51.0,
+          1.0
+        ],
+        [
+          0.949999988079071,
+          -36.70000076293945,
+          2.799999952316284
+        ]
+      ]
+    },
+    {
+      "name": "micro-usb-core-photo-reference-shell",
+      "role": "connector",
+      "color": "#b3b9ae",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.35
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-wiki-image-3",
+        "supreme-stage24-rokland-case-assembly",
+        "lora-supreme-hardware"
+      ],
+      "basis": "ExactSKU official photos show separate coreMicroUSB shell at left side, normal−X. Fixed manufacturer hardware doc says module firmware upgrade. Registered photo site,7.5×2.6 front and6.2depth reference estimates; actual socket part/hidden pin order/current production/mating unknown.",
+      "byteOffset": 4524480,
+      "vertexCount": 132,
+      "boundsMm": [
+        [
+          -13.800000190734863,
+          -1.0,
+          8.25
+        ],
+        [
+          -7.599999904632568,
+          6.5,
+          10.850000381469727
+        ]
+      ]
+    },
+    {
+      "name": "micro-usb-core-photo-reference-tongue",
+      "role": "connector",
+      "color": "#252c24",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-wiki-image-3",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "ExactSKU official photos show separate coreMicroUSB shell at left side, normal−X. Fixed manufacturer hardware doc says module firmware upgrade. Registered photo site,7.5×2.6 front and6.2depth reference estimates; actual socket part/hidden pin order/current production/mating unknown.",
+      "byteOffset": 4527648,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -13.0,
+          0.15000000596046448,
+          9.100000381469727
+        ],
+        [
+          -8.100000381469727,
+          5.349999904632568,
+          9.649999618530273
+        ]
+      ]
+    },
+    {
+      "name": "base-reset-photo-housing",
+      "role": "connector",
+      "color": "#b5bbb0",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-wiki-image-3",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "SameSKU front photo outward black cap point rectified with independent native mounts; disassemblyP5/P6 base labelsRST/POWER/BOOT establish order. BOOT uses independently labelled uncovered baseboardP6 image0 centre1219,975 and native frontcornerY47.68/−47.55 mapping455/1451; source photo blackfeature842px was a wrong provisional guess retainednegative. Housing/cap width/height2.8/1.9mm~±.3 and hidden switch profile estimated; no power/reset runtime route.",
+      "byteOffset": 4528512,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -16.5,
+          -2.6112122535705566,
+          1.0
+        ],
+        [
+          -13.0,
+          1.188787579536438,
+          2.799999952316284
+        ]
+      ]
+    },
+    {
+      "name": "base-reset-photo-cap",
+      "role": "connector",
+      "color": "#242923",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-wiki-image-3",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "SameSKU front photo outward black cap point rectified with independent native mounts; disassemblyP5/P6 base labelsRST/POWER/BOOT establish order. BOOT uses independently labelled uncovered baseboardP6 image0 centre1219,975 and native frontcornerY47.68/−47.55 mapping455/1451; source photo blackfeature842px was a wrong provisional guess retainednegative. Housing/cap width/height2.8/1.9mm~±.3 and hidden switch profile estimated; no power/reset runtime route.",
+      "byteOffset": 4529376,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -17.25,
+          -1.711212396621704,
+          1.5499999523162842
+        ],
+        [
+          -16.5,
+          0.2887876331806183,
+          2.450000047683716
+        ]
+      ]
+    },
+    {
+      "name": "base-power-photo-housing",
+      "role": "connector",
+      "color": "#b5bbb0",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-wiki-image-3",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "SameSKU front photo outward black cap point rectified with independent native mounts; disassemblyP5/P6 base labelsRST/POWER/BOOT establish order. BOOT uses independently labelled uncovered baseboardP6 image0 centre1219,975 and native frontcornerY47.68/−47.55 mapping455/1451; source photo blackfeature842px was a wrong provisional guess retainednegative. Housing/cap width/height2.8/1.9mm~±.3 and hidden switch profile estimated; no power/reset runtime route.",
+      "byteOffset": 4530240,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -16.5,
+          -10.715473175048828,
+          1.0
+        ],
+        [
+          -13.0,
+          -6.915473461151123,
+          2.799999952316284
+        ]
+      ]
+    },
+    {
+      "name": "base-power-photo-cap",
+      "role": "connector",
+      "color": "#242923",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-wiki-image-3",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "SameSKU front photo outward black cap point rectified with independent native mounts; disassemblyP5/P6 base labelsRST/POWER/BOOT establish order. BOOT uses independently labelled uncovered baseboardP6 image0 centre1219,975 and native frontcornerY47.68/−47.55 mapping455/1451; source photo blackfeature842px was a wrong provisional guess retainednegative. Housing/cap width/height2.8/1.9mm~±.3 and hidden switch profile estimated; no power/reset runtime route.",
+      "byteOffset": 4531104,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -17.25,
+          -9.815473556518555,
+          1.5499999523162842
+        ],
+        [
+          -16.5,
+          -7.8154730796813965,
+          2.450000047683716
+        ]
+      ]
+    },
+    {
+      "name": "base-boot-photo-housing",
+      "role": "connector",
+      "color": "#b5bbb0",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-wiki-image-3",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "SameSKU front photo outward black cap point rectified with independent native mounts; disassemblyP5/P6 base labelsRST/POWER/BOOT establish order. BOOT uses independently labelled uncovered baseboardP6 image0 centre1219,975 and native frontcornerY47.68/−47.55 mapping455/1451; source photo blackfeature842px was a wrong provisional guess retainednegative. Housing/cap width/height2.8/1.9mm~±.3 and hidden switch profile estimated; no power/reset runtime route.",
+      "byteOffset": 4531968,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -16.5,
+          -27.267911911010742,
+          1.0
+        ],
+        [
+          -13.0,
+          -23.467910766601562,
+          2.799999952316284
+        ]
+      ]
+    },
+    {
+      "name": "base-boot-photo-cap",
+      "role": "connector",
+      "color": "#242923",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-wiki-image-3",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "SameSKU front photo outward black cap point rectified with independent native mounts; disassemblyP5/P6 base labelsRST/POWER/BOOT establish order. BOOT uses independently labelled uncovered baseboardP6 image0 centre1219,975 and native frontcornerY47.68/−47.55 mapping455/1451; source photo blackfeature842px was a wrong provisional guess retainednegative. Housing/cap width/height2.8/1.9mm~±.3 and hidden switch profile estimated; no power/reset runtime route.",
+      "controlId": "boot",
+      "byteOffset": 4532832,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -17.25,
+          -26.36791229248047,
+          1.5499999523162842
+        ],
+        [
+          -16.5,
+          -24.36791229248047,
+          2.450000047683716
+        ]
+      ]
+    },
+    {
+      "name": "core-wifi-coax-photo-metal",
+      "role": "connector",
+      "color": "#bfa454",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.7,
+        "roughness": 0.35
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-wiki-image-3",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "ExactSKU printedWiFi/LoRa/GPS source sites from registered stock photo. Simplified2.2mm base and roundUFL-like contact cavity~±.2mm, exact vendor/mating/pin1 unknown. Stock LoRa/GPS pigtails occupied; WiFi bare, do not infer all3occupied.",
+      "byteOffset": 4533696,
+      "vertexCount": 804,
+      "boundsMm": [
+        [
+          -12.341178894042969,
+          -13.371855735778809,
+          8.25
+        ],
+        [
+          -10.141179084777832,
+          -11.171855926513672,
+          9.149999618530273
+        ]
+      ]
+    },
+    {
+      "name": "core-lora-coax-photo-metal",
+      "role": "connector",
+      "color": "#bfa454",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.7,
+        "roughness": 0.35
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-wiki-image-3",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "ExactSKU printedWiFi/LoRa/GPS source sites from registered stock photo. Simplified2.2mm base and roundUFL-like contact cavity~±.2mm, exact vendor/mating/pin1 unknown. Stock LoRa/GPS pigtails occupied; WiFi bare, do not infer all3occupied.",
+      "byteOffset": 4552992,
+      "vertexCount": 804,
+      "boundsMm": [
+        [
+          -12.085969924926758,
+          -24.47417449951172,
+          8.25
+        ],
+        [
+          -9.885970115661621,
+          -22.274173736572266,
+          9.149999618530273
+        ]
+      ]
+    },
+    {
+      "name": "core-gps-coax-photo-metal",
+      "role": "connector",
+      "color": "#bfa454",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.7,
+        "roughness": 0.35
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-wiki-image-3",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "ExactSKU printedWiFi/LoRa/GPS source sites from registered stock photo. Simplified2.2mm base and roundUFL-like contact cavity~±.2mm, exact vendor/mating/pin1 unknown. Stock LoRa/GPS pigtails occupied; WiFi bare, do not infer all3occupied.",
+      "byteOffset": 4572288,
+      "vertexCount": 804,
+      "boundsMm": [
+        [
+          -12.080166816711426,
+          -31.38221549987793,
+          8.25
+        ],
+        [
+          -9.880167007446289,
+          -29.18221664428711,
+          9.149999618530273
+        ]
+      ]
+    },
+    {
+      "name": "uart-4p-back-photo-reference-housing",
+      "role": "connector",
+      "color": "#daddcf",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-wiki-image-3",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "ExactSKU rear officialphoto0 housing corners765/805,860/913 rectified with independent four native rear mounts. Approx6.51width/4.91depth observed,2.9height and hidden cavity/1.25pitch reference estimates; exact vendor/pin1/polarity/mating unresolved. GND/DC1/TXD/RXD identifies serial4P; genericQWIIC name does not certifyI2C. Firstroughcentre−44.5 superseded by measured−41.35; sourcecornerfastenernotmoved.",
+      "byteOffset": 4591584,
+      "vertexCount": 84,
+      "boundsMm": [
+        [
+          -16.038936614990234,
+          -44.608097076416016,
+          -3.5
+        ],
+        [
+          -11.12556266784668,
+          -38.09857177734375,
+          -0.6000000238418579
+        ]
+      ]
+    },
+    {
+      "name": "uart-4p-back-photo-reference-contact-tips",
+      "role": "connector",
+      "color": "#aeb6a8",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.6,
+        "roughness": 0.4
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-wiki-image-3",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "ExactSKU rear officialphoto0 housing corners765/805,860/913 rectified with independent four native rear mounts. Approx6.51width/4.91depth observed,2.9height and hidden cavity/1.25pitch reference estimates; exact vendor/pin1/polarity/mating unresolved. GND/DC1/TXD/RXD identifies serial4P; genericQWIIC name does not certifyI2C. Firstroughcentre−44.5 superseded by measured−41.35; sourcecornerfastenernotmoved.",
+      "byteOffset": 4593600,
+      "vertexCount": 144,
+      "boundsMm": [
+        [
+          -14.938936233520508,
+          -43.32833480834961,
+          -2.200000047683716
+        ],
+        [
+          -12.02556324005127,
+          -39.378334045410156,
+          -2.0
+        ]
+      ]
+    },
+    {
+      "name": "core-lora-occupied-photo-plug",
+      "role": "component",
+      "color": "#b4a05b",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.35
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-1",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "ExactSKU stock front shows two metal right-angle pigtail plugs occupying labelledLoRa/GPS; independent disassemblyP2 removes only those2, WiFi remains bare. Simplified cup1.3R/skirt1.06R and sidearm are reference estimates~±.2mm, no hidden snap/contact mechanics certified.",
+      "byteOffset": 4597056,
+      "vertexCount": 1512,
+      "boundsMm": [
+        [
+          -15.685970306396484,
+          -24.674175262451172,
+          8.850000381469727
+        ],
+        [
+          -9.685970306396484,
+          -22.074174880981445,
+          10.100000381469727
+        ]
+      ]
+    },
+    {
+      "name": "stock-lora-photo-coax-insulation",
+      "role": "component",
+      "color": "#171b18",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-1",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Observed left-side loose black coax loops and actual two plug→SMA/GPS endpoints; radius.48±.1mm and visible curve~±.5mm. NativeR1 entranceY−22.446/Z3.2 andR2 entranceY−35.98/Z6.75 constrain reentry. Hidden under-OLED/around-PCB route is explicit estimated visual layout~±2mm, not confirmed harness routing/bend-force/electricalRF. Source disassembly detaches plugs and GPS fromholder before bracket removal; inspection moves this whole bracket/RF/GPS chain after disconnection.",
+      "estimatedCentrelineControlPointsMm": [
+        [
+          -15.685970129061698,
+          -23.374174680528593,
+          9.7
+        ],
+        [
+          -16.4859701290617,
+          -23.374174680528593,
+          9.7
+        ],
+        [
+          -17.8,
+          -23.874174680528593,
+          9.0
+        ],
+        [
+          -18.0,
+          -23.174174680528594,
+          8.5
+        ],
+        [
+          -17.2,
+          -22.7,
+          6.0
+        ],
+        [
+          -17.2,
+          -22.446,
+          3.2
+        ],
+        [
+          -12.0,
+          -22.446,
+          3.2
+        ],
+        [
+          -9.5,
+          -20.0,
+          3.2
+        ],
+        [
+          -9.0,
+          -4,
+          1.55
+        ],
+        [
+          -9.0,
+          10,
+          1.55
+        ],
+        [
+          -9.0,
+          43,
+          1.55
+        ],
+        [
+          -9.0,
+          47,
+          1.55
+        ],
+        [
+          9.785,
+          48.5,
+          2.5
+        ],
+        [
+          9.785,
+          51,
+          2.5
+        ]
+      ],
+      "estimatedRadiusMm": 0.48,
+      "hiddenRouteUnknown": true,
+      "byteOffset": 4633344,
+      "vertexCount": 30624,
+      "boundsMm": [
+        [
+          -18.47124671936035,
+          -24.33964729309082,
+          1.077759861946106
+        ],
+        [
+          10.262395858764648,
+          51.0,
+          10.180000305175781
+        ]
+      ]
+    },
+    {
+      "name": "core-gps-occupied-photo-plug",
+      "role": "component",
+      "color": "#b4a05b",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.35
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-1",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "ExactSKU stock front shows two metal right-angle pigtail plugs occupying labelledLoRa/GPS; independent disassemblyP2 removes only those2, WiFi remains bare. Simplified cup1.3R/skirt1.06R and sidearm are reference estimates~±.2mm, no hidden snap/contact mechanics certified.",
+      "byteOffset": 5368320,
+      "vertexCount": 1512,
+      "boundsMm": [
+        [
+          -15.680167198181152,
+          -31.582216262817383,
+          8.850000381469727
+        ],
+        [
+          -9.680167198181152,
+          -28.982215881347656,
+          10.100000381469727
+        ]
+      ]
+    },
+    {
+      "name": "stock-gps-photo-coax-insulation",
+      "role": "component",
+      "color": "#171b18",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "lilygo-t-beam-supreme-official-photo-1",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Observed left-side loose black coax loops and actual two plug→SMA/GPS endpoints; radius.48±.1mm and visible curve~±.5mm. NativeR1 entranceY−22.446/Z3.2 andR2 entranceY−35.98/Z6.75 constrain reentry. Hidden under-OLED/around-PCB route is explicit estimated visual layout~±2mm, not confirmed harness routing/bend-force/electricalRF. Source disassembly detaches plugs and GPS fromholder before bracket removal; inspection moves this whole bracket/RF/GPS chain after disconnection.",
+      "estimatedCentrelineControlPointsMm": [
+        [
+          -15.68016702214883,
+          -30.282216125277664,
+          9.7
+        ],
+        [
+          -16.48016702214883,
+          -30.282216125277664,
+          9.7
+        ],
+        [
+          -17.5,
+          -30.782216125277664,
+          9.0
+        ],
+        [
+          -17.8,
+          -29.982216125277663,
+          8.5
+        ],
+        [
+          -17.1,
+          -34.0,
+          7.5
+        ],
+        [
+          -17.1,
+          -35.98,
+          6.75
+        ],
+        [
+          -12.0,
+          -35.98,
+          6.75
+        ],
+        [
+          -7.8,
+          -32.0,
+          3.6
+        ],
+        [
+          9.0,
+          -4,
+          1.55
+        ],
+        [
+          9.0,
+          10,
+          1.55
+        ],
+        [
+          9.0,
+          37,
+          1.55
+        ],
+        [
+          17.2,
+          39,
+          1.55
+        ],
+        [
+          17.2,
+          40,
+          -2
+        ],
+        [
+          17.2,
+          43.0,
+          -3
+        ],
+        [
+          0.0,
+          43.0,
+          -5
+        ],
+        [
+          -11.5,
+          43.0,
+          -8
+        ],
+        [
+          -11.5,
+          38.6,
+          -9.6
+        ],
+        [
+          -10.0,
+          38.6,
+          -9.6
+        ],
+        [
+          -9.0,
+          38.6,
+          -9.6
+        ]
+      ],
+      "estimatedRadiusMm": 0.48,
+      "hiddenRouteUnknown": true,
+      "byteOffset": 5404608,
+      "vertexCount": 42336,
+      "boundsMm": [
+        [
+          -18.270788192749023,
+          -36.45806121826172,
+          -10.07334041595459
+        ],
+        [
+          17.675437927246094,
+          43.47554016113281,
+          10.180000305175781
+        ]
+      ]
+    },
+    {
+      "name": "corner-rear-photo-phillips-0",
+      "role": "metal",
+      "color": "#b3b8b0",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.7,
+        "roughness": 0.38
+      },
+      "sourceIds": [
+        "supreme-stage24-bracket-native",
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Independent disassemblyP4 explicitly shows four rear corner Phillips screws; original native4bore axes fixXY. Source raw brackettop9.5/7.65 and estimated PCBback−.6 set visual span; source does not publish stock shaft/thread or procurement length. Do not reuse later case-kitM2x16 as stock hardware. Pan headR1.8×.75 and shaftR.92 are visual estimates~±.2mm.",
+      "sourceObservedVisibleHardwareNotGuessedFromHoleCount": true,
+      "hiddenShaftLengthAndThreadProfileUnverified": true,
+      "byteOffset": 6420672,
+      "vertexCount": 1302,
+      "boundsMm": [
+        [
+          -16.165000915527344,
+          45.880001068115234,
+          -1.350000023841858
+        ],
+        [
+          -12.5649995803833,
+          49.47999954223633,
+          10.0
+        ]
+      ]
+    },
+    {
+      "name": "corner-front-metal-witness-0",
+      "role": "metal",
+      "color": "#b3b8b0",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.7,
+        "roughness": 0.38
+      },
+      "sourceIds": [
+        "supreme-stage24-bracket-native",
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "ExactSKU front4matching metal annular witnesses at native plate surfaces. Low ring profile.5±.25/R1.8±.2mm estimated; front metal hardware identity/nut vs headed sleeve/thread unconfirmed, no invented hex detail.",
+      "sourceObservedVisibleHardwareNotGuessedFromHoleCount": true,
+      "hiddenShaftLengthAndThreadProfileUnverified": true,
+      "byteOffset": 6451920,
+      "vertexCount": 1152,
+      "boundsMm": [
+        [
+          -16.165000915527344,
+          45.880001068115234,
+          9.5
+        ],
+        [
+          -12.5649995803833,
+          49.47999954223633,
+          10.0
+        ]
+      ]
+    },
+    {
+      "name": "corner-rear-photo-phillips-1",
+      "role": "metal",
+      "color": "#b3b8b0",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.7,
+        "roughness": 0.38
+      },
+      "sourceIds": [
+        "supreme-stage24-bracket-native",
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Independent disassemblyP4 explicitly shows four rear corner Phillips screws; original native4bore axes fixXY. Source raw brackettop9.5/7.65 and estimated PCBback−.6 set visual span; source does not publish stock shaft/thread or procurement length. Do not reuse later case-kitM2x16 as stock hardware. Pan headR1.8×.75 and shaftR.92 are visual estimates~±.2mm.",
+      "sourceObservedVisibleHardwareNotGuessedFromHoleCount": true,
+      "hiddenShaftLengthAndThreadProfileUnverified": true,
+      "byteOffset": 6479568,
+      "vertexCount": 1302,
+      "boundsMm": [
+        [
+          12.484999656677246,
+          45.880001068115234,
+          -1.350000023841858
+        ],
+        [
+          16.084999084472656,
+          49.47999954223633,
+          10.0
+        ]
+      ]
+    },
+    {
+      "name": "corner-front-metal-witness-1",
+      "role": "metal",
+      "color": "#b3b8b0",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.7,
+        "roughness": 0.38
+      },
+      "sourceIds": [
+        "supreme-stage24-bracket-native",
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "ExactSKU front4matching metal annular witnesses at native plate surfaces. Low ring profile.5±.25/R1.8±.2mm estimated; front metal hardware identity/nut vs headed sleeve/thread unconfirmed, no invented hex detail.",
+      "sourceObservedVisibleHardwareNotGuessedFromHoleCount": true,
+      "hiddenShaftLengthAndThreadProfileUnverified": true,
+      "byteOffset": 6510816,
+      "vertexCount": 1152,
+      "boundsMm": [
+        [
+          12.484999656677246,
+          45.880001068115234,
+          9.5
+        ],
+        [
+          16.084999084472656,
+          49.47999954223633,
+          10.0
+        ]
+      ]
+    },
+    {
+      "name": "corner-rear-photo-phillips-2",
+      "role": "metal",
+      "color": "#b3b8b0",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.7,
+        "roughness": 0.38
+      },
+      "sourceIds": [
+        "supreme-stage24-bracket-native",
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Independent disassemblyP4 explicitly shows four rear corner Phillips screws; original native4bore axes fixXY. Source raw brackettop9.5/7.65 and estimated PCBback−.6 set visual span; source does not publish stock shaft/thread or procurement length. Do not reuse later case-kitM2x16 as stock hardware. Pan headR1.8×.75 and shaftR.92 are visual estimates~±.2mm.",
+      "sourceObservedVisibleHardwareNotGuessedFromHoleCount": true,
+      "hiddenShaftLengthAndThreadProfileUnverified": true,
+      "byteOffset": 6538464,
+      "vertexCount": 1302,
+      "boundsMm": [
+        [
+          -16.084999084472656,
+          -49.349998474121094,
+          -1.350000023841858
+        ],
+        [
+          -12.484999656677246,
+          -45.75,
+          8.149999618530273
+        ]
+      ]
+    },
+    {
+      "name": "corner-front-metal-witness-2",
+      "role": "metal",
+      "color": "#b3b8b0",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.7,
+        "roughness": 0.38
+      },
+      "sourceIds": [
+        "supreme-stage24-bracket-native",
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "ExactSKU front4matching metal annular witnesses at native plate surfaces. Low ring profile.5±.25/R1.8±.2mm estimated; front metal hardware identity/nut vs headed sleeve/thread unconfirmed, no invented hex detail.",
+      "sourceObservedVisibleHardwareNotGuessedFromHoleCount": true,
+      "hiddenShaftLengthAndThreadProfileUnverified": true,
+      "byteOffset": 6569712,
+      "vertexCount": 1152,
+      "boundsMm": [
+        [
+          -16.084999084472656,
+          -49.349998474121094,
+          7.650000095367432
+        ],
+        [
+          -12.484999656677246,
+          -45.75,
+          8.149999618530273
+        ]
+      ]
+    },
+    {
+      "name": "corner-rear-photo-phillips-3",
+      "role": "metal",
+      "color": "#b3b8b0",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.7,
+        "roughness": 0.38
+      },
+      "sourceIds": [
+        "supreme-stage24-bracket-native",
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Independent disassemblyP4 explicitly shows four rear corner Phillips screws; original native4bore axes fixXY. Source raw brackettop9.5/7.65 and estimated PCBback−.6 set visual span; source does not publish stock shaft/thread or procurement length. Do not reuse later case-kitM2x16 as stock hardware. Pan headR1.8×.75 and shaftR.92 are visual estimates~±.2mm.",
+      "sourceObservedVisibleHardwareNotGuessedFromHoleCount": true,
+      "hiddenShaftLengthAndThreadProfileUnverified": true,
+      "byteOffset": 6597360,
+      "vertexCount": 1302,
+      "boundsMm": [
+        [
+          12.5649995803833,
+          -49.369998931884766,
+          -1.350000023841858
+        ],
+        [
+          16.165000915527344,
+          -45.77000045776367,
+          8.149999618530273
+        ]
+      ]
+    },
+    {
+      "name": "corner-front-metal-witness-3",
+      "role": "metal",
+      "color": "#b3b8b0",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.7,
+        "roughness": 0.38
+      },
+      "sourceIds": [
+        "supreme-stage24-bracket-native",
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "ExactSKU front4matching metal annular witnesses at native plate surfaces. Low ring profile.5±.25/R1.8±.2mm estimated; front metal hardware identity/nut vs headed sleeve/thread unconfirmed, no invented hex detail.",
+      "sourceObservedVisibleHardwareNotGuessedFromHoleCount": true,
+      "hiddenShaftLengthAndThreadProfileUnverified": true,
+      "byteOffset": 6628608,
+      "vertexCount": 1152,
+      "boundsMm": [
+        [
+          12.5649995803833,
+          -49.369998931884766,
+          7.650000095367432
+        ],
+        [
+          16.165000915527344,
+          -45.77000045776367,
+          8.149999618530273
+        ]
+      ]
+    },
+    {
+      "name": "middle-core-front-photo-phillips",
+      "role": "metal",
+      "color": "#b3b8b0",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.7,
+        "roughness": 0.38
+      },
+      "sourceIds": [
+        "supreme-stage24-bracket-native",
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Source disassemblyP4 frontCore one screw; native middle bore and actual reference coretop8.25 locate head. Estimated blind shaft depth4.7..8.25 does not certify OEM length/thread or torque. Actual reference coreC-notch clearance retained.",
+      "sourceObservedVisibleHardwareNotGuessedFromHoleCount": true,
+      "hiddenShaftLengthAndThreadProfileUnverified": true,
+      "byteOffset": 6656256,
+      "vertexCount": 1296,
+      "boundsMm": [
+        [
+          -15.095000267028809,
+          -18.6299991607666,
+          4.699999809265137
+        ],
+        [
+          -11.494999885559082,
+          -15.029999732971191,
+          9.0
+        ]
+      ]
+    },
+    {
+      "name": "middle-base-rear-photo-phillips",
+      "role": "metal",
+      "color": "#b3b8b0",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.7,
+        "roughness": 0.38
+      },
+      "sourceIds": [
+        "supreme-stage24-bracket-native",
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Source disassemblyP4 rear fifth screw shares registered longitudinal/native middle support axis; independent rear photo confirms opposed head. Estimated blind shaft to3.5 leaves unproven internal threaded support gap; original source bore not moved or filled. Six total actual Phillips heads, not one screw per arbitrary hole.",
+      "sourceObservedVisibleHardwareNotGuessedFromHoleCount": true,
+      "hiddenShaftLengthAndThreadProfileUnverified": true,
+      "byteOffset": 6687360,
+      "vertexCount": 1302,
+      "boundsMm": [
+        [
+          -15.095000267028809,
+          -18.6299991607666,
+          -1.350000023841858
+        ],
+        [
+          -11.494999885559082,
+          -15.029999732971191,
+          3.5
+        ]
+      ]
+    },
+    {
+      "name": "oled-internal-photo-fpc-carrier",
+      "role": "component",
+      "color": "#d4d6c6",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Independent disassemblyP6 shows white flex carrier at actual baseOLED printedsite beneath module. Site/long-axis follow observed ribbon and native pocket;11.2×3.2×1.5mm simplified hollowcarrier and+.Xreferenceopening are estimates~±.4. Actual part/contact count/pin1/locking/mating and final in-board insert axis unverified; no physical insertion/contact axis or electricalroute granted. The separate source-only observer anchor carries only an estimated reconstructed top-surface observation normal.",
+      "sourcePinCountAndHiddenShapeUnverified": true,
+      "byteOffset": 6718608,
+      "vertexCount": 84,
+      "boundsMm": [
+        [
+          -1.600000023841858,
+          21.549999237060547,
+          1.0
+        ],
+        [
+          1.600000023841858,
+          32.75,
+          2.5
+        ]
+      ]
+    },
+    {
+      "name": "oled-photo-visible-polyimide-fold",
+      "role": "component",
+      "color": "#b88825",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "ExactSKU stock front sidegold tab and independent disassemblyP6 wide orange flex. Width10±.7/thickness.10±.05mm; side-fold path routes around original native pocket wall rather than penetrating it. Boardcarrier→rightside→OLEDedge path is explicit approximate closed layout, hidden lamination/bendstrain/assembly not certified. Expansion shows flex unplugged at base carrier, not a dynamic bending simulation.",
+      "sourcePinCountAndHiddenShapeUnverified": true,
+      "byteOffset": 6720624,
+      "vertexCount": 312,
+      "boundsMm": [
+        [
+          1.5929288864135742,
+          22.149999618530273,
+          1.9505025148391724
+        ],
+        [
+          12.050000190734863,
+          32.150001525878906,
+          6.75
+        ]
+      ]
+    },
+    {
+      "name": "oled-flex-photo-black-surface",
+      "role": "component",
+      "color": "#111611",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Stock photograph shows black sideface over part of gold fold. This .04mm visual face at actualestimated folded surface is a source appearance approximation; exact tape/lamination/material identity unknown, not a guessed paperlabel.",
+      "sourcePinCountAndHiddenShapeUnverified": true,
+      "byteOffset": 6728112,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          12.050000190734863,
+          22.200000762939453,
+          3.0
+        ],
+        [
+          12.09000015258789,
+          32.099998474121094,
+          6.300000190734863
+        ]
+      ]
+    }
+  ],
+  "artifacts": {
+    "geometry.bin.gz": "bb5ef54c4902ff8820c18c098720c6595b9d1da2f497c8e4806c4f65174ace90",
+    "pcb-base-source-outer-shape-observed-marking.svg": "6067403e5a889409fab909b3df7a922a1cb82eba975c36fed2997568ceb900a9",
+    "core-pcb-source-outline-draft-observed-marking.svg": "a7c70a1e797c5ff043b1c5200772a57030e0ccf925b385f1f707d06fc8812a29",
+    "core-photo-radio-cover-observed-marking.svg": "0b34caa95cdcc2f902bce321d5f1d388f1d1f87d08b52614d8ab19b364dd4d66",
+    "reference-0.jpg": "04e92a71bfc69e7faf16584068f6939c9cd7d772f82b8b1428872aa567123f4f",
+    "reference-1.jpg": "b6d4007e11b6a787d8cbfc5067057c9510798590394366c23c111c6f9d057335",
+    "reference-2.jpg": "9d27e3b10992fc74ff932110349be33dcfe91b7f173a570b91f5d1af5b289228"
+  },
+  "connectorAnchors": [
+    {
+      "id": "usb-c-photo-main",
+      "type": "USB-C",
+      "parentPart": "usb-c-photo-reference-shell",
+      "positionMm": [
+        7.46,
+        -50.82,
+        2.6
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-wiki-image-3",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Actual mainUSB-C outward−Y in official front/oblique photos; native bracket full U-notch fixesXYsite. Simplified hollow9.0×3.2mm reference shell,8.4×2.6 cavity, depth7.5±.5mm and datumZ2.6±.3 estimated; exact part/pin1/contact geometry/mating unverified.",
+      "allowConnections": false,
+      "notes": "Main board socket; actual reference cavity visual only, not pin1/mating or firmwareUSB validation.",
+      "mouthViewSamplesMm": [
+        [
+          3.66,
+          -50.82,
+          1.75
+        ],
+        [
+          3.66,
+          -50.82,
+          2.6
+        ],
+        [
+          3.66,
+          -50.82,
+          3.45
+        ],
+        [
+          7.46,
+          -50.82,
+          1.75
+        ],
+        [
+          7.46,
+          -50.82,
+          2.6
+        ],
+        [
+          7.46,
+          -50.82,
+          3.45
+        ],
+        [
+          11.26,
+          -50.82,
+          1.75
+        ],
+        [
+          11.26,
+          -50.82,
+          2.6
+        ],
+        [
+          11.26,
+          -50.82,
+          3.45
+        ]
+      ]
+    },
+    {
+      "id": "micro-sd-base-photo",
+      "type": "microSD",
+      "parentPart": "tf-base-photo-reference-metal",
+      "positionMm": [
+        -5.75,
+        -51.0,
+        1.9
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-wiki-image-3",
+        "supreme-stage24-rokland-case-assembly",
+        "supreme-stage24-bracket-native"
+      ],
+      "basis": "Independent disassemblyP5/P6 shows TF on baseboard adjacent to mainUSB, not on S3Core. Native bracket rawX[−1,12.5] underside pocket/outward+Y fixes site; afterRz180 outward−Y. Reference13.4×14.3×1.8mm hollow socket,11.5×1.2 cavity; exact manufacturer/hidden springs/latch/card stop/datum~±.4mm remain estimates.",
+      "allowConnections": false,
+      "notes": "Exact original SD36/35/37/47 and implemented transport retained separately. No mating or card insertion certification.",
+      "mouthViewSamplesMm": [
+        [
+          -11.05,
+          -51.0,
+          1.45
+        ],
+        [
+          -11.05,
+          -51.0,
+          1.9
+        ],
+        [
+          -11.05,
+          -51.0,
+          2.35
+        ],
+        [
+          -5.75,
+          -51.0,
+          1.45
+        ],
+        [
+          -5.75,
+          -51.0,
+          1.9
+        ],
+        [
+          -5.75,
+          -51.0,
+          2.35
+        ],
+        [
+          -0.4500000000000002,
+          -51.0,
+          1.45
+        ],
+        [
+          -0.4500000000000002,
+          -51.0,
+          1.9
+        ],
+        [
+          -0.4500000000000002,
+          -51.0,
+          2.35
+        ]
+      ]
+    },
+    {
+      "id": "micro-usb-photo-core",
+      "type": "USB-Micro-B-visual",
+      "parentPart": "micro-usb-core-photo-reference-shell",
+      "positionMm": [
+        -13.8,
+        2.75,
+        9.55
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-wiki-image-3",
+        "supreme-stage24-rokland-case-assembly",
+        "lora-supreme-hardware"
+      ],
+      "basis": "ExactSKU official photos show separate coreMicroUSB shell at left side, normal−X. Fixed manufacturer hardware doc says module firmware upgrade. Registered photo site,7.5×2.6 front and6.2depth reference estimates; actual socket part/hidden pin order/current production/mating unknown.",
+      "allowConnections": false,
+      "notes": "Core serviceUSB, never merged into mainUSB-C/electrical routing.",
+      "mouthViewSamplesMm": [
+        [
+          -13.8,
+          -0.04999999999999982,
+          8.950000000000001
+        ],
+        [
+          -13.8,
+          -0.04999999999999982,
+          9.55
+        ],
+        [
+          -13.8,
+          -0.04999999999999982,
+          10.15
+        ],
+        [
+          -13.8,
+          2.75,
+          8.950000000000001
+        ],
+        [
+          -13.8,
+          2.75,
+          9.55
+        ],
+        [
+          -13.8,
+          2.75,
+          10.15
+        ],
+        [
+          -13.8,
+          5.55,
+          8.950000000000001
+        ],
+        [
+          -13.8,
+          5.55,
+          9.55
+        ],
+        [
+          -13.8,
+          5.55,
+          10.15
+        ]
+      ]
+    },
+    {
+      "id": "core-wifi-coax-photo",
+      "type": "RF-coax-visual",
+      "parentPart": "core-wifi-coax-photo-metal",
+      "positionMm": [
+        -11.241179183564995,
+        -12.271855927805003,
+        9.15
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-wiki-image-3",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Actual labelled sourcephoto site; reference rim geometry and heights estimates.",
+      "allowConnections": false,
+      "notes": "Stock bareWiFi coax carrier; no exact mating or RF route certified.",
+      "mouthViewSamplesMm": [
+        [
+          -10.441179183564994,
+          -12.271855927805003,
+          9.15
+        ],
+        [
+          -10.675493758615756,
+          -11.706170502855764,
+          9.15
+        ],
+        [
+          -11.241179183564995,
+          -11.471855927805002,
+          9.15
+        ],
+        [
+          -11.806864608514234,
+          -11.706170502855764,
+          9.15
+        ],
+        [
+          -12.041179183564996,
+          -12.271855927805003,
+          9.15
+        ],
+        [
+          -11.806864608514234,
+          -12.837541352754242,
+          9.15
+        ],
+        [
+          -11.241179183564995,
+          -13.071855927805004,
+          9.15
+        ],
+        [
+          -10.675493758615756,
+          -12.837541352754242,
+          9.15
+        ]
+      ]
+    },
+    {
+      "id": "core-lora-coax-photo",
+      "type": "RF-coax-visual",
+      "parentPart": "core-lora-coax-photo-metal",
+      "positionMm": [
+        -10.985970129061696,
+        -23.374174680528593,
+        9.15
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-wiki-image-3",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Actual labelled sourcephoto site; reference rim geometry and heights estimates.",
+      "allowConnections": false,
+      "notes": "Stock pigtail occupied; no free insertion granted.",
+      "mouthViewSamplesMm": [
+        [
+          -10.185970129061696,
+          -23.374174680528593,
+          9.15
+        ],
+        [
+          -10.420284704112458,
+          -22.808489255579357,
+          9.15
+        ],
+        [
+          -10.985970129061696,
+          -22.574174680528593,
+          9.15
+        ],
+        [
+          -11.551655554010935,
+          -22.808489255579357,
+          9.15
+        ],
+        [
+          -11.785970129061697,
+          -23.374174680528593,
+          9.15
+        ],
+        [
+          -11.551655554010935,
+          -23.93986010547783,
+          9.15
+        ],
+        [
+          -10.985970129061696,
+          -24.174174680528594,
+          9.15
+        ],
+        [
+          -10.420284704112458,
+          -23.93986010547783,
+          9.15
+        ]
+      ]
+    },
+    {
+      "id": "core-gps-coax-photo",
+      "type": "RF-coax-visual",
+      "parentPart": "core-gps-coax-photo-metal",
+      "positionMm": [
+        -10.980167022148828,
+        -30.282216125277664,
+        9.15
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-wiki-image-3",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "basis": "Actual labelled sourcephoto site; reference rim geometry and heights estimates.",
+      "allowConnections": false,
+      "notes": "Stock pigtail occupied; no free insertion granted.",
+      "mouthViewSamplesMm": [
+        [
+          -10.180167022148828,
+          -30.282216125277664,
+          9.15
+        ],
+        [
+          -10.41448159719959,
+          -29.716530700328427,
+          9.15
+        ],
+        [
+          -10.980167022148828,
+          -29.482216125277663,
+          9.15
+        ],
+        [
+          -11.545852447098067,
+          -29.716530700328427,
+          9.15
+        ],
+        [
+          -11.780167022148829,
+          -30.282216125277664,
+          9.15
+        ],
+        [
+          -11.545852447098067,
+          -30.8479015502269,
+          9.15
+        ],
+        [
+          -10.980167022148828,
+          -31.082216125277665,
+          9.15
+        ],
+        [
+          -10.41448159719959,
+          -30.8479015502269,
+          9.15
+        ]
+      ]
+    },
+    {
+      "id": "uart-4p-photo-back",
+      "type": "UART-4P-visual",
+      "parentPart": "uart-4p-back-photo-reference-housing",
+      "positionMm": [
+        -16.038936007618073,
+        -41.35333562433083,
+        -2.075
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-wiki-image-3",
+        "supreme-stage24-rokland-case-assembly",
+        "lora-supreme-hardware"
+      ],
+      "basis": "ExactSKU rear officialphoto0 housing corners765/805,860/913 rectified with independent four native rear mounts. Approx6.51width/4.91depth observed,2.9height and hidden cavity/1.25pitch reference estimates; exact vendor/pin1/polarity/mating unresolved. GND/DC1/TXD/RXD identifies serial4P; genericQWIIC name does not certifyI2C. Firstroughcentre−44.5 superseded by measured−41.35; sourcecornerfastenernotmoved.",
+      "allowConnections": false,
+      "notes": "NoGPIO route added; measured rear housing, reference internal pins not certified.",
+      "mouthViewSamplesMm": [
+        [
+          -16.038936007618073,
+          -43.553335624330835,
+          -2.7750000000000004
+        ],
+        [
+          -16.038936007618073,
+          -43.553335624330835,
+          -2.075
+        ],
+        [
+          -16.038936007618073,
+          -43.553335624330835,
+          -1.3750000000000002
+        ],
+        [
+          -16.038936007618073,
+          -41.35333562433083,
+          -2.7750000000000004
+        ],
+        [
+          -16.038936007618073,
+          -41.35333562433083,
+          -2.075
+        ],
+        [
+          -16.038936007618073,
+          -41.35333562433083,
+          -1.3750000000000002
+        ],
+        [
+          -16.038936007618073,
+          -39.15333562433083,
+          -2.7750000000000004
+        ],
+        [
+          -16.038936007618073,
+          -39.15333562433083,
+          -2.075
+        ],
+        [
+          -16.038936007618073,
+          -39.15333562433083,
+          -1.3750000000000002
+        ]
+      ]
+    },
+    {
+      "id": "rf-threaded-photo-end",
+      "type": "RF-threaded-visual",
+      "parentPart": "rf-photo-threaded-outer",
+      "positionMm": [
+        9.785,
+        63.78,
+        2.5
+      ],
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-rokland-case-assembly",
+        "supreme-stage24-bracket-native"
+      ],
+      "allowConnections": false,
+      "basis": "SameSKU observed threaded RF end normal+Y, bracket open channel and photo registered axis. Reference 1/4-36 outer relief is not exact vendor thread certification.",
+      "notes": "Contact gender, polarity, mating and RF performance unresolved.",
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          12.385,
+          63.78,
+          2.5
+        ],
+        [
+          12.03666604983954,
+          63.78,
+          3.8
+        ],
+        [
+          11.085,
+          63.78,
+          4.751666049839541
+        ],
+        [
+          9.785,
+          63.78,
+          5.1
+        ],
+        [
+          8.485000000000001,
+          63.78,
+          4.751666049839541
+        ],
+        [
+          7.5333339501604595,
+          63.78,
+          3.8000000000000007
+        ],
+        [
+          7.1850000000000005,
+          63.78,
+          2.5000000000000004
+        ],
+        [
+          7.5333339501604595,
+          63.78,
+          1.2000000000000006
+        ],
+        [
+          8.485,
+          63.78,
+          0.24833395016046023
+        ],
+        [
+          9.785,
+          63.78,
+          -0.10000000000000009
+        ],
+        [
+          11.084999999999999,
+          63.78,
+          0.24833395016045845
+        ],
+        [
+          12.036666049839539,
+          63.78,
+          1.1999999999999988
+        ]
+      ]
+    },
+    {
+      "id": "gpio-13p-photo-low-x",
+      "type": "PTH-13P-2.54mm",
+      "parentPart": "gpio-two-13p-top-copper",
+      "positionMm": [
+        -12.65,
+        27.46,
+        1.015
+      ],
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "allowConnections": false,
+      "basis": "SameSKU visible two13hole rows, source native-scale registration. Actual rebuilt copper annulus sample radius.70 lies between hole.50 and copper.95; height1.015 is the visible surface.",
+      "notes": "Bare mixedGPIO/power pads; no fitted header, physical pin1/ordinal or added route certified.",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -12.65,
+          12.22,
+          1.015
+        ],
+        [
+          -12.65,
+          14.760000000000002,
+          1.015
+        ],
+        [
+          -12.65,
+          17.3,
+          1.015
+        ],
+        [
+          -12.65,
+          19.84,
+          1.015
+        ],
+        [
+          -12.65,
+          22.380000000000003,
+          1.015
+        ],
+        [
+          -12.65,
+          24.92,
+          1.015
+        ],
+        [
+          -12.65,
+          27.46,
+          1.015
+        ],
+        [
+          -12.65,
+          30.0,
+          1.015
+        ],
+        [
+          -12.65,
+          32.54,
+          1.015
+        ],
+        [
+          -12.65,
+          35.08,
+          1.015
+        ],
+        [
+          -12.65,
+          37.62,
+          1.015
+        ],
+        [
+          -12.65,
+          40.160000000000004,
+          1.015
+        ],
+        [
+          -12.65,
+          42.7,
+          1.015
+        ]
+      ]
+    },
+    {
+      "id": "gpio-13p-photo-high-x",
+      "type": "PTH-13P-2.54mm",
+      "parentPart": "gpio-two-13p-top-copper",
+      "positionMm": [
+        14.049999999999999,
+        27.46,
+        1.015
+      ],
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "allowConnections": false,
+      "basis": "SameSKU visible two13hole rows, source native-scale registration. Actual rebuilt copper annulus sample radius.70 lies between hole.50 and copper.95; height1.015 is the visible surface.",
+      "notes": "Bare mixedGPIO/power pads; no fitted header, physical pin1/ordinal or added route certified.",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          14.049999999999999,
+          12.22,
+          1.015
+        ],
+        [
+          14.049999999999999,
+          14.760000000000002,
+          1.015
+        ],
+        [
+          14.049999999999999,
+          17.3,
+          1.015
+        ],
+        [
+          14.049999999999999,
+          19.84,
+          1.015
+        ],
+        [
+          14.049999999999999,
+          22.380000000000003,
+          1.015
+        ],
+        [
+          14.049999999999999,
+          24.92,
+          1.015
+        ],
+        [
+          14.049999999999999,
+          27.46,
+          1.015
+        ],
+        [
+          14.049999999999999,
+          30.0,
+          1.015
+        ],
+        [
+          14.049999999999999,
+          32.54,
+          1.015
+        ],
+        [
+          14.049999999999999,
+          35.08,
+          1.015
+        ],
+        [
+          14.049999999999999,
+          37.62,
+          1.015
+        ],
+        [
+          14.049999999999999,
+          40.160000000000004,
+          1.015
+        ],
+        [
+          14.049999999999999,
+          42.7,
+          1.015
+        ]
+      ]
+    },
+    {
+      "id": "battery-leaf-photo-0",
+      "type": "battery-terminal-visual",
+      "parentPart": "battery-contact-photo-leaf-0",
+      "positionMm": [
+        8.881784197001252e-16,
+        -34.07865042263617,
+        -9.097156582800388
+      ],
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "allowConnections": false,
+      "basis": "Actual rear-observable surface of the individually rebuilt source leaf; nearest points computed on explicit rear-facing facets. Original source leaf profile uncertainty remains ±1mm.",
+      "notes": "Two terminals of the same empty18650holder, not two cable sockets. Estimated read-only observer-facing normal follows the actual reconstructed rear-facing sloped facet: sameSKU rear photo and assembly guideP3 establish rear(-Z) visibility; the bend/profile remains photo-estimated ±1mm. This is not a contact, cell-insertion or connector-mating axis, and electrical route/polarity remains unverified.",
+      "mouthViewSamplesMm": [
+        [
+          -2.4000000000000004,
+          -34.078650422636166,
+          -9.097156582800388
+        ],
+        [
+          -1.2,
+          -34.07865042263617,
+          -9.097156582800388
+        ],
+        [
+          8.881784197001252e-16,
+          -34.07865042263617,
+          -9.097156582800388
+        ],
+        [
+          1.1999999999999993,
+          -34.07865042263617,
+          -9.097156582800388
+        ],
+        [
+          2.4000000000000004,
+          -34.07865042263617,
+          -9.097156582800388
+        ]
+      ],
+      "normal": [
+        0.0,
+        -0.6291975308420134,
+        -0.7772454356136892
+      ]
+    },
+    {
+      "id": "battery-leaf-photo-1",
+      "type": "battery-terminal-visual",
+      "parentPart": "battery-contact-photo-leaf-1",
+      "positionMm": [
+        0.0,
+        34.07865042263617,
+        -9.097156582800388
+      ],
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "allowConnections": false,
+      "basis": "Actual rear-observable surface of the individually rebuilt source leaf; nearest points computed on explicit rear-facing facets. Original source leaf profile uncertainty remains ±1mm.",
+      "notes": "Two terminals of the same empty18650holder, not two cable sockets. Estimated read-only observer-facing normal follows the actual reconstructed rear-facing sloped facet: sameSKU rear photo and assembly guideP3 establish rear(-Z) visibility; the bend/profile remains photo-estimated ±1mm. This is not a contact, cell-insertion or connector-mating axis, and electrical route/polarity remains unverified.",
+      "mouthViewSamplesMm": [
+        [
+          -2.4000000000000004,
+          34.07865042263617,
+          -9.097156582800388
+        ],
+        [
+          -1.1999999999999993,
+          34.07865042263617,
+          -9.097156582800388
+        ],
+        [
+          0.0,
+          34.07865042263617,
+          -9.097156582800388
+        ],
+        [
+          1.2,
+          34.07865042263617,
+          -9.097156582800388
+        ],
+        [
+          2.4,
+          34.07865042263617,
+          -9.097156582800388
+        ]
+      ],
+      "normal": [
+        0.0,
+        0.6291975308420134,
+        -0.7772454356136892
+      ]
+    },
+    {
+      "id": "m2-core-internal-photo-0",
+      "type": "internal-M2-carrier",
+      "parentPart": "m2-reference-occupied-housing-0",
+      "positionMm": [
+        10.15,
+        -4.58643,
+        7.85
+      ],
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-rokland-case-assembly",
+        "supreme-stage24-lotes-m2-drawing"
+      ],
+      "allowConnections": false,
+      "basis": "LOTES APCI0161-P001A maker dimension drawing and independently removed Core photograph establish connector side entry normal−X; two reference housing slots carry the source footprint outline.",
+      "notes": "Internal occupied Core slot. Maker drawing67P is not certified actualcontact ordinal/pin1/currentproduction; nominal reference slotheight and sourcepost differ about.2mm. No mating granted.",
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          10.15,
+          -12.58643,
+          7.85
+        ],
+        [
+          10.15,
+          -8.58643,
+          7.85
+        ],
+        [
+          10.15,
+          -4.58643,
+          7.85
+        ],
+        [
+          10.15,
+          -0.58643,
+          7.85
+        ],
+        [
+          10.15,
+          3.41357,
+          7.85
+        ]
+      ]
+    },
+    {
+      "id": "m2-core-internal-photo-1",
+      "type": "internal-M2-carrier",
+      "parentPart": "m2-reference-occupied-housing-1",
+      "positionMm": [
+        10.15,
+        -28.78643,
+        7.85
+      ],
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-rokland-case-assembly",
+        "supreme-stage24-lotes-m2-drawing"
+      ],
+      "allowConnections": false,
+      "basis": "LOTES APCI0161-P001A maker dimension drawing and independently removed Core photograph establish connector side entry normal−X; two reference housing slots carry the source footprint outline.",
+      "notes": "Internal occupied Core slot. Maker drawing67P is not certified actualcontact ordinal/pin1/currentproduction; nominal reference slotheight and sourcepost differ about.2mm. No mating granted.",
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          10.15,
+          -36.786429999999996,
+          7.85
+        ],
+        [
+          10.15,
+          -32.786429999999996,
+          7.85
+        ],
+        [
+          10.15,
+          -28.78643,
+          7.85
+        ],
+        [
+          10.15,
+          -24.78643,
+          7.85
+        ],
+        [
+          10.15,
+          -20.78643,
+          7.85
+        ]
+      ]
+    },
+    {
+      "id": "oled-internal-photo-carrier",
+      "type": "internal-OLED-flex-carrier",
+      "parentPart": "oled-internal-photo-fpc-carrier",
+      "positionMm": [
+        0,
+        27.15,
+        2.5
+      ],
+      "sourceIds": [
+        "lilygo-t-beam-supreme-official-photo-0",
+        "supreme-stage24-rokland-case-assembly"
+      ],
+      "allowConnections": false,
+      "basis": "Source visible actual carrier site under module; top of explicitly rebuilt white carrier.",
+      "notes": "Internal only. Estimated read-only observer-facing normal +Z selects the reconstructed white top surface on the source front PCB plane, independently visible beneath the lifted display/ribbon in assembly guideP6. The estimated +X reference opening does not establish any insertion axis. Actual connector pin count/insertion axis/pin1/locking and mating remain unverified; no existing SH1106 runtime/firmware route changed.",
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "binaryCompression": "gzip",
+  "sourceTransform": {
+    "matrixRows": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "unit": "mm",
+    "basis": "Final frame uses native bracket Rz180 already baked, no scale. Other parts explicitly photo estimates."
+  },
+  "representationScope": "Source-backed visual assembly draft: complete manufacturer native bracket, manufacturer2D Core outline and same-SKU photo/disassembly-rebuilt visible components. All15 source visual carriers remain connection-disabled. Estimated29.45mm depth vs nominal28mm, exactOLED AA/layers/currentproduction/hidden routing/mating/firmware remain unverified."
+}

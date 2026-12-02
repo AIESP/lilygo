@@ -1181,12 +1181,12 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-beam-supreme/build-check.json",
-      "sha256": "36d3805d21ef51be8f21beeaea0ed9f94b63ef2b76bea7027eb9fb392850d4c3",
-      "bytes": 3224,
+      "sha256": "53d9bc1c9edf699bbda93142364babfe4b7054ad177b003ae40e26d570e29407",
+      "bytes": 8047,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "objects/36/36d3805d21ef51be8f21beeaea0ed9f94b63ef2b76bea7027eb9fb392850d4c3.json"
+        "path": "objects/53/53d9bc1c9edf699bbda93142364babfe4b7054ad177b003ae40e26d570e29407.json"
       },
       "migrationSource": {
         "sha256": "a945c79de0c8aaab53a58bd6500b9723821bb25a6f11be25fe61f503b9a38690",
@@ -1204,6 +1204,16 @@
             "f4ba17f8513e87393d9777f662455fc04ebfb938d6f9cb13dd01d9c8a738131d"
           ],
           "firmwareAndElectricalPermissionsChanged": false
+        },
+        {
+          "kind": "estimated-readonly-observer-surface-normal-after",
+          "sourceToolsCommit": "215a81fc521e9dac28563e4aa6cbc6da5e2df902",
+          "sourcePlanSha256": "88c052da8afaa23b6aae8fa951523cc83a89df4d86188b3d183eba56adfec147",
+          "sourceArtifactSha256": "53d9bc1c9edf699bbda93142364babfe4b7054ad177b003ae40e26d570e29407",
+          "previousArtifactSha256": "36d3805d21ef51be8f21beeaea0ed9f94b63ef2b76bea7027eb9fb392850d4c3",
+          "physicalInsertionAxesCertified": false,
+          "electricalPermissionsChanged": false,
+          "combined29cGpuPending": true
         }
       ]
     },
@@ -1291,12 +1301,12 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-beam-supreme/model.json",
-      "sha256": "3647577d68ab7a83b8ee047c4c9493ad111c4c4989d2025103ab53d81f133cbd",
-      "bytes": 109794,
+      "sha256": "7ab924d29b363af826471fb6eeea02431850994d044d341da5b40b20d038009e",
+      "bytes": 110944,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "objects/36/3647577d68ab7a83b8ee047c4c9493ad111c4c4989d2025103ab53d81f133cbd.json"
+        "path": "objects/7a/7ab924d29b363af826471fb6eeea02431850994d044d341da5b40b20d038009e.json"
       },
       "migrationSource": {
         "sha256": "7876efdc00c89e777be5a969a785eb16893d0572dc20a7d216dfa290ae8ec328",
@@ -1314,6 +1324,16 @@
             "f4ba17f8513e87393d9777f662455fc04ebfb938d6f9cb13dd01d9c8a738131d"
           ],
           "firmwareAndElectricalPermissionsChanged": false
+        },
+        {
+          "kind": "estimated-readonly-observer-surface-normal-after",
+          "sourceToolsCommit": "215a81fc521e9dac28563e4aa6cbc6da5e2df902",
+          "sourcePlanSha256": "88c052da8afaa23b6aae8fa951523cc83a89df4d86188b3d183eba56adfec147",
+          "sourceArtifactSha256": "7ab924d29b363af826471fb6eeea02431850994d044d341da5b40b20d038009e",
+          "previousArtifactSha256": "3647577d68ab7a83b8ee047c4c9493ad111c4c4989d2025103ab53d81f133cbd",
+          "physicalInsertionAxesCertified": false,
+          "electricalPermissionsChanged": false,
+          "combined29cGpuPending": true
         }
       ]
     },
@@ -9326,12 +9346,12 @@
     },
     {
       "path": "web/platform/knowledge/lilygo-t-beam-supreme.json",
-      "sha256": "b3bd1940140c159bbf9778bcc60938e18e6814e7daf3413108bd7959d8f631d8",
-      "bytes": 52502,
+      "sha256": "91d1ac63cc16542786ed5c9d5e92734125cdc2b7e6ed9195e350ed62e28cb5e7",
+      "bytes": 56043,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "objects/b3/b3bd1940140c159bbf9778bcc60938e18e6814e7daf3413108bd7959d8f631d8.json"
+        "path": "objects/91/91d1ac63cc16542786ed5c9d5e92734125cdc2b7e6ed9195e350ed62e28cb5e7.json"
       },
       "migrationSource": {
         "sha256": "a87111e3cd9e8cd39fa0f9831fa342cda3c299d594adb04e64e5352946746188",
@@ -9349,6 +9369,16 @@
             "f4ba17f8513e87393d9777f662455fc04ebfb938d6f9cb13dd01d9c8a738131d"
           ],
           "firmwareAndElectricalPermissionsChanged": false
+        },
+        {
+          "kind": "estimated-readonly-observer-surface-normal-after",
+          "sourceToolsCommit": "215a81fc521e9dac28563e4aa6cbc6da5e2df902",
+          "sourcePlanSha256": "88c052da8afaa23b6aae8fa951523cc83a89df4d86188b3d183eba56adfec147",
+          "sourceArtifactSha256": "91d1ac63cc16542786ed5c9d5e92734125cdc2b7e6ed9195e350ed62e28cb5e7",
+          "previousArtifactSha256": "b3bd1940140c159bbf9778bcc60938e18e6814e7daf3413108bd7959d8f631d8",
+          "physicalInsertionAxesCertified": false,
+          "electricalPermissionsChanged": false,
+          "combined29cGpuPending": true
         }
       ]
     },

@@ -1,0 +1,162 @@
+{
+  "productId": "lilygo-t-beam-supreme",
+  "modelSha256": "7ab924d29b363af826471fb6eeea02431850994d044d341da5b40b20d038009e",
+  "geometrySha256": "f8d9be09eebe57502e8bf8c6c4952bc57f6f21ef5cf7a33f73fa03233be16f59",
+  "storedGeometrySha256": "bb5ef54c4902ff8820c18c098720c6595b9d1da2f497c8e4806c4f65174ace90",
+  "storedGeometryBytes": 1132805,
+  "expandedGeometryBytes": 6728976,
+  "binaryCompression": "gzip",
+  "mode": "manufacturer-native-bracket-plus-source-photo-reference-assembly",
+  "partCount": 56,
+  "triangleCount": 93458,
+  "geometryBoundsMm": [
+    [
+      -18.47124671936035,
+      -51.0,
+      -18.600000381469727
+    ],
+    [
+      17.675437927246094,
+      63.779998779296875,
+      10.850000381469727
+    ]
+  ],
+  "finiteCoordinates": true,
+  "finiteBounds": true,
+  "partByteRangesCoverBinaryExactly": true,
+  "maxStoredNormalLengthError": 5.960464477539063e-08,
+  "exportPassed": true,
+  "runtimeValidation": false,
+  "historicalChecks": [
+    {
+      "sha256": "a945c79de0c8aaab53a58bd6500b9723821bb25a6f11be25fe61f503b9a38690",
+      "record": {
+        "productId": "lilygo-t-beam-supreme",
+        "modelSha256": "7876efdc00c89e777be5a969a785eb16893d0572dc20a7d216dfa290ae8ec328",
+        "geometrySha256": "9153c9d65d2a1310fa00991f45c43947c1667631347b1552446742b39648e941",
+        "storedGeometrySha256": "9153c9d65d2a1310fa00991f45c43947c1667631347b1552446742b39648e941",
+        "storedGeometryBytes": 40320,
+        "expandedGeometryBytes": 40320,
+        "binaryCompression": "none",
+        "mode": "photo-derived",
+        "partCount": 3,
+        "triangleCount": 560,
+        "maxFloat32ExportErrorMm": 1.8566774144801457e-06,
+        "geometryBoundsMm": [
+          [
+            -9.20592212677002,
+            -40.0,
+            -1.104710578918457
+          ],
+          [
+            63.7059211730957,
+            30.0,
+            1.104710578918457
+          ]
+        ],
+        "exportPassed": true,
+        "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
+        "runtimeValidation": false
+      },
+      "scope": "Exact original coarse model check retained as history; not precision evidence for current native model."
+    },
+    {
+      "sha256": "36d3805d21ef51be8f21beeaea0ed9f94b63ef2b76bea7027eb9fb392850d4c3",
+      "record": {
+        "productId": "lilygo-t-beam-supreme",
+        "modelSha256": "3647577d68ab7a83b8ee047c4c9493ad111c4c4989d2025103ab53d81f133cbd",
+        "geometrySha256": "f8d9be09eebe57502e8bf8c6c4952bc57f6f21ef5cf7a33f73fa03233be16f59",
+        "storedGeometrySha256": "bb5ef54c4902ff8820c18c098720c6595b9d1da2f497c8e4806c4f65174ace90",
+        "storedGeometryBytes": 1132805,
+        "expandedGeometryBytes": 6728976,
+        "binaryCompression": "gzip",
+        "mode": "manufacturer-native-bracket-plus-source-photo-reference-assembly",
+        "partCount": 56,
+        "triangleCount": 93458,
+        "geometryBoundsMm": [
+          [
+            -18.47124671936035,
+            -51.0,
+            -18.600000381469727
+          ],
+          [
+            17.675437927246094,
+            63.779998779296875,
+            10.850000381469727
+          ]
+        ],
+        "finiteCoordinates": true,
+        "finiteBounds": true,
+        "partByteRangesCoverBinaryExactly": true,
+        "maxStoredNormalLengthError": 5.960464477539063e-08,
+        "exportPassed": true,
+        "runtimeValidation": false,
+        "historicalChecks": [
+          {
+            "sha256": "a945c79de0c8aaab53a58bd6500b9723821bb25a6f11be25fe61f503b9a38690",
+            "record": {
+              "productId": "lilygo-t-beam-supreme",
+              "modelSha256": "7876efdc00c89e777be5a969a785eb16893d0572dc20a7d216dfa290ae8ec328",
+              "geometrySha256": "9153c9d65d2a1310fa00991f45c43947c1667631347b1552446742b39648e941",
+              "storedGeometrySha256": "9153c9d65d2a1310fa00991f45c43947c1667631347b1552446742b39648e941",
+              "storedGeometryBytes": 40320,
+              "expandedGeometryBytes": 40320,
+              "binaryCompression": "none",
+              "mode": "photo-derived",
+              "partCount": 3,
+              "triangleCount": 560,
+              "maxFloat32ExportErrorMm": 1.8566774144801457e-06,
+              "geometryBoundsMm": [
+                [
+                  -9.20592212677002,
+                  -40.0,
+                  -1.104710578918457
+                ],
+                [
+                  63.7059211730957,
+                  30.0,
+                  1.104710578918457
+                ]
+              ],
+              "exportPassed": true,
+              "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
+              "runtimeValidation": false
+            },
+            "scope": "Exact original coarse model check retained as history; not precision evidence for current native model."
+          }
+        ],
+        "currentCheckScope": "Current immutable24 bytes/ranges/bounds/finite values independently recomputed. No inherited original export precision or physical/optical/mating/production/firmware certification.",
+        "physicalValidation": "Not implied by byte/range/finite checks; source bracket and photo estimates, occupied closed internal carriers and expanded real bracket occlusion and mechanical variant differences remain explicit.",
+        "bindingEvidence": {
+          "beforeMainCommit": "e6977a60a28c5e2273d4c8bd27ea0b618b6bb609",
+          "beforeLilygoGitlink": "0a49cf8cae2b0ff5e5bf704a51493b2f88f5addc",
+          "stage24TarSha256": "330307319e29042e90693398d36115577a8569b4269867749c1d57dccd65b357",
+          "stage24PlanSha256": "d73dbc603c47c84141440efa2173c8f81f7e72b029ee97bb2b447cf3d95e605f",
+          "factorySha256": "e42426b5978a6b9d21cd0c91b8f1af7ea56b5914df656b72ff659b244d637036",
+          "checkedAt": "2026-12-02T08:27:14.122018Z",
+          "beforeModelSha256": "7876efdc00c89e777be5a969a785eb16893d0572dc20a7d216dfa290ae8ec328"
+        }
+      },
+      "scope": "Exact frozen24 current check retained as history. Metadata-only observer change does not re-sign old24 physical/GPU validation for later factories."
+    }
+  ],
+  "currentCheckScope": "Current7leaf observer metadata model binding and same binary bytes/ranges/bounds/finite values independently recomputed. Three normals are estimated reconstructed observation surfaces, not contact/insertion axes. Historical528 browser finite/consumer proof covers these3observers only; later29c final GPUauthority pending, no old24 GPU/AA/mechanical result re-signed.",
+  "physicalValidation": "Not implied by byte/range/finite checks; source bracket and photo estimates, occupied closed internal carriers and expanded real bracket occlusion and mechanical variant differences remain explicit.",
+  "bindingEvidence": {
+    "beforeModelSha256": "3647577d68ab7a83b8ee047c4c9493ad111c4c4989d2025103ab53d81f133cbd",
+    "beforeBuildCheckSha256": "36d3805d21ef51be8f21beeaea0ed9f94b63ef2b76bea7027eb9fb392850d4c3",
+    "sourceStage24AssetTarSha256": "330307319e29042e90693398d36115577a8569b4269867749c1d57dccd65b357",
+    "observerDirectionReviewSha256": "e37f80705f75da12e6aa9373e3f73ea4a10b44302f272c53adfbc228cdfb8b91",
+    "actualObserverPortsReportSha256": "38cd40694050c76bc784f21e17c94a6e5c9cb72a08b848825392f4ce3cb4fd8d",
+    "historicalBrowserModuleSha256": {
+      "manufacturer-model.js": "52862602a72faccc27a2ef5f8ca8557a5d6031bbf3fd6e2fde9be2523ce32ca2",
+      "model-port-anchors.js": "2518d2d6f2ab78ac7238209603d5aef370bac6f9737cdfc164a0083b15a7c983",
+      "viewer-camera.js": "d11294c4363fdbdb33932a93981c9968545aa435980d549eff18ee286ab8d648",
+      "assembly-preview.js": "aa1f4c53256b2f511c6ac73ff7493fd3b49ce69c1c9902c74f45fabe9641478b",
+      "model-inspection.js": "a30a60d09e7733a6731744707a55819863747ee0b5801da37589d917f0169028",
+      "scene-interaction.js": "a3ad6c5898c1236f645120e044e9e54ebc51c61af78c1aed57a7c42d650d7651"
+    },
+    "historicalBrowserFactoryNotResignedForLater29c": true,
+    "checkedAt": "2026-12-02T13:31:31.772578Z"
+  }
+}
