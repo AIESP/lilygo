@@ -1181,12 +1181,78 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-beam-supreme/build-check.json",
-      "sha256": "a945c79de0c8aaab53a58bd6500b9723821bb25a6f11be25fe61f503b9a38690",
-      "bytes": 849,
+      "sha256": "36d3805d21ef51be8f21beeaea0ed9f94b63ef2b76bea7027eb9fb392850d4c3",
+      "bytes": 3224,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "models/lilygo-t-beam-supreme/build-check.json"
+        "path": "objects/36/36d3805d21ef51be8f21beeaea0ed9f94b63ef2b76bea7027eb9fb392850d4c3.json"
+      },
+      "migrationSource": {
+        "sha256": "a945c79de0c8aaab53a58bd6500b9723821bb25a6f11be25fe61f503b9a38690",
+        "bytes": 849,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round08-seven-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "36d3805d21ef51be8f21beeaea0ed9f94b63ef2b76bea7027eb9fb392850d4c3",
+          "inputFreezes": [
+            "17b52eaa66df3d026c556f0cae1c692d668de2900b08c4d28124a341a633deef",
+            "98d5180d3b81f896c0fc336e8ec1a8b152885e81bded24282d067c28da52dc36",
+            "f4ba17f8513e87393d9777f662455fc04ebfb938d6f9cb13dd01d9c8a738131d"
+          ],
+          "firmwareAndElectricalPermissionsChanged": false
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-beam-supreme/core-pcb-source-outline-draft-observed-marking.svg",
+      "addedAfterImport": true,
+      "sha256": "a7c70a1e797c5ff043b1c5200772a57030e0ccf925b385f1f707d06fc8812a29",
+      "bytes": 57920,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round08-seven-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "a7c70a1e797c5ff043b1c5200772a57030e0ccf925b385f1f707d06fc8812a29",
+          "inputFreezes": [
+            "17b52eaa66df3d026c556f0cae1c692d668de2900b08c4d28124a341a633deef",
+            "98d5180d3b81f896c0fc336e8ec1a8b152885e81bded24282d067c28da52dc36",
+            "f4ba17f8513e87393d9777f662455fc04ebfb938d6f9cb13dd01d9c8a738131d"
+          ],
+          "firmwareAndElectricalPermissionsChanged": false
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/a7/a7c70a1e797c5ff043b1c5200772a57030e0ccf925b385f1f707d06fc8812a29.svg"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-beam-supreme/core-photo-radio-cover-observed-marking.svg",
+      "addedAfterImport": true,
+      "sha256": "0b34caa95cdcc2f902bce321d5f1d388f1d1f87d08b52614d8ab19b364dd4d66",
+      "bytes": 47280,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round08-seven-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "0b34caa95cdcc2f902bce321d5f1d388f1d1f87d08b52614d8ab19b364dd4d66",
+          "inputFreezes": [
+            "17b52eaa66df3d026c556f0cae1c692d668de2900b08c4d28124a341a633deef",
+            "98d5180d3b81f896c0fc336e8ec1a8b152885e81bded24282d067c28da52dc36",
+            "f4ba17f8513e87393d9777f662455fc04ebfb938d6f9cb13dd01d9c8a738131d"
+          ],
+          "firmwareAndElectricalPermissionsChanged": false
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/0b/0b34caa95cdcc2f902bce321d5f1d388f1d1f87d08b52614d8ab19b364dd4d66.svg"
       }
     },
     {
@@ -1200,13 +1266,79 @@
       }
     },
     {
+      "path": "web/platform/assets/lilygo-t-beam-supreme/geometry.bin.gz",
+      "addedAfterImport": true,
+      "sha256": "bb5ef54c4902ff8820c18c098720c6595b9d1da2f497c8e4806c4f65174ace90",
+      "bytes": 1132805,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round08-seven-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "bb5ef54c4902ff8820c18c098720c6595b9d1da2f497c8e4806c4f65174ace90",
+          "inputFreezes": [
+            "17b52eaa66df3d026c556f0cae1c692d668de2900b08c4d28124a341a633deef",
+            "98d5180d3b81f896c0fc336e8ec1a8b152885e81bded24282d067c28da52dc36",
+            "f4ba17f8513e87393d9777f662455fc04ebfb938d6f9cb13dd01d9c8a738131d"
+          ],
+          "firmwareAndElectricalPermissionsChanged": false
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/bb/bb5ef54c4902ff8820c18c098720c6595b9d1da2f497c8e4806c4f65174ace90.bin.gz"
+      }
+    },
+    {
       "path": "web/platform/assets/lilygo-t-beam-supreme/model.json",
-      "sha256": "7876efdc00c89e777be5a969a785eb16893d0572dc20a7d216dfa290ae8ec328",
-      "bytes": 22381,
+      "sha256": "3647577d68ab7a83b8ee047c4c9493ad111c4c4989d2025103ab53d81f133cbd",
+      "bytes": 109794,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "models/lilygo-t-beam-supreme/model.json"
+        "path": "objects/36/3647577d68ab7a83b8ee047c4c9493ad111c4c4989d2025103ab53d81f133cbd.json"
+      },
+      "migrationSource": {
+        "sha256": "7876efdc00c89e777be5a969a785eb16893d0572dc20a7d216dfa290ae8ec328",
+        "bytes": 22381,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round08-seven-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "3647577d68ab7a83b8ee047c4c9493ad111c4c4989d2025103ab53d81f133cbd",
+          "inputFreezes": [
+            "17b52eaa66df3d026c556f0cae1c692d668de2900b08c4d28124a341a633deef",
+            "98d5180d3b81f896c0fc336e8ec1a8b152885e81bded24282d067c28da52dc36",
+            "f4ba17f8513e87393d9777f662455fc04ebfb938d6f9cb13dd01d9c8a738131d"
+          ],
+          "firmwareAndElectricalPermissionsChanged": false
+        }
+      ]
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-beam-supreme/pcb-base-source-outer-shape-observed-marking.svg",
+      "addedAfterImport": true,
+      "sha256": "6067403e5a889409fab909b3df7a922a1cb82eba975c36fed2997568ceb900a9",
+      "bytes": 102806,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round08-seven-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "6067403e5a889409fab909b3df7a922a1cb82eba975c36fed2997568ceb900a9",
+          "inputFreezes": [
+            "17b52eaa66df3d026c556f0cae1c692d668de2900b08c4d28124a341a633deef",
+            "98d5180d3b81f896c0fc336e8ec1a8b152885e81bded24282d067c28da52dc36",
+            "f4ba17f8513e87393d9777f662455fc04ebfb938d6f9cb13dd01d9c8a738131d"
+          ],
+          "firmwareAndElectricalPermissionsChanged": false
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/60/6067403e5a889409fab909b3df7a922a1cb82eba975c36fed2997568ceb900a9.svg"
       }
     },
     {
@@ -2351,6 +2483,26 @@
       }
     },
     {
+      "path": "web/platform/assets/lilygo-t-display-bar/dwg-observed-back-silk.svg",
+      "sha256": "a291613c07d093d641433c2518db87b3a139b1df744ee6a0b126aa0a4ab9a6f5",
+      "bytes": 780767,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/a2/a291613c07d093d641433c2518db87b3a139b1df744ee6a0b126aa0a4ab9a6f5.svg"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-bar/dwg-observed-front-silk.svg",
+      "sha256": "c611ddd5c10a63c96f6734d2e31d4cae2569ff60008860849bbdd12f4ba1ea30",
+      "bytes": 510099,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/c6/c611ddd5c10a63c96f6734d2e31d4cae2569ff60008860849bbdd12f4ba1ea30.svg"
+      }
+    },
+    {
       "path": "web/platform/assets/lilygo-t-display-bar/geometry.bin",
       "sha256": "43fe62009eabca717b323d7259f16a42ea36d89f5e4130ea66eeda818c44ae7c",
       "bytes": 174528,
@@ -2358,6 +2510,16 @@
       "storage": {
         "module": "lilygo-runtime",
         "path": "objects/43/43fe62009eabca717b323d7259f16a42ea36d89f5e4130ea66eeda818c44ae7c.bin"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-bar/geometry.bin.gz",
+      "sha256": "0d35b669e02cf4f070e8171f25d6e22e7f53b4514e1c9d655db9c49634445ef2",
+      "bytes": 9664557,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/0d/0d35b669e02cf4f070e8171f25d6e22e7f53b4514e1c9d655db9c49634445ef2.gz"
       }
     },
     {
@@ -2905,6 +3067,16 @@
       }
     },
     {
+      "path": "web/platform/assets/lilygo-t-display-s3-long/dwg-and-photo-observed-back-silk.svg",
+      "sha256": "1a18c61b9b7df711602ceaebdc8c84edfeef57faa017f31d51041653fa0d3430",
+      "bytes": 649630,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/1a/1a18c61b9b7df711602ceaebdc8c84edfeef57faa017f31d51041653fa0d3430.svg"
+      }
+    },
+    {
       "path": "web/platform/assets/lilygo-t-display-s3-long/geometry.bin",
       "sha256": "e0e1a5b26d9ba67221bb0a5d9d7cb87fc43e3480d6253ce94931d66c8088c80f",
       "bytes": 40320,
@@ -2912,6 +3084,16 @@
       "storage": {
         "module": "lilygo-runtime",
         "path": "objects/e0/e0e1a5b26d9ba67221bb0a5d9d7cb87fc43e3480d6253ce94931d66c8088c80f.bin"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-display-s3-long/geometry.bin.gz",
+      "sha256": "b73a17931f38bf34e288867ccc1c0cbd5e31b5226ac9a607a2a04227c920cd29",
+      "bytes": 8162353,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/b7/b73a17931f38bf34e288867ccc1c0cbd5e31b5226ac9a607a2a04227c920cd29.gz"
       }
     },
     {
@@ -9144,13 +9326,31 @@
     },
     {
       "path": "web/platform/knowledge/lilygo-t-beam-supreme.json",
-      "sha256": "a87111e3cd9e8cd39fa0f9831fa342cda3c299d594adb04e64e5352946746188",
-      "bytes": 32757,
+      "sha256": "b3bd1940140c159bbf9778bcc60938e18e6814e7daf3413108bd7959d8f631d8",
+      "bytes": 52502,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "knowledge/lilygo-t-beam-supreme.json"
-      }
+        "path": "objects/b3/b3bd1940140c159bbf9778bcc60938e18e6814e7daf3413108bd7959d8f631d8.json"
+      },
+      "migrationSource": {
+        "sha256": "a87111e3cd9e8cd39fa0f9831fa342cda3c299d594adb04e64e5352946746188",
+        "bytes": 32757,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round08-seven-role-local-data-composition",
+          "status": "LOCAL_COMPOSITION_DATA_ONLY_NOT_RELEASE_READY",
+          "sourceArtifactSha256": "b3bd1940140c159bbf9778bcc60938e18e6814e7daf3413108bd7959d8f631d8",
+          "inputFreezes": [
+            "17b52eaa66df3d026c556f0cae1c692d668de2900b08c4d28124a341a633deef",
+            "98d5180d3b81f896c0fc336e8ec1a8b152885e81bded24282d067c28da52dc36",
+            "f4ba17f8513e87393d9777f662455fc04ebfb938d6f9cb13dd01d9c8a738131d"
+          ],
+          "firmwareAndElectricalPermissionsChanged": false
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/lilygo-t-beam-v1-2.json",
@@ -10382,56 +10582,6 @@
         "module": "lilygo-runtime",
         "path": "knowledge/lilygo-watch-keyboard-c3-v1-0.json"
       }
-    },
-    {
-      "path": "web/platform/assets/lilygo-t-display-bar/dwg-observed-back-silk.svg",
-      "sha256": "a291613c07d093d641433c2518db87b3a139b1df744ee6a0b126aa0a4ab9a6f5",
-      "bytes": 780767,
-      "mode": 420,
-      "storage": {
-        "module": "lilygo-runtime",
-        "path": "objects/a2/a291613c07d093d641433c2518db87b3a139b1df744ee6a0b126aa0a4ab9a6f5.svg"
-      }
-    },
-    {
-      "path": "web/platform/assets/lilygo-t-display-bar/dwg-observed-front-silk.svg",
-      "sha256": "c611ddd5c10a63c96f6734d2e31d4cae2569ff60008860849bbdd12f4ba1ea30",
-      "bytes": 510099,
-      "mode": 420,
-      "storage": {
-        "module": "lilygo-runtime",
-        "path": "objects/c6/c611ddd5c10a63c96f6734d2e31d4cae2569ff60008860849bbdd12f4ba1ea30.svg"
-      }
-    },
-    {
-      "path": "web/platform/assets/lilygo-t-display-bar/geometry.bin.gz",
-      "sha256": "0d35b669e02cf4f070e8171f25d6e22e7f53b4514e1c9d655db9c49634445ef2",
-      "bytes": 9664557,
-      "mode": 420,
-      "storage": {
-        "module": "lilygo-runtime",
-        "path": "objects/0d/0d35b669e02cf4f070e8171f25d6e22e7f53b4514e1c9d655db9c49634445ef2.gz"
-      }
-    },
-    {
-      "path": "web/platform/assets/lilygo-t-display-s3-long/dwg-and-photo-observed-back-silk.svg",
-      "sha256": "1a18c61b9b7df711602ceaebdc8c84edfeef57faa017f31d51041653fa0d3430",
-      "bytes": 649630,
-      "mode": 420,
-      "storage": {
-        "module": "lilygo-runtime",
-        "path": "objects/1a/1a18c61b9b7df711602ceaebdc8c84edfeef57faa017f31d51041653fa0d3430.svg"
-      }
-    },
-    {
-      "path": "web/platform/assets/lilygo-t-display-s3-long/geometry.bin.gz",
-      "sha256": "b73a17931f38bf34e288867ccc1c0cbd5e31b5226ac9a607a2a04227c920cd29",
-      "bytes": 8162353,
-      "mode": 420,
-      "storage": {
-        "module": "lilygo-runtime",
-        "path": "objects/b7/b73a17931f38bf34e288867ccc1c0cbd5e31b5226ac9a607a2a04227c920cd29.gz"
-      }
     }
   ],
   "dependencies": [],
@@ -10553,8 +10703,8 @@
     },
     {
       "path": "controllers/lilygo-t-beam-supreme/index.json",
-      "sha256": "b396a6ccc40dc5b4ff475a4eeb2062d2029be33a111624640f70bbb335a50202",
-      "bytes": 1327
+      "sha256": "97fa8f6564d678e4b1b89588580ef1f6146d54b58038edef4aeeb7db41428507",
+      "bytes": 3819
     },
     {
       "path": "controllers/lilygo-t-beam-v1-2/index.json",

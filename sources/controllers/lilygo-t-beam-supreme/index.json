@@ -31,15 +31,63 @@
       "title": "LILYGO Spark 固定提交产品目录",
       "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
       "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "lilygo-t-beam-supreme-official-photo-0",
+      "title": "lilygo t beam supreme official photo 0",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-BEAM_10_3bb84be5-da09-4626-8b93-99be997d49b8.jpg?v=1739257071",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "lora-boards",
+      "title": "Xinyuan-LilyGO/LilyGo-LoRa-Series/examples/Factory/LoRaBoards.cpp",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/examples/Factory/LoRaBoards.cpp",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "lora-supreme-hardware",
+      "title": "Xinyuan-LilyGO/LilyGo-LoRa-Series/docs/en/t_beam_supreme/t_beam_supreme_hw.md",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/docs/en/t_beam_supreme/t_beam_supreme_hw.md",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "lora-utilities",
+      "title": "Xinyuan-LilyGO/LilyGo-LoRa-Series/examples/Factory/utilities.h",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/examples/Factory/utilities.h",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "supreme-stage24-bracket-native",
+      "title": "supreme-stage24-bracket-native",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/83dd32ad95fe6a19c67065f4d33bbb72004d3360/dimensions/T-Beam-Supreme-Bracket.zip",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "supreme-stage24-lotes-m2-drawing",
+      "title": "supreme-stage24-lotes-m2-drawing",
+      "url": "https://datasheet.lcsc.com/datasheet/pdf/3d829983dfb56b8e57195a1e083d9b49.pdf?productCode=C841663",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "supreme-stage24-rokland-case-assembly",
+      "title": "supreme-stage24-rokland-case-assembly",
+      "url": "https://rokland.com/support/manuals/cases/T-Beam%20Supreme%20Case%20Assembly%20Guide.pdf",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "supreme-stage24-wiki-image-3",
+      "title": "wiki-image-3",
+      "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-supreme/index/image/t-beam-supreme-pin-en.jpg",
+      "checkedAt": "2026-12-02"
     }
   ],
   "model": {
     "type": "source-derived",
     "url": "./assets/lilygo-t-beam-supreme/model.json",
     "status": "partial",
-    "basis": "photo-derived",
-    "mode": "photo-derived",
-    "notes": "官方多视图照片轮廓粗模；厚度、绝对尺度及实体屏幕位置未标定。"
+    "basis": "manufacturer-cad",
+    "mode": "manufacturer-cad",
+    "notes": "原厂支架STEP完整刚性保留；Core外形取厂家二维封装，其余PCB、OLED、电池架、竖GPS、端口和可见线按同型号照片/拆解图估算。1.3英寸AA与层厚/深度仍未独立标定；不认证插合、量产版或固件。"
   },
   "defaultFirmwareId": "lilygo-t-beam-supreme-official-factory"
 }

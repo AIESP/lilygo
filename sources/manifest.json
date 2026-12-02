@@ -2364,8 +2364,8 @@
     },
     {
       "path": "controllers/lilygo-t-beam-supreme/index.json",
-      "sha256": "b396a6ccc40dc5b4ff475a4eeb2062d2029be33a111624640f70bbb335a50202",
-      "bytes": 1327
+      "sha256": "97fa8f6564d678e4b1b89588580ef1f6146d54b58038edef4aeeb7db41428507",
+      "bytes": 3819
     },
     {
       "path": "controllers/lilygo-t-beam-v1-2/index.json",
@@ -2911,6 +2911,11 @@
       "path": "shared/source-archives-round07-final47.json",
       "sha256": "f206444c94a68b4060023be4c12a2e0431aee8574e1b346654f3dad64dc2eced",
       "bytes": 19790
+    },
+    {
+      "path": "shared/source-archives-round08-seven-role.json",
+      "sha256": "31e441bd0dd42926964cf856e23878b11186df1c20744eaafc7ded0b97f408fc",
+      "bytes": 34050
     }
   ]
 }
