@@ -1807,13 +1807,32 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-twr-plus/model-plan.json",
-      "sha256": "47b1c520be6740e5b311026eab68f5f69f5382296059bfa2c8cb7b7ef9258be0",
-      "bytes": 23160,
+      "sha256": "76ad95fcc829668cc24ae867a96c98c272594b24a52e789b788c716c1c1f9afe",
+      "bytes": 36293,
       "mode": 420,
       "storage": {
         "module": "lilygo-sources",
-        "path": "models/lilygo-t-twr-plus/model-plan.json"
-      }
+        "path": "objects/76/76ad95fcc829668cc24ae867a96c98c272594b24a52e789b788c716c1c1f9afe.json"
+      },
+      "migrationSource": {
+        "sha256": "47b1c520be6740e5b311026eab68f5f69f5382296059bfa2c8cb7b7ef9258be0",
+        "bytes": 23160,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-twr-plus"
+          ],
+          "finalPayloadSha256": "76ad95fcc829668cc24ae867a96c98c272594b24a52e789b788c716c1c1f9afe",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-twr-rev2-1/manufacturer-TWR-Plus-Rev2.1-Display-shell.stp.gz",
@@ -2285,6 +2304,16 @@
           "newRuntimeOrElectricalPermissions": false
         }
       ]
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-embed-cc1101/geometry.bin",
+      "sha256": "8e659a98693e95480e8104fb4c3055ea72272c6016bc8b4772734f21c1555b98",
+      "bytes": 5806512,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/8e/8e659a98693e95480e8104fb4c3055ea72272c6016bc8b4772734f21c1555b98.bin"
+      }
     }
   ],
   "dependencies": [
@@ -2458,8 +2487,8 @@
     },
     {
       "path": "controllers/lilygo-t-deck-plus-1/index.json",
-      "sha256": "995d5e167acde553ccf17dec26513ab67756fd201ab5061a9f26c8d2cb352733",
-      "bytes": 1326
+      "sha256": "081f07fd3b1b1fcdbfc0d8fb225377d4d5f0698e03e895f211807c826eadd928",
+      "bytes": 3615
     },
     {
       "path": "controllers/lilygo-t-deck-plus-meshtastic/index.json",
@@ -2473,8 +2502,8 @@
     },
     {
       "path": "controllers/lilygo-t-deck-pro/index.json",
-      "sha256": "2ae91a937acbfd7ff7a4cfc1fafc7b3b9475135409f70e33a6e38b8093011f0c",
-      "bytes": 1305
+      "sha256": "b6b0695140f80e989b410d50fcffa345b59c347ca7193582b3e6c52f849de727",
+      "bytes": 4382
     },
     {
       "path": "controllers/lilygo-t-deck/index.json",
@@ -2563,8 +2592,8 @@
     },
     {
       "path": "controllers/lilygo-t-embed-cc1101/index.json",
-      "sha256": "a42fc887e534b59f24c1a7693e39865265485f813e5f70d1464a0f23def716cc",
-      "bytes": 1628
+      "sha256": "a98cee63cfab12c0391b9c96fed77582e89c3eea5d509291dfe4e539f2886f81",
+      "bytes": 4019
     },
     {
       "path": "controllers/lilygo-t-embed-si4732/index.json",
@@ -2668,8 +2697,8 @@
     },
     {
       "path": "controllers/lilygo-t-lora-pager/index.json",
-      "sha256": "abfed86064d8faea4f6831e41a2019c05ef9a4529adad745d3a259fc3e727bb8",
-      "bytes": 1345
+      "sha256": "4a6d6681b8f67b3c78c955552e1bb3b0a89f77297b68abe07f013a8723181d54",
+      "bytes": 2711
     },
     {
       "path": "controllers/lilygo-t-micro32-s3/index.json",
@@ -2793,8 +2822,8 @@
     },
     {
       "path": "controllers/lilygo-t-twr-plus/index.json",
-      "sha256": "81056d2436c0ce326332ac2908cc839e189562cfb627ce4dfd1d989111efe5b3",
-      "bytes": 1326
+      "sha256": "1a083daeb919ad9357cd4452bb680df1eb7557a14fc0aad327c41b33d97c0000",
+      "bytes": 2991
     },
     {
       "path": "controllers/lilygo-t-twr-rev2-1/index.json",
@@ -2975,6 +3004,11 @@
       "path": "shared/source-archives-round13-three-role.json",
       "sha256": "b353e12f5781322f15ce1249fbbff06fb5509373df9b5404b18556ef50786e21",
       "bytes": 85619
+    },
+    {
+      "path": "shared/source-archives-round16-37-role.json",
+      "sha256": "268cbc1b5bf1375b774c3a0e4ca3e75ecfc85b5e5295049bd9028ec662d61277",
+      "bytes": 402483
     }
   ]
 }

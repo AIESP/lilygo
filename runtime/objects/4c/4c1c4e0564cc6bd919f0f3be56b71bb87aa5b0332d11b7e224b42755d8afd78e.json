@@ -1,0 +1,90 @@
+{
+  "productId": "lilygo-t-twr-plus",
+  "modelSha256": "f3d0bbd25480f064979f46f271fd6c359799f08f55030f3bbbac2aeeebf35362",
+  "modelPlanSha256": "76ad95fcc829668cc24ae867a96c98c272594b24a52e789b788c716c1c1f9afe",
+  "geometrySha256": "7cf8dd8cd58b244195f41dd69e77d2213e781b94963875790080f7eea260a123",
+  "storedGeometrySha256": "31edc69d5f975b6de573e4f5586f0ed6306707582e571bd15701a9b51c467e51",
+  "storedGeometryBytes": 12089828,
+  "expandedGeometryBytes": 56654352,
+  "binaryCompression": "gzip",
+  "mode": "source-derived",
+  "partCount": 333,
+  "triangleCount": 786866,
+  "geometryBoundsMm": [
+    [
+      -19.599754333496094,
+      -58.305728912353516,
+      -17.946393966674805
+    ],
+    [
+      21.22224998474121,
+      67.5718765258789,
+      10.75
+    ]
+  ],
+  "finiteCoordinates": true,
+  "finiteBounds": true,
+  "partByteRangesCoverBinaryExactly": true,
+  "maxStoredNormalLengthError": 4.911798678897128e-08,
+  "normalCheckPrecision": "Float64 norm of storedFloat32 normals",
+  "zeroStoredNormalTriangles": 0,
+  "float32ZeroAreaTriangles": 0,
+  "exactZeroAreaSourceExportTrianglesRemoved": 591,
+  "removedFloat32AreaSumMm2": 0,
+  "sourceNativeComponentsAccounted": 2303,
+  "sourcePlacedComponents": 2283,
+  "sourceRF2UnplacedComponents": 20,
+  "nativeBRepModified": false,
+  "runtimeRetessellationNotFinerByteExact": true,
+  "exportPassed": true,
+  "exportCheckBasis": "Actual current byte/hash/range/finite bounds/unit normals; originalBRep and allsource identities retained. No manufacturingprecision certificate.",
+  "currentMaxFloat32ExportErrorMmNotPairedMeasured": true,
+  "historicalChecks": [
+    {
+      "sourceCheckSha256": "c5adcf847cc235d101bbf0eff5f5cd4546d99bd3c1badf5ecb0288209ef7c142",
+      "record": {
+        "productId": "lilygo-t-twr-plus",
+        "modelSha256": "8ce853253102a3938f51466d19ae260973f8d390f98be3d312e0445958320b95",
+        "geometrySha256": "a809dbc8c08bfd44ffac6ddcf5012f9b29c04f1b325b6609a0e02d1500ad8311",
+        "storedGeometrySha256": "d0684a45cb528fb2e8932451d996969f0a3a3b5534ffab81ab8ce77fd5140b29",
+        "storedGeometryBytes": 82645,
+        "expandedGeometryBytes": 424800,
+        "binaryCompression": "gzip",
+        "mode": "manufacturer-cad",
+        "partCount": 5,
+        "triangleCount": 5900,
+        "maxFloat32ExportErrorMm": 3.777292960194245e-06,
+        "geometryBoundsMm": [
+          [
+            -19.600000381469727,
+            -38.0,
+            -5.375
+          ],
+          [
+            74.0999984741211,
+            28.0,
+            5.375
+          ]
+        ],
+        "exportPassed": true,
+        "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
+        "runtimeValidation": false
+      },
+      "retainedExactlyHistoricalNotCurrentPrecision": true
+    }
+  ],
+  "physicalValidation": "333metadata parts14readonly; originalhole/foot bearing and actualcase/OLED/newreference Common checks;25AA8edge4floor3controls20cavity150bore5acoustic;168finite56consumer0falseClear;occupiedCN2 and lowerBAT blocked retained. HiddenBOM/route/optics/mating/production unknown.",
+  "runtimeValidation": false,
+  "bindingEvidence": {
+    "beforeMainCommit": "b9d1e8ea800f5cd037e5d3d99ae305a88ee44356",
+    "beforeLilygoGitlink": "8386751e405830e47283207f3542d4d3ebfe19c0",
+    "beforeModelSha256": "8ce853253102a3938f51466d19ae260973f8d390f98be3d312e0445958320b95",
+    "beforeBuildCheckSha256": "c5adcf847cc235d101bbf0eff5f5cd4546d99bd3c1badf5ecb0288209ef7c142",
+    "assetTarSha256": "776677d47f0278e6ca226a56ab5a765b8390287e700eaa21c8ca09d09d0a6047",
+    "assetPlanSha256": "bfb8ab5b63859acebc511b3274a47b2f5c5158799aa4e6c0da6472955c9fedd4",
+    "sourceToolsCommit": "06512e88770278d303ce4939c81dbbfc515d7196",
+    "factorySha256AtActualCapture": "29c4ee2bb13d484af87dcb2b6cafa6a14d5b32d99a31b7b3fc3a47497bf1ef06",
+    "immutableRuntimeSourceGitCommitAtCapture": "a05eae41275527755800222abe85b3e5f36e4867",
+    "checkedAt": "2026-12-03T03:47:31.855816Z"
+  }
+}

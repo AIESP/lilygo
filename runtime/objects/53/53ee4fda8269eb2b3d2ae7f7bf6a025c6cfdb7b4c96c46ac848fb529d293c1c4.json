@@ -1,0 +1,84 @@
+{
+  "productId": "lilygo-t-deck-pro",
+  "modelSha256": "c3f3ecc6409eeecc0b743848be517bbe916c39fc12ba42b348390db5c049c60a",
+  "geometrySha256": "3ab1c10e8117d323c7ac8a8ea71a34729dcba9d75a7542b0a6777789bd2e22f8",
+  "storedGeometrySha256": "142493509effe2c10c731d4691c51b824a8be907ac94566bb5dfef37e7ee8838",
+  "storedGeometryBytes": 1915515,
+  "expandedGeometryBytes": 7070976,
+  "binaryCompression": "gzip",
+  "mode": "source-derived",
+  "partCount": 63,
+  "triangleCount": 98208,
+  "geometryBoundsMm": [
+    [
+      -33.264488220214844,
+      -60.074913024902344,
+      -6.50002384185791
+    ],
+    [
+      33.264488220214844,
+      60.074913024902344,
+      7.050000190734863
+    ]
+  ],
+  "finiteCoordinates": true,
+  "finiteBounds": true,
+  "partByteRangesCoverBinaryExactly": true,
+  "maxStoredNormalLengthError": 5.960464477539063e-08,
+  "maxNondegenerateStoredNormalLengthError": 5.960464477539063e-08,
+  "zeroStoredNormalTriangles": 0,
+  "allFloat32ZeroAreaTrianglesPreserved": 0,
+  "nativeRawStlZeroAreaTriangles": 0,
+  "nativeFourPartsByteExactOldAfterSignedZeroCorrection": true,
+  "exportPassed": true,
+  "exportCheckBasis": "Actual exact bytes/hash/ranges/finite bounds/normals, source-native SHA and declared physicalreference checks only; not production precision.",
+  "currentMaxFloat32ExportErrorMmNotPairedMeasured": true,
+  "historicalChecks": [
+    {
+      "sourceCheckSha256": "ee79c30f7898d9952351f826880664a3a430af2c16fa13c66323b1a101f3a340",
+      "record": {
+        "productId": "lilygo-t-deck-pro",
+        "modelSha256": "140d769f59312bdf74aebbc7e08fa46424d0f8b74a3873c88ef5300e7ef1e04a",
+        "geometrySha256": "15e59fbcc288232e9d056b06a7c1e8d9b64cf346c7a6b45c100ace17786a13ac",
+        "storedGeometrySha256": "66b6d14c92a11b7be1795f995f8857f306edce6d0a53c34957108142f829e03c",
+        "storedGeometryBytes": 1786666,
+        "expandedGeometryBytes": 6227424,
+        "binaryCompression": "gzip",
+        "mode": "manufacturer-cad",
+        "partCount": 40,
+        "triangleCount": 86492,
+        "maxFloat32ExportErrorMm": 1.9073486328125e-06,
+        "geometryBoundsMm": [
+          [
+            -33.264488220214844,
+            -60.074913024902344,
+            -6.50002384185791
+          ],
+          [
+            33.264488220214844,
+            60.074913024902344,
+            7.050000190734863
+          ]
+        ],
+        "exportPassed": true,
+        "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
+        "runtimeValidation": false
+      },
+      "retainedExactlyHistoricalNotCurrentPrecision": true
+    }
+  ],
+  "physicalValidation": "63source/refparts and12readonly observers;1953pairs0new0unresolved,4nativecontacts preserved;25AA/8edge/4ledge/35caps/18cavities;144finite/48consumer. Internalposition±2.5/stack±.6 andvariantpairing/BOM/optics/mating unresolved.",
+  "runtimeValidation": false,
+  "bindingEvidence": {
+    "beforeMainCommit": "b9d1e8ea800f5cd037e5d3d99ae305a88ee44356",
+    "beforeLilygoGitlink": "8386751e405830e47283207f3542d4d3ebfe19c0",
+    "beforeModelSha256": "140d769f59312bdf74aebbc7e08fa46424d0f8b74a3873c88ef5300e7ef1e04a",
+    "beforeBuildCheckSha256": "ee79c30f7898d9952351f826880664a3a430af2c16fa13c66323b1a101f3a340",
+    "assetTarSha256": "8530c654569df5a2738ce5f5d751e0f7a4df04e5a1220dd35be044ec335d5b4f",
+    "assetPlanSha256": "b93cef56a59ff753caebbedbfe406e8d4499530cbcd7687b114a9bfa520de65b",
+    "sourceToolsCommit": "0730c6d29c0c401ba984c7b5492e1ef4730f756d",
+    "factorySha256AtActualCapture": "29c4ee2bb13d484af87dcb2b6cafa6a14d5b32d99a31b7b3fc3a47497bf1ef06",
+    "immutableRuntimeSourceGitCommitAtCapture": "a05eae41275527755800222abe85b3e5f36e4867",
+    "checkedAt": "2026-12-02T23:06:21.857948Z"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "productId": "lilygo-t-lora-pager",
+  "modelSha256": "1a976215d49739e4f1862f2824edcb0188b80cfa14fb2599448862c17530d6f2",
+  "geometrySha256": "dd42cac522dff5224d3d1191b00679a61ae0c4f188a7814f17cdf583feda0ee1",
+  "storedGeometrySha256": "db954143408d86dbad18412ff649f61d190a9b25b703f8fc09a4713971f23d03",
+  "storedGeometryBytes": 524919,
+  "expandedGeometryBytes": 2449872,
+  "binaryCompression": "gzip",
+  "mode": "source-derived",
+  "partCount": 60,
+  "triangleCount": 34026,
+  "geometryBoundsMm": [
+    [
+      -44.70000076293945,
+      -32.35121154785156,
+      -20.50629425048828
+    ],
+    [
+      44.70000076293945,
+      73.76325225830078,
+      3.5250000953674316
+    ]
+  ],
+  "finiteCoordinates": true,
+  "finiteBounds": true,
+  "partByteRangesCoverBinaryExactly": true,
+  "maxStoredNormalLengthError": 5.960464477539063e-08,
+  "maxNondegenerateStoredNormalLengthError": 5.960464477539063e-08,
+  "zeroStoredNormalTriangles": 0,
+  "allFloat32ZeroAreaTrianglesPreserved": 0,
+  "nativeSevenPartsByteExactOld": true,
+  "exportPassed": true,
+  "exportCheckBasis": "Actual exact bytes/hash/ranges/finite bounds/normals and source-native byteSHA; no production precision certificate.",
+  "currentMaxFloat32ExportErrorMmNotPairedMeasured": true,
+  "historicalChecks": [
+    {
+      "sourceCheckSha256": "e1d1cd597ce70f0f4d3379058de5a2f594bbee6e03118c2291a3f966169d678e",
+      "record": {
+        "productId": "lilygo-t-lora-pager",
+        "modelSha256": "8b32767a8a4ea02273e77bb6bc1942156bb9f6f906d65efcb6e5d861dd51b06c",
+        "geometrySha256": "2d8cfbf62934f11276537a93cfe392492f40e808b240cdc1230d6ed4d957c0b0",
+        "storedGeometrySha256": "598c4d7a455a5d32d0bf51541f1e9c16f248c8c29b14c2afc1f6af3129f50c79",
+        "storedGeometryBytes": 476242,
+        "expandedGeometryBytes": 2114640,
+        "binaryCompression": "gzip",
+        "mode": "manufacturer-cad",
+        "partCount": 40,
+        "triangleCount": 29370,
+        "maxFloat32ExportErrorMm": 3.0059814548621944e-06,
+        "geometryBoundsMm": [
+          [
+            -44.70000076293945,
+            -32.35121154785156,
+            -20.136295318603516
+          ],
+          [
+            44.70000076293945,
+            73.76325225830078,
+            3.0212347507476807
+          ]
+        ],
+        "exportPassed": true,
+        "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
+        "runtimeValidation": false
+      },
+      "retainedExactlyHistoricalNotCurrentPrecision": true
+    }
+  ],
+  "physicalValidation": "60source/referenceparts4readonly;1770pairs0new/0Booleanfail,3native overlaps preserved;25AA/8edge/4actualbearing/31physicalcap/18cavity/12well,48finite16consumer. Keyboardmatrix/hiddenBOM/optics/mating/production unknown.",
+  "runtimeValidation": false,
+  "bindingEvidence": {
+    "beforeMainCommit": "b9d1e8ea800f5cd037e5d3d99ae305a88ee44356",
+    "beforeLilygoGitlink": "8386751e405830e47283207f3542d4d3ebfe19c0",
+    "beforeModelSha256": "8b32767a8a4ea02273e77bb6bc1942156bb9f6f906d65efcb6e5d861dd51b06c",
+    "beforeBuildCheckSha256": "e1d1cd597ce70f0f4d3379058de5a2f594bbee6e03118c2291a3f966169d678e",
+    "assetTarSha256": "c60e71c70ebcaa0289dfbd965d8179dcfd6a3ec349ae7adf618c6a11a0a3d652",
+    "assetPlanSha256": "dc9470da25b4996158468e920033cfd38ed0edab141accd3b5bb6ffa6933d7db",
+    "sourceToolsCommit": "8c3a5cb3c6dc9b81a45ea955e3497763cf76ef2c",
+    "factorySha256AtActualCapture": "29c4ee2bb13d484af87dcb2b6cafa6a14d5b32d99a31b7b3fc3a47497bf1ef06",
+    "immutableRuntimeSourceGitCommitAtCapture": "a05eae41275527755800222abe85b3e5f36e4867",
+    "checkedAt": "2026-12-02T23:56:54.908278Z"
+  }
+}

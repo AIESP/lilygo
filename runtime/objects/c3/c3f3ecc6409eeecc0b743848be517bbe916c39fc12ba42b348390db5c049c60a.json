@@ -1,0 +1,3711 @@
+{
+  "id": "lilygo-t-deck-pro",
+  "dimensions": {
+    "width": 66.52897644042969,
+    "height": 120.14982604980469,
+    "depth": 13.550024032592773,
+    "basis": "Finite explicit63part reference bounds in unscaled nativeCAD mm including estimated raisedkeycaps; not independent finished-unit metrology."
+  },
+  "presentation": {
+    "bodySizeMm": [
+      66.52897644042969,
+      120.14982604980469,
+      13.550024032592773
+    ],
+    "screen": {
+      "sizeMm": [
+        47.04,
+        62.72
+      ],
+      "positionMm": [
+        -0.02,
+        21.51,
+        4.300975961446762
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl",
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-fixed-panel-specification-pdf"
+      ],
+      "notes": "Actual GDEQ031T10 AA size, 2.64mm long-axis offset; body/AA XY fitted to sameSKU photograph ±.8mm. Pixel.001mm above referenceEPDfront at nativeundersidebearing4.299976; 1.219mm behind clearcoverback, unknown unmodeledtouch/adhesivestack in gap. Actualmask nativeupperledge contact. Optical/touch stack unknown."
+    },
+    "buttons": [],
+    "inspectionGroups": [
+      {
+        "id": "front-display-keyboard",
+        "name": "前壳、真实台阶屏幕与键帽",
+        "parts": [
+          "front-housing",
+          "epaper-actual-cover-glass",
+          "epaper-front-printed-mask",
+          "epaper-reference-body",
+          "live-display",
+          "keycap:key-r0-c0",
+          "keycap:key-r0-c1",
+          "keycap:key-r0-c2",
+          "keycap:key-r0-c3",
+          "keycap:key-r0-c4",
+          "keycap:key-r0-c5",
+          "keycap:key-r0-c6",
+          "keycap:key-r0-c7",
+          "keycap:key-r0-c8",
+          "keycap:key-r0-c9",
+          "keycap:key-r1-c0",
+          "keycap:key-r1-c1",
+          "keycap:key-r1-c2",
+          "keycap:key-r1-c3",
+          "keycap:key-r1-c4",
+          "keycap:key-r1-c5",
+          "keycap:key-r1-c6",
+          "keycap:key-r1-c7",
+          "keycap:key-r1-c8",
+          "keycap:key-r1-c9",
+          "keycap:key-r2-c0",
+          "keycap:key-r2-c1",
+          "keycap:key-r2-c2",
+          "keycap:key-r2-c3",
+          "keycap:key-r2-c4",
+          "keycap:key-r2-c5",
+          "keycap:key-r2-c6",
+          "keycap:key-r2-c7",
+          "keycap:key-r2-c8",
+          "keycap:key-r2-c9",
+          "keycap:key-r3-c5",
+          "keycap:key-r3-c6",
+          "keycap:key-r3-c7",
+          "keycap:key-r3-c8",
+          "keycap:key-r3-c9"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          12
+        ],
+        "sourceIds": [
+          "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl",
+          "lilygo-t-deck-pro-official-photo-0",
+          "deckpro-stage31-fixed-panel-specification-pdf"
+        ],
+        "notes": "Sourceframe front/body/caps/display move together for observation; declared source-based placement, not production optical stack."
+      },
+      {
+        "id": "rear-case",
+        "name": "后壳与内部承载参考",
+        "parts": [
+          "rear-housing"
+        ],
+        "offsetMm": [
+          75,
+          0,
+          -10
+        ],
+        "sourceIds": [
+          "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl",
+          "lilygo-t-deck-pro-official-photo-0",
+          "deckpro-stage31-fixed-panel-specification-pdf"
+        ],
+        "notes": "Original rearhousing separates along source rear viewing axis, no native triangles removed. Illustrative sourcepart separation, not a certified servicehinge or repairprocedure."
+      },
+      {
+        "id": "pro-internal-pcb-reference-carriers",
+        "parts": [
+          "pcb-own-photo-reference-substrate",
+          "gps-rf-photo-observer-carrier",
+          "gps-rf-photo-observer-reference-dielectric",
+          "wifi-rf-photo-observer-carrier",
+          "wifi-rf-photo-observer-reference-dielectric",
+          "lora-rf-photo-observer-carrier",
+          "lora-rf-photo-observer-reference-dielectric",
+          "gsm-rf-photo-observer-carrier",
+          "gsm-rf-photo-observer-reference-dielectric",
+          "white-fpc-latch-photo-observer-carrier",
+          "black-fpc-latch-photo-observer-carrier",
+          "lower-two-wire-plug-photo-observer-carrier",
+          "lower-two-wire-plug-photo-observer-occupied-reference-plug",
+          "lower-two-wire-plug-photo-observer-black-reference-wire-end",
+          "lower-two-wire-plug-photo-observer-red-reference-wire-end",
+          "lower-right-white-housing-photo-observer-carrier",
+          "six-service-pad-photo-observer-carrier",
+          "usb-c-photo-hollow-sleeve",
+          "usb-c-photo-black-tongue",
+          "sim-sd-combined-photo-hollow-shell",
+          "sim-sd-combined-photo-black-stop"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -16
+        ],
+        "sourceIds": [
+          "deckpro-stage31-module-option-illustration-png",
+          "deckpro-stage31-v1-main-schematic-pdf"
+        ],
+        "notes": "SameSKU visible internalreference carriers and estimated substrate move together. ReferenceXY/stack estimates, no hidden completeBOM/production/drilling/electricalmating claim. Rearcase is separate and remains visible."
+      }
+    ]
+  },
+  "derivedParts": [],
+  "referencePhotos": [
+    {
+      "sourceId": "lilygo-t-deck-pro-official-photo-0",
+      "file": "reference-0.jpg",
+      "view": "official gallery view 0",
+      "notes": "Original manufacturer image; no generated imagery."
+    },
+    {
+      "sourceId": "lilygo-t-deck-pro-official-photo-1",
+      "file": "reference-1.jpg",
+      "view": "official gallery view 1",
+      "notes": "Original manufacturer image; no generated imagery."
+    },
+    {
+      "sourceId": "lilygo-t-deck-pro-official-photo-2",
+      "file": "reference-2.jpg",
+      "view": "official gallery view 2",
+      "notes": "Original manufacturer image; no generated imagery."
+    }
+  ],
+  "provenance": {
+    "kind": "source-derived",
+    "sources": [
+      {
+        "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-pro/",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-pro/",
+        "fetchedAt": "2026-12-02T05:04:23.497915Z",
+        "bytes": 252958,
+        "sha256": "5868bc16b15ebc3241bb03e580b3eb522d7b7e63cbb2920708a32045737c66f7",
+        "mediaType": "text/html; charset=utf-8",
+        "id": "deckpro-stage31-official-wiki",
+        "title": "official-wiki",
+        "kind": "manufacturer-documentation",
+        "status": "fetched",
+        "file": "official-wiki--index.html",
+        "archiveName": "official-wiki--index.html"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_9.jpg?v=1742883880",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_9.jpg?v=1742883880",
+        "fetchedAt": "2026-12-02T05:04:24.035991Z",
+        "bytes": 83289,
+        "sha256": "7a442c484119a0809a79ada919c7b9a59d28c9ed01f04812032b73a3574d23bc",
+        "mediaType": "image/jpeg",
+        "id": "deckpro-stage31-lilygo-t-deck-pro-official-photo-0",
+        "title": "lilygo t deck pro official photo 0",
+        "kind": "manufacturer-image",
+        "status": "fetched",
+        "file": "lilygo-t-deck-pro-official-photo-0--LILYGO-T-DECK-PRO_9.jpg",
+        "archiveName": "lilygo-t-deck-pro-official-photo-0--LILYGO-T-DECK-PRO_9.jpg"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_6.jpg?v=1742883880",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_6.jpg?v=1742883880",
+        "fetchedAt": "2026-12-02T05:04:24.139343Z",
+        "bytes": 69519,
+        "sha256": "ceb478d711713d342eb99ab07ff18300a0b73b36fbe3d6f2c108a2044b63b108",
+        "mediaType": "image/jpeg",
+        "id": "deckpro-stage31-lilygo-t-deck-pro-official-photo-1",
+        "title": "lilygo t deck pro official photo 1",
+        "kind": "manufacturer-image",
+        "status": "fetched",
+        "file": "lilygo-t-deck-pro-official-photo-1--LILYGO-T-DECK-PRO_6.jpg",
+        "archiveName": "lilygo-t-deck-pro-official-photo-1--LILYGO-T-DECK-PRO_6.jpg"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_7.jpg?v=1742883880",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_7.jpg?v=1742883880",
+        "fetchedAt": "2026-12-02T05:04:24.184896Z",
+        "bytes": 50985,
+        "sha256": "77e79a794dd80478ae349a7af1eb1e1b0e956a7e9e35033a6295a54694686313",
+        "mediaType": "image/jpeg",
+        "id": "deckpro-stage31-lilygo-t-deck-pro-official-photo-2",
+        "title": "lilygo t deck pro official photo 2",
+        "kind": "manufacturer-image",
+        "status": "fetched",
+        "file": "lilygo-t-deck-pro-official-photo-2--LILYGO-T-DECK-PRO_7.jpg",
+        "archiveName": "lilygo-t-deck-pro-official-photo-2--LILYGO-T-DECK-PRO_7.jpg"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/key.stl",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/key.stl",
+        "fetchedAt": "2026-12-02T05:04:24.139564Z",
+        "bytes": 49484,
+        "sha256": "af9916fa2b28c60d0e3725897fccd3cd909698072b9038894eda64b30d3938d4",
+        "mediaType": "application/octet-stream",
+        "id": "deckpro-stage31-lilygo-t-deck-pro-manufacturer-key-stl",
+        "title": "lilygo t deck pro manufacturer key stl",
+        "kind": "manufacturer-cad",
+        "status": "fetched",
+        "file": "lilygo-t-deck-pro-manufacturer-key-stl--key.stl",
+        "archiveName": "lilygo-t-deck-pro-manufacturer-key-stl--key.stl"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/middle-bezel.stl",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/middle-bezel.stl",
+        "fetchedAt": "2026-12-02T05:04:24.696114Z",
+        "bytes": 2232984,
+        "sha256": "6f6d105eb2cbd33ddbf94481ba7e1113a8b6b971a4e1b85dd93d53365dc26bc6",
+        "mediaType": "application/octet-stream",
+        "id": "deckpro-stage31-lilygo-t-deck-pro-manufacturer-middle-bezel-stl",
+        "title": "lilygo t deck pro manufacturer middle bezel stl",
+        "kind": "manufacturer-cad",
+        "status": "fetched",
+        "file": "lilygo-t-deck-pro-manufacturer-middle-bezel-stl--middle-bezel.stl",
+        "archiveName": "lilygo-t-deck-pro-manufacturer-middle-bezel-stl--middle-bezel.stl"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/rear-cover.stl",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/rear-cover.stl",
+        "fetchedAt": "2026-12-02T05:04:24.951025Z",
+        "bytes": 1267584,
+        "sha256": "349fd13d80cc5a9961a009c0c0f81afbca5f8bdd6bfb4574d2c65b08476e82a2",
+        "mediaType": "application/octet-stream",
+        "id": "deckpro-stage31-lilygo-t-deck-pro-manufacturer-rear-cover-stl",
+        "title": "lilygo t deck pro manufacturer rear cover stl",
+        "kind": "manufacturer-cad",
+        "status": "fetched",
+        "file": "lilygo-t-deck-pro-manufacturer-rear-cover-stl--rear-cover.stl",
+        "archiveName": "lilygo-t-deck-pro-manufacturer-rear-cover-stl--rear-cover.stl"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/surface-covre.stl",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/surface-covre.stl",
+        "fetchedAt": "2026-12-02T05:04:24.891474Z",
+        "bytes": 458084,
+        "sha256": "05a6080466951695315f584c1b31100d438873989d2cde2114919366a2938530",
+        "mediaType": "application/octet-stream",
+        "id": "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl",
+        "title": "lilygo t deck pro manufacturer surface covre stl",
+        "kind": "manufacturer-cad",
+        "status": "fetched",
+        "file": "lilygo-t-deck-pro-manufacturer-surface-covre-stl--surface-covre.stl",
+        "archiveName": "lilygo-t-deck-pro-manufacturer-surface-covre-stl--surface-covre.stl"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/readme.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/readme.md",
+        "fetchedAt": "2026-12-02T05:04:24.715642Z",
+        "bytes": 14484,
+        "sha256": "c44f5bf56231858d8be52d07c9d1d250fa639c14d115273165497ab62679a1a4",
+        "mediaType": "text/plain; charset=utf-8",
+        "id": "deckpro-stage31-deck-pro-readme",
+        "title": "Xinyuan-LilyGO/T-Deck-Pro/readme.md",
+        "kind": "manufacturer-repository-document",
+        "status": "fetched",
+        "file": "deck-pro-readme--readme.md",
+        "archiveName": "deck-pro-readme--readme.md"
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-pro/index/image/t-deck-pro-1.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-pro/index/image/t-deck-pro-1.jpg",
+        "fetchedAt": "2026-12-02T05:05:53.625392Z",
+        "bytes": 250155,
+        "sha256": "c39707918fbfd684ef191b2b3b2a05e6d7ac19f9cf2d23e183a3423b90c24150",
+        "mediaType": "image/jpeg",
+        "id": "deckpro-stage31-wiki-image-0",
+        "title": "wiki-image-0",
+        "kind": "manufacturer-pinmap-or-appearance-image",
+        "status": "fetched",
+        "file": "t-deck-pro-1.jpg",
+        "archiveName": "t-deck-pro-1.jpg"
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-pro/index/image/t-deck-pro2.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-pro/index/image/t-deck-pro2.jpg",
+        "fetchedAt": "2026-12-02T05:05:54.028420Z",
+        "bytes": 193076,
+        "sha256": "47c8fedea87ec306a8a581f22292cf793bfb36bcb7f7e851ec475e10bfd4b9de",
+        "mediaType": "image/jpeg",
+        "id": "deckpro-stage31-wiki-image-1",
+        "title": "wiki-image-1",
+        "kind": "manufacturer-pinmap-or-appearance-image",
+        "status": "fetched",
+        "file": "t-deck-pro2.jpg",
+        "archiveName": "t-deck-pro2.jpg"
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-pro/index/image/t-deck-pro3.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-pro/index/image/t-deck-pro3.jpg",
+        "fetchedAt": "2026-12-02T05:05:55.938587Z",
+        "bytes": 1587937,
+        "sha256": "6dcaa91d51c77bfa19ca760a286746caadde12c638ffe969008376ec54af6018",
+        "mediaType": "image/jpeg",
+        "id": "deckpro-stage31-wiki-image-2",
+        "title": "wiki-image-2",
+        "kind": "manufacturer-pinmap-or-appearance-image",
+        "status": "fetched",
+        "file": "t-deck-pro3.jpg",
+        "archiveName": "t-deck-pro3.jpg"
+      },
+      {
+        "id": "lilygo-t-deck-pro-official-photo-0",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_9.jpg?v=1742883880",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_9.jpg?v=1742883880",
+        "fetchedAt": "2026-11-22T06:56:57.807732+00:00",
+        "bytes": 83289,
+        "sha256": "7a442c484119a0809a79ada919c7b9a59d28c9ed01f04812032b73a3574d23bc",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "kind": "manufacturer-photo",
+        "file": "reference-0.jpg",
+        "archiveName": "reference-0.jpg"
+      },
+      {
+        "id": "lilygo-t-deck-pro-official-photo-1",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_6.jpg?v=1742883880",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_6.jpg?v=1742883880",
+        "fetchedAt": "2026-11-22T06:56:57.766819+00:00",
+        "bytes": 69519,
+        "sha256": "ceb478d711713d342eb99ab07ff18300a0b73b36fbe3d6f2c108a2044b63b108",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "kind": "manufacturer-photo",
+        "file": "reference-1.jpg",
+        "archiveName": "reference-1.jpg"
+      },
+      {
+        "id": "lilygo-t-deck-pro-official-photo-2",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_7.jpg?v=1742883880",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_7.jpg?v=1742883880",
+        "fetchedAt": "2026-11-22T06:57:02.437755+00:00",
+        "bytes": 50985,
+        "sha256": "77e79a794dd80478ae349a7af1eb1e1b0e956a7e9e35033a6295a54694686313",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "kind": "manufacturer-photo",
+        "file": "reference-2.jpg",
+        "archiveName": "reference-2.jpg"
+      },
+      {
+        "id": "lilygo-t-deck-pro-repository-license",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/LICENSE.txt",
+        "status": "fetched",
+        "fetchedAt": "2026-11-22T07:37:28.903657+00:00",
+        "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+        "bytes": 35147,
+        "mediaType": "text/plain",
+        "file": "SOURCE-LICENSE.txt",
+        "archiveName": "SOURCE-LICENSE.txt"
+      },
+      {
+        "id": "deckpro-stage31-gooddisplay-product",
+        "url": "https://www.good-display.com/product/959.html",
+        "resolvedUrl": "https://www.good-display.com/product/959.html",
+        "title": "Good Display GDEQ031T10 product",
+        "kind": "manufacturer-documentation",
+        "status": "fetched",
+        "archiveName": "gooddisplay-gdeq031t10-product.html",
+        "file": "gooddisplay-gdeq031t10-product.html",
+        "sha256": "c3c464bc82af12e8ad9ba6eabd20d0c7870a9d2d153f4b1fd16e4a5ce9286e14",
+        "bytes": 248221,
+        "mediaType": "text/html",
+        "fetchedAt": "2026-12-02T21:45:30.614516Z",
+        "scope": "Panel family mechanical dimensions; not proof of current production touch stack or unit option."
+      },
+      {
+        "id": "deckpro-stage31-gooddisplay-specification-index",
+        "url": "https://www.good-display.com/companyfile/831.html",
+        "resolvedUrl": "https://www.good-display.com/companyfile/831.html",
+        "title": "Good Display GDEQ031T10 specification-index",
+        "kind": "manufacturer-documentation",
+        "status": "fetched",
+        "archiveName": "gooddisplay-gdeq031t10-specification-index.html",
+        "file": "gooddisplay-gdeq031t10-specification-index.html",
+        "sha256": "a87f52db9d130f757d09b24a877521da266ab71889d8991b2c00cbafe80445ee",
+        "bytes": 93539,
+        "mediaType": "text/html",
+        "fetchedAt": "2026-12-02T21:45:31.328745Z",
+        "scope": "Panel family mechanical dimensions; not proof of current production touch stack or unit option."
+      },
+      {
+        "id": "deckpro-stage31-readme-illustration-png",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/docs/README_img/image.png",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/docs/README_img/image.png",
+        "title": "LILYGO T-Deck Pro docs/README_img/image.png",
+        "kind": "manufacturer-image",
+        "status": "fetched",
+        "archiveName": "readme-illustration.png",
+        "file": "readme-illustration.png",
+        "sha256": "77c439d9e8c7a2dccb91b58bc429cd5e656dbfb025e9771a47eb5fb04861f2e7",
+        "bytes": 376462,
+        "mediaType": "image/png",
+        "fetchedAt": "2026-12-02T21:47:27.881877Z",
+        "repositoryCommit": "e3246046972716edd5f264a6047ba3572a851b23",
+        "repositoryPath": "docs/README_img/image.png"
+      },
+      {
+        "id": "deckpro-stage31-module-option-illustration-png",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/docs/README_img/image-1.png",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/docs/README_img/image-1.png",
+        "title": "LILYGO T-Deck Pro docs/README_img/image-1.png",
+        "kind": "manufacturer-image",
+        "status": "fetched",
+        "archiveName": "module-option-illustration.png",
+        "file": "module-option-illustration.png",
+        "sha256": "448f0f06c64de0a9ebaec97f71c4edc3995a69de8cedf5c2985028b320ee933a",
+        "bytes": 348033,
+        "mediaType": "image/png",
+        "fetchedAt": "2026-12-02T21:47:28.154244Z",
+        "repositoryCommit": "e3246046972716edd5f264a6047ba3572a851b23",
+        "repositoryPath": "docs/README_img/image-1.png"
+      },
+      {
+        "id": "deckpro-stage31-v1-pins-utilities-h",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/examples/factory/utilities.h",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/examples/factory/utilities.h",
+        "title": "LILYGO T-Deck Pro examples/factory/utilities.h",
+        "kind": "manufacturer-documentation",
+        "status": "fetched",
+        "archiveName": "v1-pins-utilities.h",
+        "file": "v1-pins-utilities.h",
+        "sha256": "d8773ba9b65310f1d0c7618739a9334b9c911a1973f554c658052cfc29558fd4",
+        "bytes": 3023,
+        "mediaType": "text/plain",
+        "fetchedAt": "2026-12-02T21:47:28.410961Z",
+        "repositoryCommit": "e3246046972716edd5f264a6047ba3572a851b23",
+        "repositoryPath": "examples/factory/utilities.h"
+      },
+      {
+        "id": "deckpro-stage31-fixed-panel-specification-pdf",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/hardware/GDEQ031T10.pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/hardware/GDEQ031T10.pdf",
+        "title": "LILYGO T-Deck Pro fixed hardware/GDEQ031T10.pdf",
+        "kind": "manufacturer-documentation",
+        "status": "fetched",
+        "archiveName": "fixed-panel-specification.pdf",
+        "file": "fixed-panel-specification.pdf",
+        "sha256": "ae78f9aa8854b60a1ea94589f7bbb34ac323e0dbb8fa6b748f8a907489238418",
+        "bytes": 3735663,
+        "mediaType": "application/octet-stream",
+        "fetchedAt": "2026-12-02T21:48:37.743804Z",
+        "repositoryCommit": "e3246046972716edd5f264a6047ba3572a851b23",
+        "repositoryPath": "hardware/GDEQ031T10.pdf",
+        "verifiedGitBlobSha1": "6347186c126902c23ceb0f3073624b9489d1bdf9",
+        "scope": "Fixed manufacturer repository reference; exact hardware revision and option must remain explicit."
+      },
+      {
+        "id": "deckpro-stage31-v1-main-schematic-pdf",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/hardware/T-Deckpro%20v1.0%2024-05-16/T-DeckPro%20V1.0%2024-05-16.pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/hardware/T-Deckpro%20v1.0%2024-05-16/T-DeckPro%20V1.0%2024-05-16.pdf",
+        "title": "LILYGO T-Deck Pro fixed hardware/T-Deckpro v1.0 24-05-16/T-DeckPro V1.0 24-05-16.pdf",
+        "kind": "manufacturer-documentation",
+        "status": "fetched",
+        "archiveName": "v1-main-schematic.pdf",
+        "file": "v1-main-schematic.pdf",
+        "sha256": "78e7115736b9b469cf467d411403b27144fb8e8b1efd005aa58971bee78dd876",
+        "bytes": 722584,
+        "mediaType": "application/octet-stream",
+        "fetchedAt": "2026-12-02T21:48:38.578095Z",
+        "repositoryCommit": "e3246046972716edd5f264a6047ba3572a851b23",
+        "repositoryPath": "hardware/T-Deckpro v1.0 24-05-16/T-DeckPro V1.0 24-05-16.pdf",
+        "verifiedGitBlobSha1": "8538a16c68e0e58f5123f095377de087639c2678",
+        "scope": "Fixed manufacturer repository reference; exact hardware revision and option must remain explicit."
+      },
+      {
+        "id": "deckpro-stage31-pcm-headjack-schematic-pdf",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/hardware/PCM5102A/T-HeadJack%20V1.0.pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/hardware/PCM5102A/T-HeadJack%20V1.0.pdf",
+        "title": "LILYGO T-Deck Pro fixed hardware/PCM5102A/T-HeadJack V1.0.pdf",
+        "kind": "manufacturer-documentation",
+        "status": "fetched",
+        "archiveName": "pcm-headjack-schematic.pdf",
+        "file": "pcm-headjack-schematic.pdf",
+        "sha256": "efa9c40d0f23228c5b3f45ed449e990f556e317fc04c504bff92d851675d08f2",
+        "bytes": 370313,
+        "mediaType": "application/octet-stream",
+        "fetchedAt": "2026-12-02T21:48:39.626491Z",
+        "repositoryCommit": "e3246046972716edd5f264a6047ba3572a851b23",
+        "repositoryPath": "hardware/PCM5102A/T-HeadJack V1.0.pdf",
+        "verifiedGitBlobSha1": "3edfcb49e42b7de820777b1557d2c54f511da488",
+        "scope": "Fixed manufacturer repository reference; exact hardware revision and option must remain explicit."
+      },
+      {
+        "id": "deckpro-stage31-readme-illustration-2-png",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/docs/README_img/image-2.png",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/docs/README_img/image-2.png",
+        "title": "LILYGO T-Deck Pro fixed docs/README_img/image-2.png",
+        "kind": "manufacturer-image",
+        "status": "fetched",
+        "archiveName": "readme-illustration-2.png",
+        "file": "readme-illustration-2.png",
+        "sha256": "e734fa5ef701e6948f977a622961fc78dc2165a1db6abccd1fe267296dfe2403",
+        "bytes": 201201,
+        "mediaType": "image/png",
+        "fetchedAt": "2026-12-02T21:48:40.078976Z",
+        "repositoryCommit": "e3246046972716edd5f264a6047ba3572a851b23",
+        "repositoryPath": "docs/README_img/image-2.png",
+        "verifiedGitBlobSha1": "7a45092ef195bdbcbcc174120709a859eecee170",
+        "scope": "Fixed manufacturer repository reference; exact hardware revision and option must remain explicit."
+      }
+    ],
+    "license": "Upstream license retained as SOURCE-LICENSE.txt; manufacturer photo rights remain separate.",
+    "sourcePolicy": "Official CAD candidates are recorded independently in the model source audit; an uncalibrated model is not silently substituted for another SKU.",
+    "tessellation": "Originalfourmanufacturer STL connectivity/order retained at scale1, normals recomputed from originaltriangles and sameproperR/T; all6float export bytes match baseline. Other meshes are source/photo/reference estimates. No source triangle hidden/deleted.",
+    "stage31Pending": [
+      "ActualfinalsameSHA finite/consumer/front/ordinaryUI/replay proofs must be bound by adoption",
+      "HiddenproductionBOM/optics/mating remain unverified"
+    ],
+    "rearClosedPhotoAppearanceScope": "Actual sameSKU enclosedback photo projected on originalnativeback triangles; sourcepartgeometry remains byteexact. Photo reveals surface appearance only: underlyingPCB/battery/graphics/trace/componentdepths not reconstructed or certified. Expanded view exposes model gaps explicitly; photograph cannot prove hiddenBOM or any capability represented by decoration.",
+    "internalReferencePcbPhotoScope": "SourcebarePCB photo projected onto conservative sameSKU substrate reference, allunmodeledchip/componentappearances flattened, not actualheight/routing/BOM. Only knownphotoobserved interfaces get explicitstated referencegeometry. SourcePCM annotationredframe matted transparent only in fixedROI37..105x215..282 border only, not actualredwire below300.",
+    "sourceFilesAreArchivedEvidenceNotRuntimeCadDependencies": true,
+    "legacyOriginalModelSha256": "140d769f59312bdf74aebbc7e08fa46424d0f8b74a3873c88ef5300e7ef1e04a",
+    "historicalBaselineDimensionChecks": [
+      {
+        "label": "V1.0 shell size",
+        "cadEnvelope": [
+          66.529,
+          120.15,
+          13.0
+        ],
+        "manufacturerNominalMm": [
+          66,
+          120,
+          13.5
+        ],
+        "sourceIds": [
+          "official-wiki-t-deck-pro"
+        ],
+        "basis": "Native assembled shell parts and published exterior dimensions"
+      },
+      {
+        "label": "Front cover cutout",
+        "cadApertureMm": [
+          59.9,
+          76.9
+        ],
+        "activePanelMm": [
+          47.04,
+          62.72
+        ],
+        "sourceIds": [
+          "lilygo-t-deck-pro-manufacturer-surface-covre-stl",
+          "deck-pro-uc8253-panel"
+        ],
+        "basis": "Cutout projected from CAD. Panel dimensions from Good Display GDEQ031T10 mechanical specification."
+      }
+    ],
+    "internalPcmReferenceNotClosedPhotoBomProof": "ClosedownSKU photos establish exterior. InternalbarePCB reference uses explicitlylabelledPCM5102A illustration; no claim closedimage belongs to that specificoption, actualdefault shipment or currentproductionBOM. A7682E/PCM is separateaxis from V1.0/V1.1; this modelneverimportsV1.1/MAX mechanics."
+  },
+  "limitations": [
+    "Targetis ProV1.0/HD-V1-250326 only; fourpinnedSTLs matchbaseline byteexact after properrigidR/T, unitlesssource interpretedmm/no scaling. Native66.529x120.150x13 versuspublished66x120x13.5 mismatch retained; current63partkeycapenvelope13.55 is reference, not metrology.",
+    "Actualsourcecasehas4positivecase/sidekey interferencepairs, preserved notsilentlyfixed; noindustrialfullassemblycertificate. Allnewreference meshes must independentlycheckfor noincorrect overlaps.",
+    "GDEQ031T10 familyPDF gives47.04x62.72 AA/53.24x73.8x.926body and2.64long-axisAAoffset. Coveroutlinefits real5.5ledge/6.5lip; EPDfitsunder4.3sourceflange, pixelundercover. AAposition±.8mm, cover.98/transmission/1.2touch-adhesivegap unknown; no calibratedoptics.",
+    "USBhollowmetal/tongue and oneU24 WL-SIM3IN2-238 commoncardmouth are visualreferences. Cardrim~4mm recessedrelativeUSB fromownV1barephoto±1mm; percardlayers/secondSIMbank, supplier/pin1/mating/drills unknown. ExistingSPI36/33/47/CS48andruntime retained; SIMfunction conditional4G, notPCM grant.",
+    "InternalreferencePCBapprox58.4x111x.76/1.72..2.48 stack±.6mm; shape/notches conservativefromphotoandactualcaseclearance, notfaboutline. PhotoserviceXYaffine±2.5mm, sourcephoto/CAD feature residuals retained, no source CADscale toforcefit. Tiny.832833mm2 detachedgeneratedreferenceisland excluded, no nativepartdeleted.",
+    "FourphotoRFcontacts are readonlyphysicalobservations; GSMlabel inPCMphoto grantsnocellularfunction. FPCwhite/black role-associationtoP3sixsignal/J7twentyfive candidates unconfirmed; mountpad26/27 arenotsignals. Lowertwo-wire black/redoccupation shown, endpointfunction unknown; lowerwhitehousingP5speaker/P6UART assignment and contactcount unresolved. Sixsolidgoldpads notdrills/numberednetmapping. No exterior3.5mmjack inventedfromcapabilityicon/schematicalone.",
+    "ClosedrearphotoandbarePCMboardcomponent/traceappearance flattenedontovisualsurfaces; internalactualdepths/BOM/battery/route/supports unknown. PCMreference notproofofclosedunit/defaultoption; A7682E versusPCM independentfromV1.0/V1.1hardwareaxis. Cosmeticphoto metalperforation marks notcertified3Dventholes. Originalrawsource bodiesandUTC unchanged.",
+    "All12anchors allowConnections=false withspecificactualcarrier localmm/I assemblytransform. Normals are observedsourceviews, notcertifiedmatingaxes. Source-only finitevisibility is notexternalreachability/electricalgrant. Internalgroups separate onlyforillustrativeinspection, notserviceprocedure; alloriginalpartsvisible/reset.",
+    "Original36controls/SDtransport/firmware/revision stayunchanged; no firmwareruntime executedhere, no wholebrand/fullcalibration claim. BOOT/RST splitpress surface ofonepiece sourceactuator remainsunresolved."
+  ],
+  "reviewViews": {
+    "front": {
+      "position": [
+        0,
+        0,
+        300
+      ],
+      "span": 168.1797866821289
+    },
+    "back": {
+      "position": [
+        0,
+        0,
+        -300
+      ],
+      "span": 168.1797866821289
+    },
+    "side": {
+      "position": [
+        300,
+        0,
+        0
+      ],
+      "span": 168.1797866821289
+    }
+  },
+  "debugPreview": {
+    "mode": "photo-derived",
+    "isPhysicalReplica": false,
+    "physicalDimensionsVerified": false,
+    "displayPlacement": "actual-sourceledge-and-underflange-reference",
+    "reason": "Actualsource-supported in-body display and35physicalcaps; nativecase geometry preserved, no detacheddebugscreen. Estimated internalreference/flattenedphoto surfaces have explicit limitations.",
+    "controlPlacement": "35actualcap meshes directlybind originalmatrixcontrols; sourceexternalonepieceBoot/RST actuator exactperpress segmentation unresolved; original36catalog controls/runtime retained.",
+    "liveFramebuffer": true,
+    "physicalDisplay": true
+  },
+  "dimensionChecks": [
+    {
+      "label": "Nativefour-STL shell envelope nominalcrosscheck",
+      "cadEnvelopeMm": [
+        66.52898025512695,
+        120.14982223510742,
+        13.000047266483307
+      ],
+      "manufacturerNominalMm": [
+        66,
+        120,
+        13.5
+      ],
+      "sourceIds": [
+        "deckpro-stage31-official-wiki"
+      ],
+      "basis": "STL encodes no unit. Interpretedas mm at unscaled1, source/built tolerance difference retained; no fabricationcertificate."
+    },
+    {
+      "label": "Sourcefrontledge/display family",
+      "nativeInnerOpeningXYSizeMm": [
+        59.99993133544922,
+        76.99999809265137
+      ],
+      "gdeqModuleSizeMm": [
+        53.24,
+        73.8,
+        0.926
+      ],
+      "aaSizeMm": [
+        47.04,
+        62.72
+      ],
+      "sourceIds": [
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl",
+        "deckpro-stage31-fixed-panel-specification-pdf"
+      ],
+      "basis": "Actualnative5.5ledge/4.3underside and fixedGDEQfamily drawing. Touch/cover/adhesive gap and unit opticalstack unknown; AAphoto placement±.8mm."
+    }
+  ],
+  "representationScope": "Source-backed visible/mechanical Pro V1.0 repair draft: original4STL cases/sidekey, nativeledge-supported cover/mask and underflangeGDEQreference,35physicalkeycaps with actualsourceglyphs, genuinelyhollowUSB and one recessedSIM/SDcommonmouth, sameSKU estimatedPCB/internal9observations and explicitoccupiedtwo-wire plug reference. 63parts/12readonly observers. Closedrear and barePCB images are explicitly flattened appearance references, not certifiedhiddenBOM; PCM/A7682E option pairing/layers/production/optics/mating remainunknown.",
+  "manualPhotoCalibration": {
+    "sourcePhotoSha256": "7a442c484119a0809a79ada919c7b9a59d28c9ed01f04812032b73a3574d23bc",
+    "nativeXYToPhotoAffineRows": [
+      [
+        5.456959309554644,
+        -0.023613516831505473
+      ],
+      [
+        -0.051996240278169896,
+        -5.487118199032554
+      ],
+      [
+        292.72606288220345,
+        498.01625781414145
+      ]
+    ],
+    "thirtySourceKeyCentresMaxResidualPx": 0.6917065601603684,
+    "aaPlacementUncertaintyMm": 0.8
+  },
+  "sourceTransform": {
+    "matrixRows": [
+      [
+        0.0,
+        0.0,
+        1.0,
+        -0.33761024475097656
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        -0.14988136291503906
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        5.89997598528862
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "scale": 1,
+    "sourceUnit": "unitless STL interpreted as mm",
+    "note": "STL does not encode units; see sourceUnit and dimensionChecks for the stated interpretation and independent checks. No rescaling.",
+    "additionalSources": [
+      {
+        "file": "manufacturer-middle-bezel.stl.gz",
+        "matrixRows": [
+          [
+            0.0,
+            0.0,
+            1.0,
+            -0.33761024475097656
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            -0.14988136291503906
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            5.89997598528862
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "sourceUnit": "unitless STL interpreted as mm"
+      },
+      {
+        "file": "manufacturer-rear-cover.stl.gz",
+        "matrixRows": [
+          [
+            0.0,
+            0.0,
+            1.0,
+            -0.33761024475097656
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            -0.14988136291503906
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            5.89997598528862
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "sourceUnit": "unitless STL interpreted as mm"
+      },
+      {
+        "file": "manufacturer-surface-covre.stl.gz",
+        "matrixRows": [
+          [
+            0.0,
+            0.0,
+            1.0,
+            -0.33761024475097656
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            -0.14988136291503906
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            5.89997598528862
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "sourceUnit": "unitless STL interpreted as mm"
+      }
+    ]
+  },
+  "schemaVersion": "1",
+  "unit": "mm",
+  "strideFloats": 6,
+  "binary": "geometry.bin.gz",
+  "parts": [
+    {
+      "name": "external-side-key",
+      "role": "component",
+      "color": "#4a5150",
+      "basis": "manufacturer-cad; original STL triangle positions/order/normals match baseline byteexact after same proper rigid transform; no source triangle deleted.",
+      "sourceComponents": [
+        0
+      ],
+      "byteOffset": 0,
+      "vertexCount": 2964,
+      "boundsMm": [
+        [
+          26.54800033569336,
+          7.550118446350098,
+          -3.811511754989624
+        ],
+        [
+          33.264488220214844,
+          27.550159454345703,
+          2.3999760150909424
+        ]
+      ],
+      "sourceIds": [
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-key-stl"
+      ],
+      "id": "external-side-key"
+    },
+    {
+      "name": "middle-bezel",
+      "role": "shell",
+      "color": "#969e9d",
+      "basis": "manufacturer-cad; original STL triangle positions/order/normals match baseline byteexact after same proper rigid transform; no source triangle deleted.",
+      "sourceComponents": [
+        0
+      ],
+      "byteOffset": 71136,
+      "vertexCount": 133974,
+      "boundsMm": [
+        [
+          -31.64785385131836,
+          -57.633445739746094,
+          -5.200024604797363
+        ],
+        [
+          30.972623825073242,
+          58.10401153564453,
+          1.3012211322784424
+        ]
+      ],
+      "sourceIds": [
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-middle-bezel-stl"
+      ],
+      "id": "middle-bezel"
+    },
+    {
+      "name": "rear-housing",
+      "role": "shell",
+      "color": "#909b99",
+      "basis": "manufacturer-cad; original STL triangle positions/order/normals match baseline byteexact after same proper rigid transform; no source triangle deleted. Enclosedrear appearance directly projected from exactSKU rawphoto over unchanged sourceback triangles. Printed graphic/interior appearances are flattened photograph details, not measured depth or a wirelesscharging/coils/battery/PCB physicalBOM claim. No source geometry hidden, moved or deleted.",
+      "sourceComponents": [
+        0
+      ],
+      "byteOffset": 3286512,
+      "vertexCount": 76050,
+      "boundsMm": [
+        [
+          -33.2626953125,
+          -60.074676513671875,
+          -6.50002384185791
+        ],
+        [
+          32.58751678466797,
+          60.074913024902344,
+          3.299976110458374
+        ]
+      ],
+      "sourceIds": [
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-rear-cover-stl",
+        "lilygo-t-deck-pro-official-photo-0"
+      ],
+      "id": "rear-housing",
+      "texture": {
+        "file": "rear-enclosed-source-appearance.png",
+        "projection": "xy",
+        "side": "back",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.25
+      }
+    },
+    {
+      "name": "front-housing",
+      "role": "shell",
+      "color": "#a3aaa9",
+      "basis": "manufacturer-cad; original STL triangle positions/order/normals match baseline byteexact after same proper rigid transform; no source triangle deleted.",
+      "sourceComponents": [
+        0
+      ],
+      "byteOffset": 5111712,
+      "vertexCount": 27480,
+      "boundsMm": [
+        [
+          -33.264488220214844,
+          -60.074913024902344,
+          -1.1000239849090576
+        ],
+        [
+          32.58814239501953,
+          60.07484436035156,
+          6.50002384185791
+        ]
+      ],
+      "sourceIds": [
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "id": "front-housing",
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "mode": "decal",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "zPlanesMm": [
+          6.49997598
+        ],
+        "zToleranceMm": 0.0002,
+        "minNormalZ": 0.99
+      }
+    },
+    {
+      "name": "keycap:key-r0-c0",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r0-c0",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r0-c0",
+      "byteOffset": 5771232,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -30.860300064086914,
+          -28.200000762939453,
+          5.929999828338623
+        ],
+        [
+          -26.16029930114746,
+          -22.200000762939453,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r0-c1",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r0-c1",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r0-c1",
+      "byteOffset": 5783904,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -24.637800216674805,
+          -28.200000762939453,
+          5.929999828338623
+        ],
+        [
+          -19.93779945373535,
+          -22.200000762939453,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r0-c2",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r0-c2",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r0-c2",
+      "byteOffset": 5796576,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -18.359500885009766,
+          -28.200000762939453,
+          5.929999828338623
+        ],
+        [
+          -13.659500122070312,
+          -22.200000762939453,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r0-c3",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r0-c3",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r0-c3",
+      "byteOffset": 5809248,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -12.130499839782715,
+          -28.201000213623047,
+          5.929999828338623
+        ],
+        [
+          -7.430500030517578,
+          -22.201000213623047,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r0-c4",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r0-c4",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r0-c4",
+      "byteOffset": 5821920,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -5.84660005569458,
+          -28.200000762939453,
+          5.929999828338623
+        ],
+        [
+          -1.1466000080108643,
+          -22.200000762939453,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r0-c5",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r0-c5",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r0-c5",
+      "byteOffset": 5834592,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          0.43970000743865967,
+          -28.200000762939453,
+          5.929999828338623
+        ],
+        [
+          5.139699935913086,
+          -22.200000762939453,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r0-c6",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r0-c6",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r0-c6",
+      "byteOffset": 5847264,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          6.662199974060059,
+          -28.200000762939453,
+          5.929999828338623
+        ],
+        [
+          11.362199783325195,
+          -22.200000762939453,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r0-c7",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r0-c7",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r0-c7",
+      "byteOffset": 5859936,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          12.940500259399414,
+          -28.200000762939453,
+          5.929999828338623
+        ],
+        [
+          17.640499114990234,
+          -22.200000762939453,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r0-c8",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r0-c8",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r0-c8",
+      "byteOffset": 5872608,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          19.169099807739258,
+          -28.200000762939453,
+          5.929999828338623
+        ],
+        [
+          23.86910057067871,
+          -22.200000762939453,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r0-c9",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r0-c9",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r0-c9",
+      "byteOffset": 5885280,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          25.452299118041992,
+          -28.197999954223633,
+          5.929999828338623
+        ],
+        [
+          30.152299880981445,
+          -22.197999954223633,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r1-c0",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r1-c0",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r1-c0",
+      "byteOffset": 5897952,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -30.859699249267578,
+          -35.900901794433594,
+          5.929999828338623
+        ],
+        [
+          -26.159700393676758,
+          -29.90089988708496,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r1-c1",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r1-c1",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r1-c1",
+      "byteOffset": 5910624,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -24.637800216674805,
+          -35.900001525878906,
+          5.929999828338623
+        ],
+        [
+          -19.93779945373535,
+          -29.899999618530273,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r1-c2",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r1-c2",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r1-c2",
+      "byteOffset": 5923296,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -18.359500885009766,
+          -35.900001525878906,
+          5.929999828338623
+        ],
+        [
+          -13.659500122070312,
+          -29.899999618530273,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r1-c3",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r1-c3",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r1-c3",
+      "byteOffset": 5935968,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -12.130900382995605,
+          -35.900001525878906,
+          5.929999828338623
+        ],
+        [
+          -7.4309000968933105,
+          -29.899999618530273,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r1-c4",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r1-c4",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r1-c4",
+      "byteOffset": 5948640,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -5.84660005569458,
+          -35.900001525878906,
+          5.929999828338623
+        ],
+        [
+          -1.1466000080108643,
+          -29.899999618530273,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r1-c5",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r1-c5",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r1-c5",
+      "byteOffset": 5961312,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          0.43970000743865967,
+          -35.900001525878906,
+          5.929999828338623
+        ],
+        [
+          5.139699935913086,
+          -29.899999618530273,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r1-c6",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r1-c6",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r1-c6",
+      "byteOffset": 5973984,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          6.662199974060059,
+          -35.900001525878906,
+          5.929999828338623
+        ],
+        [
+          11.362199783325195,
+          -29.899999618530273,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r1-c7",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r1-c7",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r1-c7",
+      "byteOffset": 5986656,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          12.940500259399414,
+          -35.900001525878906,
+          5.929999828338623
+        ],
+        [
+          17.640499114990234,
+          -29.899999618530273,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r1-c8",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r1-c8",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r1-c8",
+      "byteOffset": 5999328,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          19.169099807739258,
+          -35.900001525878906,
+          5.929999828338623
+        ],
+        [
+          23.86910057067871,
+          -29.899999618530273,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r1-c9",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r1-c9",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r1-c9",
+      "byteOffset": 6012000,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          25.452299118041992,
+          -35.89799880981445,
+          5.929999828338623
+        ],
+        [
+          30.152299880981445,
+          -29.898000717163086,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r2-c0",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r2-c0",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r2-c0",
+      "byteOffset": 6024672,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -30.859699249267578,
+          -43.60089874267578,
+          5.929999828338623
+        ],
+        [
+          -26.159700393676758,
+          -37.60089874267578,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r2-c1",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r2-c1",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r2-c1",
+      "byteOffset": 6037344,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -24.637800216674805,
+          -43.599998474121094,
+          5.929999828338623
+        ],
+        [
+          -19.93779945373535,
+          -37.599998474121094,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r2-c2",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r2-c2",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r2-c2",
+      "byteOffset": 6050016,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -18.359500885009766,
+          -43.599998474121094,
+          5.929999828338623
+        ],
+        [
+          -13.659500122070312,
+          -37.599998474121094,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r2-c3",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r2-c3",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r2-c3",
+      "byteOffset": 6062688,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -12.130900382995605,
+          -43.599998474121094,
+          5.929999828338623
+        ],
+        [
+          -7.4309000968933105,
+          -37.599998474121094,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r2-c4",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r2-c4",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r2-c4",
+      "byteOffset": 6075360,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -5.848299980163574,
+          -43.59709930419922,
+          5.929999828338623
+        ],
+        [
+          -1.148300051689148,
+          -37.59709930419922,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r2-c5",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r2-c5",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r2-c5",
+      "byteOffset": 6088032,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          0.4392000138759613,
+          -43.5989990234375,
+          5.929999828338623
+        ],
+        [
+          5.139200210571289,
+          -37.5989990234375,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r2-c6",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r2-c6",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r2-c6",
+      "byteOffset": 6100704,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          6.662199974060059,
+          -43.599998474121094,
+          5.929999828338623
+        ],
+        [
+          11.362199783325195,
+          -37.599998474121094,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r2-c7",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r2-c7",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r2-c7",
+      "byteOffset": 6113376,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          12.940500259399414,
+          -43.599998474121094,
+          5.929999828338623
+        ],
+        [
+          17.640499114990234,
+          -37.599998474121094,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r2-c8",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r2-c8",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r2-c8",
+      "byteOffset": 6126048,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          19.169099807739258,
+          -43.599998474121094,
+          5.929999828338623
+        ],
+        [
+          23.86910057067871,
+          -37.599998474121094,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r2-c9",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r2-c9",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r2-c9",
+      "byteOffset": 6138720,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          25.452999114990234,
+          -43.5989990234375,
+          5.929999828338623
+        ],
+        [
+          30.152999877929688,
+          -37.5989990234375,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r3-c5",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r3-c5",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r3-c5",
+      "byteOffset": 6151392,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -24.537900924682617,
+          -50.01580047607422,
+          5.929999828338623
+        ],
+        [
+          -18.487899780273438,
+          -45.385799407958984,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r3-c6",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r3-c6",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r3-c6",
+      "byteOffset": 6164064,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -16.738500595092773,
+          -50.01499938964844,
+          5.929999828338623
+        ],
+        [
+          -10.68850040435791,
+          -45.3849983215332,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r3-c7",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r3-c7",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r3-c7",
+      "byteOffset": 6176736,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -8.71310043334961,
+          -50.029998779296875,
+          5.929999828338623
+        ],
+        [
+          8.086899757385254,
+          -45.369998931884766,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r3-c8",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r3-c8",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r3-c8",
+      "byteOffset": 6189408,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          10.06149959564209,
+          -50.01499938964844,
+          5.929999828338623
+        ],
+        [
+          16.111499786376953,
+          -45.3849983215332,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "keycap:key-r3-c9",
+      "role": "button",
+      "basis": "Source numeric/photo cap estimate retained within exactnative apertures; directly bound actual physical cap; real sameSKU photo glyph projection replaces incorrectly oversized old printed-marking quads. Hidden switch/retainer stack unknown.",
+      "color": "#24292b",
+      "controlId": "key-r3-c9",
+      "sourceIds": [
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl"
+      ],
+      "texture": {
+        "file": "front-keyboard-markings.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      },
+      "id": "keycap:key-r3-c9",
+      "byteOffset": 6202080,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          17.661500930786133,
+          -50.01499938964844,
+          5.929999828338623
+        ],
+        [
+          23.71150016784668,
+          -45.3849983215332,
+          7.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "epaper-reference-body",
+      "role": "component",
+      "color": "#aeb5af",
+      "sourceIds": [
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl",
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-fixed-panel-specification-pdf"
+      ],
+      "basis": "Actual native upperledge5.499976 and lip6.499976; cover outline section source5.7 with.04mm reference clearance. Exact GDEQ031T10 family53.24x73.8x.926, AA47.04x62.72/asymmetric2.64; sameSKU30key photo affine AA placement ±.8mm. Cover.98mm and clear transmission are estimates; touch/adhesive/optical stack not production-certified.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.65
+      },
+      "id": "epaper-reference-body",
+      "byteOffset": 6214752,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -26.639999389648438,
+          -18.030000686645508,
+          3.373975992202759
+        ],
+        [
+          26.600000381469727,
+          55.77000045776367,
+          4.299975872039795
+        ]
+      ]
+    },
+    {
+      "name": "epaper-front-printed-mask",
+      "role": "component",
+      "color": "#b9c2bd",
+      "sourceIds": [
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl",
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-fixed-panel-specification-pdf"
+      ],
+      "basis": "Actual native upperledge5.499976 and lip6.499976; cover outline section source5.7 with.04mm reference clearance. Exact GDEQ031T10 family53.24x73.8x.926, AA47.04x62.72/asymmetric2.64; sameSKU30key photo affine AA placement ±.8mm. Cover.98mm and clear transmission are estimates; touch/adhesive/optical stack not production-certified.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.65
+      },
+      "id": "epaper-front-printed-mask",
+      "byteOffset": 6215616,
+      "vertexCount": 1848,
+      "boundsMm": [
+        [
+          -32.29463577270508,
+          -20.30988121032715,
+          5.49997615814209
+        ],
+        [
+          31.61964988708496,
+          59.10462188720703,
+          5.5199761390686035
+        ]
+      ]
+    },
+    {
+      "name": "epaper-actual-cover-glass",
+      "role": "glass",
+      "color": "#c2cdc9",
+      "sourceIds": [
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl",
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-fixed-panel-specification-pdf"
+      ],
+      "basis": "Actual native upperledge5.499976 and lip6.499976; cover outline section source5.7 with.04mm reference clearance. Exact GDEQ031T10 family53.24x73.8x.926, AA47.04x62.72/asymmetric2.64; sameSKU30key photo affine AA placement ±.8mm. Cover.98mm and clear transmission are estimates; touch/adhesive/optical stack not production-certified.",
+      "material": {
+        "opacity": 0.14,
+        "metalness": 0,
+        "roughness": 0.2
+      },
+      "opticalLayer": {
+        "kind": "transmissive-cover",
+        "sourceIds": [
+          "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl",
+          "lilygo-t-deck-pro-official-photo-0",
+          "deckpro-stage31-fixed-panel-specification-pdf"
+        ],
+        "notes": "Actualcover below unchanged source lip; reference optical opacity only.",
+        "rendering": {
+          "opacity": 0.14,
+          "basis": "visual-estimate"
+        }
+      },
+      "id": "epaper-actual-cover-glass",
+      "byteOffset": 6259968,
+      "vertexCount": 1788,
+      "boundsMm": [
+        [
+          -32.29463577270508,
+          -20.30988121032715,
+          5.5199761390686035
+        ],
+        [
+          31.61964988708496,
+          59.10462188720703,
+          6.49997615814209
+        ]
+      ]
+    },
+    {
+      "id": "usb-c-photo-hollow-sleeve",
+      "name": "usb-c-photo-hollow-sleeve",
+      "role": "connector",
+      "color": "#bfc5c0",
+      "sourceIds": [
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-middle-bezel-stl",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-rear-cover-stl",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl",
+        "lilygo-t-deck-pro-official-photo-2",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "basis": "SameSKU sourceleftUSB window and metalrim reference, source-derived mouth -X. Outer8.64x3.2/depth5.7mm ±.4, wall.22/rearstop.35 estimate; contactcensus/pin1/vendor/mating and exactPCB mount unknown. Oldderived visual centre preserved as sourcewindow check startingpoint, independently test originalcase beforeacceptance. OwnfixedV1 photo supplies only rear metalcolour/perforation appearance on unchanged hollowreferencegeometry; cosmeticpixelmarks do not certify actual venthole geometry/count.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.7,
+        "roughness": 0.35
+      },
+      "byteOffset": 6302880,
+      "vertexCount": 3156,
+      "boundsMm": [
+        [
+          -32.20000076293945,
+          35.65800094604492,
+          -1.7649999856948853
+        ],
+        [
+          -26.5,
+          44.29800033569336,
+          1.434999942779541
+        ]
+      ],
+      "texture": {
+        "file": "pcb-pcm-source-reference.png",
+        "projection": "xy",
+        "side": "back",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      }
+    },
+    {
+      "id": "usb-c-photo-black-tongue",
+      "name": "usb-c-photo-black-tongue",
+      "role": "connector",
+      "color": "#181e1b",
+      "sourceIds": [
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-middle-bezel-stl",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-rear-cover-stl",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl",
+        "lilygo-t-deck-pro-official-photo-2",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "basis": "Reference blackUSB tongue width6.2/thickness.4/recess.7 ±.3mm; individualcontacts/hiddenroutes unknown.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 6378624,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -31.5,
+          36.87799835205078,
+          -0.36500000953674316
+        ],
+        [
+          -26.850000381469727,
+          43.077999114990234,
+          0.03500000014901161
+        ]
+      ]
+    },
+    {
+      "id": "sim-sd-combined-photo-hollow-shell",
+      "name": "sim-sd-combined-photo-hollow-shell",
+      "role": "connector",
+      "color": "#bcc4bf",
+      "sourceIds": [
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-middle-bezel-stl",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-rear-cover-stl",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl",
+        "lilygo-t-deck-pro-official-photo-2",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "basis": "Originalnative commonleftwindow Y~11.1..26.35 / Z-1.09268..1.80733 and fixedV1 schematic U24 WL-SIM3IN2-238 SIM&SD card socket. One actualshared mouth, -X observationnormal. 14.64x2.6/depth18.0/wall.25/rearstop.4 are photo/window constrained estimates. Holdermouth is4mm recessed relativeUSB per exactV1.0 sourcephoto differential, ±1mm X. Originalwindow X-32.2 is not internalcardrim; actualholderfront X-28.2. Holderbottom Z-.9000242 is reference constrained by lowerouterwindow, internalmount unknown; initialwindow-centred box underseat.042676mm causing.975054mm3 contactnegative retained; nativecase and sourcewindowobserver point unchanged. SD-vs-SIM separatephysical layers not resolved; do not invent two layercentres. SIM function conditional A7682E, not all PCM/audio devices. No cardmating/pin1/productionstack claim. OwnfixedV1 photo supplies only rear metalcolour/perforation appearance on unchanged hollowreferencegeometry; cosmeticpixelmarks do not certify actual venthole geometry/count.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.7,
+        "roughness": 0.35
+      },
+      "byteOffset": 6379488,
+      "vertexCount": 3156,
+      "boundsMm": [
+        [
+          -28.200000762939453,
+          11.402299880981445,
+          -0.9000241756439209
+        ],
+        [
+          -10.199999809265137,
+          26.042299270629883,
+          1.699975848197937
+        ]
+      ],
+      "texture": {
+        "file": "pcb-pcm-source-reference.png",
+        "projection": "xy",
+        "side": "back",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99
+      }
+    },
+    {
+      "id": "sim-sd-combined-photo-black-stop",
+      "name": "sim-sd-combined-photo-black-stop",
+      "role": "connector",
+      "color": "#151d18",
+      "sourceIds": [
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-middle-bezel-stl",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-rear-cover-stl",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl",
+        "lilygo-t-deck-pro-official-photo-2",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "basis": "Reference commoncardholder blackbackstop, two slot mechanism/layer order unresolved; not a closed fake front cavity.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.8
+      },
+      "byteOffset": 6455232,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -10.899999618530273,
+          11.922300338745117,
+          -0.2500241994857788
+        ],
+        [
+          -10.600000381469727,
+          25.522300720214844,
+          1.0499757528305054
+        ]
+      ]
+    },
+    {
+      "id": "pcb-own-photo-reference-substrate",
+      "name": "pcb-own-photo-reference-substrate",
+      "role": "pcb",
+      "color": "#424745",
+      "basis": "OwnV1.0 bareboard photograph/case envelope reference only. Approx58.4x111x.76mm, conservativecase-channel edge notches and sourcecase clearance cutouts on referenceonly; actualfaboutline unknown. Back/front1.72/2.48mm ±.6 stack estimate permits photographed internalcarrier references; sourcephotoXY ±2.5mm. Completeboardoutline, actualdrills, stack/copper/nets/components/retainers unknown, not fabdata.",
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 6456096,
+      "vertexCount": 10080,
+      "boundsMm": [
+        [
+          -29.537609100341797,
+          -55.70000076293945,
+          1.7200000286102295
+        ],
+        [
+          28.862390518188477,
+          55.29999923706055,
+          2.4800000190734863
+        ]
+      ],
+      "texture": {
+        "file": "pcb-pcm-source-reference.png",
+        "projection": "xy",
+        "side": "back",
+        "boundsMm": [
+          -33.5,
+          -60.2,
+          33.5,
+          60.2
+        ],
+        "minNormalZ": 0.99,
+        "mode": "decal"
+      }
+    },
+    {
+      "id": "gps-rf-photo-observer-carrier",
+      "name": "gps-rf-photo-observer-carrier",
+      "role": "connector",
+      "color": "#b5a264",
+      "basis": "GPS-labelled RF contact; exact J2/J3 path/switching and supplier not certified; actualownphoto XY ±2.5mm, componentheight/footprint references; -Z is observedrearface, not an insertion/mating axis. No connectiongrant.",
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "material": {
+        "opacity": 1,
+        "metalness": 0.75,
+        "roughness": 0.35
+      },
+      "byteOffset": 6698016,
+      "vertexCount": 1524,
+      "boundsMm": [
+        [
+          22.045499801635742,
+          43.84856414794922,
+          0.9700000286102295
+        ],
+        [
+          24.245500564575195,
+          46.04856491088867,
+          1.7200000286102295
+        ]
+      ]
+    },
+    {
+      "id": "gps-rf-photo-observer-reference-dielectric",
+      "name": "gps-rf-photo-observer-reference-dielectric",
+      "role": "connector",
+      "color": "#d7d8c1",
+      "basis": "Photo coaxinnerreference, contact/pin structure/supplier unknown. No familymating certificate.",
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 6734592,
+      "vertexCount": 756,
+      "boundsMm": [
+        [
+          22.545499801635742,
+          44.34856414794922,
+          1.0299999713897705
+        ],
+        [
+          23.745500564575195,
+          45.54856491088867,
+          1.5399999618530273
+        ]
+      ]
+    },
+    {
+      "id": "wifi-rf-photo-observer-carrier",
+      "name": "wifi-rf-photo-observer-carrier",
+      "role": "connector",
+      "color": "#b5a264",
+      "basis": "WiFi-labelled RF contact, J1/J8 alternative circuit footprints not counted as two installed sockets; actualownphoto XY ±2.5mm, componentheight/footprint references; -Z is observedrearface, not an insertion/mating axis. No connectiongrant.",
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "material": {
+        "opacity": 1,
+        "metalness": 0.75,
+        "roughness": 0.35
+      },
+      "byteOffset": 6752736,
+      "vertexCount": 1524,
+      "boundsMm": [
+        [
+          20.029499053955078,
+          18.995744705200195,
+          0.9700000286102295
+        ],
+        [
+          22.22949981689453,
+          21.19574546813965,
+          1.7200000286102295
+        ]
+      ]
+    },
+    {
+      "id": "wifi-rf-photo-observer-reference-dielectric",
+      "name": "wifi-rf-photo-observer-reference-dielectric",
+      "role": "connector",
+      "color": "#d7d8c1",
+      "basis": "Photo coaxinnerreference, contact/pin structure/supplier unknown. No familymating certificate.",
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 6789312,
+      "vertexCount": 756,
+      "boundsMm": [
+        [
+          20.529499053955078,
+          19.495744705200195,
+          1.0299999713897705
+        ],
+        [
+          21.72949981689453,
+          20.69574546813965,
+          1.5399999618530273
+        ]
+      ]
+    },
+    {
+      "id": "lora-rf-photo-observer-carrier",
+      "name": "lora-rf-photo-observer-carrier",
+      "role": "connector",
+      "color": "#b5a264",
+      "basis": "LoRa-labelled RF contact, J9 source path conditional and matching network not modeled; actualownphoto XY ±2.5mm, componentheight/footprint references; -Z is observedrearface, not an insertion/mating axis. No connectiongrant.",
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "material": {
+        "opacity": 1,
+        "metalness": 0.75,
+        "roughness": 0.35
+      },
+      "byteOffset": 6807456,
+      "vertexCount": 1524,
+      "boundsMm": [
+        [
+          20.155500411987305,
+          6.765542507171631,
+          0.9700000286102295
+        ],
+        [
+          22.355499267578125,
+          8.965542793273926,
+          1.7200000286102295
+        ]
+      ]
+    },
+    {
+      "id": "lora-rf-photo-observer-reference-dielectric",
+      "name": "lora-rf-photo-observer-reference-dielectric",
+      "role": "connector",
+      "color": "#d7d8c1",
+      "basis": "Photo coaxinnerreference, contact/pin structure/supplier unknown. No familymating certificate.",
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 6844032,
+      "vertexCount": 756,
+      "boundsMm": [
+        [
+          20.655500411987305,
+          7.265542507171631,
+          1.0299999713897705
+        ],
+        [
+          21.855499267578125,
+          8.465542793273926,
+          1.5399999618530273
+        ]
+      ]
+    },
+    {
+      "id": "gsm-rf-photo-observer-carrier",
+      "name": "gsm-rf-photo-observer-carrier",
+      "role": "connector",
+      "color": "#b5a264",
+      "basis": "GSM-labelled physical RF contact visible even in PCM illustration; no cellular function granted to PCM; actualownphoto XY ±2.5mm, componentheight/footprint references; -Z is observedrearface, not an insertion/mating axis. No connectiongrant.",
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "material": {
+        "opacity": 1,
+        "metalness": 0.75,
+        "roughness": 0.35
+      },
+      "byteOffset": 6862176,
+      "vertexCount": 1524,
+      "boundsMm": [
+        [
+          15.210000038146973,
+          -50.98455810546875,
+          0.9700000286102295
+        ],
+        [
+          17.40999984741211,
+          -48.78456115722656,
+          1.7200000286102295
+        ]
+      ]
+    },
+    {
+      "id": "gsm-rf-photo-observer-reference-dielectric",
+      "name": "gsm-rf-photo-observer-reference-dielectric",
+      "role": "connector",
+      "color": "#d7d8c1",
+      "basis": "Photo coaxinnerreference, contact/pin structure/supplier unknown. No familymating certificate.",
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 6898752,
+      "vertexCount": 756,
+      "boundsMm": [
+        [
+          15.710000038146973,
+          -50.48455810546875,
+          1.0299999713897705
+        ],
+        [
+          16.90999984741211,
+          -49.28456115722656,
+          1.5399999618530273
+        ]
+      ]
+    },
+    {
+      "id": "white-fpc-latch-photo-observer-carrier",
+      "name": "white-fpc-latch-photo-observer-carrier",
+      "role": "connector",
+      "color": "#c7c6b6",
+      "basis": "P3 is sixelectricalsignals in fixedV1 schematic; photographed adjacentwhiteZIF presumedtouch family by size/relative placement, numberedcontacts not mapped; actualownphoto XY ±2.5mm, componentheight/footprint references; -Z is observedrearface, not an insertion/mating axis. No connectiongrant.",
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 6916896,
+      "vertexCount": 84,
+      "boundsMm": [
+        [
+          -7.769999980926514,
+          -5.133399963378906,
+          0.7200000286102295
+        ],
+        [
+          -4.96999979019165,
+          0.066600002348423,
+          1.7200000286102295
+        ]
+      ]
+    },
+    {
+      "id": "black-fpc-latch-photo-observer-carrier",
+      "name": "black-fpc-latch-photo-observer-carrier",
+      "role": "connector",
+      "color": "#262c28",
+      "basis": "J7 source25pin pitch.3mm plus2mountpad numbers26/27, not27signals; photo blackverticalZIF presumedEPD by ownsource footprint; exactside insertion direction unresolved; actualownphoto XY ±2.5mm, componentheight/footprint references; -Z is observedrearface, not an insertion/mating axis. No connectiongrant.",
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 6918912,
+      "vertexCount": 84,
+      "boundsMm": [
+        [
+          -11.020000457763672,
+          -16.11671257019043,
+          0.7200000286102295
+        ],
+        [
+          -8.020000457763672,
+          -7.916712284088135,
+          1.7200000286102295
+        ]
+      ]
+    },
+    {
+      "id": "lower-two-wire-plug-photo-observer-carrier",
+      "name": "lower-two-wire-plug-photo-observer-carrier",
+      "role": "connector",
+      "color": "#c7c6b6",
+      "basis": "Sourcephoto twooccupied black/red wires retained as occupancyidentity only; battery-versus-motor assignment not independentlyclosed, P1/J4 not guessed; actualownphoto XY ±2.5mm, componentheight/footprint references; -Z is observedrearface, not an insertion/mating axis. No connectiongrant.",
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 6920928,
+      "vertexCount": 84,
+      "boundsMm": [
+        [
+          12.734999656677246,
+          -39.764068603515625,
+          0.7200000286102295
+        ],
+        [
+          16.735000610351562,
+          -36.264068603515625,
+          1.7200000286102295
+        ]
+      ]
+    },
+    {
+      "id": "lower-two-wire-plug-photo-observer-occupied-reference-plug",
+      "name": "lower-two-wire-plug-photo-observer-occupied-reference-plug",
+      "role": "connector",
+      "color": "#d3d0c2",
+      "basis": "Actualownphoto occupiedblack/redtwo-wire plug identity. Plug/envelope estimate, endpointfunction andunseenroute not assigned. No connectiongrant.",
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 6922944,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          13.28499984741211,
+          -39.21406936645508,
+          0.2199999988079071
+        ],
+        [
+          16.184999465942383,
+          -36.81406784057617,
+          1.4199999570846558
+        ]
+      ]
+    },
+    {
+      "id": "lower-two-wire-plug-photo-observer-black-reference-wire-end",
+      "name": "lower-two-wire-plug-photo-observer-black-reference-wire-end",
+      "role": "connector",
+      "color": "#211e1b",
+      "basis": "Only short observedtwo-wire colour/occupation reference, no hiddenendpoint, routing or battery/motor assignment invented.",
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 6923808,
+      "vertexCount": 756,
+      "boundsMm": [
+        [
+          13.984999656677246,
+          -38.16407012939453,
+          -0.9800000190734863
+        ],
+        [
+          14.28499984741211,
+          -37.86406707763672,
+          0.2199999988079071
+        ]
+      ]
+    },
+    {
+      "id": "lower-two-wire-plug-photo-observer-red-reference-wire-end",
+      "name": "lower-two-wire-plug-photo-observer-red-reference-wire-end",
+      "role": "connector",
+      "color": "#b72c23",
+      "basis": "Only short observedtwo-wire colour/occupation reference, no hiddenendpoint, routing or battery/motor assignment invented.",
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 6941952,
+      "vertexCount": 756,
+      "boundsMm": [
+        [
+          15.1850004196167,
+          -38.16407012939453,
+          -0.9800000190734863
+        ],
+        [
+          15.484999656677246,
+          -37.86406707763672,
+          0.2199999988079071
+        ]
+      ]
+    },
+    {
+      "id": "lower-right-white-housing-photo-observer-carrier",
+      "name": "lower-right-white-housing-photo-observer-carrier",
+      "role": "connector",
+      "color": "#c7c6b6",
+      "basis": "Sourcephoto emptywhitehousing at lower right. P6 UART4signal+2mount vs P5 speaker2signal+2mount are schematic possibilities; exactrole andvisiblecontactcount unresolved, no guess.; actualownphoto XY ±2.5mm, componentheight/footprint references; -Z is observedrearface, not an insertion/mating axis. No connectiongrant.",
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "byteOffset": 6960096,
+      "vertexCount": 84,
+      "boundsMm": [
+        [
+          -27.184999465942383,
+          -45.91923141479492,
+          0.7200000286102295
+        ],
+        [
+          -23.985000610351562,
+          -39.91923141479492,
+          1.7200000286102295
+        ]
+      ]
+    },
+    {
+      "id": "six-service-pad-photo-observer-carrier",
+      "name": "six-service-pad-photo-observer-carrier",
+      "role": "connector",
+      "color": "#c4a95d",
+      "basis": "Sixvisiblegoldpads. Labels too small for independent reliable GPIO/net/number-order extraction; no numbered mapping or drill inferred.; actualownphoto XY ±2.5mm, componentheight/footprint references; -Z is observedrearface, not an insertion/mating axis. No connectiongrant.",
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "material": {
+        "opacity": 1,
+        "metalness": 0.75,
+        "roughness": 0.35
+      },
+      "byteOffset": 6962112,
+      "vertexCount": 4536,
+      "boundsMm": [
+        [
+          27.03700065612793,
+          -15.509809494018555,
+          1.7000000476837158
+        ],
+        [
+          28.136999130249023,
+          -5.417013168334961,
+          1.7200000286102295
+        ]
+      ]
+    }
+  ],
+  "artifacts": {
+    "front-keyboard-markings.png": "f8b29df5adfe71aa1b5502eaf31be731e98d94ac3d14da78ee233dc9117f6a90",
+    "geometry.bin.gz": "142493509effe2c10c731d4691c51b824a8be907ac94566bb5dfef37e7ee8838",
+    "pcb-pcm-source-reference.png": "17654649a16bb1e7ad13f4c59303ae134c4b752606f1a6f14424b3bd7f9a5b3c",
+    "rear-enclosed-source-appearance.png": "5d1f4876302ace079bf530a8c385f68fa846fa5ec5589c358ffb8078ad6c3e34",
+    "reference-0.jpg": "7a442c484119a0809a79ada919c7b9a59d28c9ed01f04812032b73a3574d23bc",
+    "reference-1.jpg": "ceb478d711713d342eb99ab07ff18300a0b73b36fbe3d6f2c108a2044b63b108",
+    "reference-2.jpg": "77e79a794dd80478ae349a7af1eb1e1b0e956a7e9e35033a6295a54694686313"
+  },
+  "binaryCompression": "gzip",
+  "connectorAnchors": [
+    {
+      "id": "usb-c-mouth",
+      "type": "USB-C",
+      "parentPart": "usb-c-photo-hollow-sleeve",
+      "positionMm": [
+        -32.2,
+        39.978,
+        -0.165
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "sourceIds": [
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-middle-bezel-stl",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-rear-cover-stl",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl",
+        "lilygo-t-deck-pro-official-photo-2",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "allowConnections": false,
+      "basis": "source-window-and-photo-reference",
+      "notes": "Baked carrier local-to-assembly I; localmm observationmouth -X from unchangednativecase and sameSKU photo. Pin1/mating/vendor unknown, readonly."
+    },
+    {
+      "id": "sim-sd-combined-mouth",
+      "type": "SIM-microSD-combined-card-mouth",
+      "parentPart": "sim-sd-combined-photo-hollow-shell",
+      "positionMm": [
+        -28.2,
+        18.7223,
+        0.3573
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "sourceIds": [
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-middle-bezel-stl",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-rear-cover-stl",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl",
+        "lilygo-t-deck-pro-official-photo-2",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "allowConnections": false,
+      "basis": "source-window-and-photo-reference",
+      "notes": "Baked carrier geometry local-to-assembly I; position/normal/tangent are exactsame canonical mm in carrierlocalframe. Source observationface only, not certified insertion/mating axis. Individual cardlayer identity unresolved."
+    },
+    {
+      "id": "epaper-module-rear-carrier",
+      "type": "internal-GDEQ031T10-module-back-carrier",
+      "parentPart": "epaper-reference-body",
+      "positionMm": [
+        -0.02,
+        18.87,
+        3.373975961446762
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "deckpro-stage31-fixed-panel-specification-pdf",
+        "lilygo-t-deck-pro-official-photo-0"
+      ],
+      "allowConnections": false,
+      "basis": "source-family-reference-and-photo-placement",
+      "notes": "Actualreferencebody rear observation surface only; no FPC mouth/25pin layer pose or mating axis invented. Baked carrier I transform, local mm =assembly mm; closed housing can obstruct, expanded body moves as one carrier."
+    },
+    {
+      "id": "gps-rf-photo-observer",
+      "type": "RF-coaxial-photo-observer",
+      "parentPart": "gps-rf-photo-observer-carrier",
+      "positionMm": [
+        24.00549999999999,
+        44.948563692307694,
+        0.97
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "allowConnections": false,
+      "basis": "sameSKU-photo-estimate-observation-surface",
+      "notes": "GPS-labelled RF contact; exact J2/J3 path/switching and supplier not certified; actualownphoto XY ±2.5mm, componentheight/footprint references; -Z is observedrearface, not an insertion/mating axis. No connectiongrant. Baked localgeometry has I local-to-assembly transform. Surfacepoints are carrierlocal absolute millimetres; no mechanicalpin order inferred.",
+      "mouthViewSamplesMm": [
+        [
+          24.00549999999999,
+          44.948563692307694,
+          0.97
+        ],
+        [
+          23.75361183182042,
+          45.556675524128124,
+          0.97
+        ],
+        [
+          23.14549999999999,
+          45.80856369230769,
+          0.97
+        ],
+        [
+          22.53738816817956,
+          45.556675524128124,
+          0.97
+        ],
+        [
+          22.285499999999992,
+          44.948563692307694,
+          0.97
+        ],
+        [
+          22.53738816817956,
+          44.34045186048726,
+          0.97
+        ],
+        [
+          23.14549999999999,
+          44.088563692307694,
+          0.97
+        ],
+        [
+          23.75361183182042,
+          44.34045186048726,
+          0.97
+        ]
+      ]
+    },
+    {
+      "id": "wifi-rf-photo-observer",
+      "type": "RF-coaxial-photo-observer",
+      "parentPart": "wifi-rf-photo-observer-carrier",
+      "positionMm": [
+        21.9895,
+        20.095745230769225,
+        0.97
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "allowConnections": false,
+      "basis": "sameSKU-photo-estimate-observation-surface",
+      "notes": "WiFi-labelled RF contact, J1/J8 alternative circuit footprints not counted as two installed sockets; actualownphoto XY ±2.5mm, componentheight/footprint references; -Z is observedrearface, not an insertion/mating axis. No connectiongrant. Baked localgeometry has I local-to-assembly transform. Surfacepoints are carrierlocal absolute millimetres; no mechanicalpin order inferred.",
+      "mouthViewSamplesMm": [
+        [
+          21.9895,
+          20.095745230769225,
+          0.97
+        ],
+        [
+          21.73761183182043,
+          20.703857062589655,
+          0.97
+        ],
+        [
+          21.1295,
+          20.955745230769224,
+          0.97
+        ],
+        [
+          20.52138816817957,
+          20.703857062589655,
+          0.97
+        ],
+        [
+          20.2695,
+          20.095745230769225,
+          0.97
+        ],
+        [
+          20.52138816817957,
+          19.487633398948795,
+          0.97
+        ],
+        [
+          21.1295,
+          19.235745230769226,
+          0.97
+        ],
+        [
+          21.73761183182043,
+          19.487633398948795,
+          0.97
+        ]
+      ]
+    },
+    {
+      "id": "lora-rf-photo-observer",
+      "type": "RF-coaxial-photo-observer",
+      "parentPart": "lora-rf-photo-observer-carrier",
+      "positionMm": [
+        22.11549999999999,
+        7.86554246153846,
+        0.97
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "allowConnections": false,
+      "basis": "sameSKU-photo-estimate-observation-surface",
+      "notes": "LoRa-labelled RF contact, J9 source path conditional and matching network not modeled; actualownphoto XY ±2.5mm, componentheight/footprint references; -Z is observedrearface, not an insertion/mating axis. No connectiongrant. Baked localgeometry has I local-to-assembly transform. Surfacepoints are carrierlocal absolute millimetres; no mechanicalpin order inferred.",
+      "mouthViewSamplesMm": [
+        [
+          22.11549999999999,
+          7.86554246153846,
+          0.97
+        ],
+        [
+          21.86361183182042,
+          8.47365429335889,
+          0.97
+        ],
+        [
+          21.25549999999999,
+          8.72554246153846,
+          0.97
+        ],
+        [
+          20.64738816817956,
+          8.47365429335889,
+          0.97
+        ],
+        [
+          20.39549999999999,
+          7.86554246153846,
+          0.97
+        ],
+        [
+          20.64738816817956,
+          7.25743062971803,
+          0.97
+        ],
+        [
+          21.25549999999999,
+          7.00554246153846,
+          0.97
+        ],
+        [
+          21.86361183182042,
+          7.257430629718029,
+          0.97
+        ]
+      ]
+    },
+    {
+      "id": "gsm-rf-photo-observer",
+      "type": "RF-coaxial-photo-observer",
+      "parentPart": "gsm-rf-photo-observer-carrier",
+      "positionMm": [
+        17.169999999999995,
+        -49.88455938461539,
+        0.97
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "allowConnections": false,
+      "basis": "sameSKU-photo-estimate-observation-surface",
+      "notes": "GSM-labelled physical RF contact visible even in PCM illustration; no cellular function granted to PCM; actualownphoto XY ±2.5mm, componentheight/footprint references; -Z is observedrearface, not an insertion/mating axis. No connectiongrant. Baked localgeometry has I local-to-assembly transform. Surfacepoints are carrierlocal absolute millimetres; no mechanicalpin order inferred.",
+      "mouthViewSamplesMm": [
+        [
+          17.169999999999995,
+          -49.88455938461539,
+          0.97
+        ],
+        [
+          16.918111831820426,
+          -49.27644755279496,
+          0.97
+        ],
+        [
+          16.309999999999995,
+          -49.024559384615394,
+          0.97
+        ],
+        [
+          15.701888168179565,
+          -49.27644755279496,
+          0.97
+        ],
+        [
+          15.449999999999996,
+          -49.88455938461539,
+          0.97
+        ],
+        [
+          15.701888168179565,
+          -50.492671216435824,
+          0.97
+        ],
+        [
+          16.309999999999995,
+          -50.74455938461539,
+          0.97
+        ],
+        [
+          16.918111831820426,
+          -50.492671216435824,
+          0.97
+        ]
+      ]
+    },
+    {
+      "id": "white-fpc-latch-photo-observer",
+      "type": "internal-FPC-photo-latch-observer",
+      "parentPart": "white-fpc-latch-photo-observer-carrier",
+      "positionMm": [
+        -7.570000000000001,
+        -2.5334000000000003,
+        0.72
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "allowConnections": false,
+      "basis": "sameSKU-photo-estimate-observation-surface",
+      "notes": "P3 is sixelectricalsignals in fixedV1 schematic; photographed adjacentwhiteZIF presumedtouch family by size/relative placement, numberedcontacts not mapped; actualownphoto XY ±2.5mm, componentheight/footprint references; -Z is observedrearface, not an insertion/mating axis. No connectiongrant. Baked localgeometry has I local-to-assembly transform. Surfacepoints are carrierlocal absolute millimetres; no mechanicalpin order inferred.",
+      "mouthViewSamplesMm": [
+        [
+          -7.570000000000001,
+          -2.5334000000000003,
+          0.72
+        ],
+        [
+          -5.170000000000001,
+          -2.5334000000000003,
+          0.72
+        ],
+        [
+          -6.370000000000001,
+          -4.9334,
+          0.72
+        ],
+        [
+          -6.370000000000001,
+          -0.13340000000000024,
+          0.72
+        ]
+      ]
+    },
+    {
+      "id": "black-fpc-latch-photo-observer",
+      "type": "internal-FPC-photo-latch-observer",
+      "parentPart": "black-fpc-latch-photo-observer-carrier",
+      "positionMm": [
+        -10.820000000000004,
+        -12.016712307692316,
+        0.72
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "allowConnections": false,
+      "basis": "sameSKU-photo-estimate-observation-surface",
+      "notes": "J7 source25pin pitch.3mm plus2mountpad numbers26/27, not27signals; photo blackverticalZIF presumedEPD by ownsource footprint; exactside insertion direction unresolved; actualownphoto XY ±2.5mm, componentheight/footprint references; -Z is observedrearface, not an insertion/mating axis. No connectiongrant. Baked localgeometry has I local-to-assembly transform. Surfacepoints are carrierlocal absolute millimetres; no mechanicalpin order inferred.",
+      "mouthViewSamplesMm": [
+        [
+          -10.820000000000004,
+          -12.016712307692316,
+          0.72
+        ],
+        [
+          -8.220000000000002,
+          -12.016712307692316,
+          0.72
+        ],
+        [
+          -9.520000000000003,
+          -15.916712307692318,
+          0.72
+        ],
+        [
+          -9.520000000000003,
+          -8.116712307692316,
+          0.72
+        ]
+      ]
+    },
+    {
+      "id": "lower-two-wire-plug-photo-observer",
+      "type": "internal-two-wire-plug-photo-observer",
+      "parentPart": "lower-two-wire-plug-photo-observer-carrier",
+      "positionMm": [
+        12.934999999999999,
+        -38.014068461538464,
+        0.72
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "allowConnections": false,
+      "basis": "sameSKU-photo-estimate-observation-surface",
+      "notes": "Sourcephoto twooccupied black/red wires retained as occupancyidentity only; battery-versus-motor assignment not independentlyclosed, P1/J4 not guessed; actualownphoto XY ±2.5mm, componentheight/footprint references; -Z is observedrearface, not an insertion/mating axis. No connectiongrant. Baked localgeometry has I local-to-assembly transform. Surfacepoints are carrierlocal absolute millimetres; no mechanicalpin order inferred.",
+      "mouthViewSamplesMm": [
+        [
+          12.934999999999999,
+          -38.014068461538464,
+          0.72
+        ],
+        [
+          16.535,
+          -38.014068461538464,
+          0.72
+        ],
+        [
+          14.735,
+          -39.56406846153846,
+          0.72
+        ],
+        [
+          14.735,
+          -36.46406846153847,
+          0.72
+        ]
+      ]
+    },
+    {
+      "id": "lower-right-white-housing-photo-observer",
+      "type": "internal-white-housing-photo-observer",
+      "parentPart": "lower-right-white-housing-photo-observer-carrier",
+      "positionMm": [
+        -26.985000000000003,
+        -42.919230000000006,
+        0.72
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "allowConnections": false,
+      "basis": "sameSKU-photo-estimate-observation-surface",
+      "notes": "Sourcephoto emptywhitehousing at lower right. P6 UART4signal+2mount vs P5 speaker2signal+2mount are schematic possibilities; exactrole andvisiblecontactcount unresolved, no guess.; actualownphoto XY ±2.5mm, componentheight/footprint references; -Z is observedrearface, not an insertion/mating axis. No connectiongrant. Baked localgeometry has I local-to-assembly transform. Surfacepoints are carrierlocal absolute millimetres; no mechanicalpin order inferred.",
+      "mouthViewSamplesMm": [
+        [
+          -26.985000000000003,
+          -42.919230000000006,
+          0.72
+        ],
+        [
+          -24.185,
+          -42.919230000000006,
+          0.72
+        ],
+        [
+          -25.585,
+          -45.71923,
+          0.72
+        ],
+        [
+          -25.585,
+          -40.11923000000001,
+          0.72
+        ]
+      ]
+    },
+    {
+      "id": "six-service-pad-photo-observer",
+      "type": "internal-photo-service-pad-group",
+      "parentPart": "six-service-pad-photo-observer-carrier",
+      "positionMm": [
+        27.587000000000003,
+        -9.564131538461545,
+        1.7
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "deckpro-stage31-module-option-illustration-png"
+      ],
+      "allowConnections": false,
+      "basis": "sameSKU-photo-estimate-observation-surface",
+      "notes": "Sixvisiblegoldpads. Labels too small for independent reliable GPIO/net/number-order extraction; no numbered mapping or drill inferred.; actualownphoto XY ±2.5mm, componentheight/footprint references; -Z is observedrearface, not an insertion/mating axis. No connectiongrant. Baked localgeometry has I local-to-assembly transform. Surfacepoints are carrierlocal absolute millimetres; no mechanicalpin order inferred.",
+      "mouthViewSamplesMm": [
+        [
+          27.587000000000003,
+          -5.967013076923081,
+          1.7
+        ],
+        [
+          27.587000000000003,
+          -7.7655723076923096,
+          1.7
+        ],
+        [
+          27.587000000000003,
+          -9.564131538461545,
+          1.7
+        ],
+        [
+          27.587000000000003,
+          -11.362690769230774,
+          1.7
+        ],
+        [
+          27.587000000000003,
+          -13.161250000000003,
+          1.7
+        ],
+        [
+          27.587000000000003,
+          -14.959809230769238,
+          1.7
+        ]
+      ]
+    }
+  ]
+}

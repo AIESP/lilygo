@@ -1,0 +1,1491 @@
+{
+  "schemaVersion": "1",
+  "id": "lilygo-t-twr-plus",
+  "kind": "product",
+  "catalogId": "lilygo-t-twr-plus",
+  "title": "LILYGO T-TWR Plus",
+  "summary": "依据官方 README 对 t-twr-plus 与 Rev2.0 的明确对应，接入 SH1106 OLED、BOOT、PTT、编码器和 SPI TF。只实现 DC1/ALDO2 供电子集；不同 SA868 固件、射频、GNSS、WS2812、音频和 PMU 电源键未模拟。",
+  "summarySourceIds": [
+    "spark-product-catalog"
+  ],
+  "updatedAt": "2026-12-03T03:47:31.855816Z",
+  "hardwareRevision": "T-TWR Rev2.0 as explicitly linked to t-twr-plus in official README; SH1106 0x3c target",
+  "identity": {
+    "manufacturer": "LILYGO",
+    "sku": "T-TWR Plus",
+    "family": {
+      "id": "t-twr-series",
+      "name": "T-TWR 系列"
+    },
+    "providers": {
+      "lilygo-spark": {
+        "productId": "t-twr-plus",
+        "groupId": "t-twr-series",
+        "mappingScope": "product",
+        "catalogRevision": "0fd728e800d9ebaa5a15515b49aa6244f3453340"
+      }
+    },
+    "catalogImport": "lilygo-spark-2026-10-28"
+  },
+  "facts": [
+    {
+      "id": "spark-mcu-label",
+      "label": "Spark 目录所列 MCU",
+      "value": "ESP32-S3-WROOM-1-N16R8",
+      "basis": "official",
+      "sourceIds": [
+        "spark-product-catalog"
+      ],
+      "notes": "仅保留目录原文；不由模块名推导容量、架构或引脚。"
+    },
+    {
+      "id": "spark-product-identity",
+      "label": "Spark 商品与系列标识",
+      "value": {
+        "productId": "t-twr-plus",
+        "groupId": "t-twr-series",
+        "mappingScope": "product",
+        "catalogRevision": "0fd728e800d9ebaa5a15515b49aa6244f3453340"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "spark-product-catalog"
+      ],
+      "notes": "商品标识不是硬件兼容性证明。"
+    },
+    {
+      "id": "adaptation-chronology",
+      "label": "排序日期及依据",
+      "value": {
+        "date": "2023-06-16",
+        "basis": "storefront-publication",
+        "sourceUrl": "https://lilygo.cc/products/t-twr-plus",
+        "sourceId": "official-store-shopify-1",
+        "confidence": "low",
+        "hardwareRevision": "unknown; Spark product listing",
+        "notes": "Official Shopify published_at is a provisional listing-order proxy, not a confirmed hardware release. It can reflect republishing and software-preloaded editions; created_at is retained separately."
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-store-shopify-1"
+      ],
+      "notes": "官方硬件版次日期优先；上架时间只是代用排序依据，不宣称零售首发日期。"
+    },
+    {
+      "id": "adapter-hardware",
+      "label": "本次适配核对的硬件",
+      "value": {
+        "display": {
+          "width": 128,
+          "height": 64,
+          "controller": "SH1106",
+          "type": "OLED",
+          "interface": "i2c",
+          "pixelFormat": "RGB565",
+          "controllerRamFormat": "1bpp eight pages; eight vertical pixels per RAM byte",
+          "controllerRamWidth": 132,
+          "physicalColumnOffset": 2,
+          "physicalTouch": false,
+          "touchImplemented": false
+        },
+        "flashMb": 16,
+        "simulatedFlashMb": 16,
+        "flashMbBasis": "verified-profile",
+        "physicalPsramMb": 8,
+        "controls": [
+          {
+            "id": "boot",
+            "name": "BOOT",
+            "type": "button",
+            "pin": 0,
+            "activeLow": true
+          },
+          {
+            "id": "ptt",
+            "name": "PTT",
+            "type": "button",
+            "pin": 3,
+            "activeLow": true
+          },
+          {
+            "id": "encoder-press",
+            "name": "Encoder press",
+            "type": "button",
+            "pin": 21,
+            "activeLow": true
+          },
+          {
+            "id": "encoder",
+            "name": "Rotary encoder",
+            "type": "encoder",
+            "pins": {
+              "a": 47,
+              "b": 46
+            },
+            "detents": 24,
+            "detentsBasis": "simulation",
+            "physicalDetents": null,
+            "notes": "Debug stepping count only; physical encoder detents were not measured."
+          }
+        ],
+        "pins": {
+          "boot": 0,
+          "display": {
+            "sda": 8,
+            "scl": 9,
+            "address": 60,
+            "reset": null
+          },
+          "encoder": {
+            "a": 47,
+            "b": 46
+          },
+          "pmu": {
+            "controller": "AXP2101 driver contract",
+            "address": 52,
+            "sda": 8,
+            "scl": 9,
+            "displaySupply": "DC1",
+            "sdSupply": "ALDO2",
+            "implemented": "rail-register subset only",
+            "sourceIds": [
+              "s3add-twr-class",
+              "s3add-twr-plus-h",
+              "lora-axp-registers",
+              "lora-axp-driver"
+            ]
+          }
+        }
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-store-shopify-1",
+        "s3add-twr-readme",
+        "s3add-twr-pins",
+        "s3add-twr-class",
+        "s3add-twr-plus-h",
+        "s3add-twr-display",
+        "sh1106-datasheet",
+        "lora-axp-registers",
+        "lora-axp-driver"
+      ],
+      "notes": "物理硬件与已实现模拟能力分开记录；出厂固件运行不由引脚或协议单测推导。"
+    },
+    {
+      "id": "adapter-source-conflicts",
+      "label": "版本冲突与容量依据",
+      "value": {
+        "sourceConflicts": [
+          {
+            "field": "pmu name",
+            "values": [
+              "Storefront prose says AXP2102",
+              "Pinned TWRClass explicitly inherits XPowersAXP2101"
+            ],
+            "resolution": "Expose only the sourced XPowersAXP2101 digital rail register contract; do not claim verification of analog silicon identity or charger behavior.",
+            "sourceIds": [
+              "official-store-shopify-1",
+              "s3add-twr-plus-h"
+            ]
+          }
+        ],
+        "memoryEvidence": null
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-store-shopify-1",
+        "s3add-twr-readme",
+        "s3add-twr-pins",
+        "s3add-twr-class",
+        "s3add-twr-plus-h",
+        "s3add-twr-display",
+        "sh1106-datasheet",
+        "lora-axp-registers",
+        "lora-axp-driver"
+      ],
+      "notes": "保留官方资料之间的冲突；所选调试配置不自动适用于其他硬件版次。"
+    },
+    {
+      "id": "factory-firmware",
+      "label": "所列版次的官方出厂固件",
+      "value": {
+        "firmwareId": "lilygo-t-twr-plus-official-factory",
+        "version": "Rev2.x"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-factory-bin"
+      ],
+      "notes": "厂家说明将常规 BIN 列为出厂固件。固件表明确 Rev2.0 可用 twr_Rev2.x.bin，启动后可在菜单选择 UHF 或 VHF。"
+    },
+    {
+      "id": "derived-model-stage33-binding",
+      "label": "TWR33 当前源几何与参考装配绑定",
+      "value": {
+        "modelSha256": "f3d0bbd25480f064979f46f271fd6c359799f08f55030f3bbbac2aeeebf35362",
+        "storedGeometrySha256": "31edc69d5f975b6de573e4f5586f0ed6306707582e571bd15701a9b51c467e51",
+        "modelPlanSha256": "76ad95fcc829668cc24ae867a96c98c272594b24a52e789b788c716c1c1f9afe",
+        "assetTarSha256": "776677d47f0278e6ca226a56ab5a765b8390287e700eaa21c8ca09d09d0a6047",
+        "assetPlanSha256": "bfb8ab5b63859acebc511b3274a47b2f5c5158799aa4e6c0da6472955c9fedd4",
+        "sourceToolsCommit": "06512e88770278d303ce4939c81dbbfc515d7196",
+        "metadataParts": 333,
+        "readonlyObservers": 14,
+        "sourceBRepComponents": 2303,
+        "photoSelectedPlacedSourceComponents": 2283,
+        "sourceRF2UnplacedComponents": 20,
+        "sourceBRepModified": false,
+        "runtimeLinearDeflectionMm": 0.05,
+        "runtimeAngularDeflectionRadians": 0.35,
+        "finerAngularDeflectionRadians": 0.2,
+        "newMeshNotFinerByteExact": true,
+        "removedExactZeroFloat32AreaTriangles": 591,
+        "removedAreaSumMm2": 0,
+        "nonzeroAreaTrianglesKeptAndNormalsRecomputed": true,
+        "targetOnly": "lilygo-t-twr-plus"
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "twr-stage33-pcb-3d-package",
+        "twr-stage33-official-display-shell",
+        "twr-stage33-official-reference-0",
+        "twr-stage33-official-reference-1",
+        "twr-stage33-prefetch-wiki-image-4",
+        "twr-stage33-rev2-0-schematic"
+      ],
+      "method": "从固定7z安全提取PCB.step，实体/开放壳/独立面全盘点，依真实孔轴/底脚装配原显示壳。两张空座实拍支持P6五件一体180度姿态修正，原形/Z/比例保留；同refdes/同材质合批和新BRep重三角化遵守512part/64MiB，不松loader。",
+      "uncertainty": "仅本次Rev2.0照片选定构型的可见/参考装配与只读观察。当前生产批次、完整内部BOM/层叠/路线/隐藏端点/支撑、模组精确AA/光学、针1/插合/公差/电池极性未知；不授予连接、固件或127全品牌完成。",
+      "notes": "原17sources/6facts及rawassets/unknowns/modelReview/factory/runtime/版本等所有旧字段逐字保留。RF2人口未证保留20源件未放置，不称默认DNP；SA818库形不等于电气SA868生产BOM。初次把底部ESP32误认radio的判断已明确纠正，未搬U1/U5。"
+    },
+    {
+      "id": "derived-ports-stage33-observers",
+      "label": "14处来源表面与普通界面只读闭包",
+      "value": {
+        "modelSha256": "f3d0bbd25480f064979f46f271fd6c359799f08f55030f3bbbac2aeeebf35362",
+        "anchors": [
+          {
+            "id": "usb-c-native-mouth",
+            "type": "USB-C",
+            "parentPart": "native-pcb-1722",
+            "positionMm": [
+              -19.025938233781996,
+              -6.837730633216552,
+              1.682233
+            ],
+            "normal": [
+              -1,
+              0,
+              0
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "tf-native-card-entry",
+            "type": "microSD",
+            "parentPart": "native-pcb-1797",
+            "positionMm": [
+              9.265440766218003,
+              -21.41393063321655,
+              2.2
+            ],
+            "normal": [
+              -1,
+              0,
+              0
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "rf1-radio-sma-native-mouth",
+            "type": "SMA",
+            "parentPart": "native-pcb-1706",
+            "positionMm": [
+              8.073845766218003,
+              67.57186936678345,
+              0.45001
+            ],
+            "normal": [
+              0,
+              1,
+              0
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "cn1-host-uart-native-mouth",
+            "type": "JST-SH-4P",
+            "parentPart": "native-pcb-0337",
+            "positionMm": [
+              -14.874180633781997,
+              3.3416708667834527,
+              -4.9237222
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "cn4-radio-tools-native-mouth",
+            "type": "JST-SH-4P",
+            "parentPart": "native-pcb-0018",
+            "positionMm": [
+              -14.903155733781997,
+              10.655475566783451,
+              -4.9237222
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "cn3-external-mic-native-mouth",
+            "type": "JST-SH-2P",
+            "parentPart": "native-pcb-0129",
+            "positionMm": [
+              14.832149366218005,
+              10.151069866783445,
+              -4.9237222
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "cn2-speaker-native-mouth",
+            "type": "speaker-2P",
+            "parentPart": "native-pcb-1305",
+            "positionMm": [
+              -12.524158633781997,
+              47.905079366783454,
+              -5.533722
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "p4-gnss-native-ufl",
+            "type": "U.FL",
+            "parentPart": "native-pcb-1721",
+            "positionMm": [
+              -8.001194133781997,
+              56.682285166783444,
+              -1.8737221
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "microphone-source-acoustic-face",
+            "type": "onboard-microphone",
+            "parentPart": "native-pcb-1302",
+            "positionMm": [
+              15.314250766218002,
+              16.773376366783452,
+              1.499999
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "oled-native-fpc-service",
+            "type": "internal-OLED-FPC",
+            "parentPart": "native-pcb-0873",
+            "positionMm": [
+              0.22664576621800236,
+              6.0521693667834455,
+              2.01
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "battery-upper-metal-carrier",
+            "type": "battery-terminal-carrier",
+            "parentPart": "native-pcb-0110",
+            "positionMm": [
+              -0.0018532914327558103,
+              32.48154320376918,
+              -4.0
+            ],
+            "normal": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "battery-lower-metal-carrier",
+            "type": "battery-terminal-carrier",
+            "parentPart": "native-pcb-0107",
+            "positionMm": [
+              -0.0018599914327559475,
+              -44.023256796230825,
+              -3.0
+            ],
+            "normal": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "gpio-native-15-low-x",
+            "type": "2.54mm-through-holes-15",
+            "parentPart": "gpio-photo-copper-front-low-x",
+            "positionMm": [
+              -16.384754233781997,
+              -32.47273063321655,
+              0.0
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "gpio-native-15-high-x",
+            "type": "2.54mm-through-holes-15",
+            "parentPart": "gpio-photo-copper-front-high-x",
+            "positionMm": [
+              16.381245766218,
+              -32.47273063321655,
+              0.0
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "allowConnections": false
+          }
+        ],
+        "finiteFrames": 168,
+        "strictCarrierMappings": 56,
+        "falseClear": 0,
+        "physicalRegistryPromotions": 0,
+        "ordinaryExternalReadonlySelections": 13,
+        "newReadonlyHostRows": 11,
+        "internalOledExternal": false,
+        "catalogSourceAppends": 5,
+        "catalogSchemaNewErrors": 0,
+        "carrierLocalToAssembly": "I, absolute mm",
+        "blockedStates": [
+          {
+            "id": "cn2-speaker-native-mouth",
+            "progress": 0,
+            "blockedFrames": 6
+          },
+          {
+            "id": "battery-lower-metal-carrier",
+            "progress": 0,
+            "blockedFrames": 6
+          },
+          {
+            "id": "battery-lower-metal-carrier",
+            "progress": 1,
+            "blockedFrames": 6
+          }
+        ]
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "twr-stage33-pcb-3d-package",
+        "twr-stage33-prefetch-wiki-image-4",
+        "twr-stage33-rev2-0-schematic",
+        "twr-stage33-official-utilities-h",
+        "twr-stage33-official-class-cpp"
+      ],
+      "method": "J2原生USB口套/舌片与J1真实卡口分别取独立平面，TF入口-X而+X是焊接尾脚。CN1主机UART、CN4射频TOOLS、CN3外置mic、CN2speaker、P4GNSSfeed/板载mic声孔、两15孔/两金属端子/内部FPC分开记录。所有normal仅物理视面；不因genericQwiic文案给UART口附I2C。",
+      "uncertainty": "仅本次Rev2.0照片选定构型的可见/参考装配与只读观察。当前生产批次、完整内部BOM/层叠/路线/隐藏端点/支撑、模组精确AA/光学、针1/插合/公差/电池极性未知；不授予连接、固件或127全品牌完成。",
+      "notes": "原TF引脚和已实现SPI传输/原4逻辑controls保持。11host只读叶不改物理normal，9旧fallback out取消匹配、2battery原已unknown保持；内部OLED不加外部host。CN2被照片占用plug真实遮挡，展开线束可见；lowerBAT闭/展开仍被原板/壳挡，未改normal/camera或藏源件以求clear。"
+    },
+    {
+      "id": "derived-display-mechanics-stage33",
+      "label": "原壳实际承载、孔口与缺件参考验证",
+      "value": {
+        "modelSha256": "f3d0bbd25480f064979f46f271fd6c359799f08f55030f3bbbac2aeeebf35362",
+        "geometrySha256": "31edc69d5f975b6de573e4f5586f0ed6306707582e571bd15701a9b51c467e51",
+        "sourceShellToPcbTranslationMm": [
+          18.55391607396,
+          0.075,
+          4.365
+        ],
+        "nativeFloorZMm": 9.15,
+        "nativeLipZMm": 10.75,
+        "referenceGlassFrontZMm": 10.7,
+        "glassLipRecessMm": 0.05,
+        "referenceModuleSizeMm": [
+          35,
+          22
+        ],
+        "aaSizeMm": [
+          29.533985846817217,
+          14.766992923408608
+        ],
+        "pixelZMm": 10.499,
+        "aaPoints": 25,
+        "maskEdgePoints": 8,
+        "nativeFloorBearingPoints": 4,
+        "physicalControlRayHits": 3,
+        "nativeCavityRays": 20,
+        "thirtyNativeBoresSamples": 150,
+        "acousticOpeningRays": 5,
+        "caseVsNativeCandidatePairs": 216,
+        "caseVsNativePositive": 0,
+        "newVisibleReferencePositiveIntersections": 0,
+        "newVisibleReferenceBooleanFailures": 0,
+        "nativeOledLayerCandidates": 6,
+        "oledLayerPairs": 15,
+        "allSourceNativeOverlapPairsCertified": false
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "twr-stage33-official-display-shell",
+        "twr-stage33-pcb-3d-package",
+        "twr-stage33-official-reference-0",
+        "twr-stage33-official-reference-1",
+        "twr-stage33-official-reference-2",
+        "twr-stage33-official-size-product-image"
+      ],
+      "method": "OLED/盖板/黑边分层以源9.15floor支撑，在10.75lip下保留.05下陷；排线过真实free slot。新增陶瓷/底板、可见螺钉头、占用speakerplug和三线环均逐新件对全原native作独立候选+精确Common，OLED6层另检15对；未把所有原厂内部BOM重叠都当作本次制造认证。",
+      "uncertainty": "仅本次Rev2.0照片选定构型的可见/参考装配与只读观察。当前生产批次、完整内部BOM/层叠/路线/隐藏端点/支撑、模组精确AA/光学、针1/插合/公差/电池极性未知；不授予连接、固件或127全品牌完成。",
+      "notes": "名义1.3英寸2:1AA、模组35x22、厚度/光学、天线16.5x14x3.2、线径/路线和螺钉头均估算。首个天线过深撞6源件、自建plug无出线孔0.0130/0.0157mm3冲突保留，修正仅自建参考；原BRep不动。30真实R.45/2.54pitch孔，外R.8铜环是共面视觉估计，仅材质bias不移geometry。"
+    },
+    {
+      "id": "derived-replay-stage33-provenance",
+      "label": "原文归档、真实捕获与源重建条件",
+      "value": {
+        "modelSha256": "f3d0bbd25480f064979f46f271fd6c359799f08f55030f3bbbac2aeeebf35362",
+        "factorySha256AtActualCapture": "29c4ee2bb13d484af87dcb2b6cafa6a14d5b32d99a31b7b3fc3a47497bf1ef06",
+        "immutableRuntimeSourceGitCommit": "a05eae41275527755800222abe85b3e5f36e4867",
+        "beforeDataMainCommit": "b9d1e8ea800f5cd037e5d3d99ae305a88ee44356",
+        "newFetchedSourceRecords": 20,
+        "distinctNewArchivedBodyHashes": 20,
+        "newHttpByKnowledgePacket": 0,
+        "sourceOnlyFreshRuns": 2,
+        "runtimeAndPlanFilesByteExactPerRun": 6,
+        "acceptedAfterBinaryNpzPngConstructionInputs": false,
+        "privateQualifiedNpzRequired": false,
+        "photoFeatureFitMedianApproxMm": 0.24242182263820242,
+        "photoFeatureFitMaxApproxMm": 0.8014286158460453,
+        "existingBeforeBuildCheckActuallyPresent": true,
+        "runtimeValidation": false
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "twr-stage33-pcb-3d-package",
+        "twr-stage33-official-display-shell",
+        "twr-stage33-official-reference-0",
+        "twr-stage33-official-reference-1",
+        "twr-stage33-prefetch-wiki-image-4",
+        "twr-stage33-rev2-0-schematic",
+        "twr-stage33-official-size-product-image"
+      ],
+      "method": "逐项从固定33tar校验20fetched原件SHA/bytes/archiveName/原UTC，旧14重叠model身份与17KGsources原样。两轮从厂家原文+BEFORE Git对象独立重建6文件byteexact，其中一轮只用公开最小source输入；不读accepted after模型/几何/PNG/NPZ。七个非共面原生特征拟合物理pinhole视角，未缩放/挪CAD。",
+      "uncertainty": "仅本次Rev2.0照片选定构型的可见/参考装配与只读观察。当前生产批次、完整内部BOM/层叠/路线/隐藏端点/支撑、模组精确AA/光学、针1/插合/公差/电池极性未知；不授予连接、固件或127全品牌完成。",
+      "notes": "照片最大0.80mm残差、透明材料和灯光不是镜头/光学/制造标定。当前实际Metal/168视角/56消费者/13普通UI只对应a05/29c和本modelSHA，不能重签未来组合。旧check c5ad确实存在并完整留historicalChecks；当前只重算字节/哈希/范围/有限值/bounds/法向，原最大Float32精度不重签，未运行固件。"
+    }
+  ],
+  "revisions": [],
+  "sources": [
+    {
+      "id": "product-page",
+      "title": "Spark 所列商品页",
+      "url": "https://lilygo.cc/products/t-twr-plus",
+      "kind": "official-linked-entry",
+      "status": "linked",
+      "discoveredFrom": "spark-product-catalog"
+    },
+    {
+      "id": "spark-product-catalog",
+      "title": "LILYGO Spark 固定提交产品目录",
+      "kind": "official-product-inventory",
+      "status": "fetched",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "fetchedAt": "2026-10-28T05:17:33Z",
+      "sha256": "e2a6b0ee0c1531db400120b927b2b4f70b3e70fdb922814245fa173eaba8deb9",
+      "bytes": 436499,
+      "mediaType": "text/plain",
+      "archiveName": "firmware_manifest_v2.json",
+      "revision": {
+        "commit": "0fd728e800d9ebaa5a15515b49aa6244f3453340",
+        "committedAt": "2026-09-05T15:03:40Z"
+      }
+    },
+    {
+      "id": "lilygo-t-twr-plus-official-photo-0",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_2.jpg?v=1686994311",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_2.jpg?v=1686994311",
+      "fetchedAt": "2026-11-22T06:58:54Z",
+      "bytes": 81582,
+      "sha256": "4a2d5b03a09c7b7aedba3b61c1e9b17fea5217009084f40c9042caf02ecec4b0",
+      "mediaType": "image/jpeg",
+      "status": "fetched",
+      "file": "reference-0.jpg",
+      "kind": "manufacturer-photo",
+      "title": "lilygo t twr plus official photo 0",
+      "archiveName": "lilygo-t-twr-plus-official-photo-0.jpg"
+    },
+    {
+      "id": "lilygo-t-twr-plus-official-photo-1",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_1.jpg?v=1686994311",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_1.jpg?v=1686994311",
+      "fetchedAt": "2026-11-22T06:58:54Z",
+      "bytes": 70753,
+      "sha256": "968cf93ef8dff6bf7f512ec512615f2a51b6e80efc36f5b66d3d9178fa4f41d0",
+      "mediaType": "image/jpeg",
+      "status": "fetched",
+      "file": "reference-1.jpg",
+      "kind": "manufacturer-photo",
+      "title": "lilygo t twr plus official photo 1",
+      "archiveName": "lilygo-t-twr-plus-official-photo-1.jpg"
+    },
+    {
+      "id": "lilygo-t-twr-plus-official-photo-2",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_3.jpg?v=1686994307",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_3.jpg?v=1686994307",
+      "fetchedAt": "2026-11-22T06:59:01Z",
+      "bytes": 62013,
+      "sha256": "d231e938864712b686b2a3ecac26aaaf4930731bd5b5ad01f68d7923b3405367",
+      "mediaType": "image/jpeg",
+      "status": "fetched",
+      "file": "reference-2.jpg",
+      "kind": "manufacturer-photo",
+      "title": "lilygo t twr plus official photo 2",
+      "archiveName": "lilygo-t-twr-plus-official-photo-2.jpg"
+    },
+    {
+      "id": "lilygo-t-twr-plus-reviewed-cad-1",
+      "productId": "lilygo-t-twr-plus",
+      "title": "Xinyuan-LilyGO/T-TWR dimensions/TWR-Plus-Display-shell.stp",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/dimensions/TWR-Plus-Display-shell.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/dimensions/TWR-Plus-Display-shell.stp",
+      "repository": "Xinyuan-LilyGO/T-TWR",
+      "repositoryPath": "dimensions/TWR-Plus-Display-shell.stp",
+      "revision": "080bf10217f70690d78ed982ae344a5e059f13fc",
+      "revisionType": "pinned-git-revision",
+      "gitBlobSha": "e4c2e3d11cbef726f2882fcd6b7b4d32f4cc58ac",
+      "fetchedAt": "2026-11-22T08:32:25Z",
+      "bytes": 242916,
+      "sha256": "1f05eb8895ab6cae0de3c2322ab932c0de61734c972ed1151c0b8407f55e3d26",
+      "rawSha256": "1f05eb8895ab6cae0de3c2322ab932c0de61734c972ed1151c0b8407f55e3d26",
+      "file": "manufacturer-TWR-Plus-Display-shell.stp.gz",
+      "archiveName": "manufacturer-TWR-Plus-Display-shell.stp.gz",
+      "storedSha256": "627148b286612e84fa541649afe6a12936c0edd3d04b79f3624d8c1f72e77fc5",
+      "archiveSha256": "627148b286612e84fa541649afe6a12936c0edd3d04b79f3624d8c1f72e77fc5",
+      "compression": "gzip",
+      "sourceFormat": "STEP",
+      "sourceUnit": "mm",
+      "scope": "Official TWR-Plus display-shell component. PCB, antenna, battery and speaker internals are omitted; this source is not the distinct Rev2.1 shell.",
+      "hashScope": "sha256 and bytes refer to the exact fetched source; storedSha256 refers to the deterministic gzip artifact."
+    },
+    {
+      "id": "official-store-shopify-1",
+      "status": "fetched",
+      "url": "https://lilygo.cc/products.json?limit=250&page=1",
+      "resolvedUrl": "https://lilygo.cc/products.json?limit=250&page=1",
+      "fetchedAt": "2026-11-22T06:40:59Z",
+      "mediaType": "application/json",
+      "bytes": 2507924,
+      "sha256": "104c2d8fd1db5a4292c535622aba59f69185931038e6934e1a32df2e31799ba1",
+      "title": "official-store-shopify-1",
+      "kind": "official-documentation",
+      "archiveName": "official-store-shopify-1.source",
+      "archiveStorage": "Retained in ignored manufacturer audit cache; pinned URL and content hash permit re-fetch."
+    },
+    {
+      "id": "official-wiki-t-twr-plus",
+      "status": "fetched",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t-twr-series/t-twr-plus/index.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t-twr-series/t-twr-plus/index.md",
+      "fetchedAt": "2026-11-22T06:43:43Z",
+      "mediaType": "text/plain",
+      "bytes": 4606,
+      "sha256": "69b9e16800880474c80f8ba2efbe5582a0ba56e5881b9cbbc7cd6dbfb671ed26",
+      "gitBlobSha": "7857fdc087f2ab2b49a40a43087eb0817b7d28ab",
+      "path": "en/products/t-twr-series/t-twr-plus/index.md",
+      "gitTreeSha": "87ffff2a3c69d63edd2188d683692bc6b6395e52",
+      "revision": "4cee08b29a7fd174915da3dfbed5caac17328b61",
+      "revisionKind": "git-commit",
+      "commit": "4cee08b29a7fd174915da3dfbed5caac17328b61",
+      "gitRevisionEvidence": {
+        "url": "https://api.github.com/repos/Xinyuan-LilyGO/documentation/git/commits/4cee08b29a7fd174915da3dfbed5caac17328b61",
+        "resolvedUrl": "https://api.github.com/repos/Xinyuan-LilyGO/documentation/git/commits/4cee08b29a7fd174915da3dfbed5caac17328b61",
+        "status": "fetched",
+        "fetchedAt": "2026-11-22T07:38:51Z",
+        "mediaType": "application/json",
+        "bytes": 1156,
+        "sha256": "3a7599230d379c76ee1d0565cdd6bbe91130854a7e9da6e9672bd7dc53bf5615",
+        "transport": "GitHub connector GET git/commits; exact returned UTF-8 snapshot",
+        "archiveName": "target/lilygo-audit/git-object-verification/Xinyuan-LilyGO__documentation.raw"
+      },
+      "title": "official wiki t twr plus",
+      "kind": "official-product-document",
+      "archiveName": "en__products__t-twr-series__t-twr-plus__index.md"
+    },
+    {
+      "id": "s3add-twr-readme",
+      "repository": "Xinyuan-LilyGO/T-TWR",
+      "revision": "080bf10217f70690d78ed982ae344a5e059f13fc",
+      "path": "README.md",
+      "gitBlobSha": "b94477baa1204fada127224271460c5df0d34e62",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/README.md",
+      "status": "fetched",
+      "title": "Xinyuan-LilyGO/T-TWR/README.md",
+      "kind": "official-documentation",
+      "fetchedAt": "2026-11-22T08:30:46Z",
+      "sha256": "b540522707f257df919467be3b4205ae24df3cb5188e9cb58388a654c1ec3acb",
+      "bytes": 14695,
+      "mediaType": "text/plain; charset=utf-8",
+      "archiveName": "s3add-twr-readme.source",
+      "archiveStorage": "Ignored source cache; pinned public URL and content hash permit re-fetch."
+    },
+    {
+      "id": "s3add-twr-pins",
+      "repository": "Xinyuan-LilyGO/T-TWR",
+      "revision": "080bf10217f70690d78ed982ae344a5e059f13fc",
+      "path": "lib/LilyGo_TWR_Library/src/utilities.h",
+      "gitBlobSha": "4b5e829e3409bc5982ded0b56bfdd859d13eefce",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/lib/LilyGo_TWR_Library/src/utilities.h",
+      "status": "fetched",
+      "title": "Xinyuan-LilyGO/T-TWR/lib/LilyGo_TWR_Library/src/utilities.h",
+      "kind": "official-source",
+      "fetchedAt": "2026-11-22T08:30:46Z",
+      "sha256": "afed79e2b226b35db37bf2ad7bad335fcc6605f0c8aa390ccc5a9f3ed86dbbf4",
+      "bytes": 1218,
+      "mediaType": "text/plain; charset=utf-8",
+      "archiveName": "s3add-twr-pins.source",
+      "archiveStorage": "Ignored source cache; pinned public URL and content hash permit re-fetch."
+    },
+    {
+      "id": "s3add-twr-class",
+      "repository": "Xinyuan-LilyGO/T-TWR",
+      "revision": "080bf10217f70690d78ed982ae344a5e059f13fc",
+      "path": "lib/LilyGo_TWR_Library/src/TWRClass.cpp",
+      "gitBlobSha": "3c05222483a10eec7dc4cd056eba8241cdb78ec5",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/lib/LilyGo_TWR_Library/src/TWRClass.cpp",
+      "status": "fetched",
+      "title": "Xinyuan-LilyGO/T-TWR/lib/LilyGo_TWR_Library/src/TWRClass.cpp",
+      "kind": "official-source",
+      "fetchedAt": "2026-11-22T08:30:53Z",
+      "sha256": "2d73727a2685dbbd91cbf0fdc77aa1846fd3d118aae34ded375d465be55fbf8d",
+      "bytes": 18168,
+      "mediaType": "text/plain; charset=utf-8",
+      "archiveName": "s3add-twr-class.source",
+      "archiveStorage": "Ignored source cache; pinned public URL and content hash permit re-fetch."
+    },
+    {
+      "id": "s3add-twr-plus-h",
+      "repository": "Xinyuan-LilyGO/T-TWR",
+      "revision": "080bf10217f70690d78ed982ae344a5e059f13fc",
+      "path": "lib/LilyGo_TWR_Library/src/TWRClass.h",
+      "gitBlobSha": "f52a211e50f2ce6259acb41e6bc228f3cef8b3d1",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/lib/LilyGo_TWR_Library/src/TWRClass.h",
+      "status": "fetched",
+      "title": "Xinyuan-LilyGO/T-TWR/lib/LilyGo_TWR_Library/src/TWRClass.h",
+      "kind": "official-source",
+      "fetchedAt": "2026-11-22T08:46:59Z",
+      "sha256": "9cf613efef1417470d022abdf8d6b0c3ce8b6f31d5869d57af3feede7a8c2f9a",
+      "bytes": 4622,
+      "mediaType": "text/plain; charset=utf-8",
+      "archiveName": "s3add-twr-plus-h.source",
+      "archiveStorage": "Ignored source cache; pinned public URL and content hash permit re-fetch."
+    },
+    {
+      "id": "s3add-twr-display",
+      "repository": "Xinyuan-LilyGO/T-TWR",
+      "revision": "080bf10217f70690d78ed982ae344a5e059f13fc",
+      "path": "examples/U8g2_GraphicsTest_Example/U8g2_GraphicsTest_Example.ino",
+      "gitBlobSha": "957358f27e7a2065601f36856b978e2ffde31040",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/examples/U8g2_GraphicsTest_Example/U8g2_GraphicsTest_Example.ino",
+      "status": "fetched",
+      "title": "Xinyuan-LilyGO/T-TWR/examples/U8g2_GraphicsTest_Example/U8g2_GraphicsTest_Example.ino",
+      "kind": "official-source",
+      "fetchedAt": "2026-11-22T08:33:26Z",
+      "sha256": "5a2635a6cf1e3961d264ad83c52b0dfd955affdc0a628f2a87970a98ab84f7e8",
+      "bytes": 9304,
+      "mediaType": "text/plain; charset=utf-8",
+      "archiveName": "s3add-twr-display.source",
+      "archiveStorage": "Ignored source cache; pinned public URL and content hash permit re-fetch."
+    },
+    {
+      "id": "sh1106-datasheet",
+      "status": "linked",
+      "kind": "manufacturer-datasheet",
+      "title": "Sino Wealth SH1106 v2.3, June 2013",
+      "url": "https://resource.heltec.cn/download/oled/SH1106_V2.3.pdf",
+      "inspection": "Manufacturer PDF text inspected through public web retrieval; raw binary not retained or hashed. I2C Interface, Display RAM, Reset Circuit and Command Descriptions."
+    },
+    {
+      "id": "lora-axp-registers",
+      "repository": "Xinyuan-LilyGO/LilyGo-LoRa-Series",
+      "path": "lib/XPowersLib/src/REG/AXP2101Constants.h",
+      "revision": "5f537f1783933eae79723478c80b69d8c1530b99",
+      "gitBlobSha": "6595969938dfaf4ca834dbd693497b49182a7821",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/lib/XPowersLib/src/REG/AXP2101Constants.h",
+      "status": "fetched",
+      "title": "Xinyuan-LilyGO/LilyGo-LoRa-Series/lib/XPowersLib/src/REG/AXP2101Constants.h",
+      "kind": "official-source",
+      "fetchedAt": "2026-11-22T08:21:19Z",
+      "sha256": "ee5ae2828fdf6583600e228f4be927ddd20e0299e6c71dc292469d16f27b366e",
+      "bytes": 10604,
+      "mediaType": "text/plain; charset=utf-8",
+      "archiveName": "lora-axp-registers.source",
+      "archiveStorage": "Ignored target/lilygo-additional-sources source cache; pinned public URL and SHA-256 permit re-fetch."
+    },
+    {
+      "id": "lora-axp-driver",
+      "repository": "Xinyuan-LilyGO/LilyGo-LoRa-Series",
+      "path": "lib/XPowersLib/src/XPowersAXP2101.tpp",
+      "revision": "5f537f1783933eae79723478c80b69d8c1530b99",
+      "gitBlobSha": "dddb14153af0db1d432d8c718326e8bbcd1623d1",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/lib/XPowersLib/src/XPowersAXP2101.tpp",
+      "status": "fetched",
+      "title": "Xinyuan-LilyGO/LilyGo-LoRa-Series/lib/XPowersLib/src/XPowersAXP2101.tpp",
+      "kind": "official-source",
+      "fetchedAt": "2026-11-22T08:21:20Z",
+      "sha256": "feb7742095ff3b9cd4560949b0814995435d6d8195eb475975a9b5493b05b787",
+      "bytes": 94954,
+      "mediaType": "text/plain; charset=utf-8",
+      "archiveName": "lora-axp-driver.source",
+      "archiveStorage": "Ignored target/lilygo-additional-sources source cache; pinned public URL and SHA-256 permit re-fetch."
+    },
+    {
+      "id": "official-factory-bin",
+      "title": "twr_Rev2.x.bin",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/firmware/twr_Rev2.x.bin",
+      "kind": "official-firmware",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T03:32:48Z",
+      "sha256": "5cc86faf667f47f8f71ebe7f68532001c70bddf51adb202162c07d742a746d55",
+      "bytes": 1751328,
+      "archiveName": "5cc86faf667f47f8f71ebe7f68532001c70bddf51adb202162c07d742a746d55.bin"
+    },
+    {
+      "id": "twr-stage33-prefetch-official-wiki",
+      "url": "https://wiki.lilygo.cc/products/t-twr-series/t-twr-plus/",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-twr-series/t-twr-plus/",
+      "sha256": "67f2e48fae8a6bf241e86def929a132b8c6fd9435ff682d4e5d5f1efc76f055d",
+      "bytes": 240787,
+      "mediaType": "text/html; charset=utf-8",
+      "title": "official-wiki",
+      "kind": "manufacturer-documentation",
+      "status": "fetched",
+      "archiveName": "official-wiki--index.html",
+      "fetchedAt": "2026-12-02T05:04:26.386367Z"
+    },
+    {
+      "id": "twr-stage33-prefetch-official-product-json",
+      "url": "https://lilygo.cc/products/t-twr-plus.json",
+      "resolvedUrl": "https://lilygo.cc/products/t-twr-plus.json",
+      "sha256": "e4756dbc974ef260b26c8717c33dc41c18e7fe148e12f5c1c910e9062e340d0b",
+      "bytes": 12442,
+      "mediaType": "application/json; charset=utf-8",
+      "title": "official-product-json",
+      "kind": "manufacturer-product-data",
+      "status": "fetched",
+      "archiveName": "official-product-json--t-twr-plus.json",
+      "fetchedAt": "2026-12-02T05:04:26.457673Z"
+    },
+    {
+      "id": "twr-stage33-official-reference-0",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_2.jpg?v=1686994311",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_2.jpg?v=1686994311",
+      "sha256": "4a2d5b03a09c7b7aedba3b61c1e9b17fea5217009084f40c9042caf02ecec4b0",
+      "bytes": 81582,
+      "mediaType": "image/jpeg",
+      "title": "lilygo t twr plus official photo 0",
+      "kind": "manufacturer-image",
+      "status": "fetched",
+      "archiveName": "lilygo-t-twr-plus-official-photo-0--LILYGO-T-TWR-PLUS_2.jpg",
+      "fetchedAt": "2026-12-02T05:04:26.898772Z"
+    },
+    {
+      "id": "twr-stage33-official-reference-1",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_1.jpg?v=1686994311",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_1.jpg?v=1686994311",
+      "sha256": "968cf93ef8dff6bf7f512ec512615f2a51b6e80efc36f5b66d3d9178fa4f41d0",
+      "bytes": 70753,
+      "mediaType": "image/jpeg",
+      "title": "lilygo t twr plus official photo 1",
+      "kind": "manufacturer-image",
+      "status": "fetched",
+      "archiveName": "lilygo-t-twr-plus-official-photo-1--LILYGO-T-TWR-PLUS_1.jpg",
+      "fetchedAt": "2026-12-02T05:04:26.809798Z"
+    },
+    {
+      "id": "twr-stage33-official-reference-2",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_3.jpg?v=1686994307",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_3.jpg?v=1686994307",
+      "sha256": "d231e938864712b686b2a3ecac26aaaf4930731bd5b5ad01f68d7923b3405367",
+      "bytes": 62013,
+      "mediaType": "image/jpeg",
+      "title": "lilygo t twr plus official photo 2",
+      "kind": "manufacturer-image",
+      "status": "fetched",
+      "archiveName": "lilygo-t-twr-plus-official-photo-2--LILYGO-T-TWR-PLUS_3.jpg",
+      "fetchedAt": "2026-12-02T05:04:26.950825Z"
+    },
+    {
+      "id": "twr-stage33-official-display-shell",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/dimensions/TWR-Plus-Display-shell.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/dimensions/TWR-Plus-Display-shell.stp",
+      "sha256": "1f05eb8895ab6cae0de3c2322ab932c0de61734c972ed1151c0b8407f55e3d26",
+      "bytes": 242916,
+      "mediaType": "text/plain; charset=utf-8",
+      "title": "Xinyuan-LilyGO/T-TWR dimensions/TWR-Plus-Display-shell.stp",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "lilygo-t-twr-plus-reviewed-cad-1--TWR-Plus-Display-shell.stp",
+      "fetchedAt": "2026-12-02T05:04:27.017863Z"
+    },
+    {
+      "id": "twr-stage33-prefetch-s3add-twr-readme",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/README.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/README.md",
+      "sha256": "b540522707f257df919467be3b4205ae24df3cb5188e9cb58388a654c1ec3acb",
+      "bytes": 14695,
+      "mediaType": "text/plain; charset=utf-8",
+      "title": "Xinyuan-LilyGO/T-TWR/README.md",
+      "kind": "manufacturer-repository-document",
+      "status": "fetched",
+      "archiveName": "s3add-twr-readme--README.md",
+      "fetchedAt": "2026-12-02T05:04:26.857967Z"
+    },
+    {
+      "id": "twr-stage33-prefetch-wiki-image-0",
+      "url": "https://wiki.lilygo.cc/products/t-twr-series/t-twr-plus/index/image/t-twr-plus-1.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-twr-series/t-twr-plus/index/image/t-twr-plus-1.jpg",
+      "sha256": "33ac4a86336130ea87156168c3ea66c889fb04cd302cf1485def2cf90172d618",
+      "bytes": 370130,
+      "mediaType": "image/jpeg",
+      "title": "wiki-image-0",
+      "kind": "manufacturer-pinmap-or-appearance-image",
+      "status": "fetched",
+      "archiveName": "t-twr-plus-1.jpg",
+      "fetchedAt": "2026-12-02T05:05:56.015135Z"
+    },
+    {
+      "id": "twr-stage33-prefetch-wiki-image-1",
+      "url": "https://wiki.lilygo.cc/products/t-twr-series/t-twr-plus/index/image/t-twr-plus-2.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-twr-series/t-twr-plus/index/image/t-twr-plus-2.jpg",
+      "sha256": "b8d274d80c5b64541484f9b526bc8877ec8b601933c561fe1b9b4bfbb09702e9",
+      "bytes": 360848,
+      "mediaType": "image/jpeg",
+      "title": "wiki-image-1",
+      "kind": "manufacturer-pinmap-or-appearance-image",
+      "status": "fetched",
+      "archiveName": "t-twr-plus-2.jpg",
+      "fetchedAt": "2026-12-02T05:05:55.960234Z"
+    },
+    {
+      "id": "twr-stage33-prefetch-wiki-image-2",
+      "url": "https://wiki.lilygo.cc/products/t-twr-series/t-twr-plus/index/image/t-twr-plus-3.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-twr-series/t-twr-plus/index/image/t-twr-plus-3.jpg",
+      "sha256": "eef6a671322968ab09e47a23d3b2492da35465df499042e6217560bd90d85d96",
+      "bytes": 350407,
+      "mediaType": "image/jpeg",
+      "title": "wiki-image-2",
+      "kind": "manufacturer-pinmap-or-appearance-image",
+      "status": "fetched",
+      "archiveName": "t-twr-plus-3.jpg",
+      "fetchedAt": "2026-12-02T05:05:56.443765Z"
+    },
+    {
+      "id": "twr-stage33-prefetch-wiki-image-3",
+      "url": "https://wiki.lilygo.cc/products/t-twr-series/t-twr-plus/index/image/t-twr-plus-info.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-twr-series/t-twr-plus/index/image/t-twr-plus-info.jpg",
+      "sha256": "fd6c0456baba75821b62950f09896e41f429d1cbf784fa4806bba9ac1727da2e",
+      "bytes": 891902,
+      "mediaType": "image/jpeg",
+      "title": "wiki-image-3",
+      "kind": "manufacturer-pinmap-or-appearance-image",
+      "status": "fetched",
+      "archiveName": "t-twr-plus-info.jpg",
+      "fetchedAt": "2026-12-02T05:05:56.778295Z"
+    },
+    {
+      "id": "twr-stage33-prefetch-wiki-image-4",
+      "url": "https://wiki.lilygo.cc/products/t-twr-series/t-twr-plus/index/image/t-twr-plus-pinout.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-twr-series/t-twr-plus/index/image/t-twr-plus-pinout.jpg",
+      "sha256": "318ed3411a0dec0ee64dc01cc30ccba985d7f3874ee89ad58d0ce757e34837c2",
+      "bytes": 1694096,
+      "mediaType": "image/jpeg",
+      "title": "wiki-image-4",
+      "kind": "manufacturer-pinmap-or-appearance-image",
+      "status": "fetched",
+      "archiveName": "t-twr-plus-pinout.jpg",
+      "fetchedAt": "2026-12-02T05:05:58.398347Z"
+    },
+    {
+      "id": "twr-stage33-official-size-product-image",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_5.jpg?v=1686994307",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_5.jpg?v=1686994307",
+      "sha256": "b2643d7a5c03f4cef0b99d94bcc1a5e96a3056d07f97e363275e3e264fe73900",
+      "bytes": 66435,
+      "mediaType": "image/jpeg",
+      "title": "LILYGO exact T-TWR Plus product JSON Size image",
+      "kind": "manufacturer-dimensions-image",
+      "status": "fetched",
+      "archiveName": "official-product-size-full.jpg",
+      "fetchedAt": "2026-12-03T00:00:49.862441Z"
+    },
+    {
+      "id": "twr-stage33-official-size-body-image",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_5_96894f99-d87c-4b89-b286-a04413c0c9ba_600x600.jpg?v=1686994408",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_5_96894f99-d87c-4b89-b286-a04413c0c9ba_600x600.jpg?v=1686994408",
+      "sha256": "b004c20ce16601f769c9fc1925b5ae3bce1acdded30ec0b120844a245138ad33",
+      "bytes": 51615,
+      "mediaType": "image/jpeg",
+      "title": "LILYGO exact T-TWR Plus product JSON Size image",
+      "kind": "manufacturer-dimensions-image",
+      "status": "fetched",
+      "archiveName": "official-size-body600.jpg",
+      "fetchedAt": "2026-12-03T00:00:50.352327Z"
+    },
+    {
+      "id": "twr-stage33-pcb-3d-package",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/dimensions/T-TWR-Plus-PCB-3D.7z",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/dimensions/T-TWR-Plus-PCB-3D.7z",
+      "sha256": "ae6cb114778709e2919f95c57762cfcfcb0659319eb9831b729e5acba774b24a",
+      "bytes": 4051722,
+      "mediaType": "application/octet-stream",
+      "title": "Xinyuan-LilyGO/T-TWR fixed dimensions/T-TWR-Plus-PCB-3D.7z",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "T-TWR-Plus-PCB-3D.7z",
+      "fetchedAt": "2026-12-03T00:01:53.859490Z"
+    },
+    {
+      "id": "twr-stage33-rev2-0-dxf",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/dimensions/TWR_Plus_Rev2_0.DXF",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/dimensions/TWR_Plus_Rev2_0.DXF",
+      "sha256": "62fbc55c515ffc3b91b15fec8f3758c54094f412f5f0ef0ceffe149ed2cb25de",
+      "bytes": 3593670,
+      "mediaType": "text/plain; charset=utf-8",
+      "title": "Xinyuan-LilyGO/T-TWR fixed dimensions/TWR_Plus_Rev2_0.DXF",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "TWR_Plus_Rev2_0.DXF",
+      "fetchedAt": "2026-12-03T00:01:54.649877Z"
+    },
+    {
+      "id": "twr-stage33-rev2-0-schematic",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/schematic/T-TWR-Plus_Rev2.0.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/schematic/T-TWR-Plus_Rev2.0.pdf",
+      "sha256": "3fcd7d26b00b79b741618c2f94c22bdb595422058f0144d7870c21f0e6abebee",
+      "bytes": 611378,
+      "mediaType": "application/octet-stream",
+      "title": "Xinyuan-LilyGO/T-TWR fixed schematic/T-TWR-Plus_Rev2.0.pdf",
+      "kind": "manufacturer-schematic",
+      "status": "fetched",
+      "archiveName": "T-TWR-Plus_Rev2.0.pdf",
+      "fetchedAt": "2026-12-03T00:01:55.187629Z"
+    },
+    {
+      "id": "twr-stage33-official-utilities-h",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/lib/LilyGo_TWR_Library/src/utilities.h",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/lib/LilyGo_TWR_Library/src/utilities.h",
+      "sha256": "afed79e2b226b35db37bf2ad7bad335fcc6605f0c8aa390ccc5a9f3ed86dbbf4",
+      "bytes": 1218,
+      "mediaType": "text/plain; charset=utf-8",
+      "title": "LilyGO T-TWR fixed lib/LilyGo_TWR_Library/src/utilities.h",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "archiveName": "fixed-utilities.h",
+      "fetchedAt": "2026-12-03T00:22:26.940790Z"
+    },
+    {
+      "id": "twr-stage33-official-class-cpp",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/lib/LilyGo_TWR_Library/src/TWRClass.cpp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/lib/LilyGo_TWR_Library/src/TWRClass.cpp",
+      "sha256": "2d73727a2685dbbd91cbf0fdc77aa1846fd3d118aae34ded375d465be55fbf8d",
+      "bytes": 18168,
+      "mediaType": "text/plain; charset=utf-8",
+      "title": "LilyGO T-TWR fixed lib/LilyGo_TWR_Library/src/TWRClass.cpp",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "archiveName": "fixed-TWRClass.cpp",
+      "fetchedAt": "2026-12-03T00:22:27.407953Z"
+    },
+    {
+      "id": "twr-stage33-official-factory-readme",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/firmware/README.MD",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/firmware/README.MD",
+      "sha256": "23c0d6da2ff65668ada9eeff9032cd1dc20bfda561801b8ee6e8ca947f77e0d7",
+      "bytes": 2201,
+      "mediaType": "text/plain; charset=utf-8",
+      "title": "LilyGO T-TWR fixed firmware/README.MD",
+      "kind": "manufacturer-source",
+      "status": "fetched",
+      "archiveName": "fixed-factory-README.MD",
+      "fetchedAt": "2026-12-03T00:22:27.788758Z"
+    }
+  ],
+  "assets": [
+    {
+      "sourceId": "lilygo-t-twr-plus-official-photo-0",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_2.jpg?v=1686994311",
+      "kind": "manufacturer-photo",
+      "localAsset": "./assets/lilygo-t-twr-plus/reference-0.jpg"
+    },
+    {
+      "sourceId": "lilygo-t-twr-plus-official-photo-1",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_1.jpg?v=1686994311",
+      "kind": "manufacturer-photo",
+      "localAsset": "./assets/lilygo-t-twr-plus/reference-1.jpg"
+    },
+    {
+      "sourceId": "lilygo-t-twr-plus-official-photo-2",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-TWR-PLUS_3.jpg?v=1686994307",
+      "kind": "manufacturer-photo",
+      "localAsset": "./assets/lilygo-t-twr-plus/reference-2.jpg"
+    }
+  ],
+  "unknowns": [
+    {
+      "id": "hardware-variant",
+      "label": "具体硬件版次与选配",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "spark-product-catalog"
+      ],
+      "notes": "商品页可能覆盖多个硬件、射频或屏幕选项；需要逐个核对。"
+    },
+    {
+      "id": "inputs-interfaces",
+      "label": "按键、引脚、接口与电气参数",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "spark-product-catalog"
+      ],
+      "notes": "已核实的按键与接线见 adapter-hardware；其余接口与电气细节仍需按具体硬件确认。"
+    },
+    {
+      "id": "mechanical",
+      "label": "尺寸、结构和 CAD",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "spark-product-catalog"
+      ],
+      "notes": "已建立可检查的模型；来源、估算和缺失结构见 modelReview。调试占位的尺寸不代表实物尺寸。"
+    },
+    {
+      "id": "runtime",
+      "label": "模拟执行与实机结果",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "spark-product-catalog"
+      ],
+      "notes": "板级协议和调试程序的实现范围见 runtimeSupport；完整出厂固件、未实现外设与实机结果仍未验证。"
+    }
+  ],
+  "collectionNotes": [
+    "目录来源的 generated_at 为 2026-06-26；抓取时间不代表商品发布日期或桌面端最新目录。",
+    "商品图片未热链；未把预装软件名称、系列关系或 Spark 固件标签当作运行兼容证据。",
+    "2026-11-22 按官方版次日期优先、官方上架日期代用的顺序补充适配；日期不明的项目排在末尾。"
+  ],
+  "factoryFirmwareInvestigation": {
+    "status": "image-pinned",
+    "firmwareId": "lilygo-t-twr-plus-official-factory",
+    "sourceIds": [
+      "official-factory-bin"
+    ],
+    "previousInvestigation": {
+      "status": "source-reference-only",
+      "sourceIds": [
+        "s3add-twr-class",
+        "s3add-twr-display"
+      ],
+      "candidates": [],
+      "simulationVerified": false,
+      "notes": "Official source code was inspected. No binary was downloaded, relabeled or asserted to boot."
+    }
+  },
+  "modelReview": {
+    "model": {
+      "type": "source-derived",
+      "url": "./assets/lilygo-t-twr-plus/model.json",
+      "status": "partial",
+      "basis": "manufacturer-cad",
+      "mode": "manufacturer-cad",
+      "notes": "采用已审查的官方 CAD 部件；具体版次、遗漏部分及未标定项见模型资料。"
+    },
+    "mode": "manufacturer-cad",
+    "sourceIds": [
+      "official-store-shopify-1",
+      "official-wiki-t-twr-plus",
+      "lilygo-t-twr-plus-official-photo-0",
+      "lilygo-t-twr-plus-official-photo-1",
+      "lilygo-t-twr-plus-official-photo-2",
+      "lilygo-t-twr-plus-reviewed-cad-1",
+      "s3add-twr-readme",
+      "s3add-twr-pins",
+      "s3add-twr-class",
+      "s3add-twr-plus-h",
+      "s3add-twr-display",
+      "sh1106-datasheet",
+      "lora-axp-registers",
+      "lora-axp-driver"
+    ],
+    "displayHint": {
+      "width": 128,
+      "height": 64,
+      "sourceIds": [
+        "official-store-shopify-1",
+        "s3add-twr-readme",
+        "s3add-twr-pins",
+        "s3add-twr-class",
+        "s3add-twr-plus-h",
+        "s3add-twr-display",
+        "sh1106-datasheet",
+        "lora-axp-registers",
+        "lora-axp-driver"
+      ],
+      "basis": "exact selected BSP/controller native orientation",
+      "physicalSizeMm": null,
+      "implemented": true
+    }
+  },
+  "runtimeSupport": {
+    "board": "lilygo-t-twr-plus",
+    "status": "diagnostic",
+    "scope": "依据官方 README 对 t-twr-plus 与 Rev2.0 的明确对应，接入 SH1106 OLED、BOOT、PTT、编码器和 SPI TF。只实现 DC1/ALDO2 供电子集；不同 SA868 固件、射频、GNSS、WS2812、音频和 PMU 电源键未模拟。",
+    "unsupported": [
+      "No official factory binary boot has been verified; native authored Xtensa MMIO probes establish the stated display/GPIO/I2C contracts.",
+      "OLED analog brightness, oscillator timing and scrolling are unmodeled.",
+      "Radio/RF propagation, GNSS, RTC, audio, microphone, vibration, battery/charger/ADC and PMU key/IRQ behavior are unmodeled.",
+      "Physical encoder detents are unverified; the public control uses a documented simulation setting.",
+      "SDMMC and bit-banged SPI cards are unmodeled; SPI card reads require exact clock/MOSI/MISO and exclusive chip select."
+    ],
+    "firmwareCompatibility": "No factory image is claimed working by a board protocol test."
+  },
+  "adapterProfile": {
+    "productId": "lilygo-t-twr-plus",
+    "boardId": "lilygo-t-twr-plus",
+    "name": "LILYGO T-TWR Plus",
+    "chip": "esp32s3",
+    "flashMB": 16,
+    "psramMB": 8,
+    "hardwareRevision": "T-TWR Rev2.0 as explicitly linked to t-twr-plus in official README; SH1106 0x3c target",
+    "display": {
+      "width": 128,
+      "height": 64,
+      "controller": "SH1106",
+      "type": "OLED",
+      "interface": "i2c",
+      "pixelFormat": "RGB565",
+      "controllerRamFormat": "1bpp eight pages; eight vertical pixels per RAM byte",
+      "controllerRamWidth": 132,
+      "physicalColumnOffset": 2,
+      "physicalTouch": false,
+      "touchImplemented": false
+    },
+    "pins": {
+      "boot": 0,
+      "display": {
+        "sda": 8,
+        "scl": 9,
+        "address": 60,
+        "reset": null
+      },
+      "encoder": {
+        "a": 47,
+        "b": 46
+      },
+      "pmu": {
+        "controller": "AXP2101 driver contract",
+        "address": 52,
+        "sda": 8,
+        "scl": 9,
+        "displaySupply": "DC1",
+        "sdSupply": "ALDO2",
+        "implemented": "rail-register subset only",
+        "sourceIds": [
+          "s3add-twr-class",
+          "s3add-twr-plus-h",
+          "lora-axp-registers",
+          "lora-axp-driver"
+        ]
+      }
+    },
+    "controls": [
+      {
+        "id": "boot",
+        "name": "BOOT",
+        "type": "button",
+        "pin": 0,
+        "activeLow": true
+      },
+      {
+        "id": "ptt",
+        "name": "PTT",
+        "type": "button",
+        "pin": 3,
+        "activeLow": true
+      },
+      {
+        "id": "encoder-press",
+        "name": "Encoder press",
+        "type": "button",
+        "pin": 21,
+        "activeLow": true
+      },
+      {
+        "id": "encoder",
+        "name": "Rotary encoder",
+        "type": "encoder",
+        "pins": {
+          "a": 47,
+          "b": 46
+        },
+        "detents": 24,
+        "detentsBasis": "simulation",
+        "physicalDetents": null,
+        "notes": "Debug stepping count only; physical encoder detents were not measured."
+      }
+    ],
+    "sdCard": {
+      "slot": true,
+      "implemented": true,
+      "transportSupported": true,
+      "transport": "spi",
+      "pins": {
+        "sclk": 12,
+        "mosi": 11,
+        "miso": 13,
+        "cs": 10
+      },
+      "conflictingChipSelectPins": [
+        14
+      ],
+      "supply": "ALDO2 on the sourced AXP driver",
+      "defaultImageMiB": 64,
+      "defaultFilesystem": "FAT32",
+      "sourceIds": [
+        "s3add-twr-pins",
+        "s3add-twr-class"
+      ],
+      "verification": "mvsr_and_twr_plus_card_writes_obey_their_separate_spi_and_aldo2_supply"
+    },
+    "runtimeLevel": "partial",
+    "scope": "依据官方 README 对 t-twr-plus 与 Rev2.0 的明确对应，接入 SH1106 OLED、BOOT、PTT、编码器和 SPI TF。只实现 DC1/ALDO2 供电子集；不同 SA868 固件、射频、GNSS、WS2812、音频和 PMU 电源键未模拟。",
+    "scopeEn": "T-TWR Rev2.0 as explicitly linked to t-twr-plus in official README; SH1106 0x3c target: exact OLED, controls and documented card subset.",
+    "sourceIds": [
+      "official-store-shopify-1",
+      "s3add-twr-readme",
+      "s3add-twr-pins",
+      "s3add-twr-class",
+      "s3add-twr-plus-h",
+      "s3add-twr-display",
+      "sh1106-datasheet",
+      "lora-axp-registers",
+      "lora-axp-driver"
+    ],
+    "chronology": {
+      "date": "2023-06-16",
+      "basis": "storefront-publication",
+      "sourceUrl": "https://lilygo.cc/products/t-twr-plus",
+      "sourceId": "official-store-shopify-1",
+      "confidence": "low",
+      "hardwareRevision": "unknown; Spark product listing",
+      "notes": "Official Shopify published_at is a provisional listing-order proxy, not a confirmed hardware release. It can reflect republishing and software-preloaded editions; created_at is retained separately."
+    },
+    "priorityRank": 68,
+    "verification": {
+      "sourcePinsVerified": true,
+      "nativeProtocolTests": true,
+      "nativeGuestProbeVerified": true,
+      "factoryBootVerified": false,
+      "wasmFirmwareVerified": false,
+      "factoryTrialAvailable": false,
+      "hardwareValidated": false,
+      "tests": [
+        "mvsr_kit_and_three_twr_revisions_execute_their_own_oled_encoder_and_gpio_maps",
+        "mvsr_and_twr_plus_card_writes_obey_their_separate_spi_and_aldo2_supply"
+      ]
+    },
+    "unsupported": [
+      "No official factory binary boot has been verified; native authored Xtensa MMIO probes establish the stated display/GPIO/I2C contracts.",
+      "OLED analog brightness, oscillator timing and scrolling are unmodeled.",
+      "Radio/RF propagation, GNSS, RTC, audio, microphone, vibration, battery/charger/ADC and PMU key/IRQ behavior are unmodeled.",
+      "Physical encoder detents are unverified; the public control uses a documented simulation setting.",
+      "SDMMC and bit-banged SPI cards are unmodeled; SPI card reads require exact clock/MOSI/MISO and exclusive chip select."
+    ],
+    "variantEvidence": {
+      "selectedHardware": "T-TWR Rev2.0 as explicitly linked to t-twr-plus in official README; SH1106 0x3c target",
+      "automaticRevisionDetection": false,
+      "sourceIds": [
+        "official-store-shopify-1",
+        "s3add-twr-readme",
+        "s3add-twr-pins",
+        "s3add-twr-class",
+        "s3add-twr-plus-h",
+        "s3add-twr-display",
+        "sh1106-datasheet",
+        "lora-axp-registers",
+        "lora-axp-driver"
+      ],
+      "basis": "Independently established exact product mapping and board revision pin table/factory implementation; no family-name alias."
+    },
+    "factoryFirmwareInvestigation": {
+      "status": "source-reference-only",
+      "sourceIds": [
+        "s3add-twr-class",
+        "s3add-twr-display"
+      ],
+      "candidates": [],
+      "simulationVerified": false,
+      "notes": "Official source code was inspected. No binary was downloaded, relabeled or asserted to boot."
+    },
+    "sourceConflicts": [
+      {
+        "field": "pmu name",
+        "values": [
+          "Storefront prose says AXP2102",
+          "Pinned TWRClass explicitly inherits XPowersAXP2101"
+        ],
+        "resolution": "Expose only the sourced XPowersAXP2101 digital rail register contract; do not claim verification of analog silicon identity or charger behavior.",
+        "sourceIds": [
+          "official-store-shopify-1",
+          "s3add-twr-plus-h"
+        ]
+      }
+    ]
+  }
+}

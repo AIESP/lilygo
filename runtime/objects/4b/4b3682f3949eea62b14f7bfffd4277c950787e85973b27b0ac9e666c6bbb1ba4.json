@@ -1,0 +1,3439 @@
+{
+  "id": "lilygo-t-deck-plus-1",
+  "dimensions": {
+    "width": 73.14006805419922,
+    "height": 123.37452697753906,
+    "depth": 21.600008010864258,
+    "basis": "Finite explicitreconstruction bounds in unscaledCADmillimetres, selecteddocumentedoptionalSMA extendsbeyond native115mm case. Not independentmanufacturer finished-unitmetrology."
+  },
+  "presentation": {
+    "bodySizeMm": [
+      73.14006805419922,
+      123.37452697753906,
+      21.600008010864258
+    ],
+    "screen": {
+      "sizeMm": [
+        58.769772,
+        44.077329
+      ],
+      "positionMm": [
+        0.282547,
+        18.952528,
+        8.871446702531
+      ],
+      "basis": "front-photo-aligned",
+      "sourceIds": [
+        "official-plus-plain-front",
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp"
+      ],
+      "notes": "Photo-estimated actual AA retains sourcefrontwindow XY; livepixel plane is0.048mm behind native8.9194467 glass/maskrearledge, with actualLCDbearing top0.002mm behindpixels. Not calibrated opticalstack/tolerance."
+    },
+    "buttons": [
+      {
+        "id": "trackball-up",
+        "shape": "circle",
+        "sizeMm": [
+          2.35,
+          2.35
+        ],
+        "positionMm": [
+          1.695282,
+          -8.350017,
+          10.76
+        ],
+        "basis": "photo-aligned-input-region",
+        "sourceId": "official-plus-plain-front"
+      },
+      {
+        "id": "trackball-right",
+        "shape": "circle",
+        "sizeMm": [
+          2.35,
+          2.35
+        ],
+        "positionMm": [
+          4.745282,
+          -11.400017,
+          10.76
+        ],
+        "basis": "photo-aligned-input-region",
+        "sourceId": "official-plus-plain-front"
+      },
+      {
+        "id": "trackball-down",
+        "shape": "circle",
+        "sizeMm": [
+          2.35,
+          2.35
+        ],
+        "positionMm": [
+          1.695282,
+          -14.450017,
+          10.76
+        ],
+        "basis": "photo-aligned-input-region",
+        "sourceId": "official-plus-plain-front"
+      },
+      {
+        "id": "trackball-left",
+        "shape": "circle",
+        "sizeMm": [
+          2.35,
+          2.35
+        ],
+        "positionMm": [
+          -1.354718,
+          -11.400017,
+          10.76
+        ],
+        "basis": "photo-aligned-input-region",
+        "sourceId": "official-plus-plain-front"
+      }
+    ],
+    "inspectionGroups": [
+      {
+        "id": "front-assembly",
+        "parts": [
+          "front-frame",
+          "keyboard-deck",
+          "live-display",
+          "cap:key-q",
+          "cap:key-w",
+          "cap:key-e",
+          "cap:key-r",
+          "cap:key-t",
+          "cap:key-y",
+          "cap:key-u",
+          "cap:key-i",
+          "cap:key-o",
+          "cap:key-p",
+          "cap:key-a",
+          "cap:key-s",
+          "cap:key-d",
+          "cap:key-f",
+          "cap:key-g",
+          "cap:key-h",
+          "cap:key-j",
+          "cap:key-k",
+          "cap:key-l",
+          "cap:key-backspace",
+          "cap:key-alt",
+          "cap:key-z",
+          "cap:key-x",
+          "cap:key-c",
+          "cap:key-v",
+          "cap:key-b",
+          "cap:key-n",
+          "cap:key-m",
+          "cap:key-dollar",
+          "cap:key-enter",
+          "cap:key-shiftleft",
+          "cap:key-microphone",
+          "cap:key-space",
+          "cap:key-symbol",
+          "cap:key-shiftright",
+          "cover-key:trackball-up",
+          "cover-key:trackball-right",
+          "cover-key:trackball-down",
+          "cover-key:trackball-left",
+          "display-front-source-ledged-cover-glass",
+          "display-front-black-printed-mask",
+          "lcd-photo-module-bearing",
+          "trackball-photo-actual-sphere",
+          "trackball-photo-receiving-cup",
+          "trackball-photo-silver-ring"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          22
+        ],
+        "sourceIds": [
+          "lilygo-t-deck-plus-1-manufacturer-T-Deck-Plus-Shell-stp",
+          "official-plus-plain-front",
+          "original-trackball-step"
+        ],
+        "notes": "Front controls, printed surfaces and display window lift with their front assembly. The original rear shell and side inserts provide the stationary enclosure layer."
+      },
+      {
+        "id": "optional-sma-with-rear",
+        "parts": [
+          "rear-shell",
+          "optional-external-sma-hollow-reference-tube",
+          "optional-external-sma-reference-nut",
+          "rear-photo-quarter-inch-mount-reference",
+          "rear-photo-black-fastener-head-0",
+          "rear-photo-black-fastener-head-1"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -20
+        ],
+        "sourceIds": [
+          "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp"
+        ],
+        "notes": "Conditional documented visual configuration, tube/nut follows its actual rearcarrier; assemblysequence/seat/gasket/coax not certified."
+      },
+      {
+        "id": "plus-mainboard-carrier",
+        "parts": [
+          "mainboard-compatible-source-contour",
+          "usb-c-photo-hollow-sleeve",
+          "usb-c-photo-black-tongue",
+          "micro-sd-photo-hollow-metal-shell",
+          "micro-sd-photo-inner-stop",
+          "gps-allocated-fourpin-photo-housing",
+          "gps-fourpin-photo-reference-contacts",
+          "c3-six-photo-service-copper"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -8
+        ],
+        "sourceIds": [
+          "deckplus-stage30-original-trackball-step",
+          "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp",
+          "deckplus-stage30-wiki-image-3"
+        ],
+        "notes": "Actualmatchedfamilymainboard + its3physicalports rigidly move together for inspection. SamePlusGPSassignment explicit; no connectorgrant or unknowninternalcable invented."
+      }
+    ]
+  },
+  "derivedParts": [],
+  "referencePhotos": [
+    {
+      "sourceId": "official-plus-plain-front",
+      "file": "t-deck-plus-front-reference.jpg",
+      "view": "front",
+      "notes": "Exact manufacturer front without mounted external antenna."
+    },
+    {
+      "sourceId": "lilygo-t-deck-plus-1-official-photo-0",
+      "file": "reference-0.jpg",
+      "view": "official gallery view 0",
+      "notes": "Original manufacturer image; no generated imagery."
+    },
+    {
+      "sourceId": "lilygo-t-deck-plus-1-official-photo-1",
+      "file": "reference-1.jpg",
+      "view": "official gallery view 1",
+      "notes": "Original manufacturer image; no generated imagery."
+    },
+    {
+      "sourceId": "lilygo-t-deck-plus-1-official-photo-2",
+      "file": "reference-2.jpg",
+      "view": "official gallery view 2",
+      "notes": "Original manufacturer image; no generated imagery."
+    }
+  ],
+  "provenance": {
+    "kind": "source-derived",
+    "sources": [
+      {
+        "id": "official-store-shopify-1",
+        "status": "fetched",
+        "url": "https://lilygo.cc/products.json?limit=250&page=1",
+        "resolvedUrl": "https://lilygo.cc/products.json?limit=250&page=1",
+        "fetchedAt": "2026-11-22T06:40:59Z",
+        "mediaType": "application/json",
+        "bytes": 2507924,
+        "sha256": "104c2d8fd1db5a4292c535622aba59f69185931038e6934e1a32df2e31799ba1",
+        "title": "official-store-shopify-1",
+        "kind": "official-documentation",
+        "archiveName": "official-store-shopify-1.source",
+        "archiveStorage": "Retained in ignored manufacturer audit cache; pinned URL and content hash permit re-fetch."
+      },
+      {
+        "id": "official-wiki-t-deck-plus",
+        "status": "fetched",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t-deck-series/t-deck-plus/index.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t-deck-series/t-deck-plus/index.md",
+        "fetchedAt": "2026-11-22T06:42:45.783376Z",
+        "mediaType": "text/plain",
+        "bytes": 13715,
+        "sha256": "e91e5b1e57fcaad5dbd80e4adfe6f4e60c13402f5373e2ff48493d6bee08a813",
+        "commit": "4cee08b29a7fd174915da3dfbed5caac17328b61",
+        "gitBlobSha": "14c2da7d51b037c5cfeb49397c4a03b2bc4da7b2",
+        "path": "en/products/t-deck-series/t-deck-plus/index.md"
+      },
+      {
+        "id": "lilygo-t-deck-plus-1-official-photo-0",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-DECK-PLUS_7.jpg?v=1748422600",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-DECK-PLUS_7.jpg?v=1748422600",
+        "fetchedAt": "2026-11-22T06:57:07.992664+00:00",
+        "bytes": 76252,
+        "sha256": "5ab6917dc5a6601d4f49cd12bb2980e3b4b877201f9f3653f65240c58d179991",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "file": "reference-0.jpg",
+        "kind": "manufacturer-photo"
+      },
+      {
+        "id": "lilygo-t-deck-plus-1-official-photo-1",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-DECK-PLUS_1.jpg?v=1748422600",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-DECK-PLUS_1.jpg?v=1748422600",
+        "fetchedAt": "2026-11-22T06:57:07.960474+00:00",
+        "bytes": 91022,
+        "sha256": "f35f4fbf047113b30a63cdac786f72b88c6b24d9f56a1bf0e14393b2b4a52b11",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "file": "reference-1.jpg",
+        "kind": "manufacturer-photo"
+      },
+      {
+        "id": "lilygo-t-deck-plus-1-official-photo-2",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-DECK-PLUS_6.jpg?v=1748422600",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-DECK-PLUS_6.jpg?v=1748422600",
+        "fetchedAt": "2026-11-22T06:57:07.991709+00:00",
+        "bytes": 89940,
+        "sha256": "13b4ad46ccb3fe42f1e2467736dfc3e6109a0076dac80ddf52df20086016ad64",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "file": "reference-2.jpg",
+        "kind": "manufacturer-photo"
+      },
+      {
+        "id": "lilygo-t-deck-plus-1-manufacturer-T-Deck-Plus-Shell-stp",
+        "productId": "lilygo-t-deck-plus-1",
+        "file": "manufacturer-T-Deck-Plus-Shell.stp.gz",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/shell/T-Deck-Plus-Shell.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/shell/T-Deck-Plus-Shell.stp",
+        "repository": "Xinyuan-LilyGO/T-Deck",
+        "repositoryPath": "shell/T-Deck-Plus-Shell.stp",
+        "blobSha": "04c0b083c4c465f3228fdc73720d07574b6d9754",
+        "fetchedAt": "2026-11-22T07:32:13.890803+00:00",
+        "bytes": 3006752,
+        "sha256": "2aa19eb37525fdb9852c0f0ede206a379145ce3d2a811609da3118b53c2eff18",
+        "mediaType": "text/plain",
+        "status": "fetched",
+        "revisionType": "pinned-git-revision",
+        "kind": "manufacturer-cad",
+        "sourceFormat": "STEP",
+        "sourceUnit": "mm",
+        "storedSha256": "df9c6acc0607a7b5fd601e2f9a8ba4863a6a72f4d0f968c915482f194f601933",
+        "archiveSha256": "df9c6acc0607a7b5fd601e2f9a8ba4863a6a72f4d0f968c915482f194f601933",
+        "compression": "gzip",
+        "revision": "9aac147a313975ad063594b3fe11e28a96d94936",
+        "hashScope": "sha256/bytes describe original fetched source; storedSha256 describes gzip artifact."
+      },
+      {
+        "id": "deck-readme",
+        "repository": "Xinyuan-LilyGO/T-Deck",
+        "path": "README.MD",
+        "revision": "9aac147a313975ad063594b3fe11e28a96d94936",
+        "gitBlobSha": "9cf029e9855f2282d4f6422c8af8626aa39ed6ed",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/README.MD",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/T-Deck/README.MD",
+        "kind": "official-documentation",
+        "fetchedAt": "2026-11-22T07:49:27Z",
+        "sha256": "f8dc7598ddbdfd6d673a55af3bb1032b49b715c3dd9033634bfec76f56fdabe2",
+        "bytes": 5421,
+        "mediaType": "text/plain; charset=utf-8",
+        "archiveName": "deck-readme.source",
+        "archiveStorage": "Ignored target/lilygo-additional-sources source cache; pinned public URL and SHA-256 permit re-fetch.",
+        "revisionKind": "git-commit",
+        "gitTreeSha": "89692c34b9ba935d6ad162c34fc5b47cb7214da5",
+        "gitRevisionEvidence": {
+          "status": "fetched",
+          "url": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck/git/commits/9aac147a313975ad063594b3fe11e28a96d94936",
+          "result": "Git commit endpoint confirms this revision and its tree; no public author identifiers retained."
+        }
+      },
+      {
+        "id": "deck-pins",
+        "repository": "Xinyuan-LilyGO/T-Deck",
+        "path": "examples/UnitTest/utilities.h",
+        "revision": "9aac147a313975ad063594b3fe11e28a96d94936",
+        "gitBlobSha": "c2e7ff5baae629939763271c15b94c98218e1111",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/examples/UnitTest/utilities.h",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/T-Deck/examples/UnitTest/utilities.h",
+        "kind": "official-source",
+        "fetchedAt": "2026-11-22T07:49:27Z",
+        "sha256": "b6b7f887136ec4962d8d9dbfb0b0d919c1f927d3eeb9fdb2c90956d02e8cd44e",
+        "bytes": 1811,
+        "mediaType": "text/plain; charset=utf-8",
+        "archiveName": "deck-pins.source",
+        "archiveStorage": "Ignored target/lilygo-additional-sources source cache; pinned public URL and SHA-256 permit re-fetch.",
+        "revisionKind": "git-commit",
+        "gitTreeSha": "89692c34b9ba935d6ad162c34fc5b47cb7214da5",
+        "gitRevisionEvidence": {
+          "status": "fetched",
+          "url": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck/git/commits/9aac147a313975ad063594b3fe11e28a96d94936",
+          "result": "Git commit endpoint confirms this revision and its tree; no public author identifiers retained."
+        }
+      },
+      {
+        "id": "deck-firmware",
+        "repository": "Xinyuan-LilyGO/T-Deck",
+        "path": "firmware/README.MD",
+        "revision": "9aac147a313975ad063594b3fe11e28a96d94936",
+        "gitBlobSha": "f6550e9a8e384e26172d232fe355c1b260fc5f27",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/firmware/README.MD",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/T-Deck/firmware/README.MD",
+        "kind": "official-documentation",
+        "fetchedAt": "2026-11-22T07:49:27Z",
+        "sha256": "f26b7b1c4ee4d6089c6d17ebd64ce1b371bea5660fdf6da5a3ae36a21d641337",
+        "bytes": 8390,
+        "mediaType": "text/plain; charset=utf-8",
+        "archiveName": "deck-firmware.source",
+        "archiveStorage": "Ignored target/lilygo-additional-sources source cache; pinned public URL and SHA-256 permit re-fetch.",
+        "revisionKind": "git-commit",
+        "gitTreeSha": "89692c34b9ba935d6ad162c34fc5b47cb7214da5",
+        "gitRevisionEvidence": {
+          "status": "fetched",
+          "url": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck/git/commits/9aac147a313975ad063594b3fe11e28a96d94936",
+          "result": "Git commit endpoint confirms this revision and its tree; no public author identifiers retained."
+        }
+      },
+      {
+        "id": "deck-keyboard",
+        "repository": "Xinyuan-LilyGO/T-Deck",
+        "path": "examples/Keyboard_ESP32C3/Keyboard_ESP32C3.ino",
+        "revision": "9aac147a313975ad063594b3fe11e28a96d94936",
+        "gitBlobSha": "9b9113a803f65ebddee1ac3ef255c4c7656799f1",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/examples/Keyboard_ESP32C3/Keyboard_ESP32C3.ino",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/T-Deck/examples/Keyboard_ESP32C3/Keyboard_ESP32C3.ino",
+        "kind": "official-source",
+        "fetchedAt": "2026-11-22T07:59:17Z",
+        "sha256": "81133f226e69b4d32cec8190e71737f5cfd7d158a555f7906e3f5a798357236d",
+        "bytes": 11588,
+        "mediaType": "text/plain; charset=utf-8",
+        "archiveName": "deck-keyboard.source",
+        "archiveStorage": "Ignored target/lilygo-additional-sources source cache; pinned public URL and SHA-256 permit re-fetch.",
+        "revisionKind": "git-commit",
+        "gitTreeSha": "89692c34b9ba935d6ad162c34fc5b47cb7214da5",
+        "gitRevisionEvidence": {
+          "status": "fetched",
+          "url": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck/git/commits/9aac147a313975ad063594b3fe11e28a96d94936",
+          "result": "Git commit endpoint confirms this revision and its tree; no public author identifiers retained."
+        }
+      },
+      {
+        "id": "lib-deck-hardware",
+        "repository": "Xinyuan-LilyGO/LilyGoLib",
+        "path": "docs/hardware/lilygo-t-deck.md",
+        "revision": "9116bf41ca551d75a42d16cab391fe254f21ab2c",
+        "gitBlobSha": "c443472ecba495e638eab5760e262b751ebc19ea",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGoLib/9116bf41ca551d75a42d16cab391fe254f21ab2c/docs/hardware/lilygo-t-deck.md",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/LilyGoLib/docs/hardware/lilygo-t-deck.md",
+        "kind": "official-documentation",
+        "fetchedAt": "2026-11-22T07:49:27Z",
+        "sha256": "d5abc55458cb7d0e7b4f86ceadbbc1534c79648fc5c892096d0db4cababd9bb0",
+        "bytes": 10210,
+        "mediaType": "text/plain; charset=utf-8",
+        "archiveName": "lib-deck-hardware.source",
+        "archiveStorage": "Ignored target/lilygo-additional-sources source cache; pinned public URL and SHA-256 permit re-fetch."
+      },
+      {
+        "id": "lib-deck-cpp",
+        "repository": "Xinyuan-LilyGO/LilyGoLib",
+        "path": "src/LilyGo_T_Deck.cpp",
+        "revision": "9116bf41ca551d75a42d16cab391fe254f21ab2c",
+        "gitBlobSha": "4bdb356dd3584558bcbbaac32d4b616c2d433129",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGoLib/9116bf41ca551d75a42d16cab391fe254f21ab2c/src/LilyGo_T_Deck.cpp",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/LilyGoLib/src/LilyGo_T_Deck.cpp",
+        "kind": "official-source",
+        "fetchedAt": "2026-11-22T07:49:27Z",
+        "sha256": "d9eb866c90ea84f4ffccd0c0de325a1f790d62b906be873972f1090e55b02eff",
+        "bytes": 24993,
+        "mediaType": "text/plain; charset=utf-8",
+        "archiveName": "lib-deck-cpp.source",
+        "archiveStorage": "Ignored target/lilygo-additional-sources source cache; pinned public URL and SHA-256 permit re-fetch."
+      },
+      {
+        "id": "lib-deck-display",
+        "repository": "Xinyuan-LilyGO/LilyGoLib",
+        "path": "src/display/TDeckDisplayConfig.h",
+        "revision": "9116bf41ca551d75a42d16cab391fe254f21ab2c",
+        "gitBlobSha": "9438818026ea22e828a13343db40b66ad151c745",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGoLib/9116bf41ca551d75a42d16cab391fe254f21ab2c/src/display/TDeckDisplayConfig.h",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/LilyGoLib/src/display/TDeckDisplayConfig.h",
+        "kind": "official-source",
+        "fetchedAt": "2026-11-22T07:49:27Z",
+        "sha256": "da2754954dab222260e7a1c76a08ea87ef124c0b12ac74fd8f6efb4ef420df21",
+        "bytes": 1782,
+        "mediaType": "text/plain; charset=utf-8",
+        "archiveName": "lib-deck-display.source",
+        "archiveStorage": "Ignored target/lilygo-additional-sources source cache; pinned public URL and SHA-256 permit re-fetch."
+      },
+      {
+        "id": "lib-deck-pins",
+        "repository": "Xinyuan-LilyGO/LilyGoLib",
+        "path": "variants/lilygo_tdeck/pins_arduino.h",
+        "revision": "9116bf41ca551d75a42d16cab391fe254f21ab2c",
+        "gitBlobSha": "5c449f99a1150de41a6a7b8ffc525716749ffe5e",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGoLib/9116bf41ca551d75a42d16cab391fe254f21ab2c/variants/lilygo_tdeck/pins_arduino.h",
+        "status": "fetched",
+        "title": "Xinyuan-LilyGO/LilyGoLib/variants/lilygo_tdeck/pins_arduino.h",
+        "kind": "official-source",
+        "fetchedAt": "2026-11-22T07:49:27Z",
+        "sha256": "26c6a46d5418933bda7c32f232143d6a91b3e377c50f4322521c180c6e140962",
+        "bytes": 1638,
+        "mediaType": "text/plain; charset=utf-8",
+        "archiveName": "lib-deck-pins.source",
+        "archiveStorage": "Ignored target/lilygo-additional-sources source cache; pinned public URL and SHA-256 permit re-fetch."
+      },
+      {
+        "id": "official-plus-plain-front",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-DECK-PLUS_6.jpg?v=1748422600",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-DECK-PLUS_6.jpg?v=1748422600",
+        "fetchedAt": "2026-11-22T06:57:07.991709+00:00",
+        "bytes": 89940,
+        "sha256": "13b4ad46ccb3fe42f1e2467736dfc3e6109a0076dac80ddf52df20086016ad64",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "file": "t-deck-plus-front-reference.jpg",
+        "kind": "manufacturer-photo"
+      },
+      {
+        "id": "original-trackball-step",
+        "productId": "lilygo-t-deck-meshtastic",
+        "title": "Xinyuan-LilyGO/T-Deck shell/T-Deck-PCB-3D.stp",
+        "kind": "manufacturer-cad",
+        "status": "fetched",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/shell/T-Deck-PCB-3D.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/shell/T-Deck-PCB-3D.stp",
+        "repository": "Xinyuan-LilyGO/T-Deck",
+        "repositoryPath": "shell/T-Deck-PCB-3D.stp",
+        "revision": "9aac147a313975ad063594b3fe11e28a96d94936",
+        "revisionType": "pinned-git-revision",
+        "gitBlobSha": "93cacb345a8d45c77eaeb211e1984fc0c7183621",
+        "fetchedAt": "2026-11-22T08:32:10Z",
+        "bytes": 647702,
+        "sha256": "61108aa6f0ee1b3eab495d5d61402a87711988e41a69ba79eead6ba494053e2d",
+        "rawSha256": "61108aa6f0ee1b3eab495d5d61402a87711988e41a69ba79eead6ba494053e2d",
+        "file": "manufacturer-T-Deck-PCB-3D.stp.gz",
+        "archiveName": "manufacturer-T-Deck-PCB-3D.stp.gz",
+        "storedSha256": "1f1ac12e8c8534ff8ed4de304e89fdfcb6f2054cfa19d2111ef03951c4883ccd",
+        "archiveSha256": "1f1ac12e8c8534ff8ed4de304e89fdfcb6f2054cfa19d2111ef03951c4883ccd",
+        "compression": "gzip",
+        "sourceFormat": "STEP",
+        "sourceUnit": "mm",
+        "scope": "Manufacturer T-Deck PCB assembly reference, shared by the separately reviewed non-Plus Meshtastic SKU. Only supplied board/component geometry is present; no printed enclosure or software-dependent visual is invented.",
+        "hashScope": "sha256 and bytes refer to the exact fetched source; storedSha256 refers to the deterministic gzip artifact."
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/",
+        "fetchedAt": "2026-12-02T05:04:22.413761Z",
+        "bytes": 284788,
+        "sha256": "92bba093b1751190f4dc2dfef7d2ac7a63fed3e52e5a623d7c9df40398772abe",
+        "mediaType": "text/html; charset=utf-8",
+        "id": "deckplus-stage30-official-wiki",
+        "title": "official-wiki",
+        "kind": "manufacturer-documentation",
+        "status": "fetched",
+        "file": "official-wiki--index.html",
+        "archiveName": "official-wiki--index.html",
+        "preflightSourceAlias": "official-wiki",
+        "identityScope": "Actual fixed preflight HTTP raw-body identity at its original UTC, not a new acquisition by this producer. Historical gzip-store receipt kept separately, never copy raw STEP bytes under a .gz basename."
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-DECK-PLUS_7.jpg?v=1748422600",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-DECK-PLUS_7.jpg?v=1748422600",
+        "fetchedAt": "2026-12-02T05:04:22.601269Z",
+        "bytes": 76252,
+        "sha256": "5ab6917dc5a6601d4f49cd12bb2980e3b4b877201f9f3653f65240c58d179991",
+        "mediaType": "image/jpeg",
+        "id": "deckplus-stage30-lilygo-t-deck-plus-1-official-photo-0",
+        "title": "lilygo t deck plus 1 official photo 0",
+        "kind": "manufacturer-image",
+        "status": "fetched",
+        "file": "lilygo-t-deck-plus-1-official-photo-0--T-DECK-PLUS_7.jpg",
+        "archiveName": "lilygo-t-deck-plus-1-official-photo-0--T-DECK-PLUS_7.jpg",
+        "preflightSourceAlias": "lilygo-t-deck-plus-1-official-photo-0",
+        "identityScope": "Actual fixed preflight HTTP raw-body identity at its original UTC, not a new acquisition by this producer. Historical gzip-store receipt kept separately, never copy raw STEP bytes under a .gz basename."
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-DECK-PLUS_1.jpg?v=1748422600",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-DECK-PLUS_1.jpg?v=1748422600",
+        "fetchedAt": "2026-12-02T05:04:22.606084Z",
+        "bytes": 91022,
+        "sha256": "f35f4fbf047113b30a63cdac786f72b88c6b24d9f56a1bf0e14393b2b4a52b11",
+        "mediaType": "image/jpeg",
+        "id": "deckplus-stage30-lilygo-t-deck-plus-1-official-photo-1",
+        "title": "lilygo t deck plus 1 official photo 1",
+        "kind": "manufacturer-image",
+        "status": "fetched",
+        "file": "lilygo-t-deck-plus-1-official-photo-1--T-DECK-PLUS_1.jpg",
+        "archiveName": "lilygo-t-deck-plus-1-official-photo-1--T-DECK-PLUS_1.jpg",
+        "preflightSourceAlias": "lilygo-t-deck-plus-1-official-photo-1",
+        "identityScope": "Actual fixed preflight HTTP raw-body identity at its original UTC, not a new acquisition by this producer. Historical gzip-store receipt kept separately, never copy raw STEP bytes under a .gz basename."
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-DECK-PLUS_6.jpg?v=1748422600",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-DECK-PLUS_6.jpg?v=1748422600",
+        "fetchedAt": "2026-12-02T05:04:22.860445Z",
+        "bytes": 89940,
+        "sha256": "13b4ad46ccb3fe42f1e2467736dfc3e6109a0076dac80ddf52df20086016ad64",
+        "mediaType": "image/jpeg",
+        "id": "deckplus-stage30-lilygo-t-deck-plus-1-official-photo-2",
+        "title": "lilygo t deck plus 1 official photo 2",
+        "kind": "manufacturer-image",
+        "status": "fetched",
+        "file": "lilygo-t-deck-plus-1-official-photo-2--T-DECK-PLUS_6.jpg",
+        "archiveName": "lilygo-t-deck-plus-1-official-photo-2--T-DECK-PLUS_6.jpg",
+        "preflightSourceAlias": "lilygo-t-deck-plus-1-official-photo-2",
+        "identityScope": "Actual fixed preflight HTTP raw-body identity at its original UTC, not a new acquisition by this producer. Historical gzip-store receipt kept separately, never copy raw STEP bytes under a .gz basename."
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/shell/T-Deck-Plus-Shell.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/shell/T-Deck-Plus-Shell.stp",
+        "fetchedAt": "2026-12-02T05:04:23.512138Z",
+        "bytes": 3006752,
+        "sha256": "2aa19eb37525fdb9852c0f0ede206a379145ce3d2a811609da3118b53c2eff18",
+        "mediaType": "text/plain; charset=utf-8",
+        "id": "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp",
+        "title": "lilygo t deck plus 1 manufacturer T Deck Plus Shell stp",
+        "kind": "manufacturer-cad",
+        "status": "fetched",
+        "file": "lilygo-t-deck-plus-1-manufacturer-T-Deck-Plus-Shell-stp--T-Deck-Plus-Shell.stp",
+        "archiveName": "lilygo-t-deck-plus-1-manufacturer-T-Deck-Plus-Shell-stp--T-Deck-Plus-Shell.stp",
+        "preflightSourceAlias": "lilygo-t-deck-plus-1-manufacturer-T-Deck-Plus-Shell-stp",
+        "identityScope": "Actual fixed preflight HTTP raw-body identity at its original UTC, not a new acquisition by this producer. Historical gzip-store receipt kept separately, never copy raw STEP bytes under a .gz basename."
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/README.MD",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/README.MD",
+        "fetchedAt": "2026-12-02T05:04:23.048044Z",
+        "bytes": 5421,
+        "sha256": "f8dc7598ddbdfd6d673a55af3bb1032b49b715c3dd9033634bfec76f56fdabe2",
+        "mediaType": "text/plain; charset=utf-8",
+        "id": "deckplus-stage30-deck-readme",
+        "title": "Xinyuan-LilyGO/T-Deck/README.MD",
+        "kind": "manufacturer-repository-document",
+        "status": "fetched",
+        "file": "deck-readme--README.MD",
+        "archiveName": "deck-readme--README.MD",
+        "preflightSourceAlias": "deck-readme",
+        "identityScope": "Actual fixed preflight HTTP raw-body identity at its original UTC, not a new acquisition by this producer. Historical gzip-store receipt kept separately, never copy raw STEP bytes under a .gz basename."
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGoLib/9116bf41ca551d75a42d16cab391fe254f21ab2c/docs/hardware/lilygo-t-deck.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGoLib/9116bf41ca551d75a42d16cab391fe254f21ab2c/docs/hardware/lilygo-t-deck.md",
+        "fetchedAt": "2026-12-02T05:04:23.337447Z",
+        "bytes": 10210,
+        "sha256": "d5abc55458cb7d0e7b4f86ceadbbc1534c79648fc5c892096d0db4cababd9bb0",
+        "mediaType": "text/plain; charset=utf-8",
+        "id": "deckplus-stage30-lib-deck-hardware",
+        "title": "Xinyuan-LilyGO/LilyGoLib/docs/hardware/lilygo-t-deck.md",
+        "kind": "manufacturer-repository-document",
+        "status": "fetched",
+        "file": "lib-deck-hardware--lilygo-t-deck.md",
+        "archiveName": "lib-deck-hardware--lilygo-t-deck.md",
+        "preflightSourceAlias": "lib-deck-hardware",
+        "identityScope": "Actual fixed preflight HTTP raw-body identity at its original UTC, not a new acquisition by this producer. Historical gzip-store receipt kept separately, never copy raw STEP bytes under a .gz basename."
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/shell/T-Deck-PCB-3D.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/shell/T-Deck-PCB-3D.stp",
+        "fetchedAt": "2026-12-02T05:04:23.480579Z",
+        "bytes": 647702,
+        "sha256": "61108aa6f0ee1b3eab495d5d61402a87711988e41a69ba79eead6ba494053e2d",
+        "mediaType": "text/plain; charset=utf-8",
+        "id": "deckplus-stage30-original-trackball-step",
+        "title": "original-trackball-step",
+        "kind": "manufacturer-cad",
+        "status": "fetched",
+        "file": "original-trackball-step--T-Deck-PCB-3D.stp",
+        "archiveName": "original-trackball-step--T-Deck-PCB-3D.stp",
+        "preflightSourceAlias": "original-trackball-step",
+        "identityScope": "Actual fixed preflight HTTP raw-body identity at its original UTC, not a new acquisition by this producer. Historical gzip-store receipt kept separately, never copy raw STEP bytes under a .gz basename."
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/index/image/t-deck-plus-1.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/index/image/t-deck-plus-1.jpg",
+        "fetchedAt": "2026-12-02T05:05:52.742896Z",
+        "bytes": 243863,
+        "sha256": "ed97d1c266197196a850904252141e3709bf3a46c6c214e57d8adee1f5b97c96",
+        "mediaType": "image/jpeg",
+        "id": "deckplus-stage30-wiki-image-0",
+        "title": "wiki-image-0",
+        "kind": "manufacturer-pinmap-or-appearance-image",
+        "status": "fetched",
+        "file": "t-deck-plus-1.jpg",
+        "archiveName": "t-deck-plus-1.jpg",
+        "preflightSourceAlias": "wiki-image-0",
+        "identityScope": "Actual fixed preflight HTTP raw-body identity at its original UTC, not a new acquisition by this producer. Historical gzip-store receipt kept separately, never copy raw STEP bytes under a .gz basename."
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/index/image/t-deck-plus-2.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/index/image/t-deck-plus-2.jpg",
+        "fetchedAt": "2026-12-02T05:05:52.867108Z",
+        "bytes": 196164,
+        "sha256": "db75cff5c4f5eb2c9fbe30bfd95fdf2923249fd5467b0975fcc1cbaa9207eb5b",
+        "mediaType": "image/jpeg",
+        "id": "deckplus-stage30-wiki-image-1",
+        "title": "wiki-image-1",
+        "kind": "manufacturer-pinmap-or-appearance-image",
+        "status": "fetched",
+        "file": "t-deck-plus-2.jpg",
+        "archiveName": "t-deck-plus-2.jpg",
+        "preflightSourceAlias": "wiki-image-1",
+        "identityScope": "Actual fixed preflight HTTP raw-body identity at its original UTC, not a new acquisition by this producer. Historical gzip-store receipt kept separately, never copy raw STEP bytes under a .gz basename."
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/index/image/t-deck-info-en.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/index/image/t-deck-info-en.jpg",
+        "fetchedAt": "2026-12-02T05:05:53.586905Z",
+        "bytes": 1086989,
+        "sha256": "61ed205e7eaacc57c0171f9f9e2cb8777329a91cc2b8336cf7f4e2c8b951adfb",
+        "mediaType": "image/jpeg",
+        "id": "deckplus-stage30-wiki-image-2",
+        "title": "wiki-image-2",
+        "kind": "manufacturer-pinmap-or-appearance-image",
+        "status": "fetched",
+        "file": "t-deck-info-en.jpg",
+        "archiveName": "t-deck-info-en.jpg",
+        "preflightSourceAlias": "wiki-image-2",
+        "identityScope": "Actual fixed preflight HTTP raw-body identity at its original UTC, not a new acquisition by this producer. Historical gzip-store receipt kept separately, never copy raw STEP bytes under a .gz basename."
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/index/image/t-deck-plus-en.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/index/image/t-deck-plus-en.jpg",
+        "fetchedAt": "2026-12-02T05:05:55.217186Z",
+        "bytes": 1847673,
+        "sha256": "a92a4c2a04825e73f4f77c8a23ae04a1680edab36660629f700eeee78656355b",
+        "mediaType": "image/jpeg",
+        "id": "deckplus-stage30-wiki-image-3",
+        "title": "wiki-image-3",
+        "kind": "manufacturer-pinmap-or-appearance-image",
+        "status": "fetched",
+        "file": "t-deck-plus-en.jpg",
+        "archiveName": "t-deck-plus-en.jpg",
+        "preflightSourceAlias": "wiki-image-3",
+        "identityScope": "Actual fixed preflight HTTP raw-body identity at its original UTC, not a new acquisition by this producer. Historical gzip-store receipt kept separately, never copy raw STEP bytes under a .gz basename."
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/index/image/t-deck-plus-charging-led.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/index/image/t-deck-plus-charging-led.jpg",
+        "fetchedAt": "2026-12-02T05:05:53.299998Z",
+        "bytes": 232466,
+        "sha256": "3b8bb193dc895564887e4f458259e3104eda98fdafe982d98c41ac1f7f6c3052",
+        "mediaType": "image/jpeg",
+        "id": "deckplus-stage30-wiki-image-4",
+        "title": "wiki-image-4",
+        "kind": "manufacturer-pinmap-or-appearance-image",
+        "status": "fetched",
+        "file": "t-deck-plus-charging-led.jpg",
+        "archiveName": "t-deck-plus-charging-led.jpg",
+        "preflightSourceAlias": "wiki-image-4",
+        "identityScope": "Actual fixed preflight HTTP raw-body identity at its original UTC, not a new acquisition by this producer. Historical gzip-store receipt kept separately, never copy raw STEP bytes under a .gz basename."
+      }
+    ],
+    "license": "No CAD license declaration found in inspected repository; manufacturer copyright retained, no MIT label asserted.",
+    "sourcePolicy": "Official CAD candidates are recorded independently in the model source audit; an uncalibrated model is not silently substituted for another SKU.",
+    "tessellation": "Currentsourceexport OCP8.0.1.1 / 0.05mm absolute linear deflection / 0.2rad angular deflection. Derivedcovers/ports/ball/copper are statedvisualestimates; nativezeroarea triangles retained. OriginalrawSTEPbytes/BRepunchanged; optionalleftknockout openedonlyon derivedrearcopy.",
+    "representationVariant": {
+      "id": "documented-optional-external-sma",
+      "factoryDefaultNotProven": true,
+      "sx1262DoesNotAloneProveExternalSocket": true,
+      "closedSourceBodyAndNoVisibleSocketPhotoRetained": true,
+      "sourceOpeningDerivation": "source-optional-sma-knockout-derivation.json",
+      "originalSourceBrepUnchanged": true
+    },
+    "unplacedSourceParts": [
+      {
+        "part": {
+          "name": "trackball",
+          "role": "control",
+          "color": "#babfc2",
+          "texture": {
+            "file": "keyboard-caps.png",
+            "projection": "xy",
+            "side": "front",
+            "boundsMm": [
+              -35.318373,
+              -57.000083,
+              35.60092,
+              56.002582
+            ],
+            "minNormalZ": 0.85,
+            "mode": "decal"
+          },
+          "basis": "manufacturer-cad",
+          "sourceComponents": [
+            0
+          ],
+          "sourceFile": "manufacturer-T-Deck-PCB-3D.stp.gz",
+          "byteOffset": 3370464,
+          "vertexCount": 804,
+          "boundsMm": [
+            [
+              -2.8546230792999268,
+              -15.949921607971191,
+              4.089999675750732
+            ],
+            [
+              6.245186805725098,
+              -6.850111484527588,
+              10.6899995803833
+            ]
+          ]
+        },
+        "originalModelSha256": "1913f3332b1a72b52e28583b9be9281ea64b36598fb27dafaa5dbbd0166f4a6e",
+        "originalGeometryFile": "geometry.bin.gz",
+        "originalGeometrySha256": "fe87b9cf1d4ec41682b79e1952990a6bd87f11027a85eadb44ed19566ecf2b22",
+        "reason": "Sourcebody0 is closed9.1×6.6mm cylindrical mechanism envelope, not observed actualblackball. FulloriginalrawSTEP and originalrender bytes retained; not arbitrarily installed through new sphericalball. Hiddenmechanismpose/BOM notcertified.",
+        "originalSourceToAssemblyMatrixRows": [
+          [
+            1,
+            0,
+            0,
+            -136.05036922643725
+          ],
+          [
+            0,
+            1,
+            0,
+            -122.11493162726391
+          ],
+          [
+            0,
+            0,
+            1,
+            2.889999809265136
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "historicalFrameNotCurrentMainboard": true
+      }
+    ],
+    "physicalInventoryUnresolved": {
+      "c3Service": {
+        "logicalLegendSignals": [
+          "TX21",
+          "RX20",
+          "IO9BOOT",
+          "RST",
+          "GND",
+          "VCC"
+        ],
+        "fiveClearOrSplitRingsPlusOnePartialCrescentLocated": true,
+        "partialFourth45GoldPixelsAndObservedPitch": "source-six-service-photo-registration.json",
+        "physicalPositionsEstimatedFromActualSourcePhotoAAFrameMm": 0.8,
+        "currentProductionDrillStackupAndPinOrderUnknown": true,
+        "notAssignedNumberedSignalToHoleMap": true,
+        "closedCurrentOpaqueTrimCoversArea": true,
+        "originalDeckDxfNotSilentlyPromoted": true
+      },
+      "sixNativeBottomCircularOpenings": {
+        "nativeFaces": [
+          558,
+          559,
+          560,
+          561,
+          562,
+          563,
+          666,
+          667,
+          668,
+          669,
+          670,
+          671
+        ],
+        "actualGeometryRetained": "Rearcase actualnativeR1 bores, not sealed/hidden.",
+        "holeToMic1Mic2OrSpeakerRoleMappingNotIndependentlyProven": true,
+        "notInventedElectricalSockets": true
+      },
+      "internalBatterySpeakerGpsDaughterboardCoaxAndActuators": "2000mAh/GPS/Mic/Speaker documentedfeatures; exactinternalcurrentBOM/layout/wires/plugengagement not asserted or fabricated from familyprototype blocks."
+    },
+    "legacyOriginalModelSha256": "1913f3332b1a72b52e28583b9be9281ea64b36598fb27dafaa5dbbd0166f4a6e",
+    "sourceFilesAreArchivedEvidenceNotRuntimeCadDependencies": true
+  },
+  "limitations": [
+    "DocumentedoptionalexternalSMAappearance from official_1 is thisvisualconfiguration; _6/_7closedknockout images remain sourceevidence and do not prove absent/present radio or defaultshipment. One rearcopyknockout opened, otherclosed; originalcaseSTEP unchanged.",
+    "Threeunchangedsourcecasebodies and derivedrear retain source CAD detail/contactoverlaps/zeroarea tessellation. Sourcecase sidekeyinterferences are originalsource limits, not manufacturingfit certification.",
+    "FamilyPCB contour/frame independentlymatches nativeUSB centre and0.3mm radialclearance; closedprototypeports/componentblocks not copied. CurrentPlushiddenBOM/battery/GPSdaughterboard/cables/antennaengagement/internalactuators unknown. Sixservicebores/copper from ownSKUphoto include a partialgoldcrescent; ±.8mm positions andboardstack estimates, not productiondrills/numberedpinorder/netrouting.",
+    "Actualnativefrontledges andcasewindow constrain newcover/mask/LCD bearing; AA/coverthickness/printedcoating/transmission and35keycapdepth/trackballsphere/cup are photo/referenceestimates. No calibratedoptics/crosssection/manufacturingBOM claim.",
+    "USB/TF/GPSallocatedfourpin references are genuinelyhollow; exactsupplier/contacts/pin1/polarity/mating/tolerances unknown. TF innerchannel is+1.1mm fromwholeholder centre fromnativewindow; oldcentredreference/outerwingblockednegative retained. GPS43/44 remains allocated, no generalUART/cablegrant.",
+    "Rearquarter-inch-label insert uses smoothnominalreferencebore; threadpitch/minordiameter/retention/driver/stems notcertified. R6sourceouterboss is not an internalflangecounterbore; rejectedflangeintersection retained.",
+    "Sevenanchors are readonlyallowConnections=false. Currentopaqueclosedtrim/PCB mayhide internalLCD/servicepads; expandedobservation is separate. OriginalSDtransport/41controls/firmware/revision unchanged; geometry evidence is not firmware/runtime certification."
+  ],
+  "reviewViews": {
+    "front": {
+      "span": 135,
+      "position": [
+        0,
+        0,
+        220
+      ]
+    },
+    "back": {
+      "span": 135,
+      "position": [
+        0,
+        0,
+        -220
+      ]
+    }
+  },
+  "debugPreview": {
+    "mode": "photo-derived",
+    "isPhysicalReplica": false,
+    "physicalDimensionsVerified": false,
+    "displayPlacement": "physical-window",
+    "reason": "SameSKU source-nativecase and sourcewindow-qualifiedmainboard frame support the actualglass/mask/LCD stack, 35raisedcaps and trueball; normalproductassembly, no detacheddebugpanel.",
+    "liveFramebuffer": true,
+    "physicalDisplay": true,
+    "controlPlacement": "35physicalkeycaps/actualsphericalcentrepress + original4virtualtrackballdirections; original41productcontrols andelectricalruntime retained."
+  },
+  "representationScope": "Source-backed visible/mechanical Plus repair draft: 59explicitparts, source-nativecase with onephoto-documentedoptionalSMAknockout derivative, realledge-supportedglass/mask/LCD, 35physicalcaps+sphericaltrackball/cup/ring, matchedfamilyPCB contour withphotoreference servicebores/copper,3hollowports andobservedrearinsert/heads. Sevenreadonlysourceobservers. HiddenBOM/mating/optics/currentproductiontolerances remain unverified; not wholebrand/fullcalibration completion.",
+  "manualPhotoCalibration": {
+    "originalValuesPreservedAsHistoricalReference": {
+      "sourceId": "official-plus-plain-front",
+      "sourcePixels": [
+        1000,
+        1000
+      ],
+      "outerCropXYXY": [
+        240,
+        94,
+        758,
+        904
+      ],
+      "textureCropXYXY": [
+        249,
+        106,
+        751,
+        899
+      ],
+      "activeDisplayXYXY": [
+        293,
+        210,
+        709,
+        522
+      ],
+      "trackballCenterPx": [
+        511,
+        579
+      ],
+      "photoToModelMmPerPixel": [
+        0.141273,
+        0.1425
+      ],
+      "originalTrackballSourceId": "original-trackball-step",
+      "frontFasciaDepthMm": 0.55,
+      "keycapDepthMm": 0.48,
+      "sourceImageMask": "The active source display, ball and raised key footprint are covered with neutral colours on the fascia. Separate keycap textures exclude source display content.",
+      "staticDisplayMaskXYXY": [
+        290,
+        206,
+        712,
+        526
+      ],
+      "trackballMaskXYXY": [
+        475,
+        542,
+        547,
+        615
+      ],
+      "maskColorsSrgb": {
+        "screen": [
+          16,
+          18,
+          21
+        ],
+        "trackball": [
+          26,
+          27,
+          29
+        ],
+        "keyDeck": [
+          35,
+          37,
+          39
+        ]
+      },
+      "keycapNeutralInsetPx": 2,
+      "keycapNeutralRadiusPx": 5
+    },
+    "currentSourceFrameAndPhotoEvidence": [
+      "source-mainboard-frame-qualification.json",
+      "source-front-photo-registration.json",
+      "source-tf-native-asymmetric-channel.json",
+      "source-six-service-photo-registration.json"
+    ],
+    "originalFasciaDepthCylinderPoseAndPixelZNotCurrentConstruction": true,
+    "noSourceCadScaleOrMirror": true
+  },
+  "sourceTransform": {
+    "matrixRows": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -136.66411984570172
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        -121.8110606209421
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        3.119446702531
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "scale": 1,
+    "sourceUnit": "mm",
+    "note": "Bakedcanonicalmillimetres/propercaseframe retained; oldadditional matrices historicalunplacedsourceonly, currentrelatedmainboard appliesqualifiedSourceFrames. No scale/mirror.",
+    "additionalSources": [
+      {
+        "file": "manufacturer-T-Deck-PCB-3D.stp.gz",
+        "matrixRows": [
+          [
+            1,
+            0,
+            0,
+            -136.05036922643725
+          ],
+          [
+            0,
+            1,
+            0,
+            -122.11493162726391
+          ],
+          [
+            0,
+            0,
+            1,
+            2.889999809265136
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "sourceUnit": "mm",
+        "historicalOnly": true,
+        "appliesToCurrentParts": [],
+        "notes": "Historicalunplacedoriginalcylinder-only frame, NOT currentmainboard/frame. Exactoldmatrix retained; currentqualifiedsourceframe below."
+      }
+    ],
+    "qualifiedSourceFrames": [
+      {
+        "sourceId": "deckplus-stage30-original-trackball-step",
+        "sourceFile": "original-trackball-step--T-Deck-PCB-3D.stp",
+        "matrixRows": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            -136.66411984570172
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            -121.8110606209421
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            3.119446702531
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "sourceUnit": "mm",
+        "basis": "IndependentnativeUSBcentreXZ residue<1e-11mm / caseR1.95 versusfamilyUSB R1.65 radialclearance.3mm; source-mainboard-frame-qualification.json. Familyplate/envelope reference, not entirecurrentPlusBOM.",
+        "appliesToCurrentParts": [
+          "mainboard-compatible-source-contour",
+          "usb-c-photo-hollow-sleeve",
+          "usb-c-photo-black-tongue",
+          "micro-sd-photo-hollow-metal-shell",
+          "micro-sd-photo-inner-stop",
+          "gps-allocated-fourpin-photo-housing",
+          "gps-fourpin-photo-reference-contacts"
+        ]
+      }
+    ]
+  },
+  "schemaVersion": "1",
+  "unit": "mm",
+  "strideFloats": 6,
+  "binary": "geometry.bin.gz",
+  "parts": [
+    {
+      "name": "left-side-insert",
+      "role": "component",
+      "color": "#333638",
+      "basis": "Current OCP8 full source body export / same prior rigid case frame; source part fit and actual wholeSKU screen/port assembly still pending.",
+      "sourceComponents": [
+        0
+      ],
+      "sourceFile": "lilygo-t-deck-plus-1-manufacturer-T-Deck-Plus-Shell-stp--T-Deck-Plus-Shell.stp",
+      "byteOffset": 0,
+      "vertexCount": 4128,
+      "boundsMm": [
+        [
+          -36.563663482666016,
+          -0.7298991084098816,
+          -0.6305533051490784
+        ],
+        [
+          -33.66366195678711,
+          15.470097541809082,
+          4.019446849822998
+        ]
+      ],
+      "sourceIds": [
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp"
+      ]
+    },
+    {
+      "name": "right-side-insert",
+      "role": "component",
+      "color": "#303335",
+      "basis": "Current OCP8 full source body export / same prior rigid case frame; source part fit and actual wholeSKU screen/port assembly still pending.",
+      "sourceComponents": [
+        1
+      ],
+      "sourceFile": "lilygo-t-deck-plus-1-manufacturer-T-Deck-Plus-Shell-stp--T-Deck-Plus-Shell.stp",
+      "byteOffset": 99072,
+      "vertexCount": 49074,
+      "boundsMm": [
+        [
+          33.892948150634766,
+          -14.698275566101074,
+          -2.3805532455444336
+        ],
+        [
+          36.49295425415039,
+          -1.3162791728973389,
+          5.119446754455566
+        ]
+      ],
+      "sourceIds": [
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp"
+      ]
+    },
+    {
+      "name": "front-frame",
+      "role": "shell",
+      "color": "#24272a",
+      "basis": "Current OCP8 full source body export / same prior rigid case frame; source part fit and actual wholeSKU screen/port assembly still pending.",
+      "sourceComponents": [
+        2
+      ],
+      "sourceFile": "lilygo-t-deck-plus-1-manufacturer-T-Deck-Plus-Shell-stp--T-Deck-Plus-Shell.stp",
+      "byteOffset": 1276848,
+      "vertexCount": 19338,
+      "boundsMm": [
+        [
+          -36.44711685180664,
+          -31.508943557739258,
+          0.11944670230150223
+        ],
+        [
+          36.5764045715332,
+          57.1226692199707,
+          10.119446754455566
+        ]
+      ],
+      "sourceIds": [
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp"
+      ]
+    },
+    {
+      "name": "rear-shell",
+      "role": "shell",
+      "color": "#393c3e",
+      "basis": "One documented external-SMA option from official_1; source copy only opens left R3.25 knockout. Right remains closed. Original raw body unchanged; no claim all SX1262 shipments use external SMA.",
+      "byteOffset": 1740960,
+      "vertexCount": 67293,
+      "boundsMm": [
+        [
+          -35.91305923461914,
+          -57.67452621459961,
+          -10.280561447143555
+        ],
+        [
+          36.042362213134766,
+          57.30923843383789,
+          10.119447708129883
+        ]
+      ],
+      "sourceIds": [
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp"
+      ],
+      "derivedFromSourceFile": "lilygo-t-deck-plus-1-manufacturer-T-Deck-Plus-Shell-stp--T-Deck-Plus-Shell.stp",
+      "derivedFromSourceBody": 3
+    },
+    {
+      "name": "keyboard-deck",
+      "role": "component",
+      "color": "#191b1e",
+      "texture": {
+        "file": "front-fascia.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "Corrected sourcephotographed keyboardtrim outline fitted to actualunchangednativecase interior, throughR4.60 trackballring aperture; discarded5.612mm3 detached old outside-caserim is oldunfittedgenerationartifact, not sourcecomponent. Hiddenkeymat/fasteners/productionclearance unknown.",
+      "sourceIds": [
+        "official-plus-plain-front",
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp"
+      ],
+      "byteOffset": 3355992,
+      "vertexCount": 1854,
+      "boundsMm": [
+        [
+          -34.89455032348633,
+          -55.87014389038086,
+          9.550000190734863
+        ],
+        [
+          34.470733642578125,
+          -5.5575079917907715,
+          10.100000381469727
+        ]
+      ]
+    },
+    {
+      "name": "cap:key-q",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3400488,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -30.938894271850586,
+          -24.937536239624023,
+          10.100000381469727
+        ],
+        [
+          -25.57050132751465,
+          -18.382526397705078,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-q"
+    },
+    {
+      "name": "cap:key-w",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3413160,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -24.581586837768555,
+          -24.937536239624023,
+          10.100000381469727
+        ],
+        [
+          -19.213193893432617,
+          -18.382526397705078,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-w"
+    },
+    {
+      "name": "cap:key-e",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3425832,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -18.224281311035156,
+          -24.937536239624023,
+          10.100000381469727
+        ],
+        [
+          -12.855887413024902,
+          -18.382526397705078,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-e"
+    },
+    {
+      "name": "cap:key-r",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3438504,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -11.866973876953125,
+          -24.937536239624023,
+          10.100000381469727
+        ],
+        [
+          -6.498580455780029,
+          -18.382526397705078,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-r"
+    },
+    {
+      "name": "cap:key-t",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3451176,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -5.509666442871094,
+          -24.937536239624023,
+          10.100000381469727
+        ],
+        [
+          -0.14127349853515625,
+          -18.382526397705078,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-t"
+    },
+    {
+      "name": "cap:key-y",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3463848,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          0.8476405143737793,
+          -24.937536239624023,
+          10.100000381469727
+        ],
+        [
+          6.216033458709717,
+          -18.382526397705078,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-y"
+    },
+    {
+      "name": "cap:key-u",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3476520,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          7.204947471618652,
+          -24.937536239624023,
+          10.100000381469727
+        ],
+        [
+          12.57334041595459,
+          -18.382526397705078,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-u"
+    },
+    {
+      "name": "cap:key-i",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3489192,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          13.562255859375,
+          -24.937536239624023,
+          10.100000381469727
+        ],
+        [
+          18.930648803710938,
+          -18.382526397705078,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-i"
+    },
+    {
+      "name": "cap:key-o",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3501864,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          19.778287887573242,
+          -24.937536239624023,
+          10.100000381469727
+        ],
+        [
+          25.14668083190918,
+          -18.382526397705078,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-o"
+    },
+    {
+      "name": "cap:key-p",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3514536,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          26.135595321655273,
+          -24.937536239624023,
+          10.100000381469727
+        ],
+        [
+          31.50398826599121,
+          -18.382526397705078,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-p"
+    },
+    {
+      "name": "cap:key-a",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3527208,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -30.938894271850586,
+          -32.775047302246094,
+          10.100000381469727
+        ],
+        [
+          -25.57050132751465,
+          -26.22003746032715,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-a"
+    },
+    {
+      "name": "cap:key-s",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3539880,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -24.581586837768555,
+          -32.775047302246094,
+          10.100000381469727
+        ],
+        [
+          -19.213193893432617,
+          -26.22003746032715,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-s"
+    },
+    {
+      "name": "cap:key-d",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3552552,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -18.224281311035156,
+          -32.775047302246094,
+          10.100000381469727
+        ],
+        [
+          -12.855887413024902,
+          -26.22003746032715,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-d"
+    },
+    {
+      "name": "cap:key-f",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3565224,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -11.866973876953125,
+          -32.775047302246094,
+          10.100000381469727
+        ],
+        [
+          -6.498580455780029,
+          -26.22003746032715,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-f"
+    },
+    {
+      "name": "cap:key-g",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3577896,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -5.509666442871094,
+          -32.775047302246094,
+          10.100000381469727
+        ],
+        [
+          -0.14127349853515625,
+          -26.22003746032715,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-g"
+    },
+    {
+      "name": "cap:key-h",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3590568,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          0.8476405143737793,
+          -32.775047302246094,
+          10.100000381469727
+        ],
+        [
+          6.216033458709717,
+          -26.22003746032715,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-h"
+    },
+    {
+      "name": "cap:key-j",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3603240,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          7.204947471618652,
+          -32.775047302246094,
+          10.100000381469727
+        ],
+        [
+          12.57334041595459,
+          -26.22003746032715,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-j"
+    },
+    {
+      "name": "cap:key-k",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3615912,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          13.562255859375,
+          -32.775047302246094,
+          10.100000381469727
+        ],
+        [
+          18.930648803710938,
+          -26.22003746032715,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-k"
+    },
+    {
+      "name": "cap:key-l",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3628584,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          19.778287887573242,
+          -32.775047302246094,
+          10.100000381469727
+        ],
+        [
+          25.14668083190918,
+          -26.22003746032715,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-l"
+    },
+    {
+      "name": "cap:key-backspace",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3641256,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          26.135595321655273,
+          -32.775047302246094,
+          10.100000381469727
+        ],
+        [
+          31.50398826599121,
+          -26.22003746032715,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-backspace"
+    },
+    {
+      "name": "cap:key-alt",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3653928,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -30.938894271850586,
+          -40.6125602722168,
+          10.100000381469727
+        ],
+        [
+          -25.57050132751465,
+          -34.05754852294922,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-alt"
+    },
+    {
+      "name": "cap:key-z",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3666600,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -24.581586837768555,
+          -40.6125602722168,
+          10.100000381469727
+        ],
+        [
+          -19.213193893432617,
+          -34.05754852294922,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-z"
+    },
+    {
+      "name": "cap:key-x",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3679272,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -18.224281311035156,
+          -40.6125602722168,
+          10.100000381469727
+        ],
+        [
+          -12.855887413024902,
+          -34.05754852294922,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-x"
+    },
+    {
+      "name": "cap:key-c",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3691944,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -11.866973876953125,
+          -40.6125602722168,
+          10.100000381469727
+        ],
+        [
+          -6.498580455780029,
+          -34.05754852294922,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-c"
+    },
+    {
+      "name": "cap:key-v",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3704616,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -5.509666442871094,
+          -40.6125602722168,
+          10.100000381469727
+        ],
+        [
+          -0.14127349853515625,
+          -34.05754852294922,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-v"
+    },
+    {
+      "name": "cap:key-b",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3717288,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          0.8476405143737793,
+          -40.6125602722168,
+          10.100000381469727
+        ],
+        [
+          6.216033458709717,
+          -34.05754852294922,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-b"
+    },
+    {
+      "name": "cap:key-n",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3729960,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          7.204947471618652,
+          -40.6125602722168,
+          10.100000381469727
+        ],
+        [
+          12.57334041595459,
+          -34.05754852294922,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-n"
+    },
+    {
+      "name": "cap:key-m",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3742632,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          13.562255859375,
+          -40.6125602722168,
+          10.100000381469727
+        ],
+        [
+          18.930648803710938,
+          -34.05754852294922,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-m"
+    },
+    {
+      "name": "cap:key-dollar",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3755304,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          19.778287887573242,
+          -40.6125602722168,
+          10.100000381469727
+        ],
+        [
+          25.14668083190918,
+          -34.05754852294922,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-dollar"
+    },
+    {
+      "name": "cap:key-enter",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3767976,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          26.135595321655273,
+          -40.6125602722168,
+          10.100000381469727
+        ],
+        [
+          31.50398826599121,
+          -34.05754852294922,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-enter"
+    },
+    {
+      "name": "cap:key-shiftleft",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3780648,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -24.72286033630371,
+          -47.16756820678711,
+          10.100000381469727
+        ],
+        [
+          -17.94173240661621,
+          -42.03756332397461,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-shiftleft"
+    },
+    {
+      "name": "cap:key-microphone",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3793320,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -17.023454666137695,
+          -47.16756820678711,
+          10.100000381469727
+        ],
+        [
+          -10.101054191589355,
+          -42.03756332397461,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-microphone"
+    },
+    {
+      "name": "cap:key-space",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3805992,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -8.476409912109375,
+          -47.16756820678711,
+          10.100000381469727
+        ],
+        [
+          9.04150390625,
+          -42.03756332397461,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-space"
+    },
+    {
+      "name": "cap:key-symbol",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3818664,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          10.736784934997559,
+          -47.16756820678711,
+          10.100000381469727
+        ],
+        [
+          17.517913818359375,
+          -42.03756332397461,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-symbol"
+    },
+    {
+      "name": "cap:key-shiftright",
+      "role": "button",
+      "color": "#242629",
+      "texture": {
+        "file": "keyboard-caps.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "minNormalZ": 0.95
+      },
+      "basis": "ActualsameSKU photograph glyph-outline raised cap from previous model; directphysicalcontrol binding now replaces floating rectangularcoverregion. Visibleoutline/height estimates, hiddenactuator/keyswitchstack unknown.",
+      "sourceIds": [
+        "official-plus-plain-front"
+      ],
+      "byteOffset": 3831336,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          18.436189651489258,
+          -47.16756820678711,
+          10.100000381469727
+        ],
+        [
+          25.358591079711914,
+          -42.03756332397461,
+          10.579999923706055
+        ]
+      ],
+      "controlId": "key-shiftright"
+    },
+    {
+      "name": "optional-external-sma-hollow-reference-tube",
+      "role": "connector",
+      "color": "#b69d59",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.35
+      },
+      "sourceIds": [
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp",
+        "deckplus-stage30-lilygo-t-deck-plus-1-official-photo-1"
+      ],
+      "basis": "Official_1 documented optional external-SMA appearance, native knockout fixes working reference axis. Smooth hollow barrel/nut are photo envelope estimates ±1.2mm, thread/centercontact/gender/vendor/hiddencoax/defaultshipment/localgasket not certified. No connection grant.",
+      "byteOffset": 3844008,
+      "vertexCount": 1512,
+      "boundsMm": [
+        [
+          -20.71268081665039,
+          54.70000076293945,
+          -2.026637554168701
+        ],
+        [
+          -14.41463851928711,
+          65.70000457763672,
+          4.269446849822998
+        ]
+      ]
+    },
+    {
+      "name": "optional-external-sma-reference-nut",
+      "role": "connector",
+      "color": "#b69d59",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.35
+      },
+      "sourceIds": [
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp",
+        "deckplus-stage30-lilygo-t-deck-plus-1-official-photo-1"
+      ],
+      "basis": "Official_1 documented optional external-SMA appearance, native knockout fixes working reference axis. Smooth hollow barrel/nut are photo envelope estimates ±1.2mm, thread/centercontact/gender/vendor/hiddencoax/defaultshipment/localgasket not certified. No connection grant.",
+      "byteOffset": 3880296,
+      "vertexCount": 828,
+      "boundsMm": [
+        [
+          -22.18246078491211,
+          57.309268951416016,
+          -2.880551338195801
+        ],
+        [
+          -12.94485855102539,
+          58.60927200317383,
+          5.119444847106934
+        ]
+      ]
+    },
+    {
+      "name": "display-front-source-ledged-cover-glass",
+      "role": "glass",
+      "color": "#bdc6c1",
+      "basis": "Native frontface77 inner U edge inset0.04mm; native upper face93 rear support8.9194467 with0.02mm printedmask underglass. 1.2mm total recess; top flush original lip10.1194467. Photo-estimated frontpanel construction, not manufacturer stackup.",
+      "sourceIds": [
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp",
+        "official-plus-plain-front"
+      ],
+      "material": {
+        "opacity": 0.14,
+        "metalness": 0,
+        "roughness": 0.25
+      },
+      "opticalLayer": {
+        "kind": "transmissive-cover",
+        "sourceIds": [
+          "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp",
+          "official-plus-plain-front"
+        ],
+        "notes": "Photo-estimated clearpanel on actualnativeupperledge; opticaltransmission and stackup uncalibrated.",
+        "rendering": {
+          "opacity": 0.14,
+          "basis": "visual-estimate"
+        }
+      },
+      "byteOffset": 3900168,
+      "vertexCount": 4800,
+      "boundsMm": [
+        [
+          -33.48823165893555,
+          -5.5,
+          8.939446449279785
+        ],
+        [
+          33.617523193359375,
+          55.08441925048828,
+          10.119446754455566
+        ]
+      ]
+    },
+    {
+      "name": "display-front-black-printed-mask",
+      "role": "component",
+      "color": "#0d130f",
+      "basis": "Backprinted black mask with exact old photographed active-area window; 0.02mm visual coating thickness estimate; slot matches native face93 rectangle. Native separate circular hole remains under blackcover, not invented externalopening.",
+      "sourceIds": [
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp",
+        "official-plus-plain-front"
+      ],
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "texture": {
+        "file": "front-fascia.png",
+        "projection": "xy",
+        "side": "front",
+        "mode": "decal",
+        "boundsMm": [
+          -35.318373,
+          -57.000083,
+          35.60092,
+          56.002582
+        ],
+        "zPlanesMm": [
+          8.939446702530999
+        ],
+        "zToleranceMm": 1e-05,
+        "minNormalZ": 0.99
+      },
+      "byteOffset": 4015368,
+      "vertexCount": 4860,
+      "boundsMm": [
+        [
+          -33.48823165893555,
+          -5.5,
+          8.91944694519043
+        ],
+        [
+          33.617523193359375,
+          55.08441925048828,
+          8.939446449279785
+        ]
+      ]
+    },
+    {
+      "name": "lcd-photo-module-bearing",
+      "role": "component",
+      "color": "#0d130f",
+      "basis": "Photo/related source LCD footprint constrained by actualnativeface18supportZ6.4194467; candidate only pending independent allcase Common. Hidden stackup unknown.",
+      "sourceIds": [
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp",
+        "official-plus-plain-front"
+      ],
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 4132008,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -32.900001525878906,
+          -5.150000095367432,
+          6.4194464683532715
+        ],
+        [
+          33.150001525878906,
+          43.099998474121094,
+          8.869446754455566
+        ]
+      ]
+    },
+    {
+      "name": "trackball-photo-actual-sphere",
+      "role": "button",
+      "color": "#111713",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "official-plus-plain-front",
+        "deckplus-stage30-original-trackball-step"
+      ],
+      "basis": "ActualPlus_6 sourceblackball and silverring, independently checkphotographic centre[511,579], visibleball radius~17px and outerring~33px. Relatedsource9.10mm cylinder supplies outermechanism envelope only, not a ball. SphereR3.5±.4 centreZ from independentlyqualifiedPCBfrontZ4.3194467+R3.5 =7.8194467/top11.3194467; ringseat9.95 keeps0.024mm radialgap atitsloweredge; hiddenstacknotmanufacturingcertified. BowlR3.55 clearance.05, lowerbearing/axle/retainer/supplier/productionstackup unknown; sourceenvelope kept unplaced unchanged.",
+      "controlId": "trackball-center",
+      "byteOffset": 4132872,
+      "vertexCount": 13824,
+      "boundsMm": [
+        [
+          -1.804718017578125,
+          -14.900016784667969,
+          4.319446563720703
+        ],
+        [
+          5.195281982421875,
+          -7.900016784667969,
+          11.319446563720703
+        ]
+      ]
+    },
+    {
+      "name": "trackball-photo-receiving-cup",
+      "role": "component",
+      "color": "#242a26",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.7
+      },
+      "sourceIds": [
+        "official-plus-plain-front",
+        "deckplus-stage30-original-trackball-step"
+      ],
+      "basis": "ActualPlus_6 sourceblackball and silverring, independently checkphotographic centre[511,579], visibleball radius~17px and outerring~33px. Relatedsource9.10mm cylinder supplies outermechanism envelope only, not a ball. SphereR3.5±.4 centreZ from independentlyqualifiedPCBfrontZ4.3194467+R3.5 =7.8194467/top11.3194467; ringseat9.95 keeps0.024mm radialgap atitsloweredge; hiddenstacknotmanufacturingcertified. BowlR3.55 clearance.05, lowerbearing/axle/retainer/supplier/productionstackup unknown; sourceenvelope kept unplaced unchanged.",
+      "byteOffset": 4464648,
+      "vertexCount": 13008,
+      "boundsMm": [
+        [
+          -2.854717969894409,
+          -15.950016975402832,
+          4.319446563720703
+        ],
+        [
+          6.245282173156738,
+          -6.850017070770264,
+          9.949999809265137
+        ]
+      ]
+    },
+    {
+      "name": "trackball-photo-silver-ring",
+      "role": "component",
+      "color": "#b8bdb7",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.75,
+        "roughness": 0.35
+      },
+      "sourceIds": [
+        "official-plus-plain-front",
+        "deckplus-stage30-original-trackball-step"
+      ],
+      "basis": "ActualPlus_6 sourceblackball and silverring, independently checkphotographic centre[511,579], visibleball radius~17px and outerring~33px. Relatedsource9.10mm cylinder supplies outermechanism envelope only, not a ball. SphereR3.5±.4 centreZ from independentlyqualifiedPCBfrontZ4.3194467+R3.5 =7.8194467/top11.3194467; ringseat9.95 keeps0.024mm radialgap atitsloweredge; hiddenstacknotmanufacturingcertified. BowlR3.55 clearance.05, lowerbearing/axle/retainer/supplier/productionstackup unknown; sourceenvelope kept unplaced unchanged.",
+      "byteOffset": 4776840,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          -2.854717969894409,
+          -15.950016975402832,
+          9.949999809265137
+        ],
+        [
+          6.245282173156738,
+          -6.850017070770264,
+          10.550000190734863
+        ]
+      ]
+    },
+    {
+      "name": "mainboard-compatible-source-contour",
+      "color": "#214033",
+      "role": "pcb",
+      "sourceIds": [
+        "deckplus-stage30-original-trackball-step",
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp",
+        "deckplus-stage30-wiki-image-3"
+      ],
+      "basis": "FamilyPCB source midsection only, actualPlusnativeUSBcentres and0.3mm radialclearance independently fix sameproperframe. All4nativecase intersections0. No fullprototype closedconnectors/componentblocks adopted. Greenunpatterned substrate, hiddentraces/currentPlusBOM/GPSdaughterboard placements unverified. Derivedphoto6serviceholes R.32 are estimatedreference apertures added onlyto reconstructedplate, originalCADunchanged. Partialfourthgoldarc actualpixels+otherobservedpitch constrain location; no pin1/currentproductiondrillcertification.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 4832136,
+      "vertexCount": 7986,
+      "boundsMm": [
+        [
+          -33.47168731689453,
+          -55.646728515625,
+          3.1194467544555664
+        ],
+        [
+          33.72216796875,
+          43.259849548339844,
+          4.319446563720703
+        ]
+      ]
+    },
+    {
+      "name": "usb-c-photo-hollow-sleeve",
+      "color": "#bcc3bb",
+      "role": "connector",
+      "sourceIds": [
+        "deckplus-stage30-original-trackball-step",
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp",
+        "deckplus-stage30-wiki-image-3"
+      ],
+      "basis": "Source matched8.64×7.32×3.4mm capsuleenvelope in truePlusnativeUSBaperture with0.3mm sourceclearance. .22±.1 wall and.35rearstop are referenceestimates. Exactsupplier/contactcensus/pin1/mating/internalrouting unknown, readonly.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.7,
+        "roughness": 0.35
+      },
+      "byteOffset": 5023800,
+      "vertexCount": 4692,
+      "boundsMm": [
+        [
+          -3.7700858116149902,
+          -56.266876220703125,
+          -0.28055328130722046
+        ],
+        [
+          4.869909286499023,
+          -48.946876525878906,
+          3.1194467544555664
+        ]
+      ]
+    },
+    {
+      "name": "usb-c-photo-black-tongue",
+      "color": "#151b16",
+      "role": "connector",
+      "sourceIds": [
+        "deckplus-stage30-original-trackball-step",
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp",
+        "deckplus-stage30-wiki-image-3"
+      ],
+      "basis": "VisibleUSB-C blackinterior reference6×.45mm tongue, recess.65±.3mm; no claimed contactcount/order or hiddenroutes.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 5136408,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -2.4500882625579834,
+          -55.616878509521484,
+          1.1944466829299927
+        ],
+        [
+          3.5499117374420166,
+          -49.296875,
+          1.6444467306137085
+        ]
+      ]
+    },
+    {
+      "name": "micro-sd-photo-hollow-metal-shell",
+      "color": "#bcc3b9",
+      "role": "connector",
+      "sourceIds": [
+        "deckplus-stage30-original-trackball-step",
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp",
+        "deckplus-stage30-wiki-image-3"
+      ],
+      "basis": "ExactPlus sourceTF position and family15.051×14.732×1.8mm outerenvelope; realmouth+X, inner11.4×1.25mm/depth14.75±1 reference. Frontupper/bottomcorner wing has0.6×0.3×0.2mm estimatedchamfer to fitactualsourcecase lip; old squareproxy0.003458mm3 negative retained, nativecase/outerholder frame unchanged. Initialcentredchannelincorrect; currentmouth/blackstop is+1.1mm Yoffset fromwholeholdercentre, independentlyfixed byactualnativeaperture, no camerafit. Cardcontactcount/spring/mating/currentvendor unknown, oldruntimeSPI40/41/38/CS39 unchanged.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.7,
+        "roughness": 0.35
+      },
+      "byteOffset": 5137272,
+      "vertexCount": 108,
+      "boundsMm": [
+        [
+          18.685510635375977,
+          16.065521240234375,
+          1.3194466829299927
+        ],
+        [
+          33.736515045166016,
+          30.79752540588379,
+          3.1194467544555664
+        ]
+      ]
+    },
+    {
+      "name": "micro-sd-photo-inner-stop",
+      "color": "#172019",
+      "role": "connector",
+      "sourceIds": [
+        "deckplus-stage30-original-trackball-step",
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp",
+        "deckplus-stage30-wiki-image-3"
+      ],
+      "basis": "Referenceplasticstop seatedon actualnewmetalsleeve back, hiddencontact/mechanism unknown.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 5139864,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          18.985509872436523,
+          18.83152198791504,
+          1.5194467306137085
+        ],
+        [
+          19.385509490966797,
+          30.231521606445312,
+          2.769446611404419
+        ]
+      ]
+    },
+    {
+      "name": "gps-allocated-fourpin-photo-housing",
+      "color": "#d5d4c0",
+      "role": "connector",
+      "sourceIds": [
+        "deckplus-stage30-original-trackball-step",
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp",
+        "deckplus-stage30-wiki-image-3"
+      ],
+      "basis": "SamePlus officialpinmap shows physical4pinseat; GPIO43/44 allocatedGPS per actualdocumentation, not generaluserGroveUART. FamilyHY2.0 reference/9.516×12×5.3mm outer constrainednativewindow. Emptyphysicalmouth shown; no inferredoccupiedplug. Supplier/keying/pin1/polarity and internalcable unknown, readonly.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 5140728,
+      "vertexCount": 84,
+      "boundsMm": [
+        [
+          -32.375892639160156,
+          22.128522872924805,
+          -2.1805531978607178
+        ],
+        [
+          -22.85988998413086,
+          34.12852478027344,
+          3.1194467544555664
+        ]
+      ]
+    },
+    {
+      "name": "gps-fourpin-photo-reference-contacts",
+      "color": "#b9c0b5",
+      "role": "connector",
+      "sourceIds": [
+        "deckplus-stage30-original-trackball-step",
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp",
+        "deckplus-stage30-wiki-image-3"
+      ],
+      "basis": "Fourphoto-visiblecontactreferences, nominalfamily2mm pitch/.5square estimate. Rearends seatedat housinginsidewall; hiddenembeddedtails not claimed. No numberedmapping/electricalconnection.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.7,
+        "roughness": 0.35
+      },
+      "byteOffset": 5142744,
+      "vertexCount": 144,
+      "boundsMm": [
+        [
+          -31.175891876220703,
+          24.878524780273438,
+          0.21944670379161835
+        ],
+        [
+          -23.65989112854004,
+          31.378524780273438,
+          0.7194467186927795
+        ]
+      ]
+    },
+    {
+      "name": "rear-photo-quarter-inch-mount-reference",
+      "role": "mechanical",
+      "color": "#b7a05c",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.5
+      },
+      "sourceIds": [
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp",
+        "deckplus-stage30-lilygo-t-deck-plus-1-official-photo-0",
+        "deckplus-stage30-wiki-image-3"
+      ],
+      "basis": "ActualPlus officialrearphoto gold1/4-inch mount; nativeR4 bore fixes actualseat. SourceR6 is an outerboss, NOT a proveninnerflangecounterbore; rejectedflange60.9548mm3 overlap retained. Smooth7.9mm OD unflangedtube andnominal6.35openreferencebore, depth5.4mm fromnativepocket. Nominalthreadlabel is not measuredfemaleminor/pitch/tolerance/gauge/currentvendor certification; no matinggrant, hiddencaptiveassembly unknown.",
+      "byteOffset": 5146200,
+      "vertexCount": 2304,
+      "boundsMm": [
+        [
+          -3.8853538036346436,
+          9.416316032409668,
+          -10.280552864074707
+        ],
+        [
+          4.014646053314209,
+          17.316316604614258,
+          -4.880553245544434
+        ]
+      ]
+    },
+    {
+      "name": "rear-photo-black-fastener-head-0",
+      "role": "mechanical",
+      "color": "#141917",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.2,
+        "roughness": 0.5
+      },
+      "sourceIds": [
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp",
+        "deckplus-stage30-lilygo-t-deck-plus-1-official-photo-0",
+        "deckplus-stage30-wiki-image-3"
+      ],
+      "basis": "SamePlus officialrear shows two blackheadsin nativeR2 wells at x±26/y47.19. ReferenceR1.9×1mm head with estimatedcrossrecess, seatedon nativewellplane−8.880553; exactdriver/stem/thread/hiddenclamping andproductionBOM unknown. No fabricatedlongscrew or forcedthreadengagement.",
+      "byteOffset": 5201496,
+      "vertexCount": 1302,
+      "boundsMm": [
+        [
+          -27.564119338989258,
+          45.2889404296875,
+          -8.880553245544434
+        ],
+        [
+          -23.76412010192871,
+          49.08893966674805,
+          -7.880553245544434
+        ]
+      ]
+    },
+    {
+      "name": "rear-photo-black-fastener-head-1",
+      "role": "mechanical",
+      "color": "#141917",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.2,
+        "roughness": 0.5
+      },
+      "sourceIds": [
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp",
+        "deckplus-stage30-lilygo-t-deck-plus-1-official-photo-0",
+        "deckplus-stage30-wiki-image-3"
+      ],
+      "basis": "SamePlus officialrear shows two blackheadsin nativeR2 wells at x±26/y47.19. ReferenceR1.9×1mm head with estimatedcrossrecess, seatedon nativewellplane−8.880553; exactdriver/stem/thread/hiddenclamping andproductionBOM unknown. No fabricatedlongscrew or forcedthreadengagement.",
+      "byteOffset": 5232744,
+      "vertexCount": 1302,
+      "boundsMm": [
+        [
+          24.435880661010742,
+          45.2889404296875,
+          -8.880553245544434
+        ],
+        [
+          28.23587989807129,
+          49.08893966674805,
+          -7.880553245544434
+        ]
+      ]
+    },
+    {
+      "name": "c3-six-photo-service-copper",
+      "role": "component",
+      "color": "#bfa451",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.7,
+        "roughness": 0.4
+      },
+      "sourceIds": [
+        "deckplus-stage30-wiki-image-3",
+        "deckplus-stage30-original-trackball-step"
+      ],
+      "basis": "ActualPlus barekeyboardpinmap sixservice-ringgroup: fournearcomplete rings, thirdsplitgoldarcs andfourth45pixel leftcrescent +observedpitch. Fullcircles/referencebores are reconstructionestimates ±.8mm, outerR.65/innerR.32/plating.02mm notmanufacturing/metrology. MainPCBfront datumfrommatchedfamilyCAD, no numberedpin1/signalorder/netmap/currentopaque-trim externalaccess grant.",
+      "byteOffset": 5263992,
+      "vertexCount": 13824,
+      "boundsMm": [
+        [
+          -32.05699920654297,
+          -23.53990364074707,
+          4.319446563720703
+        ],
+        [
+          -30.621322631835938,
+          -12.40343952178955,
+          4.339446544647217
+        ]
+      ]
+    }
+  ],
+  "artifacts": {
+    "front-fascia.png": "38e351ddd976406c286ff086db447a743cb3c8a4b5ebd44893a55f6f3d6dff75",
+    "geometry.bin.gz": "15bc7f1f25bff64a6b675ffc5e13d12d3c7300b8295dd8f7dd2ef3ad9249c09a",
+    "keyboard-caps.png": "51f766c45f893427759ec498a095ac190dc3ee96a32a625f1692c01c92fec0ae",
+    "reference-0.jpg": "5ab6917dc5a6601d4f49cd12bb2980e3b4b877201f9f3653f65240c58d179991",
+    "reference-1.jpg": "f35f4fbf047113b30a63cdac786f72b88c6b24d9f56a1bf0e14393b2b4a52b11",
+    "reference-2.jpg": "13b4ad46ccb3fe42f1e2467736dfc3e6109a0076dac80ddf52df20086016ad64",
+    "t-deck-plus-front-reference.jpg": "13b4ad46ccb3fe42f1e2467736dfc3e6109a0076dac80ddf52df20086016ad64"
+  },
+  "binaryCompression": "gzip",
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "usb-c-photo-hollow-sleeve",
+      "positionMm": [
+        0.5499117465048755,
+        -56.266877620932604,
+        1.419446702531
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -3.6600858116149904,
+          -56.266877620932604,
+          1.419446702531
+        ],
+        [
+          4.759909286499023,
+          -56.266877620932604,
+          1.419446702531
+        ],
+        [
+          0.5499117465048755,
+          -56.266877620932604,
+          -0.17055328130722047
+        ],
+        [
+          0.5499117465048755,
+          -56.266877620932604,
+          3.0094467544555665
+        ]
+      ],
+      "sourceIds": [
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp",
+        "deckplus-stage30-original-trackball-step",
+        "deckplus-stage30-wiki-image-3"
+      ],
+      "allowConnections": false,
+      "basis": "ActualPlus documentedappearance andnativewindow matchedfamilymechanicalframe. Meshcoordinates baked canonicalmillimetres; actualcarrier local-to-closedassembly identity. Readonlysourcepresentation normals are visiblemouth/backface observations, not matingaxes/pin1/tolerance/electricalgrant.",
+      "notes": "ActualUSB-C hollowmetalrim at−Y, source0.3mm apertureclearance. Tongue6×.45 andsleevewall/backstop are visualestimates; USB contactcensus/vendor/routing/mating unknown, no automaticconnection."
+    },
+    {
+      "id": "micro-sd",
+      "type": "microSD",
+      "parentPart": "micro-sd-photo-hollow-metal-shell",
+      "positionMm": [
+        33.73651624650486,
+        24.53152187905789,
+        2.144446702531
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          33.73651624650486,
+          18.68152187905789,
+          2.144446702531
+        ],
+        [
+          33.73651624650486,
+          30.381521879057892,
+          2.144446702531
+        ],
+        [
+          33.73651624650486,
+          24.53152187905789,
+          1.4194466829299928
+        ],
+        [
+          33.73651624650486,
+          24.53152187905789,
+          2.9694467544555665
+        ]
+      ],
+      "sourceIds": [
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp",
+        "deckplus-stage30-original-trackball-step",
+        "deckplus-stage30-wiki-image-3"
+      ],
+      "allowConnections": false,
+      "basis": "ActualPlus documentedappearance andnativewindow matchedfamilymechanicalframe. Meshcoordinates baked canonicalmillimetres; actualcarrier local-to-closedassembly identity. Readonlysourcepresentation normals are visiblemouth/backface observations, not matingaxes/pin1/tolerance/electricalgrant.",
+      "notes": "ActualTF mouth+X through correctnativecasewindow. Squareproxywing0.003458mm3 negative retained; newestimatedcornerchamfer fitsnativecase; actualcardchannelcentre offset+1.1mm fromwholeholderbbox independentlyfixed bynativewindow faces, replacingwrongcentredinitialreference; samplesonactualinnerlip, outerwingsremaincasecovered andnegativekept; case/outerholder/camera unchanged. ExistingpinsSPI40/41/38/CS39 andimplementedSDtransport unchanged, no cardmating/tolerance grant."
+    },
+    {
+      "id": "gps-allocated-fourpin",
+      "type": "GPS-allocated-4P-reference",
+      "parentPart": "gps-allocated-fourpin-photo-housing",
+      "positionMm": [
+        -32.375891753495125,
+        28.128523879067416,
+        0.394446702531
+      ],
+      "normal": [
+        -1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -32.375891753495125,
+          22.628523879067416,
+          0.394446702531
+        ],
+        [
+          -32.375891753495125,
+          33.628523879067416,
+          0.394446702531
+        ],
+        [
+          -32.375891753495125,
+          28.128523879067416,
+          -1.9555531978607177
+        ],
+        [
+          -32.375891753495125,
+          28.128523879067416,
+          2.8194467544555666
+        ]
+      ],
+      "sourceIds": [
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp",
+        "deckplus-stage30-original-trackball-step",
+        "deckplus-stage30-wiki-image-3"
+      ],
+      "allowConnections": false,
+      "basis": "ActualPlus documentedappearance andnativewindow matchedfamilymechanicalframe. Meshcoordinates baked canonicalmillimetres; actualcarrier local-to-closedassembly identity. Readonlysourcepresentation normals are visiblemouth/backface observations, not matingaxes/pin1/tolerance/electricalgrant.",
+      "notes": "SamePlus physical4pinseat, GPIO43/44 allocatedGPS; not a generaluserUART/Grove connection. Sourcephoto emptyhousing doesnot prove an engagedplug. FamilyHY2.0 pitch2mm/referenceprofile only; currentvendor/pin1/polarity/internalcable engagement unresolved, readonly."
+    },
+    {
+      "id": "optional-external-sma",
+      "type": "optional-SMA-form-photo-reference",
+      "parentPart": "optional-external-sma-hollow-reference-tube",
+      "positionMm": [
+        -17.563662160201716,
+        65.7,
+        1.119446702531
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -14.938662160201716,
+          65.7,
+          1.119446702531
+        ],
+        [
+          -20.188662160201716,
+          65.7,
+          1.119446702531
+        ],
+        [
+          -17.563662160201716,
+          65.7,
+          3.744446702531
+        ],
+        [
+          -17.563662160201716,
+          65.7,
+          -1.505553297469
+        ]
+      ],
+      "sourceIds": [
+        "deckplus-stage30-lilygo-t-deck-plus-1-official-photo-1",
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp"
+      ],
+      "allowConnections": false,
+      "basis": "ActualPlus documentedappearance andnativewindow matchedfamilymechanicalframe. Meshcoordinates baked canonicalmillimetres; actualcarrier local-to-closedassembly identity. Readonlysourcepresentation normals are visiblemouth/backface observations, not matingaxes/pin1/tolerance/electricalgrant.",
+      "notes": "Official_1 documents thisoptionalexternalgoldSMA-form appearance. Openleftnativeknockout only in thisselectedrepresentation, rightclosedunchanged. NOT proven default/allSX1262 units; _6/_7closedlayout retained. Smoothbarrel/nut, gender/thread/coax/vendor/routing/centercontact/mating unknown; no connection."
+    },
+    {
+      "id": "rear-quarter-inch-mount",
+      "type": "quarter-inch-mount-photo-reference",
+      "parentPart": "rear-photo-quarter-inch-mount-reference",
+      "positionMm": [
+        0.06464626119827699,
+        13.366316188157896,
+        -10.280553297469
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          3.627146261198277,
+          13.366316188157896,
+          -10.280553297469
+        ],
+        [
+          -3.497853738801723,
+          13.366316188157896,
+          -10.280553297469
+        ],
+        [
+          0.06464626119827699,
+          16.928816188157896,
+          -10.280553297469
+        ],
+        [
+          0.06464626119827699,
+          9.803816188157896,
+          -10.280553297469
+        ]
+      ],
+      "sourceIds": [
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp",
+        "deckplus-stage30-lilygo-t-deck-plus-1-official-photo-0",
+        "deckplus-stage30-wiki-image-3"
+      ],
+      "allowConnections": false,
+      "basis": "ActualPlus documentedappearance andnativewindow matchedfamilymechanicalframe. Meshcoordinates baked canonicalmillimetres; actualcarrier local-to-closedassembly identity. Readonlysourcepresentation normals are visiblemouth/backface observations, not matingaxes/pin1/tolerance/electricalgrant.",
+      "notes": "Actualrear gold1/4-inch-labeled mountinginsert in nativeR4 bore, smoothnominalbore only. SourceR6 isouterboss, rejectedunprovedinnerflange60.9548mm3 overlap retained. Threadpitch/minordiameter/engagement/stem/hiddenretention/gauge unknown, no mechanicalmating grant."
+    },
+    {
+      "id": "lcd-internal-bearing",
+      "type": "internal-LCD-bearing-observer",
+      "parentPart": "lcd-photo-module-bearing",
+      "positionMm": [
+        0.125,
+        18.97499918937683,
+        6.4194464683532715
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          0.125,
+          18.97499918937683,
+          6.4194464683532715
+        ]
+      ],
+      "sourceIds": [
+        "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp",
+        "deckplus-stage30-original-trackball-step",
+        "deckplus-stage30-wiki-image-3"
+      ],
+      "allowConnections": false,
+      "basis": "ActualPlus documentedappearance andnativewindow matchedfamilymechanicalframe. Meshcoordinates baked canonicalmillimetres; actualcarrier local-to-closedassembly identity. Readonlysourcepresentation normals are visiblemouth/backface observations, not matingaxes/pin1/tolerance/electricalgrant.",
+      "notes": "Actualmodulebackface atnativeLCDsupportplane6.4194467, readonlyobserver not inventedFPCsocket/pinmap. Closedcase/PCB occlusion must be preserved; expansion may reveal actualbearing. Activearea/stackup/opticaltransmission estimates, no displaytransport/firmware certification.",
+      "displayOnly": true
+    },
+    {
+      "id": "c3-six-photo-service-pads",
+      "type": "service-pad-group-photo-reference",
+      "parentPart": "c3-six-photo-service-copper",
+      "positionMm": [
+        -30.839381934193547,
+        -16.923631308189655,
+        4.339446702530999
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -30.83224109092903,
+          -13.053439167603443,
+          4.339446702530999
+        ],
+        [
+          -30.848797736374195,
+          -14.929702136400863,
+          4.339446702530999
+        ],
+        [
+          -30.839381934193547,
+          -16.923631308189655,
+          4.339446702530999
+        ],
+        [
+          -30.839381934193547,
+          -19.013504665948275,
+          4.339446702530999
+        ],
+        [
+          -30.906998768645163,
+          -20.923585585443973,
+          4.339446702530999
+        ],
+        [
+          -30.771322746619354,
+          -22.889903097112068,
+          4.339446702530999
+        ]
+      ],
+      "sourceIds": [
+        "deckplus-stage30-wiki-image-3",
+        "deckplus-stage30-original-trackball-step"
+      ],
+      "allowConnections": false,
+      "basis": "Carrier is actualsixreconstructedcopperannuli only, not broadPCBtarget. Bakedassemblymillimetres, local-to-closedassembly identity; +Z is observedcopperface, not insertionaxis. Barekeyboardpinmap photoAAframe ±.8mm, partialfourtharc sourcepixels retained.",
+      "notes": "厂家六服务信号图示的焊盘组；其中一环只有部分金色轮廓可见，位置由可见弧段与实测图像间距估算。整机不透明键盘面板遮住该区域，展开观察；不确认针序、极性、隐藏走线、插合或当前生产板孔径。"
+    }
+  ]
+}

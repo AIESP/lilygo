@@ -1,0 +1,1120 @@
+{
+  "schemaVersion": "1",
+  "id": "lilygo-t-embed-cc1101",
+  "kind": "product",
+  "catalogId": "lilygo-t-embed-cc1101",
+  "title": "LILYGO T-Embed CC1101 · V1.0",
+  "summary": "带旋钮和 1.9 英寸 LCD 的 ESP32-S3 手持设备，集成 CC1101、PN532、红外、音频与八颗 RGB LED；限定原版 CC1101，不包含 Plus。",
+  "summarySourceIds": [
+    "official-repo",
+    "official-docs"
+  ],
+  "updatedAt": "2026-12-02T18:46:39.886533Z",
+  "hardwareRevision": "V1.0; 2024-07-29 schematic",
+  "identity": {
+    "manufacturer": "LILYGO",
+    "sku": "T-Embed CC1101 V1.0",
+    "sourceRepository": "Xinyuan-LilyGO/T-Embed-CC1101",
+    "family": {
+      "id": "t-embed-series",
+      "name": "T-Embed 系列"
+    },
+    "providers": {
+      "lilygo-spark": {
+        "productId": "t-embed-cc1101",
+        "groupId": "t-embed-series",
+        "mappingScope": "hardware-variant",
+        "catalogRevision": "0fd728e800d9ebaa5a15515b49aa6244f3453340"
+      }
+    }
+  },
+  "facts": [
+    {
+      "id": "soc",
+      "label": "主控",
+      "value": "ESP32-S3-WROOM-1",
+      "basis": "official",
+      "sourceIds": [
+        "official-repo",
+        "official-docs"
+      ]
+    },
+    {
+      "id": "cpu",
+      "label": "CPU",
+      "value": {
+        "architecture": "Xtensa LX7",
+        "cores": 2,
+        "maxClockMHz": 240
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-docs"
+      ]
+    },
+    {
+      "id": "flash",
+      "label": "Flash 容量",
+      "value": 16,
+      "basis": "official",
+      "sourceIds": [
+        "official-repo",
+        "official-docs"
+      ],
+      "unit": "MiB"
+    },
+    {
+      "id": "psram",
+      "label": "PSRAM 容量",
+      "value": 8,
+      "basis": "official",
+      "sourceIds": [
+        "official-repo",
+        "official-docs"
+      ],
+      "unit": "MiB"
+    },
+    {
+      "id": "display",
+      "label": "显示配置",
+      "value": {
+        "width": 320,
+        "height": 170,
+        "controller": "ST7789V",
+        "bus": "SPI"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-repo",
+        "official-docs"
+      ]
+    },
+    {
+      "id": "frameworks",
+      "label": "官方开发入口",
+      "value": [
+        "Arduino",
+        "PlatformIO"
+      ],
+      "basis": "official",
+      "sourceIds": [
+        "official-repo"
+      ]
+    },
+    {
+      "id": "factory-source",
+      "label": "官方出厂测试 / 恢复固件",
+      "value": {
+        "version": "repo-c36826e0",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/firmware/examples/factory.bin",
+        "sha256": "e7a00ad05e6228d1508c82c79993c2bde25c6be415df611a4b7cae66c119c050",
+        "format": "merged",
+        "flashOffset": 0
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-repo",
+        "factory-doc"
+      ],
+      "notes": "布局、芯片和容量已校验；不等同于模拟或实机验证。"
+    },
+    {
+      "id": "display-diagonal",
+      "label": "屏幕对角线",
+      "value": 1.9,
+      "basis": "official",
+      "sourceIds": [
+        "official-docs"
+      ],
+      "unit": "inch"
+    },
+    {
+      "id": "encoder",
+      "label": "编码器引脚",
+      "value": {
+        "a": 4,
+        "b": 5,
+        "press": 0
+      },
+      "basis": "official",
+      "sourceIds": [
+        "pinmap"
+      ],
+      "notes": "机械每圈卡点数尚未核实，因此不建立可操作 encoder 控件。"
+    },
+    {
+      "id": "peripherals",
+      "label": "板载外设",
+      "value": {
+        "radio": "CC1101",
+        "nfc": "PN532",
+        "leds": {
+          "type": "WS2812",
+          "count": 8,
+          "gpio": 14
+        },
+        "infrared": {
+          "tx": 2,
+          "rx": 1
+        }
+      },
+      "basis": "official",
+      "sourceIds": [
+        "pinmap",
+        "official-repo"
+      ]
+    },
+    {
+      "id": "battery",
+      "label": "电池与电源管理",
+      "value": {
+        "voltage": 3.7,
+        "capacityMah": 1300,
+        "charger": "BQ25896",
+        "gauge": "BQ27220"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-repo"
+      ]
+    },
+    {
+      "id": "dimensions-official",
+      "label": "厂家标称包络",
+      "value": {
+        "width": 97.5,
+        "height": 39,
+        "depth": 31
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-docs"
+      ],
+      "unit": "mm"
+    },
+    {
+      "id": "spark-product-identity",
+      "label": "Spark 商品与系列标识",
+      "value": {
+        "productId": "t-embed-cc1101",
+        "groupId": "t-embed-series",
+        "mappingScope": "hardware-variant",
+        "catalogRevision": "0fd728e800d9ebaa5a15515b49aa6244f3453340"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "spark-product-catalog"
+      ],
+      "notes": "本地条目保留已核验硬件变体；Spark 商品入口可能覆盖其他配置，不扩大固件适用范围。"
+    },
+    {
+      "id": "adaptation-chronology",
+      "label": "排序日期及依据",
+      "value": {
+        "date": "2024-07-29",
+        "basis": "hardware-release",
+        "sourceUrl": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/",
+        "sourceId": "official-wiki-t-embed-cc1101",
+        "confidence": "medium",
+        "hardwareRevision": "T-Embed CC1101 V1.0",
+        "notes": "Earliest dated hardware version explicitly listed in the official Version History. This is the manufacturer documentation date, not independently verified retail launch; undated and preview variants remain separate."
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-wiki-t-embed-cc1101"
+      ],
+      "notes": "官方硬件版次日期优先；上架时间只是代用排序依据，不宣称零售首发日期。"
+    },
+    {
+      "id": "derived-model-stage29-binding",
+      "label": "原版CC1101可见实体与精确当前资产",
+      "value": {
+        "modelSha256": "bfdafd1c81af817f12432faf960f8ac71104c90b48541e94d377702a823e9219",
+        "storedGeometrySha256": "99bde89c862b8375e9b4ec11873735feb0bb4ce15026638010ef886a9ec73dce",
+        "stage29TarSha256": "508718a8a981271bcb6531134c7d0438effd65e6c2a5f63ddcce07297bcbe69a",
+        "stage29PlanSha256": "8004e7dd84f430e44cc700297f22bf74cf563cebea5835633281caac29ee37e9",
+        "sourceToolsCommit": "373e2900e3d6907539d7851625c41927ba077832",
+        "parts": 35,
+        "triangles": 88490,
+        "changedRuntimeAssets": 2,
+        "unchangedDependencies": 3,
+        "allManufacturerCaseAndEncoderTrianglesAdoptedPreserved": true,
+        "wholePrototypePcbComponentBomNotAdopted": true,
+        "twoK268SourcesUnplacedPoseUnqualified": true
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "source-39bea4b028d4",
+        "source-1a9fe9c14c0d",
+        "embedcc-stage29-extra-3d_files-t_embed-1_pcb_1_1_1-stp",
+        "photo-de38f89ed013"
+      ],
+      "method": "只从固定29 tar重算资产/范围；原壳/旋钮正确刚性frame，主板/原生中空USB按编码器轴、实际端部开口与源捕获面独立注册，不缩放或强配后盖四孔。仅板截面/USB唇口内止壁后焊脚采用源实体，其它融合原型封装不等于当前BOM；照片补可见模块/盖板、双4针/TF、灰色电芯/橙色端部薄片/小板及可见器件、八灯位置/两背面银色圆面。",
+      "uncertainty": "仅同SKU可见实体/只读载体；隐藏BOM/层叠/接线、AA与光学、厚度/口内深度/线材扭绕、生产公差/实际供应商、针1/针序/极性/插合未知或估算，不作固件或制造认证。",
+      "notes": "旧11sources/14facts、rawassets、unknowns、硬件版次/出厂调查及固件/runtime原样保留。新事实只绑定本SKU当前派生可见模型，非Plus/NRF扩展/完整执行件BOM；未把真实一体舌/整壳误绑GPIO6，原GPIO6 fallback与3controls不变。"
+    },
+    {
+      "id": "derived-carriers-readonly-stage29",
+      "label": "五个真实载体观察位与两口只读逻辑角色",
+      "value": {
+        "modelSha256": "bfdafd1c81af817f12432faf960f8ac71104c90b48541e94d377702a823e9219",
+        "anchors": [
+          {
+            "id": "usb-c",
+            "parentPart": "usb-c-native-hollow-shell",
+            "positionMm": [
+              47.5069465637207,
+              -0.025402069091796875,
+              6.670000076293945
+            ],
+            "normal": [
+              1,
+              0,
+              0
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "uart-four-pin",
+            "parentPart": "uart-sh4-photo-housing",
+            "positionMm": [
+              9.8376,
+              -15.748,
+              4.4
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "i2c-four-pin",
+            "parentPart": "i2c-sh4-photo-housing",
+            "positionMm": [
+              15.8376,
+              -15.748,
+              4.4
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "micro-sd",
+            "parentPart": "tf-photo-hollow-shell",
+            "positionMm": [
+              12.8376,
+              -15.748,
+              7.05
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "lcd-internal-carrier",
+            "parentPart": "lcd-source-cavity-module-body",
+            "positionMm": [
+              -10.075,
+              0.0,
+              11.75
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "allowConnections": false
+          }
+        ],
+        "finiteFrames": 60,
+        "strictConsumerRotationExpandResetMappings": 20,
+        "falseClearCount": 0,
+        "closedExternalPortsClear": 4,
+        "closedLcdBackCarrierBlocked": true,
+        "expandedLcdBackCarrierClear": true,
+        "hostRoleLeafChanges": 2,
+        "hostLogicalDirectionsUnknown": true,
+        "sourcePhysicalNormalsRetained": true,
+        "oldElectricalTypesPinsExternalProtocolsRuntimeAndAuditPreserved": true
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "embedcc-stage29-extra-docs-readme_img-image-2-png",
+        "embedcc-stage29-shop-t-embed-cc1101_1f39feb5-78f3-422e-ada6-b07d16e12361-jpg",
+        "embedcc-stage29-jst-sh-family-reference",
+        "source-39bea4b028d4"
+      ],
+      "method": "USB观察法向+X，真实-Y窗内上TF/下双4针观测-Y。正面编码器在+X的同一视图，lowerX是UART44/43、higherX是I2C8/18；A/B只是此次视面命名，不认证旧Qwiic1/2厂商编号。LCD SPI观察实际模组背部内部载体，不另造接线口。模型所有点为承载件本地绝对毫米、closed变换identity，实际factory严格typealias/真实消费与旋转展开复位通过。",
+      "uncertainty": "仅同SKU可见实体/只读载体；隐藏BOM/层叠/接线、AA与光学、厚度/口内深度/线材扭绕、生产公差/实际供应商、针1/针序/极性/插合未知或估算，不作固件或制造认证。",
+      "notes": "两枚旧physical-draft host out角色在普通UI曾显示自动连接，负例保存；仅两条精确叶改unknown并绑定自身两原图来源，原audit/type/pins/protocol/source时间不变，cold普通UI实际取新SHA后不再承诺自动连接。logical unknown不牺牲已证物理-Y法向。针1/SH-GH确切族/隐藏安装与插合未知，全部allowConnections=false。"
+    },
+    {
+      "id": "derived-display-mechanics-stage29",
+      "label": "真实玻璃像素承托、源几何与腔体检查",
+      "value": {
+        "modelSha256": "bfdafd1c81af817f12432faf960f8ac71104c90b48541e94d377702a823e9219",
+        "geometrySha256": "99bde89c862b8375e9b4ec11873735feb0bb4ce15026638010ef886a9ec73dce",
+        "aaEstimatedSizeMm": [
+          42.7,
+          22.6844
+        ],
+        "liveFramebufferPixels": [
+          320,
+          170
+        ],
+        "glassFrontZMm": 13.1,
+        "livePixelPlaneZMm": 12.652,
+        "aaClearRays": 25,
+        "perimeterNoGapRays": 8,
+        "actualNativeLedgeContacts": 4,
+        "actualCavityBackstopRays": 20,
+        "meshAllPairs": 595,
+        "rawMeshNonVolumeBooleanRelations": 28,
+        "independentNativeBrepPairs": 820,
+        "independentBrepPositiveOrUnresolved": 0,
+        "sourceDegenerateTrianglesPreserved": 38,
+        "sourceNativeBrepUnchanged": true,
+        "newRuntimeExecution": false
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "source-39bea4b028d4",
+        "photo-de38f89ed013",
+        "embedcc-stage29-extra-3d_files-t_embed-1_pcb_1_1_1-stp"
+      ],
+      "method": "正面仅由壳极点作独立非镜像仿射配准，编码器轴/MIC孔/对侧螺钉留出最大1.2565px；AA/玻璃外廓仍照片估算。玻璃贴真实13.10台阶，像素12.652在盖板下。原209.994mm3穿壳模块拒绝，整个腔体不是模组外形，驱动边保留圆形可见器件。595网格对的一处原生f32微交叠与28非volume关系均有独立BRep闭包，三件源曲面38零面积缝三角形不删；原始BRep校验值前后不变。",
+      "uncertainty": "仅同SKU可见实体/只读载体；隐藏BOM/层叠/接线、AA与光学、厚度/口内深度/线材扭绕、生产公差/实际供应商、针1/针序/极性/插合未知或估算，不作固件或制造认证。",
+      "notes": "原K268错误默认姿态35.435/31.508mm3穿壳、USB后脚ROI裁断、首轮触点入塑料、IR小板放错8.25mm捕获面一侧11.6697mm3等负面保留。只修新增估算件，未移动原生实体/锚点或改法向/相机追clear。边角先命中原框属于真实周边遮盖，底下黑边存在且25有效区清晰。银色背面功能/暗孔/螺杆与紧固方式未认证。"
+    },
+    {
+      "id": "derived-replay-provenance-stage29",
+      "label": "固定来源复现、历史捕获条件与版本边界",
+      "value": {
+        "modelSha256": "bfdafd1c81af817f12432faf960f8ac71104c90b48541e94d377702a823e9219",
+        "factorySha256AtActualCapture": "52862602a72faccc27a2ef5f8ca8557a5d6031bbf3fd6e2fde9be2523ce32ca2",
+        "sourceRuntimeGitCommit": "cac85d0d933507a289374d257c68dfc54a4d28f5",
+        "sourceReceiptIdentities": 36,
+        "distinctOriginalBodies": 30,
+        "newFetchedStateIdentityRecords": 34,
+        "newHttpAcquisitionsByThisKnowledgePacket": 0,
+        "freshRuntimeAssetsByteExact": 5,
+        "freshIncludesChangedAssets": 2,
+        "freshUnchangedDependencies": 3,
+        "npzOrFinalPayloadCopiedAsInput": false,
+        "buildCheckOriginalAbsent": true,
+        "runtimeValidation": false
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "official-repo",
+        "schematic",
+        "photo-de38f89ed013",
+        "embedcc-stage29-jst-sh-family-reference",
+        "embedcc-stage29-jst-gh-family-reference",
+        "embedcc-stage29-shop-t-embed-fpc-jpg"
+      ],
+      "method": "36原始身份含历史/预抓取重复体，只有30不同body；新增34fetched状态记录从固定tar逐SHA/bytes/原UTC复制归档，本KG0HTTP。原STEP重新导出/资格核对与重建后2变更文件+3原身份依赖全byteexact，没有私有NPZ/缺qualify/export步骤。实际Metal/60有限构图/4口普通UI只对52862602工厂及原字节cac85d代码有效，后续组合必须重验。",
+      "uncertainty": "仅同SKU可见实体/只读载体；隐藏BOM/层叠/接线、AA与光学、厚度/口内深度/线材扭绕、生产公差/实际供应商、针1/针序/极性/插合未知或估算，不作固件或制造认证。",
+      "notes": "README241103/目标240729差异、SH/GH和APA102/WS2812资料冲突保留；八灯几何序号不冒充电气链序，选装NRF24软排线不是原机内置。原已验证的GPIO/编码器/TFT/RMT子集固件事实保持；这次没有启动固件或扩大USB/NFC/RF/音频/SD/电池等运行认证。旧另外9来源body仅保留历史元数据，不冒充本轮重抓。"
+    }
+  ],
+  "revisions": [],
+  "sources": [
+    {
+      "id": "official-docs",
+      "url": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/",
+      "fetchedAt": "2026-10-28T04:22:45Z",
+      "bytes": 237852,
+      "sha256": "f1bd2ca90847affbeb9455070d29051d65c069313c28965525c40ef4c18bf67a",
+      "mediaType": "text/html",
+      "archiveName": "embed-docs.html",
+      "title": "LILYGO 官方产品文档",
+      "kind": "official-product-document",
+      "status": "fetched"
+    },
+    {
+      "id": "official-repo",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/README.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/README.md",
+      "fetchedAt": "2026-10-28T04:24:25Z",
+      "bytes": 16222,
+      "sha256": "7bdf84f99611a380d9f3c014237694aeed949c87a52e26d4cd278bdeb807f2fe",
+      "mediaType": "text/plain",
+      "archiveName": "T-Embed-CC1101-readme.md",
+      "title": "LILYGO 官方仓库说明",
+      "kind": "manufacturer-source",
+      "status": "fetched"
+    },
+    {
+      "id": "factory-doc",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/firmware/README.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/firmware/README.md",
+      "fetchedAt": "2026-10-28T04:24:26Z",
+      "bytes": 1406,
+      "sha256": "02d629c2d2513e346440e764fe5254b87674d4a4e20326eb9ab5f3b5e22b52eb",
+      "mediaType": "text/plain",
+      "archiveName": "T-Embed-CC1101-firmware.md",
+      "title": "LILYGO 官方固件说明",
+      "kind": "firmware-document",
+      "status": "fetched"
+    },
+    {
+      "id": "schematic",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/hardware/T-Embed-CC1101%20V1.0%2024-07-29.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/hardware/T-Embed-CC1101%20V1.0%2024-07-29.pdf",
+      "fetchedAt": "2026-10-28T04:28:45Z",
+      "bytes": 418802,
+      "sha256": "a37e9dc7d9af8cb727059850263cef1d57d7ad29808d590ffc21a209094a5a4e",
+      "mediaType": "application/octet-stream",
+      "archiveName": "embed-schematic.pdf",
+      "title": "官方原理图",
+      "kind": "manufacturer-schematic",
+      "status": "fetched"
+    },
+    {
+      "id": "pinmap",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/examples/utilities.h",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/examples/utilities.h",
+      "fetchedAt": "2026-10-28T04:24:26Z",
+      "bytes": 2581,
+      "sha256": "7d97de3d4ac39d32b4314a650955965ec375cc156ed7683d2aa5907cdd1cbc85",
+      "mediaType": "text/plain",
+      "archiveName": "embed-pins.h",
+      "title": "官方引脚定义",
+      "kind": "software-source",
+      "status": "fetched"
+    },
+    {
+      "id": "factory-layout",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/firmware/examples/README.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/firmware/examples/README.md",
+      "fetchedAt": "2026-10-28T04:24:55Z",
+      "bytes": 2309,
+      "sha256": "156eb60c1ed10f8fa8802f01ea2d8fbae26054ee6dfae1239a644403826c4f0d",
+      "mediaType": "text/plain",
+      "archiveName": "embed-examples.md",
+      "title": "官方示例完整镜像说明",
+      "kind": "firmware-document",
+      "status": "fetched"
+    },
+    {
+      "id": "popularity-repo",
+      "url": "https://api.github.com/repos/Xinyuan-LilyGO/T-Embed-CC1101",
+      "resolvedUrl": "https://api.github.com/repos/Xinyuan-LilyGO/T-Embed-CC1101",
+      "fetchedAt": "2026-10-28T04:23:04Z",
+      "bytes": 6744,
+      "sha256": "8460cbbc1547bbb784d4f2bd652f8cdf01bed0164c049928e141cc0671fda8e2",
+      "mediaType": "application/json",
+      "archiveName": "T-Embed-CC1101-repo.json",
+      "title": "GitHub 仓库关注度采样",
+      "kind": "repository-metadata",
+      "status": "fetched"
+    },
+    {
+      "url": "https://www.ti.com/lit/ds/symlink/bq25896.pdf",
+      "resolvedUrl": "https://www.ti.com/lit/ds/symlink/bq25896.pdf",
+      "fetchedAt": "2026-10-28T05:49:18Z",
+      "bytes": 1675426,
+      "sha256": "f45ec93b7e7dbcd1b1df3997283474f6d2b7ada65c0332af09dcd356dbbb0bc2",
+      "mediaType": "application/pdf",
+      "id": "bq25896-datasheet",
+      "title": "TI BQ25896 SLUSC76C May 2018",
+      "kind": "datasheet",
+      "status": "fetched",
+      "archiveName": "bq25896.pdf",
+      "notes": "寄存器子集依据；Table 6 的 EN_ILIM 默认1与 Figure25 矛盾，采用字段定义，未实机验证。"
+    },
+    {
+      "id": "spark-product-catalog",
+      "title": "LILYGO Spark 固定提交产品目录",
+      "kind": "official-product-inventory",
+      "status": "fetched",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "fetchedAt": "2026-10-28T05:17:33Z",
+      "sha256": "e2a6b0ee0c1531db400120b927b2b4f70b3e70fdb922814245fa173eaba8deb9",
+      "bytes": 436499,
+      "mediaType": "text/plain",
+      "archiveName": "firmware_manifest_v2.json",
+      "revision": {
+        "commit": "0fd728e800d9ebaa5a15515b49aa6244f3453340",
+        "committedAt": "2026-09-05T15:03:40Z"
+      }
+    },
+    {
+      "id": "official-store-shopify-1",
+      "status": "fetched",
+      "url": "https://lilygo.cc/products.json?limit=250&page=1",
+      "resolvedUrl": "https://lilygo.cc/products.json?limit=250&page=1",
+      "fetchedAt": "2026-11-22T06:40:59Z",
+      "mediaType": "application/json",
+      "bytes": 2507924,
+      "sha256": "104c2d8fd1db5a4292c535622aba59f69185931038e6934e1a32df2e31799ba1",
+      "title": "official-store-shopify-1",
+      "kind": "official-documentation",
+      "archiveName": "official-store-shopify-1.source",
+      "archiveStorage": "Retained in ignored manufacturer audit cache; pinned URL and content hash permit re-fetch."
+    },
+    {
+      "id": "official-wiki-t-embed-cc1101",
+      "status": "fetched",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t-embed-series/t-embed-cc1101/index.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t-embed-series/t-embed-cc1101/index.md",
+      "fetchedAt": "2026-11-22T06:43:14Z",
+      "mediaType": "text/plain",
+      "bytes": 4983,
+      "sha256": "d6bed9b895b4bb2af3589a4a0629c97d546de7a2881ba17addafaabd109ea29b",
+      "gitBlobSha": "86f32e03fe09e73561931f275c708905a062c9af",
+      "path": "en/products/t-embed-series/t-embed-cc1101/index.md",
+      "gitTreeSha": "87ffff2a3c69d63edd2188d683692bc6b6395e52",
+      "revision": "4cee08b29a7fd174915da3dfbed5caac17328b61",
+      "revisionKind": "git-commit",
+      "commit": "4cee08b29a7fd174915da3dfbed5caac17328b61",
+      "gitRevisionEvidence": {
+        "url": "https://api.github.com/repos/Xinyuan-LilyGO/documentation/git/commits/4cee08b29a7fd174915da3dfbed5caac17328b61",
+        "resolvedUrl": "https://api.github.com/repos/Xinyuan-LilyGO/documentation/git/commits/4cee08b29a7fd174915da3dfbed5caac17328b61",
+        "status": "fetched",
+        "fetchedAt": "2026-11-22T07:38:51Z",
+        "mediaType": "application/json",
+        "bytes": 1156,
+        "sha256": "3a7599230d379c76ee1d0565cdd6bbe91130854a7e9da6e9672bd7dc53bf5615",
+        "transport": "GitHub connector GET git/commits; exact returned UTF-8 snapshot",
+        "archiveName": "target/lilygo-audit/git-object-verification/Xinyuan-LilyGO__documentation.raw"
+      },
+      "title": "official wiki t embed cc1101",
+      "kind": "official-product-document",
+      "archiveName": "en__products__t-embed-series__t-embed-cc1101__index.md"
+    },
+    {
+      "id": "embedcc-stage29-official-wiki",
+      "url": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/",
+      "sha256": "c8bd1c20531e375800734e397a6a0d476b68b86e08412dc71ab47894c5a8bf12",
+      "bytes": 239137,
+      "mediaType": "text/html; charset=utf-8",
+      "title": "official-wiki",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "official-wiki--index.html",
+      "fetchedAt": "2026-12-02T05:04:20.721260Z"
+    },
+    {
+      "id": "embedcc-stage29-source-39bea4b028d4",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/T-Embed%20CC1101.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/T-Embed%20CC1101.stp",
+      "sha256": "37b9297c617ab621dadcf69be8875f606dde0858d4dbecdc416d871cd9878c27",
+      "bytes": 2129391,
+      "mediaType": "text/plain; charset=utf-8",
+      "title": "source-39bea4b028d4",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "source-39bea4b028d4--T-Embed_CC1101.stp",
+      "fetchedAt": "2026-12-02T05:04:22.072017Z"
+    },
+    {
+      "id": "embedcc-stage29-source-1a9fe9c14c0d",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/0-bmq_asm.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/0-bmq_asm.stp",
+      "sha256": "efb04256c2c3b12f33c0035f654b94336bc09c2018e37e602af24445afae420c",
+      "bytes": 520747,
+      "mediaType": "text/plain; charset=utf-8",
+      "title": "source-1a9fe9c14c0d",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "source-1a9fe9c14c0d--0-bmq_asm.stp",
+      "fetchedAt": "2026-12-02T05:04:21.699393Z"
+    },
+    {
+      "id": "embedcc-stage29-source-42d03853c452",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/K268-01-key01.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/K268-01-key01.stp",
+      "sha256": "9dc96eed3795635c9c0a23f33aa3063c9d280cc7e0cdca0e0af0ceb2628be026",
+      "bytes": 190977,
+      "mediaType": "text/plain; charset=utf-8",
+      "title": "source-42d03853c452",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "source-42d03853c452--K268-01-key01.stp",
+      "fetchedAt": "2026-12-02T05:04:21.749180Z"
+    },
+    {
+      "id": "embedcc-stage29-source-5cfff00ccda0",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/K268-01-key02.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/K268-01-key02.stp",
+      "sha256": "7cc5d3ee5c31584ae7427806ae5e20cd0e4b66a4bdcff3dee09c0c17e6aa52f7",
+      "bytes": 210530,
+      "mediaType": "text/plain; charset=utf-8",
+      "title": "source-5cfff00ccda0",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "source-5cfff00ccda0--K268-01-key02.stp",
+      "fetchedAt": "2026-12-02T05:04:21.900751Z"
+    },
+    {
+      "id": "embedcc-stage29-wiki-image-0",
+      "url": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/index/image/t-embed-cc1101-1.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/index/image/t-embed-cc1101-1.jpg",
+      "sha256": "d1f36de04671bbbdc49c387f302238824a6e6ace050834a802046cd4570327a7",
+      "bytes": 280479,
+      "mediaType": "image/jpeg",
+      "title": "wiki-image-0",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "t-embed-cc1101-1.jpg",
+      "fetchedAt": "2026-12-02T05:05:52.203972Z"
+    },
+    {
+      "id": "embedcc-stage29-wiki-image-1",
+      "url": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/index/image/t-embed-cc1101-2.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/index/image/t-embed-cc1101-2.jpg",
+      "sha256": "e3b3b9c4f3484edf5157f3ba2fa1cc8ab640d249f02dce29d43042345d670125",
+      "bytes": 278933,
+      "mediaType": "image/jpeg",
+      "title": "wiki-image-1",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "t-embed-cc1101-2.jpg",
+      "fetchedAt": "2026-12-02T05:05:52.227395Z"
+    },
+    {
+      "id": "embedcc-stage29-wiki-image-2",
+      "url": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/index/image/t-embed-cc1101-en.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/index/image/t-embed-cc1101-en.jpg",
+      "sha256": "da139f15d1089ed3b1a675fbf5f4841e7b8b9a1931bc75cf6be39459e7c62923",
+      "bytes": 895068,
+      "mediaType": "image/jpeg",
+      "title": "wiki-image-2",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "t-embed-cc1101-en.jpg",
+      "fetchedAt": "2026-12-02T05:05:52.592383Z"
+    },
+    {
+      "id": "source-39bea4b028d4",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/T-Embed%20CC1101.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/T-Embed%20CC1101.stp",
+      "sha256": "37b9297c617ab621dadcf69be8875f606dde0858d4dbecdc416d871cd9878c27",
+      "bytes": 2129391,
+      "mediaType": "text/plain",
+      "title": "LILYGO source file: T-Embed-CC1101.stp",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "T-Embed-CC1101.stp",
+      "fetchedAt": "2026-10-28T04:23:23.099686Z"
+    },
+    {
+      "id": "source-1a9fe9c14c0d",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/0-bmq_asm.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/0-bmq_asm.stp",
+      "sha256": "efb04256c2c3b12f33c0035f654b94336bc09c2018e37e602af24445afae420c",
+      "bytes": 520747,
+      "mediaType": "text/plain",
+      "title": "LILYGO source file: 0-bmq_asm.stp",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "0-bmq_asm.stp",
+      "fetchedAt": "2026-10-28T04:23:23.014157Z"
+    },
+    {
+      "id": "source-42d03853c452",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/K268-01-key01.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/K268-01-key01.stp",
+      "sha256": "9dc96eed3795635c9c0a23f33aa3063c9d280cc7e0cdca0e0af0ceb2628be026",
+      "bytes": 190977,
+      "mediaType": "text/plain",
+      "title": "LILYGO source file: K268-01-key01.stp",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "K268-01-key01.stp",
+      "fetchedAt": "2026-10-28T04:23:22.994217Z"
+    },
+    {
+      "id": "source-5cfff00ccda0",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/K268-01-key02.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/K268-01-key02.stp",
+      "sha256": "7cc5d3ee5c31584ae7427806ae5e20cd0e4b66a4bdcff3dee09c0c17e6aa52f7",
+      "bytes": 210530,
+      "mediaType": "text/plain",
+      "title": "LILYGO source file: K268-01-key02.stp",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "K268-01-key02.stp",
+      "fetchedAt": "2026-10-28T04:23:23.080576Z"
+    },
+    {
+      "id": "photo-de38f89ed013",
+      "url": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/index/image/t-embed-cc1101-1.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/index/image/t-embed-cc1101-1.jpg",
+      "sha256": "d1f36de04671bbbdc49c387f302238824a6e6ace050834a802046cd4570327a7",
+      "bytes": 280479,
+      "mediaType": "image/jpeg",
+      "title": "LILYGO source file: reference-t-embed-cc1101-1.jpg",
+      "kind": "product-photo",
+      "status": "fetched",
+      "archiveName": "reference-t-embed-cc1101-1.jpg",
+      "fetchedAt": "2026-10-28T04:24:22.986496Z"
+    },
+    {
+      "id": "photo-a5bf28034bcb",
+      "url": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/index/image/t-embed-cc1101-2.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/index/image/t-embed-cc1101-2.jpg",
+      "sha256": "e3b3b9c4f3484edf5157f3ba2fa1cc8ab640d249f02dce29d43042345d670125",
+      "bytes": 278933,
+      "mediaType": "image/jpeg",
+      "title": "LILYGO source file: reference-t-embed-cc1101-2.jpg",
+      "kind": "product-photo",
+      "status": "fetched",
+      "archiveName": "reference-t-embed-cc1101-2.jpg",
+      "fetchedAt": "2026-10-28T04:24:22.871779Z"
+    },
+    {
+      "id": "embedcc-stage29-extra-3d_files-t_embed-1_pcb_1_1_1-stp",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/t_embed-1_pcb_1_1_1.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/t_embed-1_pcb_1_1_1.stp",
+      "sha256": "9c9171a2281eed7b1f3c5687071768a561ac2180b17c67b580e8174006a12865",
+      "bytes": 1466898,
+      "mediaType": "text/plain",
+      "title": "LILYGO fixed original T-Embed CC1101 3D_files/t_embed-1_pcb_1_1_1.stp",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "original-embedcc-3D_files--t_embed-1_pcb_1_1_1.stp",
+      "fetchedAt": "2026-12-02T16:32:51.512914Z"
+    },
+    {
+      "id": "embedcc-stage29-extra-3d_files-external-antenna-stp",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/external%20antenna.stp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/external%20antenna.stp",
+      "sha256": "61fa2d6a4f9c7162a488268e3602bf4f0d9d63add524f97dbda21513e8fe9056",
+      "bytes": 1546362,
+      "mediaType": "text/plain",
+      "title": "LILYGO fixed original T-Embed CC1101 3D_files/external antenna.stp",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "original-embedcc-3D_files--external-antenna.stp",
+      "fetchedAt": "2026-12-02T16:32:51.527500Z"
+    },
+    {
+      "id": "embedcc-stage29-extra-readme_cn-md",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/README_CN.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/README_CN.md",
+      "sha256": "f24a1867793c3bf03e37dd0efc9cfc7a8dcbe6ec67f9c51edb583784ed0727ff",
+      "bytes": 14108,
+      "mediaType": "text/plain",
+      "title": "LILYGO fixed original T-Embed CC1101 README_CN.md",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "original-embedcc-README_CN.md",
+      "fetchedAt": "2026-12-02T16:32:51.269321Z"
+    },
+    {
+      "id": "embedcc-stage29-extra-docs-pinmap_cn-md",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/docs/pinmap_cn.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/docs/pinmap_cn.md",
+      "sha256": "4681bbc1918eae104c7fe73aa4b3bcb63c0bd16630af0f78c987cbef55ec3d05",
+      "bytes": 11449,
+      "mediaType": "text/plain",
+      "title": "LILYGO fixed original T-Embed CC1101 docs/pinmap_cn.md",
+      "kind": "manufacturer-document",
+      "status": "fetched",
+      "archiveName": "original-embedcc-docs--pinmap_cn.md",
+      "fetchedAt": "2026-12-02T16:32:51.267436Z"
+    },
+    {
+      "id": "embedcc-stage29-extra-docs-readme_img-image-png",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/docs/README_img/image.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/docs/README_img/image.png",
+      "sha256": "b9ea19321e8c622d7572443850b8d8ecc01e2ebebb912fe91ac9c1da28059d68",
+      "bytes": 217401,
+      "mediaType": "image/png",
+      "title": "LILYGO fixed original T-Embed CC1101 docs/README_img/image.png",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "original-embedcc-docs--README_img--image.png",
+      "fetchedAt": "2026-12-02T16:32:51.795646Z"
+    },
+    {
+      "id": "embedcc-stage29-extra-docs-readme_img-image-1-png",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/docs/README_img/image-1.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/docs/README_img/image-1.png",
+      "sha256": "fef0d4b1e9cc9c374f0221f65234d38b0a202bc992590b6a33e9b0dac0384bc6",
+      "bytes": 543117,
+      "mediaType": "image/png",
+      "title": "LILYGO fixed original T-Embed CC1101 docs/README_img/image-1.png",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "original-embedcc-docs--README_img--image-1.png",
+      "fetchedAt": "2026-12-02T16:32:51.808409Z"
+    },
+    {
+      "id": "embedcc-stage29-extra-docs-readme_img-image-2-png",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/docs/README_img/image-2.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/docs/README_img/image-2.png",
+      "sha256": "0be42fb1e95b866699a56b1c95383b22797b8bbc0efed71f7f15096189af52f4",
+      "bytes": 209255,
+      "mediaType": "image/png",
+      "title": "LILYGO fixed original T-Embed CC1101 docs/README_img/image-2.png",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "original-embedcc-docs--README_img--image-2.png",
+      "fetchedAt": "2026-12-02T16:32:51.984036Z"
+    },
+    {
+      "id": "embedcc-stage29-extra-docs-image-sd-png",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/docs/image-sd.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/docs/image-sd.png",
+      "sha256": "ea70f7b3cf6d253353e5828c823bd1275747c0d74b6a0f520e473dd3d1ad1438",
+      "bytes": 154643,
+      "mediaType": "image/png",
+      "title": "LILYGO fixed original T-Embed CC1101 docs/image-sd.png",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "original-embedcc-docs--image-sd.png",
+      "fetchedAt": "2026-12-02T16:32:51.981328Z"
+    },
+    {
+      "id": "embedcc-stage29-extra-hardware-cc1101_pin-png",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/hardware/CC1101_pin.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/hardware/CC1101_pin.png",
+      "sha256": "a91d7de08f832296c515bd504285569e65367a0b7e398e7cda6d1ceba84a4f37",
+      "bytes": 165408,
+      "mediaType": "image/png",
+      "title": "LILYGO fixed original T-Embed CC1101 hardware/CC1101_pin.png",
+      "kind": "manufacturer-photo",
+      "status": "fetched",
+      "archiveName": "original-embedcc-hardware--CC1101_pin.png",
+      "fetchedAt": "2026-12-02T16:32:52.261740Z"
+    },
+    {
+      "id": "embedcc-stage29-jst-sh-family-reference",
+      "url": "https://www.jst-mfg.com/product/pdf/eng/eSH.pdf",
+      "resolvedUrl": "https://www.jst-mfg.com/product/pdf/eng/eSH.pdf",
+      "sha256": "ea3071ca5ee5a6069eba534fa39a10f34c9fb742ee42135a69ab4156bfa0f5de",
+      "bytes": 84427,
+      "mediaType": "application/pdf",
+      "title": "JST SH connector family officialreference drawing",
+      "kind": "manufacturer-component-reference",
+      "status": "fetched",
+      "archiveName": "jst-sh-family-reference.pdf",
+      "fetchedAt": "2026-12-02T17:26:58.554762Z"
+    },
+    {
+      "id": "embedcc-stage29-jst-gh-family-reference",
+      "url": "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf",
+      "resolvedUrl": "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf",
+      "sha256": "b1dcb317b6b9a4fbbedd2dbf42c64c95306a252d23de8933b85fcf161240b722",
+      "bytes": 146619,
+      "mediaType": "application/pdf",
+      "title": "JST GH connector family officialreference drawing",
+      "kind": "manufacturer-component-reference",
+      "status": "fetched",
+      "archiveName": "jst-gh-family-reference.pdf",
+      "fetchedAt": "2026-12-02T17:26:58.572785Z"
+    },
+    {
+      "id": "embedcc-stage29-shop-t-embed-cc1101-lilygo_3-jpg",
+      "url": "https://lilygo.cc/cdn/shop/files/T-Embed-CC1101-lilygo_3.jpg?v=1727250195",
+      "resolvedUrl": "https://lilygo.cc/cdn/shop/files/T-Embed-CC1101-lilygo_3.jpg?v=1727250195",
+      "sha256": "40fa0ad8b0ffc4801b15ddfe24c4c8c991497cc346cb2f957987f062bca65a0e",
+      "bytes": 43329,
+      "mediaType": "image/jpeg",
+      "title": "LILYGO T-Embed CC1101 officialstore gallery T-Embed-CC1101-lilygo_3.jpg",
+      "kind": "manufacturer-product-photo",
+      "status": "fetched",
+      "archiveName": "official-shop-T-Embed-CC1101-lilygo_3.jpg",
+      "fetchedAt": "2026-12-02T16:58:10.191518Z"
+    },
+    {
+      "id": "embedcc-stage29-shop-t-embed-cc1101-lilygo_2-jpg",
+      "url": "https://lilygo.cc/cdn/shop/files/T-Embed-CC1101-lilygo_2.jpg?v=1727250195",
+      "resolvedUrl": "https://lilygo.cc/cdn/shop/files/T-Embed-CC1101-lilygo_2.jpg?v=1727250195",
+      "sha256": "864662c670a0d1ae2c3d1a86b5aa77a308bd68b3974dd7c290f74ae224f03362",
+      "bytes": 50582,
+      "mediaType": "image/jpeg",
+      "title": "LILYGO T-Embed CC1101 officialstore gallery T-Embed-CC1101-lilygo_2.jpg",
+      "kind": "manufacturer-product-photo",
+      "status": "fetched",
+      "archiveName": "official-shop-T-Embed-CC1101-lilygo_2.jpg",
+      "fetchedAt": "2026-12-02T16:58:10.355432Z"
+    },
+    {
+      "id": "embedcc-stage29-shop-k230_06-jpg",
+      "url": "https://lilygo.cc/cdn/shop/files/K230_06.jpg?v=1727250195",
+      "resolvedUrl": "https://lilygo.cc/cdn/shop/files/K230_06.jpg?v=1727250195",
+      "sha256": "b009b4fa29813029e4c9884cfcf0b1ec7e28cf04005f6a317e9130a4c0a1c991",
+      "bytes": 33225,
+      "mediaType": "image/jpeg",
+      "title": "LILYGO T-Embed CC1101 officialstore gallery K230_06.jpg",
+      "kind": "manufacturer-product-photo",
+      "status": "fetched",
+      "archiveName": "official-shop-K230_06.jpg",
+      "fetchedAt": "2026-12-02T16:58:10.282117Z"
+    },
+    {
+      "id": "embedcc-stage29-shop-t-embed-cc1101-lilygo_4-jpg",
+      "url": "https://lilygo.cc/cdn/shop/files/T-Embed-CC1101-lilygo_4.jpg?v=1727250195",
+      "resolvedUrl": "https://lilygo.cc/cdn/shop/files/T-Embed-CC1101-lilygo_4.jpg?v=1727250195",
+      "sha256": "7d9f8d35e4a7962fdfcb53230ed1acff1fa3208d42469db31e36a260e30ce3b5",
+      "bytes": 44557,
+      "mediaType": "image/jpeg",
+      "title": "LILYGO T-Embed CC1101 officialstore gallery T-Embed-CC1101-lilygo_4.jpg",
+      "kind": "manufacturer-product-photo",
+      "status": "fetched",
+      "archiveName": "official-shop-T-Embed-CC1101-lilygo_4.jpg",
+      "fetchedAt": "2026-12-02T16:58:10.104231Z"
+    },
+    {
+      "id": "embedcc-stage29-shop-t-embed-cc1101-lilygo_6-jpg",
+      "url": "https://lilygo.cc/cdn/shop/files/T-Embed-CC1101-lilygo_6.jpg?v=1727250195",
+      "resolvedUrl": "https://lilygo.cc/cdn/shop/files/T-Embed-CC1101-lilygo_6.jpg?v=1727250195",
+      "sha256": "a7a63ed7c7547568c6b4887d4e7cefe6ebdfd877e22e2df0cd02498eccd1a303",
+      "bytes": 38833,
+      "mediaType": "image/jpeg",
+      "title": "LILYGO T-Embed CC1101 officialstore gallery T-Embed-CC1101-lilygo_6.jpg",
+      "kind": "manufacturer-product-photo",
+      "status": "fetched",
+      "archiveName": "official-shop-T-Embed-CC1101-lilygo_6.jpg",
+      "fetchedAt": "2026-12-02T16:58:10.567279Z"
+    },
+    {
+      "id": "embedcc-stage29-shop-t-embed-lilygo-cc1101-png",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-EMBED-LILYGO-CC1101.png?v=1727258436",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-EMBED-LILYGO-CC1101.png?v=1727258436",
+      "sha256": "2592df4d3df7843d5574972f112c85fd785cea3a69834f164ca30d3132f25e94",
+      "bytes": 155317,
+      "mediaType": "image/png",
+      "title": "LILYGO T-Embed CC1101 officialstore gallery T-EMBED-LILYGO-CC1101.png",
+      "kind": "manufacturer-product-photo",
+      "status": "fetched",
+      "archiveName": "official-shop-T-EMBED-LILYGO-CC1101.png",
+      "fetchedAt": "2026-12-02T17:03:36.344780Z"
+    },
+    {
+      "id": "embedcc-stage29-shop-t-embed-cc1101_1f39feb5-78f3-422e-ada6-b07d16e12361-jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Embed-CC1101_1f39feb5-78f3-422e-ada6-b07d16e12361.jpg?v=1793008102",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Embed-CC1101_1f39feb5-78f3-422e-ada6-b07d16e12361.jpg?v=1793008102",
+      "sha256": "884cc6a87757104fe348842dc4a70379f321d7919af72787bccd516c4d63e881",
+      "bytes": 185864,
+      "mediaType": "image/jpeg",
+      "title": "LILYGO T-Embed CC1101 officialstore gallery T-Embed-CC1101_1f39feb5-78f3-422e-ada6-b07d16e12361.jpg",
+      "kind": "manufacturer-product-photo",
+      "status": "fetched",
+      "archiveName": "official-shop-T-Embed-CC1101_1f39feb5-78f3-422e-ada6-b07d16e12361.jpg",
+      "fetchedAt": "2026-12-02T17:03:36.327351Z"
+    },
+    {
+      "id": "embedcc-stage29-shop-t-embed-fpc-jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Embed-FPC.jpg?v=1782356763",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Embed-FPC.jpg?v=1782356763",
+      "sha256": "07ce3a1116c79b254a96c8880aceb327fb8052f1a7cd6c366454159790af05ea",
+      "bytes": 54664,
+      "mediaType": "image/jpeg",
+      "title": "LILYGO T-Embed CC1101 officialstore gallery T-Embed-FPC.jpg",
+      "kind": "manufacturer-product-photo",
+      "status": "fetched",
+      "archiveName": "official-shop-T-Embed-FPC.jpg",
+      "fetchedAt": "2026-12-02T17:03:36.243765Z"
+    },
+    {
+      "id": "embedcc-stage29-shop-lilygo-t-embed-cc1101-jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-EMBED-CC1101.jpg?v=1733111850",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-EMBED-CC1101.jpg?v=1733111850",
+      "sha256": "6e496e25847ad327ba4f9edfe0163f4300da3dbd3a7ccd2702ed53ffd431d98f",
+      "bytes": 43706,
+      "mediaType": "image/jpeg",
+      "title": "LILYGO T-Embed CC1101 officialstore gallery LILYGO-T-EMBED-CC1101.jpg",
+      "kind": "manufacturer-product-photo",
+      "status": "fetched",
+      "archiveName": "official-shop-LILYGO-T-EMBED-CC1101.jpg",
+      "fetchedAt": "2026-12-02T17:03:36.113331Z"
+    }
+  ],
+  "assets": [
+    {
+      "id": "schematic",
+      "sourceId": "schematic",
+      "role": "schematic",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/hardware/T-Embed-CC1101%20V1.0%2024-07-29.pdf"
+    }
+  ],
+  "unknowns": [
+    {
+      "id": "unknown-1",
+      "label": "未确认项 1",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-docs"
+      ],
+      "notes": "README 最新硬件写 V1.0-241103，示例定义写 V1.0-240729；本条目按 2024-07-29 原理图记录，不推断两个批次完全相同。"
+    },
+    {
+      "id": "unknown-2",
+      "label": "未确认项 2",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-docs"
+      ],
+      "notes": "示例文件的 BOARD_I2C_SDA/SCL 与 legacy BOARD_SDA_PIN/SCL_PIN 命名相反；在原理图逐项交叉检查前不发布外部针序。"
+    },
+    {
+      "id": "unknown-3",
+      "label": "未确认项 3",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-docs"
+      ],
+      "notes": "机械卡点数未确认；界面每圈 16 步只是一种拖动约定。编码器 GPIO4/5 相位及 GPIO0 按压已模拟。USB/NFC/RF/音频未模拟；外部 NRF24 扩展不算原机内置。"
+    },
+    {
+      "id": "runtime-coverage",
+      "label": "完整固件 / 实机行为",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-docs"
+      ],
+      "notes": "官方固定镜像已在原生、实际网页 Worker 和浏览器运行：GPIO 按键、编码器、TFT、RMT RGB 子集通过。完整硬件自检、电池/NFC/射频/SD/音频/休眠及实机验证仍未知。详见 docs/platform/lilygo-tembed-runtime.md。"
+    },
+    {
+      "id": "weight",
+      "label": "重量",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "official-docs"
+      ],
+      "notes": "未从本次核验的一手资料取得适用该配置的重量。"
+    }
+  ],
+  "collectionNotes": [
+    "资料按具体型号和固定 GitHub 提交核验；未提交第三方固件二进制。",
+    "来源清单保留实际抓取 URL、UTC、字节数和 SHA-256；原始 API 的作者、账号、邮件和下载者信息不入库。",
+    "3D 来源、装配变换和尺寸偏差由 assets/lilygo-t-embed-cc1101/ 中的模型报告单独记录。",
+    "本轮增加 SPI 显示、GPIO 输入、RMT8 与 BQ25896 身份/配置子集；保留原厂 Mixed / Unknown 检测结果，不声称完整硬件兼容。",
+    "2026-11-22 按官方版次日期优先、官方上架日期代用的顺序补充适配；日期不明的项目排在末尾。"
+  ],
+  "factoryFirmwareInvestigation": {
+    "status": "not-found-in-inspected-pages",
+    "sourceIds": [
+      "official-store-shopify-1",
+      "official-wiki-t-embed-cc1101"
+    ],
+    "links": [],
+    "evidenceNotes": [],
+    "binaryFetched": false,
+    "simulationVerified": false,
+    "notes": "Product page and official documentation inspected. Linked firmware directories are discovery evidence only; this audit does not establish an exact complete image, digest, factory identity for a sibling variant, or runtime compatibility."
+  }
+}

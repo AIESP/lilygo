@@ -31,15 +31,57 @@
       "title": "LILYGO Spark 固定提交产品目录",
       "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
       "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "deck-pins",
+      "title": "Xinyuan-LilyGO/T-Deck/examples/UnitTest/utilities.h",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/examples/UnitTest/utilities.h",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "deckplus-stage30-lilygo-t-deck-plus-1-manufacturer-t-deck-plus-shell-stp",
+      "title": "lilygo t deck plus 1 manufacturer T Deck Plus Shell stp",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/shell/T-Deck-Plus-Shell.stp",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "deckplus-stage30-lilygo-t-deck-plus-1-official-photo-0",
+      "title": "lilygo t deck plus 1 official photo 0",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-DECK-PLUS_7.jpg?v=1748422600",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "deckplus-stage30-lilygo-t-deck-plus-1-official-photo-1",
+      "title": "lilygo t deck plus 1 official photo 1",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-DECK-PLUS_1.jpg?v=1748422600",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "deckplus-stage30-original-trackball-step",
+      "title": "original-trackball-step",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck/9aac147a313975ad063594b3fe11e28a96d94936/shell/T-Deck-PCB-3D.stp",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "deckplus-stage30-wiki-image-3",
+      "title": "wiki-image-3",
+      "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/index/image/t-deck-plus-en.jpg",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "lib-deck-hardware",
+      "title": "Xinyuan-LilyGO/LilyGoLib/docs/hardware/lilygo-t-deck.md",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGoLib/9116bf41ca551d75a42d16cab391fe254f21ab2c/docs/hardware/lilygo-t-deck.md",
+      "checkedAt": "2026-11-22"
     }
   ],
   "model": {
-    "type": "manufacturer-cad",
+    "type": "source-derived",
     "url": "./assets/lilygo-t-deck-plus-1/model.json",
     "status": "partial",
-    "basis": "manufacturer-cad",
-    "mode": "manufacturer-cad",
-    "notes": "官方 CAD 部分模型；版本、单位、未知内部和显示/键帽估计见来源说明。"
+    "basis": "photo-derived",
+    "mode": "photo-derived",
+    "notes": "T-Deck Plus 同型号可见装配重建；图示采用官方 _1 的选配外置天线配置，不代表全部 SX1262 或默认出货。原厂壳体与修正后的屏幕盖板、35 键帽、真实轨迹球、匹配板形及中空接口逐件重建；7 处仅观察，原电气/41 控件/TF 实现不变。内部 BOM、六服务焊盘的针序/部分轮廓与生产版差异、光学厚度与插合仍有未知。"
   },
   "defaultFirmwareId": "lilygo-t-deck-plus-1-official-factory"
 }

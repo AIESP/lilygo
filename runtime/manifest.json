@@ -2158,13 +2158,32 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-deck-plus-1/build-check.json",
-      "sha256": "fbb39325b50b37597c92e457592bbb7d89e222b5268e24325794084c699e6443",
-      "bytes": 886,
+      "sha256": "d50cb0b4b00981410d9682dee6137d9a84ed225c1a1fc70a27802e411416914c",
+      "bytes": 3826,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "models/lilygo-t-deck-plus-1/build-check.json"
-      }
+        "path": "objects/d5/d50cb0b4b00981410d9682dee6137d9a84ed225c1a1fc70a27802e411416914c.json"
+      },
+      "migrationSource": {
+        "sha256": "fbb39325b50b37597c92e457592bbb7d89e222b5268e24325794084c699e6443",
+        "bytes": 886,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-deck-plus-1"
+          ],
+          "finalPayloadSha256": "d50cb0b4b00981410d9682dee6137d9a84ed225c1a1fc70a27802e411416914c",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-deck-plus-1/front-fascia.png",
@@ -2178,13 +2197,32 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-deck-plus-1/geometry.bin.gz",
-      "sha256": "fe87b9cf1d4ec41682b79e1952990a6bd87f11027a85eadb44ed19566ecf2b22",
-      "bytes": 888231,
+      "sha256": "15bc7f1f25bff64a6b675ffc5e13d12d3c7300b8295dd8f7dd2ef3ad9249c09a",
+      "bytes": 1256710,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "objects/fe/fe87b9cf1d4ec41682b79e1952990a6bd87f11027a85eadb44ed19566ecf2b22.bin.gz"
-      }
+        "path": "objects/15/15bc7f1f25bff64a6b675ffc5e13d12d3c7300b8295dd8f7dd2ef3ad9249c09a.bin.gz"
+      },
+      "migrationSource": {
+        "sha256": "fe87b9cf1d4ec41682b79e1952990a6bd87f11027a85eadb44ed19566ecf2b22",
+        "bytes": 888231,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-deck-plus-1"
+          ],
+          "finalPayloadSha256": "15bc7f1f25bff64a6b675ffc5e13d12d3c7300b8295dd8f7dd2ef3ad9249c09a",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-deck-plus-1/keyboard-caps.png",
@@ -2198,13 +2236,32 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-deck-plus-1/model.json",
-      "sha256": "1913f3332b1a72b52e28583b9be9281ea64b36598fb27dafaa5dbbd0166f4a6e",
-      "bytes": 73421,
+      "sha256": "4b3682f3949eea62b14f7bfffd4277c950787e85973b27b0ac9e666c6bbb1ba4",
+      "bytes": 121150,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "models/lilygo-t-deck-plus-1/model.json"
-      }
+        "path": "objects/4b/4b3682f3949eea62b14f7bfffd4277c950787e85973b27b0ac9e666c6bbb1ba4.json"
+      },
+      "migrationSource": {
+        "sha256": "1913f3332b1a72b52e28583b9be9281ea64b36598fb27dafaa5dbbd0166f4a6e",
+        "bytes": 73421,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-deck-plus-1"
+          ],
+          "finalPayloadSha256": "4b3682f3949eea62b14f7bfffd4277c950787e85973b27b0ac9e666c6bbb1ba4",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-deck-plus-1/reference-0.jpg",
@@ -2408,33 +2465,90 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-deck-pro/build-check.json",
-      "sha256": "ee79c30f7898d9952351f826880664a3a430af2c16fa13c66323b1a101f3a340",
-      "bytes": 883,
+      "sha256": "53ee4fda8269eb2b3d2ae7f7bf6a025c6cfdb7b4c96c46ac848fb529d293c1c4",
+      "bytes": 3735,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "models/lilygo-t-deck-pro/build-check.json"
-      }
+        "path": "objects/53/53ee4fda8269eb2b3d2ae7f7bf6a025c6cfdb7b4c96c46ac848fb529d293c1c4.json"
+      },
+      "migrationSource": {
+        "sha256": "ee79c30f7898d9952351f826880664a3a430af2c16fa13c66323b1a101f3a340",
+        "bytes": 883,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-deck-pro"
+          ],
+          "finalPayloadSha256": "53ee4fda8269eb2b3d2ae7f7bf6a025c6cfdb7b4c96c46ac848fb529d293c1c4",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-deck-pro/geometry.bin.gz",
-      "sha256": "66b6d14c92a11b7be1795f995f8857f306edce6d0a53c34957108142f829e03c",
-      "bytes": 1786666,
+      "sha256": "142493509effe2c10c731d4691c51b824a8be907ac94566bb5dfef37e7ee8838",
+      "bytes": 1915515,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "objects/66/66b6d14c92a11b7be1795f995f8857f306edce6d0a53c34957108142f829e03c.bin.gz"
-      }
+        "path": "objects/14/142493509effe2c10c731d4691c51b824a8be907ac94566bb5dfef37e7ee8838.bin.gz"
+      },
+      "migrationSource": {
+        "sha256": "66b6d14c92a11b7be1795f995f8857f306edce6d0a53c34957108142f829e03c",
+        "bytes": 1786666,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-deck-pro"
+          ],
+          "finalPayloadSha256": "142493509effe2c10c731d4691c51b824a8be907ac94566bb5dfef37e7ee8838",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-deck-pro/model.json",
-      "sha256": "140d769f59312bdf74aebbc7e08fa46424d0f8b74a3873c88ef5300e7ef1e04a",
-      "bytes": 84453,
+      "sha256": "c3f3ecc6409eeecc0b743848be517bbe916c39fc12ba42b348390db5c049c60a",
+      "bytes": 126160,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "models/lilygo-t-deck-pro/model.json"
-      }
+        "path": "objects/c3/c3f3ecc6409eeecc0b743848be517bbe916c39fc12ba42b348390db5c049c60a.json"
+      },
+      "migrationSource": {
+        "sha256": "140d769f59312bdf74aebbc7e08fa46424d0f8b74a3873c88ef5300e7ef1e04a",
+        "bytes": 84453,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-deck-pro"
+          ],
+          "finalPayloadSha256": "c3f3ecc6409eeecc0b743848be517bbe916c39fc12ba42b348390db5c049c60a",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-deck-pro/reference-0.jpg",
@@ -4043,24 +4157,33 @@
       }
     },
     {
-      "path": "web/platform/assets/lilygo-t-embed-cc1101/geometry.bin",
-      "sha256": "8e659a98693e95480e8104fb4c3055ea72272c6016bc8b4772734f21c1555b98",
-      "bytes": 5806512,
-      "mode": 420,
-      "storage": {
-        "module": "lilygo-runtime",
-        "path": "objects/8e/8e659a98693e95480e8104fb4c3055ea72272c6016bc8b4772734f21c1555b98.bin"
-      }
-    },
-    {
       "path": "web/platform/assets/lilygo-t-embed-cc1101/model.json",
-      "sha256": "5d3acd9d829a709b873f95bc137ce0eb17e8a3636d854d2f9641e44e49a7e24f",
-      "bytes": 15965,
+      "sha256": "bfdafd1c81af817f12432faf960f8ac71104c90b48541e94d377702a823e9219",
+      "bytes": 96408,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "models/lilygo-t-embed-cc1101/model.json"
-      }
+        "path": "objects/bf/bfdafd1c81af817f12432faf960f8ac71104c90b48541e94d377702a823e9219.json"
+      },
+      "migrationSource": {
+        "sha256": "5d3acd9d829a709b873f95bc137ce0eb17e8a3636d854d2f9641e44e49a7e24f",
+        "bytes": 15965,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-embed-cc1101"
+          ],
+          "finalPayloadSha256": "bfdafd1c81af817f12432faf960f8ac71104c90b48541e94d377702a823e9219",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-embed-cc1101/reference-t-embed-cc1101-1.jpg",
@@ -5651,23 +5774,61 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-lora-pager/build-check.json",
-      "sha256": "e1d1cd597ce70f0f4d3379058de5a2f594bbee6e03118c2291a3f966169d678e",
-      "bytes": 886,
+      "sha256": "beba87ca226cf192b94af07fa8e728d25d87dc73aabd781c068223358f632dfd",
+      "bytes": 3641,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "models/lilygo-t-lora-pager/build-check.json"
-      }
+        "path": "objects/be/beba87ca226cf192b94af07fa8e728d25d87dc73aabd781c068223358f632dfd.json"
+      },
+      "migrationSource": {
+        "sha256": "e1d1cd597ce70f0f4d3379058de5a2f594bbee6e03118c2291a3f966169d678e",
+        "bytes": 886,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-lora-pager"
+          ],
+          "finalPayloadSha256": "beba87ca226cf192b94af07fa8e728d25d87dc73aabd781c068223358f632dfd",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-lora-pager/geometry.bin.gz",
-      "sha256": "598c4d7a455a5d32d0bf51541f1e9c16f248c8c29b14c2afc1f6af3129f50c79",
-      "bytes": 476242,
+      "sha256": "db954143408d86dbad18412ff649f61d190a9b25b703f8fc09a4713971f23d03",
+      "bytes": 524919,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "objects/59/598c4d7a455a5d32d0bf51541f1e9c16f248c8c29b14c2afc1f6af3129f50c79.bin.gz"
-      }
+        "path": "objects/db/db954143408d86dbad18412ff649f61d190a9b25b703f8fc09a4713971f23d03.bin.gz"
+      },
+      "migrationSource": {
+        "sha256": "598c4d7a455a5d32d0bf51541f1e9c16f248c8c29b14c2afc1f6af3129f50c79",
+        "bytes": 476242,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-lora-pager"
+          ],
+          "finalPayloadSha256": "db954143408d86dbad18412ff649f61d190a9b25b703f8fc09a4713971f23d03",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-lora-pager/manufacturer-LICENSE.txt",
@@ -5681,13 +5842,32 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-lora-pager/model.json",
-      "sha256": "8b32767a8a4ea02273e77bb6bc1942156bb9f6f906d65efcb6e5d861dd51b06c",
-      "bytes": 82294,
+      "sha256": "1a976215d49739e4f1862f2824edcb0188b80cfa14fb2599448862c17530d6f2",
+      "bytes": 136909,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "models/lilygo-t-lora-pager/model.json"
-      }
+        "path": "objects/1a/1a976215d49739e4f1862f2824edcb0188b80cfa14fb2599448862c17530d6f2.json"
+      },
+      "migrationSource": {
+        "sha256": "8b32767a8a4ea02273e77bb6bc1942156bb9f6f906d65efcb6e5d861dd51b06c",
+        "bytes": 82294,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-lora-pager"
+          ],
+          "finalPayloadSha256": "1a976215d49739e4f1862f2824edcb0188b80cfa14fb2599448862c17530d6f2",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-lora-pager/reference-0.jpg",
@@ -7384,33 +7564,90 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-twr-plus/build-check.json",
-      "sha256": "c5adcf847cc235d101bbf0eff5f5cd4546d99bd3c1badf5ecb0288209ef7c142",
-      "bytes": 827,
+      "sha256": "4c1c4e0564cc6bd919f0f3be56b71bb87aa5b0332d11b7e224b42755d8afd78e",
+      "bytes": 3972,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "models/lilygo-t-twr-plus/build-check.json"
-      }
+        "path": "objects/4c/4c1c4e0564cc6bd919f0f3be56b71bb87aa5b0332d11b7e224b42755d8afd78e.json"
+      },
+      "migrationSource": {
+        "sha256": "c5adcf847cc235d101bbf0eff5f5cd4546d99bd3c1badf5ecb0288209ef7c142",
+        "bytes": 827,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-twr-plus"
+          ],
+          "finalPayloadSha256": "4c1c4e0564cc6bd919f0f3be56b71bb87aa5b0332d11b7e224b42755d8afd78e",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-twr-plus/geometry.bin.gz",
-      "sha256": "d0684a45cb528fb2e8932451d996969f0a3a3b5534ffab81ab8ce77fd5140b29",
-      "bytes": 82645,
+      "sha256": "31edc69d5f975b6de573e4f5586f0ed6306707582e571bd15701a9b51c467e51",
+      "bytes": 12089828,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "objects/d0/d0684a45cb528fb2e8932451d996969f0a3a3b5534ffab81ab8ce77fd5140b29.bin.gz"
-      }
+        "path": "objects/31/31edc69d5f975b6de573e4f5586f0ed6306707582e571bd15701a9b51c467e51.bin.gz"
+      },
+      "migrationSource": {
+        "sha256": "d0684a45cb528fb2e8932451d996969f0a3a3b5534ffab81ab8ce77fd5140b29",
+        "bytes": 82645,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-twr-plus"
+          ],
+          "finalPayloadSha256": "31edc69d5f975b6de573e4f5586f0ed6306707582e571bd15701a9b51c467e51",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-twr-plus/model.json",
-      "sha256": "8ce853253102a3938f51466d19ae260973f8d390f98be3d312e0445958320b95",
-      "bytes": 23590,
+      "sha256": "f3d0bbd25480f064979f46f271fd6c359799f08f55030f3bbbac2aeeebf35362",
+      "bytes": 618519,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "models/lilygo-t-twr-plus/model.json"
-      }
+        "path": "objects/f3/f3d0bbd25480f064979f46f271fd6c359799f08f55030f3bbbac2aeeebf35362.json"
+      },
+      "migrationSource": {
+        "sha256": "8ce853253102a3938f51466d19ae260973f8d390f98be3d312e0445958320b95",
+        "bytes": 23590,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-twr-plus"
+          ],
+          "finalPayloadSha256": "f3d0bbd25480f064979f46f271fd6c359799f08f55030f3bbbac2aeeebf35362",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-twr-plus/reference-0.jpg",
@@ -9832,13 +10069,32 @@
     },
     {
       "path": "web/platform/knowledge/lilygo-t-deck-plus-1.json",
-      "sha256": "5b9fe077cf38e8672c9959ad95dc1a3af8c7a57edfe33a81b6fdfe2e213ec5fc",
-      "bytes": 53768,
+      "sha256": "23bd7778e5c28718f08b23027a7c7a94bfcfe53818114f5e35b3069301fcadd5",
+      "bytes": 75572,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "knowledge/lilygo-t-deck-plus-1.json"
-      }
+        "path": "objects/23/23bd7778e5c28718f08b23027a7c7a94bfcfe53818114f5e35b3069301fcadd5.json"
+      },
+      "migrationSource": {
+        "sha256": "5b9fe077cf38e8672c9959ad95dc1a3af8c7a57edfe33a81b6fdfe2e213ec5fc",
+        "bytes": 53768,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-deck-plus-1"
+          ],
+          "finalPayloadSha256": "23bd7778e5c28718f08b23027a7c7a94bfcfe53818114f5e35b3069301fcadd5",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/lilygo-t-deck-plus-meshtastic.json",
@@ -9862,13 +10118,32 @@
     },
     {
       "path": "web/platform/knowledge/lilygo-t-deck-pro.json",
-      "sha256": "63502ed9509dfe3b483397b5efd2e24ec6f07e75bbf758cf078ddc860d994123",
-      "bytes": 68432,
+      "sha256": "7aa18915df127b4588da3dff20841200836357be0b637091954ed4ec1374fa19",
+      "bytes": 99059,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "knowledge/lilygo-t-deck-pro.json"
-      }
+        "path": "objects/7a/7aa18915df127b4588da3dff20841200836357be0b637091954ed4ec1374fa19.json"
+      },
+      "migrationSource": {
+        "sha256": "63502ed9509dfe3b483397b5efd2e24ec6f07e75bbf758cf078ddc860d994123",
+        "bytes": 68432,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-deck-pro"
+          ],
+          "finalPayloadSha256": "7aa18915df127b4588da3dff20841200836357be0b637091954ed4ec1374fa19",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/lilygo-t-deck.json",
@@ -10178,13 +10453,32 @@
     },
     {
       "path": "web/platform/knowledge/lilygo-t-embed-cc1101.json",
-      "sha256": "b1c2cacbd856e250f295a4bc34ce30f06657f74ce6dfbba36c784e53867e2b18",
-      "bytes": 17667,
+      "sha256": "462787726977cd037754b6ab2fc64b645c2a405b58beb39ce4a9f6cb826aa4f7",
+      "bytes": 52077,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "knowledge/lilygo-t-embed-cc1101.json"
-      }
+        "path": "objects/46/462787726977cd037754b6ab2fc64b645c2a405b58beb39ce4a9f6cb826aa4f7.json"
+      },
+      "migrationSource": {
+        "sha256": "b1c2cacbd856e250f295a4bc34ce30f06657f74ce6dfbba36c784e53867e2b18",
+        "bytes": 17667,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-embed-cc1101"
+          ],
+          "finalPayloadSha256": "462787726977cd037754b6ab2fc64b645c2a405b58beb39ce4a9f6cb826aa4f7",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/lilygo-t-embed-si4732.json",
@@ -10428,13 +10722,32 @@
     },
     {
       "path": "web/platform/knowledge/lilygo-t-lora-pager.json",
-      "sha256": "3246bd8834e1623bede54ccb0aaf7186011608d4bfa8ee5409e93a76d456ce92",
-      "bytes": 53472,
+      "sha256": "2faf95ab9e6c30bd95d7542c41d68af37a541c5e28a138d617207bdc71eb80ac",
+      "bytes": 77487,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "knowledge/lilygo-t-lora-pager.json"
-      }
+        "path": "objects/2f/2faf95ab9e6c30bd95d7542c41d68af37a541c5e28a138d617207bdc71eb80ac.json"
+      },
+      "migrationSource": {
+        "sha256": "3246bd8834e1623bede54ccb0aaf7186011608d4bfa8ee5409e93a76d456ce92",
+        "bytes": 53472,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-lora-pager"
+          ],
+          "finalPayloadSha256": "2faf95ab9e6c30bd95d7542c41d68af37a541c5e28a138d617207bdc71eb80ac",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/lilygo-t-micro32-s3.json",
@@ -10688,13 +11001,32 @@
     },
     {
       "path": "web/platform/knowledge/lilygo-t-twr-plus.json",
-      "sha256": "61c30f47d3a6c226a33c658bdf78b892188513ae298e23365678127d45015547",
-      "bytes": 33721,
+      "sha256": "d9fec3ae7bedbab3368fb3755aedb2c94f88639e9f7df9fefd5d1c636bd26392",
+      "bytes": 63097,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "knowledge/lilygo-t-twr-plus.json"
-      }
+        "path": "objects/d9/d9fec3ae7bedbab3368fb3755aedb2c94f88639e9f7df9fefd5d1c636bd26392.json"
+      },
+      "migrationSource": {
+        "sha256": "61c30f47d3a6c226a33c658bdf78b892188513ae298e23365678127d45015547",
+        "bytes": 33721,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-twr-plus"
+          ],
+          "finalPayloadSha256": "d9fec3ae7bedbab3368fb3755aedb2c94f88639e9f7df9fefd5d1c636bd26392",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/lilygo-t-twr-rev2-1.json",
@@ -11113,6 +11445,181 @@
           "newRuntimeOrElectricalPermissions": false
         }
       ]
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-embed-cc1101/geometry.bin.gz",
+      "addedAfterImport": true,
+      "sha256": "99bde89c862b8375e9b4ec11873735feb0bb4ce15026638010ef886a9ec73dce",
+      "bytes": 1323104,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-embed-cc1101"
+          ],
+          "finalPayloadSha256": "99bde89c862b8375e9b4ec11873735feb0bb4ce15026638010ef886a9ec73dce",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/99/99bde89c862b8375e9b4ec11873735feb0bb4ce15026638010ef886a9ec73dce.bin.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-embed-cc1101/build-check.json",
+      "addedAfterImport": true,
+      "sha256": "d684fcb66bd647b0e11c4746f9907ad854947f7541e2b096cb814d3919431117",
+      "bytes": 2649,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-embed-cc1101"
+          ],
+          "finalPayloadSha256": "d684fcb66bd647b0e11c4746f9907ad854947f7541e2b096cb814d3919431117",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/d6/d684fcb66bd647b0e11c4746f9907ad854947f7541e2b096cb814d3919431117.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck-pro/front-keyboard-markings.png",
+      "addedAfterImport": true,
+      "sha256": "f8b29df5adfe71aa1b5502eaf31be731e98d94ac3d14da78ee233dc9117f6a90",
+      "bytes": 798395,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-deck-pro"
+          ],
+          "finalPayloadSha256": "f8b29df5adfe71aa1b5502eaf31be731e98d94ac3d14da78ee233dc9117f6a90",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/f8/f8b29df5adfe71aa1b5502eaf31be731e98d94ac3d14da78ee233dc9117f6a90.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck-pro/pcb-pcm-source-reference.png",
+      "addedAfterImport": true,
+      "sha256": "17654649a16bb1e7ad13f4c59303ae134c4b752606f1a6f14424b3bd7f9a5b3c",
+      "bytes": 783737,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-deck-pro"
+          ],
+          "finalPayloadSha256": "17654649a16bb1e7ad13f4c59303ae134c4b752606f1a6f14424b3bd7f9a5b3c",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/17/17654649a16bb1e7ad13f4c59303ae134c4b752606f1a6f14424b3bd7f9a5b3c.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-deck-pro/rear-enclosed-source-appearance.png",
+      "addedAfterImport": true,
+      "sha256": "5d1f4876302ace079bf530a8c385f68fa846fa5ec5589c358ffb8078ad6c3e34",
+      "bytes": 819056,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-deck-pro"
+          ],
+          "finalPayloadSha256": "5d1f4876302ace079bf530a8c385f68fa846fa5ec5589c358ffb8078ad6c3e34",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/5d/5d1f4876302ace079bf530a8c385f68fa846fa5ec5589c358ffb8078ad6c3e34.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-pager/front-key-glyphs.png",
+      "addedAfterImport": true,
+      "sha256": "03106f27d73871ef65b1c24db913b461ea8ec902948981cab7c0fd953e93c860",
+      "bytes": 692824,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-lora-pager"
+          ],
+          "finalPayloadSha256": "03106f27d73871ef65b1c24db913b461ea8ec902948981cab7c0fd953e93c860",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/03/03106f27d73871ef65b1c24db913b461ea8ec902948981cab7c0fd953e93c860.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-pager/rear-source-appearance.png",
+      "addedAfterImport": true,
+      "sha256": "5e9b78798e7640aa7ad146434a51a336d13172afe6f28318a1cbdd038a0507cb",
+      "bytes": 466942,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "fixed37-guarded-composition",
+          "originalRecipeSha256": "d2a3f6d6ad4b12a9a7662a73d342af4da27bad8a3ef9720c1fbd6da2110cd684",
+          "originalBase": "dadb6fd0af87cba954abf86ddfebf2f9c26880fb",
+          "qualifiedBase": "b0470718fc1da3e8bfa3aaa16730ca5ffab9a74b",
+          "roles": [
+            "lilygo-t-lora-pager"
+          ],
+          "finalPayloadSha256": "5e9b78798e7640aa7ad146434a51a336d13172afe6f28318a1cbdd038a0507cb",
+          "historicalStages": "role-stage-order.json in frozen402",
+          "newFetchOrRuntimeCertification": false
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/5e/5e9b78798e7640aa7ad146434a51a336d13172afe6f28318a1cbdd038a0507cb.png"
+      }
     }
   ],
   "dependencies": [],
@@ -11284,8 +11791,8 @@
     },
     {
       "path": "controllers/lilygo-t-deck-plus-1/index.json",
-      "sha256": "995d5e167acde553ccf17dec26513ab67756fd201ab5061a9f26c8d2cb352733",
-      "bytes": 1326
+      "sha256": "081f07fd3b1b1fcdbfc0d8fb225377d4d5f0698e03e895f211807c826eadd928",
+      "bytes": 3615
     },
     {
       "path": "controllers/lilygo-t-deck-plus-meshtastic/index.json",
@@ -11299,8 +11806,8 @@
     },
     {
       "path": "controllers/lilygo-t-deck-pro/index.json",
-      "sha256": "2ae91a937acbfd7ff7a4cfc1fafc7b3b9475135409f70e33a6e38b8093011f0c",
-      "bytes": 1305
+      "sha256": "b6b0695140f80e989b410d50fcffa345b59c347ca7193582b3e6c52f849de727",
+      "bytes": 4382
     },
     {
       "path": "controllers/lilygo-t-deck/index.json",
@@ -11389,8 +11896,8 @@
     },
     {
       "path": "controllers/lilygo-t-embed-cc1101/index.json",
-      "sha256": "a42fc887e534b59f24c1a7693e39865265485f813e5f70d1464a0f23def716cc",
-      "bytes": 1628
+      "sha256": "a98cee63cfab12c0391b9c96fed77582e89c3eea5d509291dfe4e539f2886f81",
+      "bytes": 4019
     },
     {
       "path": "controllers/lilygo-t-embed-si4732/index.json",
@@ -11494,8 +12001,8 @@
     },
     {
       "path": "controllers/lilygo-t-lora-pager/index.json",
-      "sha256": "abfed86064d8faea4f6831e41a2019c05ef9a4529adad745d3a259fc3e727bb8",
-      "bytes": 1345
+      "sha256": "4a6d6681b8f67b3c78c955552e1bb3b0a89f77297b68abe07f013a8723181d54",
+      "bytes": 2711
     },
     {
       "path": "controllers/lilygo-t-micro32-s3/index.json",
@@ -11619,8 +12126,8 @@
     },
     {
       "path": "controllers/lilygo-t-twr-plus/index.json",
-      "sha256": "81056d2436c0ce326332ac2908cc839e189562cfb627ce4dfd1d989111efe5b3",
-      "bytes": 1326
+      "sha256": "1a083daeb919ad9357cd4452bb680df1eb7557a14fc0aad327c41b33d97c0000",
+      "bytes": 2991
     },
     {
       "path": "controllers/lilygo-t-twr-rev2-1/index.json",

@@ -1,0 +1,2427 @@
+{
+  "schemaVersion": "1",
+  "id": "lilygo-t-embed-cc1101",
+  "unit": "mm",
+  "binary": "geometry.bin.gz",
+  "strideFloats": 6,
+  "parts": [
+    {
+      "name": "shell-front",
+      "color": "#d4d6d2",
+      "role": "shell",
+      "sourceIds": [
+        "source-39bea4b028d4"
+      ],
+      "basis": "All declared originalsourcebodytriangles re-exportedOCP8 andsameproperrigidcaseframe, no CAD shape/position/scale edit. Source grouping only; finalBOM/currentproduction notcertified.",
+      "material": {
+        "opacity": 0.24,
+        "metalness": 0,
+        "roughness": 0.25
+      },
+      "byteOffset": 0,
+      "vertexCount": 62028,
+      "boundsMm": [
+        [
+          -48.995635986328125,
+          -19.495635986328125,
+          -8.749999046325684
+        ],
+        [
+          48.995635986328125,
+          19.495635986328125,
+          11.550000190734863
+        ]
+      ],
+      "sourceFile": "T-Embed-CC1101.stp",
+      "sourceComponents": [
+        0
+      ]
+    },
+    {
+      "name": "shell-middle",
+      "color": "#d4d6d2",
+      "role": "shell",
+      "sourceIds": [
+        "source-39bea4b028d4"
+      ],
+      "basis": "All declared originalsourcebodytriangles re-exportedOCP8 andsameproperrigidcaseframe, no CAD shape/position/scale edit. Source grouping only; finalBOM/currentproduction notcertified.",
+      "material": {
+        "opacity": 0.24,
+        "metalness": 0,
+        "roughness": 0.25
+      },
+      "byteOffset": 1488672,
+      "vertexCount": 58926,
+      "boundsMm": [
+        [
+          -49.0,
+          -19.5,
+          7.150000095367432
+        ],
+        [
+          49.0,
+          19.5,
+          13.75
+        ]
+      ],
+      "sourceFile": "T-Embed-CC1101.stp",
+      "sourceComponents": [
+        1
+      ]
+    },
+    {
+      "name": "shell-back",
+      "color": "#d4d6d2",
+      "role": "shell",
+      "sourceIds": [
+        "source-39bea4b028d4"
+      ],
+      "basis": "All declared originalsourcebodytriangles re-exportedOCP8 andsameproperrigidcaseframe, no CAD shape/position/scale edit. Source grouping only; finalBOM/currentproduction notcertified.",
+      "material": {
+        "opacity": 0.24,
+        "metalness": 0,
+        "roughness": 0.25
+      },
+      "byteOffset": 2902896,
+      "vertexCount": 40002,
+      "boundsMm": [
+        [
+          -48.85875701904297,
+          -19.358755111694336,
+          -13.249999046325684
+        ],
+        [
+          48.85875701904297,
+          19.358755111694336,
+          -6.249999046325684
+        ]
+      ],
+      "sourceFile": "T-Embed-CC1101.stp",
+      "sourceComponents": [
+        2
+      ]
+    },
+    {
+      "name": "back-pad",
+      "color": "#222522",
+      "role": "pad",
+      "sourceIds": [
+        "source-39bea4b028d4"
+      ],
+      "basis": "All declared originalsourcebodytriangles re-exportedOCP8 andsameproperrigidcaseframe, no CAD shape/position/scale edit. Source grouping only; finalBOM/currentproduction notcertified.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 3862944,
+      "vertexCount": 8940,
+      "boundsMm": [
+        [
+          -46.645450592041016,
+          -17.145450592041016,
+          -13.749999046325684
+        ],
+        [
+          46.645450592041016,
+          17.145450592041016,
+          -12.749999046325684
+        ]
+      ],
+      "sourceFile": "T-Embed-CC1101.stp",
+      "sourceComponents": [
+        3
+      ]
+    },
+    {
+      "name": "fasteners",
+      "color": "#8c9494",
+      "role": "component",
+      "sourceIds": [
+        "source-39bea4b028d4"
+      ],
+      "basis": "All declared originalsourcebodytriangles re-exportedOCP8 andsameproperrigidcaseframe, no CAD shape/position/scale edit. Source grouping only; finalBOM/currentproduction notcertified.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 4077504,
+      "vertexCount": 4812,
+      "boundsMm": [
+        [
+          -44.099998474121094,
+          -14.4217529296875,
+          -7.749999046325684
+        ],
+        [
+          44.099998474121094,
+          14.423672676086426,
+          -5.249999046325684
+        ]
+      ],
+      "sourceFile": "T-Embed-CC1101.stp",
+      "sourceComponents": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "name": "encoder-ring",
+      "color": "#d4dad5",
+      "role": "control",
+      "sourceIds": [
+        "source-1a9fe9c14c0d"
+      ],
+      "basis": "All declared originalsourcebodytriangles re-exportedOCP8 andsameproperrigidcaseframe, no CAD shape/position/scale edit. Source grouping only; finalBOM/currentproduction notcertified. SameSKU sourcefront/oblique photographs show clear knob/centre/annular support; opacity.35 visual estimate, exact polymer/transmission/black inner actuator unknown. All native triangles/placement retained.",
+      "material": {
+        "opacity": 0.35,
+        "metalness": 0,
+        "roughness": 0.25
+      },
+      "byteOffset": 4192992,
+      "vertexCount": 41742,
+      "boundsMm": [
+        [
+          17.659231185913086,
+          -11.840765953063965,
+          10.5
+        ],
+        [
+          41.340763092041016,
+          11.840765953063965,
+          17.100000381469727
+        ]
+      ],
+      "sourceFile": "0-bmq_asm.stp",
+      "sourceComponents": [
+        0
+      ],
+      "encoderId": "encoder"
+    },
+    {
+      "name": "encoder-center",
+      "color": "#d4dad5",
+      "role": "control",
+      "sourceIds": [
+        "source-1a9fe9c14c0d"
+      ],
+      "basis": "All declared originalsourcebodytriangles re-exportedOCP8 andsameproperrigidcaseframe, no CAD shape/position/scale edit. Source grouping only; finalBOM/currentproduction notcertified. SameSKU sourcefront/oblique photographs show clear knob/centre/annular support; opacity.35 visual estimate, exact polymer/transmission/black inner actuator unknown. All native triangles/placement retained.",
+      "material": {
+        "opacity": 0.35,
+        "metalness": 0,
+        "roughness": 0.25
+      },
+      "byteOffset": 5194800,
+      "vertexCount": 7908,
+      "boundsMm": [
+        [
+          23.984432220458984,
+          -5.517455101013184,
+          12.800000190734863
+        ],
+        [
+          35.01556396484375,
+          4.967493057250977,
+          17.0
+        ]
+      ],
+      "sourceFile": "0-bmq_asm.stp",
+      "sourceComponents": [
+        1
+      ],
+      "controlId": "encoder-press"
+    },
+    {
+      "name": "encoder-support",
+      "color": "#d4dad5",
+      "role": "component",
+      "sourceIds": [
+        "source-1a9fe9c14c0d"
+      ],
+      "basis": "All declared originalsourcebodytriangles re-exportedOCP8 andsameproperrigidcaseframe, no CAD shape/position/scale edit. Source grouping only; finalBOM/currentproduction notcertified. SameSKU sourcefront/oblique photographs show clear knob/centre/annular support; opacity.35 visual estimate, exact polymer/transmission/black inner actuator unknown. All native triangles/placement retained.",
+      "material": {
+        "opacity": 0.35,
+        "metalness": 0,
+        "roughness": 0.25
+      },
+      "byteOffset": 5384592,
+      "vertexCount": 6048,
+      "boundsMm": [
+        [
+          14.999340057373047,
+          -16.299999237060547,
+          10.349998474121094
+        ],
+        [
+          44.00065612792969,
+          16.299999237060547,
+          13.25
+        ]
+      ],
+      "sourceFile": "0-bmq_asm.stp",
+      "sourceComponents": [
+        2
+      ]
+    },
+    {
+      "name": "lcd-source-cavity-module-body",
+      "color": "#343c37",
+      "role": "component",
+      "sourceIds": [
+        "photo-de38f89ed013",
+        "source-39bea4b028d4"
+      ],
+      "basis": "Photo estimatedmodulebody48.55×25.4mm within actualnativeLCDcavity allocation50.32×26.25mm, not a fill ofthe wholeallocation. Frontphotoleft blue driverstrip beginsabout-35.8mm, preserving source-visible roundgold componentatX-36.8. Body.60mm estimate; hiddenFPC/BOM/backretention unknown. Old54×27box intersectednativeframe209.994mm3; fullcavity-fill draft rejected asobscuring observedIR-area component.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 5529744,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -35.79999923706055,
+          -12.699999809265137,
+          11.75
+        ],
+        [
+          12.75,
+          12.699999809265137,
+          12.350000381469727
+        ]
+      ]
+    },
+    {
+      "name": "lcd-actual-pixel-bearing",
+      "color": "#090e0b",
+      "role": "component",
+      "sourceIds": [
+        "photo-de38f89ed013"
+      ],
+      "basis": "Photo supported darkbacking belowactualAA; estimated.30mm bearing, no staticframebuffer image.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 5530608,
+      "vertexCount": 804,
+      "boundsMm": [
+        [
+          -32.625,
+          -12.300000190734863,
+          12.350000381469727
+        ],
+        [
+          12.475000381469727,
+          12.300000190734863,
+          12.649999618530273
+        ]
+      ]
+    },
+    {
+      "name": "lcd-actual-black-border",
+      "color": "#101712",
+      "role": "component",
+      "sourceIds": [
+        "photo-de38f89ed013",
+        "source-39bea4b028d4"
+      ],
+      "basis": "Physicalblackperimeter outside42.7×22.6844estimatedAA. Photo glassouter45.1×24.6 ±.8mm estimate, no lightgap through nativewindow.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 5549904,
+      "vertexCount": 864,
+      "boundsMm": [
+        [
+          -32.625,
+          -12.300000190734863,
+          12.649999618530273
+        ],
+        [
+          12.475000381469727,
+          12.300000190734863,
+          12.699999809265137
+        ]
+      ]
+    },
+    {
+      "name": "lcd-front-clear-cover",
+      "color": "#b8c5be",
+      "role": "glass",
+      "sourceIds": [
+        "photo-de38f89ed013",
+        "source-39bea4b028d4"
+      ],
+      "basis": "Frontsurface13.10 touchesactualnativeback-of-windowledge face94 (sourceZ−1.55), not oldunmeasured13.45 recess. Glass.4±.2mm/photoouter45.1×24.6estimate, optics/manufacturing unknown.",
+      "material": {
+        "opacity": 0.14,
+        "metalness": 0,
+        "roughness": 0.25
+      },
+      "byteOffset": 5570640,
+      "vertexCount": 804,
+      "boundsMm": [
+        [
+          -32.625,
+          -12.300000190734863,
+          12.699999809265137
+        ],
+        [
+          12.475000381469727,
+          12.300000190734863,
+          13.100000381469727
+        ]
+      ],
+      "opticalLayer": {
+        "kind": "transmissive-cover",
+        "sourceIds": [
+          "photo-de38f89ed013"
+        ],
+        "notes": "Source estimatedclearLCDcover, nativeframebearing position exact; transmissionnotcalibrated.",
+        "rendering": {
+          "opacity": 0.14,
+          "basis": "visual-estimate"
+        }
+      }
+    },
+    {
+      "name": "pcb-main",
+      "color": "#27322d",
+      "role": "pcb",
+      "sourceIds": [
+        "embedcc-stage29-extra-3d_files-t_embed-1_pcb_1_1_1-stp",
+        "source-39bea4b028d4"
+      ],
+      "basis": "Onlynative1.2mm PCBmidsection/21authoredloops, properRidentity+T[-91.2008,-75.2094,8.25] independentlyqualified fromencoder/actualendUSBaperture/.15clearance/captureplanes. FullfusedprototypecomponentBOM notadopted; covereddrills/8referencepadsmayvarybyproduction. No inventedhiddencomponents/traces/silk.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.65
+      },
+      "byteOffset": 5589936,
+      "vertexCount": 16260,
+      "boundsMm": [
+        [
+          -39.505855560302734,
+          -15.77450180053711,
+          8.25
+        ],
+        [
+          46.306949615478516,
+          15.725513458251953,
+          9.449999809265137
+        ]
+      ],
+      "texture": {
+        "file": "unknown-label.png",
+        "projection": "xy",
+        "side": "back",
+        "mode": "decal",
+        "boundsMm": [
+          -17.5,
+          -1,
+          -6.5,
+          1
+        ],
+        "zPlanesMm": [
+          8.25
+        ],
+        "zToleranceMm": 2e-05,
+        "minNormalZ": 0.99
+      },
+      "unknownLabelScope": "SyntheticUNKNOWN markeronactualunobservedback PCBface, notmanufacturerprinting. Onlymechanicaloutline/registration qualified, circuitry/die/currentBOM unknown."
+    },
+    {
+      "name": "usb-c-native-hollow-shell",
+      "color": "#b9c2bc",
+      "role": "connector",
+      "sourceIds": [
+        "embedcc-stage29-extra-3d_files-t_embed-1_pcb_1_1_1-stp",
+        "source-39bea4b028d4"
+      ],
+      "basis": "FullnativeactualhollowUSBregion belowauthoredPCBinterfaceZ0, sourcefrontface289/backstop296 andcompleteback solderfoot (minsourceX130.135401). No ROItruncation ofactualsolderfoot, originalBRep unchanged. Properframe makesoutward+X inactualroundendaperture. Not exactsupplier/contactordinal/plugmating/currentBOM certification.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.7,
+        "roughness": 0.35
+      },
+      "byteOffset": 5980176,
+      "vertexCount": 1752,
+      "boundsMm": [
+        [
+          38.93460464477539,
+          -4.495403289794922,
+          5.090000152587891
+        ],
+        [
+          47.5069465637207,
+          4.444599151611328,
+          8.25
+        ]
+      ]
+    },
+    {
+      "name": "usb-c-photo-reference-black-tongue",
+      "color": "#151c18",
+      "role": "connector",
+      "sourceIds": [
+        "embedcc-stage29-extra-3d_files-t_embed-1_pcb_1_1_1-stp",
+        "source-39bea4b028d4"
+      ],
+      "basis": "ActualUSB-C blacktongue reference6±.5wide/.45±.15thick, .85±.3 frontrecess; touchesactualnativeinteriorbackstop. SameSKUendphoto supportsblackinterior only, exactcontactcount/ordinal/geometry/pin1 unproved; no fabricatedgoldpin census. Allconnections remain disabled.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.65
+      },
+      "byteOffset": 6022224,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          40.45694351196289,
+          -3.025402069091797,
+          6.445000171661377
+        ],
+        [
+          46.65694808959961,
+          2.974597930908203,
+          6.894999980926514
+        ]
+      ]
+    },
+    {
+      "name": "uart-sh4-photo-housing",
+      "color": "#e0dcc0",
+      "role": "connector",
+      "sourceIds": [
+        "embedcc-stage29-extra-docs-readme_img-image-2-png",
+        "embedcc-stage29-shop-t-embed-cc1101_1f39feb5-78f3-422e-ada6-b07d16e12361-jpg",
+        "embedcc-stage29-jst-sh-family-reference",
+        "embedcc-stage29-extra-3d_files-t_embed-1_pcb_1_1_1-stp",
+        "source-39bea4b028d4"
+      ],
+      "basis": "SameSKU fixed image-2 sideview shows two independent four-contact white mouths, lowerX UART44/43, upperX I2C8/18 from front with encoder at +X. Housing6wide/2.9high/4.25deep from JST SH4 family reference only; visible mouth5×1.9 and vertical stacking/face recess are photo estimates ±.6mm. Native prototype envelope bounds position the pair, exact manufacturer/header mount/backroute/pin1/productionBOM unproved. GH1.25 marketing conflict retained; no mating certification.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 6023088,
+      "vertexCount": 84,
+      "boundsMm": [
+        [
+          6.837600231170654,
+          -15.748000144958496,
+          2.950000047683716
+        ],
+        [
+          12.837599754333496,
+          -11.498000144958496,
+          5.849999904632568
+        ]
+      ]
+    },
+    {
+      "name": "uart-sh4-photo-four-visible-contacts",
+      "color": "#b7a369",
+      "role": "connector",
+      "sourceIds": [
+        "embedcc-stage29-extra-docs-readme_img-image-2-png",
+        "embedcc-stage29-shop-t-embed-cc1101_1f39feb5-78f3-422e-ada6-b07d16e12361-jpg",
+        "embedcc-stage29-jst-sh-family-reference",
+        "embedcc-stage29-extra-3d_files-t_embed-1_pcb_1_1_1-stp",
+        "source-39bea4b028d4"
+      ],
+      "basis": "Four physical contact appearances and 1mm family pitch, same source photo; geometric order does not certify pin1 or electrical ordinal. Contacts terminate in housing rear; hidden solder/mount path unknown.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.35
+      },
+      "byteOffset": 6025104,
+      "vertexCount": 144,
+      "boundsMm": [
+        [
+          8.187600135803223,
+          -15.29800033569336,
+          3.8399999141693115
+        ],
+        [
+          11.487600326538086,
+          -12.347999572753906,
+          4.019999980926514
+        ]
+      ]
+    },
+    {
+      "name": "i2c-sh4-photo-housing",
+      "color": "#e0dcc0",
+      "role": "connector",
+      "sourceIds": [
+        "embedcc-stage29-extra-docs-readme_img-image-2-png",
+        "embedcc-stage29-shop-t-embed-cc1101_1f39feb5-78f3-422e-ada6-b07d16e12361-jpg",
+        "embedcc-stage29-jst-sh-family-reference",
+        "embedcc-stage29-extra-3d_files-t_embed-1_pcb_1_1_1-stp",
+        "source-39bea4b028d4"
+      ],
+      "basis": "SameSKU fixed image-2 sideview shows two independent four-contact white mouths, lowerX UART44/43, upperX I2C8/18 from front with encoder at +X. Housing6wide/2.9high/4.25deep from JST SH4 family reference only; visible mouth5×1.9 and vertical stacking/face recess are photo estimates ±.6mm. Native prototype envelope bounds position the pair, exact manufacturer/header mount/backroute/pin1/productionBOM unproved. GH1.25 marketing conflict retained; no mating certification.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 6028560,
+      "vertexCount": 84,
+      "boundsMm": [
+        [
+          12.837599754333496,
+          -15.748000144958496,
+          2.950000047683716
+        ],
+        [
+          18.837600708007812,
+          -11.498000144958496,
+          5.849999904632568
+        ]
+      ]
+    },
+    {
+      "name": "i2c-sh4-photo-four-visible-contacts",
+      "color": "#b7a369",
+      "role": "connector",
+      "sourceIds": [
+        "embedcc-stage29-extra-docs-readme_img-image-2-png",
+        "embedcc-stage29-shop-t-embed-cc1101_1f39feb5-78f3-422e-ada6-b07d16e12361-jpg",
+        "embedcc-stage29-jst-sh-family-reference",
+        "embedcc-stage29-extra-3d_files-t_embed-1_pcb_1_1_1-stp",
+        "source-39bea4b028d4"
+      ],
+      "basis": "Four physical contact appearances and 1mm family pitch, same source photo; geometric order does not certify pin1 or electrical ordinal. Contacts terminate in housing rear; hidden solder/mount path unknown.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.35
+      },
+      "byteOffset": 6030576,
+      "vertexCount": 144,
+      "boundsMm": [
+        [
+          14.187600135803223,
+          -15.29800033569336,
+          3.8399999141693115
+        ],
+        [
+          17.487600326538086,
+          -12.347999572753906,
+          4.019999980926514
+        ]
+      ]
+    },
+    {
+      "name": "tf-photo-hollow-shell",
+      "color": "#bdc4bc",
+      "role": "connector",
+      "sourceIds": [
+        "embedcc-stage29-extra-docs-readme_img-image-2-png",
+        "embedcc-stage29-shop-t-embed-cc1101_1f39feb5-78f3-422e-ada6-b07d16e12361-jpg",
+        "embedcc-stage29-jst-sh-family-reference",
+        "embedcc-stage29-extra-3d_files-t_embed-1_pcb_1_1_1-stp",
+        "source-39bea4b028d4"
+      ],
+      "basis": "SameSKU official pinmap explicitly labels upper thin TF slot above two four-pin mouths in the same -Y case window. Native fused source envelope X6.8376..18.8376/Y-15.748..-6.8326/Z2.95..8.25 supplies a reference envelope, not authored detailed TF CAD. Upper shell12×8.915×2.4, visible cavity11.4×1.2, exact holder/contacts/push mechanism/plug fit unknown; photo estimates ±.6mm, hidden depth may differ. No card or fabricated contact count.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0.65,
+        "roughness": 0.35
+      },
+      "byteOffset": 6034032,
+      "vertexCount": 84,
+      "boundsMm": [
+        [
+          6.837600231170654,
+          -15.748000144958496,
+          5.849999904632568
+        ],
+        [
+          18.837600708007812,
+          -6.832600116729736,
+          8.25
+        ]
+      ]
+    },
+    {
+      "name": "photo-unlabelled-gray-cell-envelope",
+      "color": "#747b75",
+      "role": "component",
+      "sourceIds": [
+        "embedcc-stage29-shop-t-embed-cc1101-lilygo_2-jpg",
+        "photo-de38f89ed013"
+      ],
+      "basis": "SameSKU rear/side gallery shows gray cell envelope beneath display part of mainPCB. 40×24×7mm, XYcentre[-15,0], top7.75mm/backclearance.5mm are photo estimates ±2mm. Unlabelled envelope only, not chemistry/capacity/actualsupplier/wiring/mounting/currentproduction certification; hidden BOM remains unknown.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 6036048,
+      "vertexCount": 804,
+      "boundsMm": [
+        [
+          -35.0,
+          -12.0,
+          0.75
+        ],
+        [
+          5.0,
+          12.0,
+          7.75
+        ]
+      ]
+    },
+    {
+      "name": "photo-orange-end-foil-envelope",
+      "color": "#b96930",
+      "role": "component",
+      "sourceIds": [
+        "embedcc-stage29-shop-t-embed-cc1101-lilygo_2-jpg",
+        "photo-de38f89ed013"
+      ],
+      "basis": "SameSKU clearcase gallery shows orange polyimide/foil at -X rounded end. Unpatterned .12mm shell, radius16.5/16.62mm, Z[-3,7.5] photo estimate ±1.5mm within actual case. No invented trace/antenna electrical identity/route/hidden mount; optional NRF24 PA addon T-Embed-FPC.jpg explicitly excluded.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 6055344,
+      "vertexCount": 4332,
+      "boundsMm": [
+        [
+          -46.119998931884766,
+          -16.6200008392334,
+          -3.0
+        ],
+        [
+          -29.5,
+          16.6200008392334,
+          7.5
+        ]
+      ]
+    },
+    {
+      "name": "photo-ir-end-small-carrier",
+      "color": "#29322d",
+      "role": "component",
+      "sourceIds": [
+        "embedcc-stage29-shop-t-embed-cc1101-lilygo_2-jpg",
+        "photo-de38f89ed013"
+      ],
+      "basis": "SameSKU frontal image shows a small end carrier/white device before LCD driver. Native case capture faces296/307 near X-41.2/Y±5.2/Z8.25 independently constrain its UPPERside: native faces296/307 have canonical normal -Z, so the board belongs below8.25 rather than above. Initial above-plane draft intersected11.6697mm3 and is retained negative. Curved envelope X[-46,-40]/Y±8.2, .8mm thickness photoestimate ±.8mm; separate from source-mainPCB minX-39.506, no invented shared board or full circuitry. Actual attachment/boardedge/traces/revision unknown.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 6159312,
+      "vertexCount": 744,
+      "boundsMm": [
+        [
+          -46.0,
+          -8.199999809265137,
+          7.449999809265137
+        ],
+        [
+          -40.0,
+          8.199999809265137,
+          8.25
+        ]
+      ]
+    },
+    {
+      "name": "photo-ir-area-white-device",
+      "color": "#e1e0d3",
+      "role": "component",
+      "sourceIds": [
+        "embedcc-stage29-shop-t-embed-cc1101-lilygo_2-jpg",
+        "photo-de38f89ed013"
+      ],
+      "basis": "Actual source front shows a white rectangular IR-area device on the small end carrier. Visible2.5×2×1.6mm envelope estimate ±.6mm only; emitter/receiver package and internal optics/mating/electrical pin mapping not certified.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 6177168,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          -44.5,
+          -1.0,
+          8.25
+        ],
+        [
+          -42.0,
+          1.0,
+          9.850000381469727
+        ]
+      ]
+    },
+    {
+      "name": "photo-round-gold-front-device",
+      "color": "#c5b077",
+      "role": "component",
+      "sourceIds": [
+        "embedcc-stage29-shop-t-embed-cc1101-lilygo_2-jpg",
+        "photo-de38f89ed013"
+      ],
+      "basis": "Actual source front gold round component at canonical approximately[-36.8,+8], held outside photo module-driver extent -35.8mm. Reference1.8mm diameter/1mm height ±.6mm, on native main PCB top9.45; physical identity/optics/die/pin mapping unknown. Not an invented external connector.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 6178032,
+      "vertexCount": 1524,
+      "boundsMm": [
+        [
+          -37.70000076293945,
+          7.099999904632568,
+          9.449999809265137
+        ],
+        [
+          -35.900001525878906,
+          8.899999618530273,
+          10.449999809265137
+        ]
+      ]
+    },
+    {
+      "name": "photo-led-package-0",
+      "color": "#deddd1",
+      "role": "component",
+      "sourceIds": [
+        "embedcc-stage29-shop-t-embed-cc1101-lilygo_2-jpg",
+        "photo-de38f89ed013"
+      ],
+      "basis": "SameSKU front photo independently shows eight perimeter light positions around original encoder. Physical package1.6×1.6×.6mm at radius13.5mm estimate ±.7mm, rests on native PCB top9.45mm and stays below annular source support10.35mm. Unlit appearance only, no artificial always-on glow, package/die/vendor/electrical ordinal/WS2812 versus marketingAPA102 conflict unconfirmed. Index is geometric observation order only, not firmware chain mapping.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 6214608,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          42.20000076293945,
+          -0.800000011920929,
+          9.449999809265137
+        ],
+        [
+          43.79999923706055,
+          0.800000011920929,
+          10.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "photo-led-package-1",
+      "color": "#deddd1",
+      "role": "component",
+      "sourceIds": [
+        "embedcc-stage29-shop-t-embed-cc1101-lilygo_2-jpg",
+        "photo-de38f89ed013"
+      ],
+      "basis": "SameSKU front photo independently shows eight perimeter light positions around original encoder. Physical package1.6×1.6×.6mm at radius13.5mm estimate ±.7mm, rests on native PCB top9.45mm and stays below annular source support10.35mm. Unlit appearance only, no artificial always-on glow, package/die/vendor/electrical ordinal/WS2812 versus marketingAPA102 conflict unconfirmed. Index is geometric observation order only, not firmware chain mapping.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 6215472,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          38.245941162109375,
+          8.745941162109375,
+          9.449999809265137
+        ],
+        [
+          39.84593963623047,
+          10.345941543579102,
+          10.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "photo-led-package-2",
+      "color": "#deddd1",
+      "role": "component",
+      "sourceIds": [
+        "embedcc-stage29-shop-t-embed-cc1101-lilygo_2-jpg",
+        "photo-de38f89ed013"
+      ],
+      "basis": "SameSKU front photo independently shows eight perimeter light positions around original encoder. Physical package1.6×1.6×.6mm at radius13.5mm estimate ±.7mm, rests on native PCB top9.45mm and stays below annular source support10.35mm. Unlit appearance only, no artificial always-on glow, package/die/vendor/electrical ordinal/WS2812 versus marketingAPA102 conflict unconfirmed. Index is geometric observation order only, not firmware chain mapping.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 6216336,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          28.700000762939453,
+          12.699999809265137,
+          9.449999809265137
+        ],
+        [
+          30.299999237060547,
+          14.300000190734863,
+          10.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "photo-led-package-3",
+      "color": "#deddd1",
+      "role": "component",
+      "sourceIds": [
+        "embedcc-stage29-shop-t-embed-cc1101-lilygo_2-jpg",
+        "photo-de38f89ed013"
+      ],
+      "basis": "SameSKU front photo independently shows eight perimeter light positions around original encoder. Physical package1.6×1.6×.6mm at radius13.5mm estimate ±.7mm, rests on native PCB top9.45mm and stays below annular source support10.35mm. Unlit appearance only, no artificial always-on glow, package/die/vendor/electrical ordinal/WS2812 versus marketingAPA102 conflict unconfirmed. Index is geometric observation order only, not firmware chain mapping.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 6217200,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          19.1540584564209,
+          8.745941162109375,
+          9.449999809265137
+        ],
+        [
+          20.754058837890625,
+          10.345941543579102,
+          10.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "photo-led-package-4",
+      "color": "#deddd1",
+      "role": "component",
+      "sourceIds": [
+        "embedcc-stage29-shop-t-embed-cc1101-lilygo_2-jpg",
+        "photo-de38f89ed013"
+      ],
+      "basis": "SameSKU front photo independently shows eight perimeter light positions around original encoder. Physical package1.6×1.6×.6mm at radius13.5mm estimate ±.7mm, rests on native PCB top9.45mm and stays below annular source support10.35mm. Unlit appearance only, no artificial always-on glow, package/die/vendor/electrical ordinal/WS2812 versus marketingAPA102 conflict unconfirmed. Index is geometric observation order only, not firmware chain mapping.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 6218064,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          15.199999809265137,
+          -0.800000011920929,
+          9.449999809265137
+        ],
+        [
+          16.799999237060547,
+          0.800000011920929,
+          10.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "photo-led-package-5",
+      "color": "#deddd1",
+      "role": "component",
+      "sourceIds": [
+        "embedcc-stage29-shop-t-embed-cc1101-lilygo_2-jpg",
+        "photo-de38f89ed013"
+      ],
+      "basis": "SameSKU front photo independently shows eight perimeter light positions around original encoder. Physical package1.6×1.6×.6mm at radius13.5mm estimate ±.7mm, rests on native PCB top9.45mm and stays below annular source support10.35mm. Unlit appearance only, no artificial always-on glow, package/die/vendor/electrical ordinal/WS2812 versus marketingAPA102 conflict unconfirmed. Index is geometric observation order only, not firmware chain mapping.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 6218928,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          19.1540584564209,
+          -10.345941543579102,
+          9.449999809265137
+        ],
+        [
+          20.754058837890625,
+          -8.745941162109375,
+          10.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "photo-led-package-6",
+      "color": "#deddd1",
+      "role": "component",
+      "sourceIds": [
+        "embedcc-stage29-shop-t-embed-cc1101-lilygo_2-jpg",
+        "photo-de38f89ed013"
+      ],
+      "basis": "SameSKU front photo independently shows eight perimeter light positions around original encoder. Physical package1.6×1.6×.6mm at radius13.5mm estimate ±.7mm, rests on native PCB top9.45mm and stays below annular source support10.35mm. Unlit appearance only, no artificial always-on glow, package/die/vendor/electrical ordinal/WS2812 versus marketingAPA102 conflict unconfirmed. Index is geometric observation order only, not firmware chain mapping.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 6219792,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          28.700000762939453,
+          -14.300000190734863,
+          9.449999809265137
+        ],
+        [
+          30.299999237060547,
+          -12.699999809265137,
+          10.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "photo-led-package-7",
+      "color": "#deddd1",
+      "role": "component",
+      "sourceIds": [
+        "embedcc-stage29-shop-t-embed-cc1101-lilygo_2-jpg",
+        "photo-de38f89ed013"
+      ],
+      "basis": "SameSKU front photo independently shows eight perimeter light positions around original encoder. Physical package1.6×1.6×.6mm at radius13.5mm estimate ±.7mm, rests on native PCB top9.45mm and stays below annular source support10.35mm. Unlit appearance only, no artificial always-on glow, package/die/vendor/electrical ordinal/WS2812 versus marketingAPA102 conflict unconfirmed. Index is geometric observation order only, not firmware chain mapping.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 6220656,
+      "vertexCount": 36,
+      "boundsMm": [
+        [
+          38.245941162109375,
+          -10.345941543579102,
+          9.449999809265137
+        ],
+        [
+          39.84593963623047,
+          -8.745941162109375,
+          10.050000190734863
+        ]
+      ]
+    },
+    {
+      "name": "photo-rear-silver-round-face-0",
+      "color": "#b9c2bb",
+      "role": "component",
+      "sourceIds": [
+        "embedcc-stage29-shop-t-embed-cc1101-lilygo_2-jpg",
+        "photo-de38f89ed013"
+      ],
+      "basis": "SameSKU stock back photo shows two silver round slotted faces. Proper back-view affine from caseextrema, independently observed centresPx [703.5, 397.5], diameter6.8mm ±.7mm, .25mm visible relief estimate; rests against native backpad outer -13.75mm. Slotappearance reference only; exact fastener/magnet function, hidden bore/shank/engagement/BOM unknown. No native backpad/case hole fabricated or native triangle removed.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 6221520,
+      "vertexCount": 3120,
+      "boundsMm": [
+        [
+          -27.057592391967773,
+          -3.4000000953674316,
+          -14.0
+        ],
+        [
+          -20.257593154907227,
+          3.4000000953674316,
+          -13.75
+        ]
+      ]
+    },
+    {
+      "name": "photo-rear-silver-round-face-1",
+      "color": "#b9c2bb",
+      "role": "component",
+      "sourceIds": [
+        "embedcc-stage29-shop-t-embed-cc1101-lilygo_2-jpg",
+        "photo-de38f89ed013"
+      ],
+      "basis": "SameSKU stock back photo shows two silver round slotted faces. Proper back-view affine from caseextrema, independently observed centresPx [703.5, 720], diameter6.8mm ±.7mm, .25mm visible relief estimate; rests against native backpad outer -13.75mm. Slotappearance reference only; exact fastener/magnet function, hidden bore/shank/engagement/BOM unknown. No native backpad/case hole fabricated or native triangle removed.",
+      "material": {
+        "opacity": 1,
+        "metalness": 0,
+        "roughness": 0.6
+      },
+      "byteOffset": 6296400,
+      "vertexCount": 3120,
+      "boundsMm": [
+        [
+          18.221776962280273,
+          -3.4000000953674316,
+          -14.0
+        ],
+        [
+          25.02177619934082,
+          3.4000000953674316,
+          -13.75
+        ]
+      ]
+    }
+  ],
+  "sourceTransform": {
+    "matrixRows": [
+      [
+        1,
+        0,
+        0,
+        1.5
+      ],
+      [
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        11.55
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "scale": 1,
+    "note": "Only native case/encoder source proper rigid frame; K268 keys unplaced and not assigned this pose. Standalone PCB/USB independently R=identity,T[-91.2008,-75.2094,8.25]. All final vertices baked canonical mm, no global scale/renderer transform."
+  },
+  "dimensions": {
+    "width": 98.0,
+    "height": 39.0,
+    "depth": 31.100000381469727,
+    "basis": "Nativepropercaseframe/currentfinitevisiblebounds. Sourcecase98×39 versusofficial97.5×39 retained, no scalefit; unqualified2.8mm outerkeyposes excluded, not manufacturingcertificate."
+  },
+  "presentation": {
+    "bodySizeMm": [
+      98.0,
+      39.0,
+      31.100000381469727
+    ],
+    "screen": {
+      "sizeMm": [
+        42.7,
+        22.6844
+      ],
+      "positionMm": [
+        -10.075,
+        0,
+        12.652
+      ],
+      "basis": "PhotoestimatedAA/nativewindowandactualbearingfit",
+      "notes": "Real320×170pixels12.652 underglass12.70..13.10, nativefrontrim13.75. Old13.45plane/54×27box rejectedactual209.994mm3 sourceintersection. Nativeglassbearing exactplane, AA/glassheight/hiddenBOM estimated.",
+      "sourceIds": [
+        "photo-de38f89ed013",
+        "source-39bea4b028d4"
+      ]
+    },
+    "inspectionGroups": [
+      {
+        "id": "front-display-frame",
+        "parts": [
+          "shell-middle",
+          "lcd-source-cavity-module-body",
+          "lcd-actual-pixel-bearing",
+          "lcd-actual-black-border",
+          "lcd-front-clear-cover",
+          "live-display"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          40
+        ],
+        "sourceIds": [
+          "source-39bea4b028d4"
+        ],
+        "notes": "Rigidobservation ofsourcefrontframe/panel. Backadhesive/flexstrain/disassembly notcertified."
+      },
+      {
+        "id": "encoder",
+        "parts": [
+          "encoder-ring",
+          "encoder-center",
+          "encoder-support"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          30
+        ],
+        "sourceIds": [
+          "source-1a9fe9c14c0d"
+        ],
+        "notes": "Whole sourceencoderframe; existingcontrols unchanged."
+      },
+      {
+        "id": "rear-cover",
+        "parts": [
+          "shell-back",
+          "back-pad",
+          "photo-rear-silver-round-face-0",
+          "photo-rear-silver-round-face-1"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -25
+        ],
+        "sourceIds": [
+          "source-39bea4b028d4"
+        ],
+        "notes": "Originalsharedsourcecoordinates maintained, no antenna-casevariant substitution."
+      },
+      {
+        "id": "main-case",
+        "parts": [
+          "shell-front",
+          "fasteners"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          18
+        ],
+        "sourceIds": [
+          "source-39bea4b028d4",
+          "source-42d03853c452",
+          "source-5cfff00ccda0"
+        ],
+        "notes": "Rigidvisualseparation, sourcecases/sharedkeys kept; actualdisassemblysequence/flexstrain notcertified."
+      },
+      {
+        "id": "main-pcb",
+        "parts": [
+          "pcb-main",
+          "usb-c-native-hollow-shell",
+          "usb-c-photo-reference-black-tongue",
+          "uart-sh4-photo-housing",
+          "uart-sh4-photo-four-visible-contacts",
+          "i2c-sh4-photo-housing",
+          "i2c-sh4-photo-four-visible-contacts",
+          "tf-photo-hollow-shell",
+          "photo-unlabelled-gray-cell-envelope",
+          "photo-orange-end-foil-envelope",
+          "photo-ir-end-small-carrier",
+          "photo-ir-area-white-device",
+          "photo-round-gold-front-device",
+          "photo-led-package-0",
+          "photo-led-package-1",
+          "photo-led-package-2",
+          "photo-led-package-3",
+          "photo-led-package-4",
+          "photo-led-package-5",
+          "photo-led-package-6",
+          "photo-led-package-7"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -8
+        ],
+        "sourceIds": [
+          "embedcc-stage29-extra-3d_files-t_embed-1_pcb_1_1_1-stp"
+        ],
+        "notes": "PCB+actualnativeUSB+tongue stayonecarrier. Othercurrentcomponents/internalroutes notknown; syntheticUNKNOWNface followsactualboard."
+      }
+    ]
+  },
+  "derivedParts": [],
+  "referencePhotos": [
+    {
+      "sourceId": "photo-de38f89ed013",
+      "sourceSha256": "d1f36de04671bbbdc49c387f302238824a6e6ace050834a802046cd4570327a7",
+      "file": "reference-t-embed-cc1101-1.jpg",
+      "view": "front",
+      "notes": "Independent official reference; original full image retained. Some images contain multiple views; no false pixel-IoU claim."
+    },
+    {
+      "sourceId": "photo-a5bf28034bcb",
+      "sourceSha256": "e3b3b9c4f3484edf5157f3ba2fa1cc8ab640d249f02dce29d43042345d670125",
+      "file": "reference-t-embed-cc1101-2.jpg",
+      "view": "back",
+      "notes": "Independent official reference; original full image retained. Some images contain multiple views; no false pixel-IoU claim."
+    }
+  ],
+  "textures": [],
+  "reviewViews": {
+    "front": {
+      "position": [
+        0,
+        0,
+        250
+      ],
+      "span": 137.2
+    },
+    "back": {
+      "position": [
+        0,
+        0,
+        -250
+      ],
+      "span": 137.2
+    },
+    "side": {
+      "position": [
+        250,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        0,
+        1
+      ],
+      "span": 137.2
+    }
+  },
+  "provenance": {
+    "kind": "original-cc1101-native-case-qualified-pcb-source-registered-visible-reconstruction",
+    "sources": [
+      {
+        "url": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/",
+        "sha256": "c8bd1c20531e375800734e397a6a0d476b68b86e08412dc71ab47894c5a8bf12",
+        "bytes": 239137,
+        "mediaType": "text/html; charset=utf-8",
+        "fetchedAt": "2026-12-02T05:04:20.721260Z",
+        "id": "embedcc-stage29-official-wiki",
+        "title": "official-wiki",
+        "kind": "manufacturer-document",
+        "status": "fetched",
+        "archiveName": "official-wiki--index.html",
+        "file": "official-wiki--index.html",
+        "preflightSourceAlias": "official-wiki"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/README.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/README.md",
+        "sha256": "7bdf84f99611a380d9f3c014237694aeed949c87a52e26d4cd278bdeb807f2fe",
+        "bytes": 16222,
+        "mediaType": "text/plain; charset=utf-8",
+        "fetchedAt": "2026-10-28T04:24:25Z",
+        "id": "official-repo",
+        "title": "LILYGO 官方仓库说明",
+        "kind": "manufacturer-source",
+        "status": "fetched",
+        "archiveName": "T-Embed-CC1101-readme.md",
+        "file": "T-Embed-CC1101-readme.md",
+        "preflightSourceAlias": "official-repo",
+        "identityScope": "Historical archive identity preserved; fixedpreflight recovery is not a new originalacquisition."
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/hardware/T-Embed-CC1101%20V1.0%2024-07-29.pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/hardware/T-Embed-CC1101%20V1.0%2024-07-29.pdf",
+        "sha256": "a37e9dc7d9af8cb727059850263cef1d57d7ad29808d590ffc21a209094a5a4e",
+        "bytes": 418802,
+        "mediaType": "application/octet-stream",
+        "fetchedAt": "2026-10-28T04:28:45Z",
+        "id": "schematic",
+        "title": "官方原理图",
+        "kind": "manufacturer-schematic",
+        "status": "fetched",
+        "archiveName": "embed-schematic.pdf",
+        "file": "embed-schematic.pdf",
+        "preflightSourceAlias": "schematic",
+        "identityScope": "Historical archive identity preserved; fixedpreflight recovery is not a new originalacquisition."
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/T-Embed%20CC1101.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/T-Embed%20CC1101.stp",
+        "sha256": "37b9297c617ab621dadcf69be8875f606dde0858d4dbecdc416d871cd9878c27",
+        "bytes": 2129391,
+        "mediaType": "text/plain; charset=utf-8",
+        "fetchedAt": "2026-12-02T05:04:22.072017Z",
+        "id": "embedcc-stage29-source-39bea4b028d4",
+        "title": "source-39bea4b028d4",
+        "kind": "manufacturer-document",
+        "status": "fetched",
+        "archiveName": "source-39bea4b028d4--T-Embed_CC1101.stp",
+        "file": "source-39bea4b028d4--T-Embed_CC1101.stp",
+        "preflightSourceAlias": "source-39bea4b028d4"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/0-bmq_asm.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/0-bmq_asm.stp",
+        "sha256": "efb04256c2c3b12f33c0035f654b94336bc09c2018e37e602af24445afae420c",
+        "bytes": 520747,
+        "mediaType": "text/plain; charset=utf-8",
+        "fetchedAt": "2026-12-02T05:04:21.699393Z",
+        "id": "embedcc-stage29-source-1a9fe9c14c0d",
+        "title": "source-1a9fe9c14c0d",
+        "kind": "manufacturer-document",
+        "status": "fetched",
+        "archiveName": "source-1a9fe9c14c0d--0-bmq_asm.stp",
+        "file": "source-1a9fe9c14c0d--0-bmq_asm.stp",
+        "preflightSourceAlias": "source-1a9fe9c14c0d"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/K268-01-key01.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/K268-01-key01.stp",
+        "sha256": "9dc96eed3795635c9c0a23f33aa3063c9d280cc7e0cdca0e0af0ceb2628be026",
+        "bytes": 190977,
+        "mediaType": "text/plain; charset=utf-8",
+        "fetchedAt": "2026-12-02T05:04:21.749180Z",
+        "id": "embedcc-stage29-source-42d03853c452",
+        "title": "source-42d03853c452",
+        "kind": "manufacturer-document",
+        "status": "fetched",
+        "archiveName": "source-42d03853c452--K268-01-key01.stp",
+        "file": "source-42d03853c452--K268-01-key01.stp",
+        "preflightSourceAlias": "source-42d03853c452"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/K268-01-key02.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/K268-01-key02.stp",
+        "sha256": "7cc5d3ee5c31584ae7427806ae5e20cd0e4b66a4bdcff3dee09c0c17e6aa52f7",
+        "bytes": 210530,
+        "mediaType": "text/plain; charset=utf-8",
+        "fetchedAt": "2026-12-02T05:04:21.900751Z",
+        "id": "embedcc-stage29-source-5cfff00ccda0",
+        "title": "source-5cfff00ccda0",
+        "kind": "manufacturer-document",
+        "status": "fetched",
+        "archiveName": "source-5cfff00ccda0--K268-01-key02.stp",
+        "file": "source-5cfff00ccda0--K268-01-key02.stp",
+        "preflightSourceAlias": "source-5cfff00ccda0"
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/index/image/t-embed-cc1101-1.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/index/image/t-embed-cc1101-1.jpg",
+        "sha256": "d1f36de04671bbbdc49c387f302238824a6e6ace050834a802046cd4570327a7",
+        "bytes": 280479,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-02T05:05:52.203972Z",
+        "id": "embedcc-stage29-wiki-image-0",
+        "title": "wiki-image-0",
+        "kind": "manufacturer-document",
+        "status": "fetched",
+        "archiveName": "t-embed-cc1101-1.jpg",
+        "file": "t-embed-cc1101-1.jpg",
+        "preflightSourceAlias": "wiki-image-0"
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/index/image/t-embed-cc1101-2.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/index/image/t-embed-cc1101-2.jpg",
+        "sha256": "e3b3b9c4f3484edf5157f3ba2fa1cc8ab640d249f02dce29d43042345d670125",
+        "bytes": 278933,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-02T05:05:52.227395Z",
+        "id": "embedcc-stage29-wiki-image-1",
+        "title": "wiki-image-1",
+        "kind": "manufacturer-document",
+        "status": "fetched",
+        "archiveName": "t-embed-cc1101-2.jpg",
+        "file": "t-embed-cc1101-2.jpg",
+        "preflightSourceAlias": "wiki-image-1"
+      },
+      {
+        "url": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/index/image/t-embed-cc1101-en.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/index/image/t-embed-cc1101-en.jpg",
+        "sha256": "da139f15d1089ed3b1a675fbf5f4841e7b8b9a1931bc75cf6be39459e7c62923",
+        "bytes": 895068,
+        "mediaType": "image/jpeg",
+        "fetchedAt": "2026-12-02T05:05:52.592383Z",
+        "id": "embedcc-stage29-wiki-image-2",
+        "title": "wiki-image-2",
+        "kind": "manufacturer-document",
+        "status": "fetched",
+        "archiveName": "t-embed-cc1101-en.jpg",
+        "file": "t-embed-cc1101-en.jpg",
+        "preflightSourceAlias": "wiki-image-2"
+      },
+      {
+        "id": "source-39bea4b028d4",
+        "path": "3D_files/T-Embed CC1101.stp",
+        "file": "T-Embed-CC1101.stp",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/T-Embed%20CC1101.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/T-Embed%20CC1101.stp",
+        "status": "fetched",
+        "fetchedAt": "2026-10-28T04:23:23.099686Z",
+        "mediaType": "text/plain",
+        "bytes": 2129391,
+        "sha256": "37b9297c617ab621dadcf69be8875f606dde0858d4dbecdc416d871cd9878c27",
+        "repository": "https://github.com/Xinyuan-LilyGO/T-Embed-CC1101",
+        "commit": "c36826e0f91311cb591c4545fccf91e254fc55dc",
+        "kind": "manufacturer-cad",
+        "archiveName": "T-Embed-CC1101.stp"
+      },
+      {
+        "id": "source-1a9fe9c14c0d",
+        "path": "3D_files/0-bmq_asm.stp",
+        "file": "0-bmq_asm.stp",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/0-bmq_asm.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/0-bmq_asm.stp",
+        "status": "fetched",
+        "fetchedAt": "2026-10-28T04:23:23.014157Z",
+        "mediaType": "text/plain",
+        "bytes": 520747,
+        "sha256": "efb04256c2c3b12f33c0035f654b94336bc09c2018e37e602af24445afae420c",
+        "repository": "https://github.com/Xinyuan-LilyGO/T-Embed-CC1101",
+        "commit": "c36826e0f91311cb591c4545fccf91e254fc55dc",
+        "kind": "manufacturer-cad",
+        "archiveName": "0-bmq_asm.stp"
+      },
+      {
+        "id": "source-42d03853c452",
+        "path": "3D_files/K268-01-key01.stp",
+        "file": "K268-01-key01.stp",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/K268-01-key01.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/K268-01-key01.stp",
+        "status": "fetched",
+        "fetchedAt": "2026-10-28T04:23:22.994217Z",
+        "mediaType": "text/plain",
+        "bytes": 190977,
+        "sha256": "9dc96eed3795635c9c0a23f33aa3063c9d280cc7e0cdca0e0af0ceb2628be026",
+        "repository": "https://github.com/Xinyuan-LilyGO/T-Embed-CC1101",
+        "commit": "c36826e0f91311cb591c4545fccf91e254fc55dc",
+        "kind": "manufacturer-cad",
+        "archiveName": "K268-01-key01.stp"
+      },
+      {
+        "id": "source-5cfff00ccda0",
+        "path": "3D_files/K268-01-key02.stp",
+        "file": "K268-01-key02.stp",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/K268-01-key02.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/K268-01-key02.stp",
+        "status": "fetched",
+        "fetchedAt": "2026-10-28T04:23:23.080576Z",
+        "mediaType": "text/plain",
+        "bytes": 210530,
+        "sha256": "7cc5d3ee5c31584ae7427806ae5e20cd0e4b66a4bdcff3dee09c0c17e6aa52f7",
+        "repository": "https://github.com/Xinyuan-LilyGO/T-Embed-CC1101",
+        "commit": "c36826e0f91311cb591c4545fccf91e254fc55dc",
+        "kind": "manufacturer-cad",
+        "archiveName": "K268-01-key02.stp"
+      },
+      {
+        "id": "photo-de38f89ed013",
+        "file": "reference-t-embed-cc1101-1.jpg",
+        "url": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/index/image/t-embed-cc1101-1.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/index/image/t-embed-cc1101-1.jpg",
+        "status": "fetched",
+        "fetchedAt": "2026-10-28T04:24:22.986496Z",
+        "mediaType": "image/jpeg",
+        "bytes": 280479,
+        "sha256": "d1f36de04671bbbdc49c387f302238824a6e6ace050834a802046cd4570327a7",
+        "kind": "product-photo",
+        "archiveName": "reference-t-embed-cc1101-1.jpg"
+      },
+      {
+        "id": "photo-a5bf28034bcb",
+        "file": "reference-t-embed-cc1101-2.jpg",
+        "url": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/index/image/t-embed-cc1101-2.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/index/image/t-embed-cc1101-2.jpg",
+        "status": "fetched",
+        "fetchedAt": "2026-10-28T04:24:22.871779Z",
+        "mediaType": "image/jpeg",
+        "bytes": 278933,
+        "sha256": "e3b3b9c4f3484edf5157f3ba2fa1cc8ab640d249f02dce29d43042345d670125",
+        "kind": "product-photo",
+        "archiveName": "reference-t-embed-cc1101-2.jpg"
+      },
+      {
+        "id": "embedcc-stage29-extra-3d_files-t_embed-1_pcb_1_1_1-stp",
+        "title": "LILYGO fixed original T-Embed CC1101 3D_files/t_embed-1_pcb_1_1_1.stp",
+        "kind": "manufacturer-cad",
+        "status": "fetched",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/t_embed-1_pcb_1_1_1.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/t_embed-1_pcb_1_1_1.stp",
+        "archiveName": "original-embedcc-3D_files--t_embed-1_pcb_1_1_1.stp",
+        "file": "original-embedcc-3D_files--t_embed-1_pcb_1_1_1.stp",
+        "mediaType": "text/plain",
+        "bytes": 1466898,
+        "sha256": "9c9171a2281eed7b1f3c5687071768a561ac2180b17c67b580e8174006a12865",
+        "fetchedAt": "2026-12-02T16:32:51.512914Z",
+        "fixedRepositoryCommit": "c36826e0f91311cb591c4545fccf91e254fc55dc",
+        "repositoryPath": "3D_files/t_embed-1_pcb_1_1_1.stp",
+        "verifiedGitBlobSha1": "026d5213f4c56885cf6e313305142d2ceafc02f3",
+        "scope": "Fixedrepository may containPlus orlaterrevision text; exact originalV1.0 photo/part qualification required. Externalantenna sourcefile isnot proofinstalledinclosedSKU; no automaticBOM or electricalmating certification."
+      },
+      {
+        "id": "embedcc-stage29-extra-3d_files-external-antenna-stp",
+        "title": "LILYGO fixed original T-Embed CC1101 3D_files/external antenna.stp",
+        "kind": "manufacturer-cad",
+        "status": "fetched",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/external%20antenna.stp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/external%20antenna.stp",
+        "archiveName": "original-embedcc-3D_files--external-antenna.stp",
+        "file": "original-embedcc-3D_files--external-antenna.stp",
+        "mediaType": "text/plain",
+        "bytes": 1546362,
+        "sha256": "61fa2d6a4f9c7162a488268e3602bf4f0d9d63add524f97dbda21513e8fe9056",
+        "fetchedAt": "2026-12-02T16:32:51.527500Z",
+        "fixedRepositoryCommit": "c36826e0f91311cb591c4545fccf91e254fc55dc",
+        "repositoryPath": "3D_files/external antenna.stp",
+        "verifiedGitBlobSha1": "241b2662c9b9a32a9e89a791d26156277793f30d",
+        "scope": "Fixedrepository may containPlus orlaterrevision text; exact originalV1.0 photo/part qualification required. Externalantenna sourcefile isnot proofinstalledinclosedSKU; no automaticBOM or electricalmating certification."
+      },
+      {
+        "id": "embedcc-stage29-extra-readme_cn-md",
+        "title": "LILYGO fixed original T-Embed CC1101 README_CN.md",
+        "kind": "manufacturer-document",
+        "status": "fetched",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/README_CN.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/README_CN.md",
+        "archiveName": "original-embedcc-README_CN.md",
+        "file": "original-embedcc-README_CN.md",
+        "mediaType": "text/plain",
+        "bytes": 14108,
+        "sha256": "f24a1867793c3bf03e37dd0efc9cfc7a8dcbe6ec67f9c51edb583784ed0727ff",
+        "fetchedAt": "2026-12-02T16:32:51.269321Z",
+        "fixedRepositoryCommit": "c36826e0f91311cb591c4545fccf91e254fc55dc",
+        "repositoryPath": "README_CN.md",
+        "verifiedGitBlobSha1": "9da9c6f6c98566e306921702202af1b9d41e860b",
+        "scope": "Fixedrepository may containPlus orlaterrevision text; exact originalV1.0 photo/part qualification required. Externalantenna sourcefile isnot proofinstalledinclosedSKU; no automaticBOM or electricalmating certification."
+      },
+      {
+        "id": "embedcc-stage29-extra-docs-pinmap_cn-md",
+        "title": "LILYGO fixed original T-Embed CC1101 docs/pinmap_cn.md",
+        "kind": "manufacturer-document",
+        "status": "fetched",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/docs/pinmap_cn.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/docs/pinmap_cn.md",
+        "archiveName": "original-embedcc-docs--pinmap_cn.md",
+        "file": "original-embedcc-docs--pinmap_cn.md",
+        "mediaType": "text/plain",
+        "bytes": 11449,
+        "sha256": "4681bbc1918eae104c7fe73aa4b3bcb63c0bd16630af0f78c987cbef55ec3d05",
+        "fetchedAt": "2026-12-02T16:32:51.267436Z",
+        "fixedRepositoryCommit": "c36826e0f91311cb591c4545fccf91e254fc55dc",
+        "repositoryPath": "docs/pinmap_cn.md",
+        "verifiedGitBlobSha1": "32c6d6086891e39d23c40022c945b48dc73052e8",
+        "scope": "Fixedrepository may containPlus orlaterrevision text; exact originalV1.0 photo/part qualification required. Externalantenna sourcefile isnot proofinstalledinclosedSKU; no automaticBOM or electricalmating certification."
+      },
+      {
+        "id": "embedcc-stage29-extra-docs-readme_img-image-png",
+        "title": "LILYGO fixed original T-Embed CC1101 docs/README_img/image.png",
+        "kind": "manufacturer-photo",
+        "status": "fetched",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/docs/README_img/image.png",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/docs/README_img/image.png",
+        "archiveName": "original-embedcc-docs--README_img--image.png",
+        "file": "original-embedcc-docs--README_img--image.png",
+        "mediaType": "image/png",
+        "bytes": 217401,
+        "sha256": "b9ea19321e8c622d7572443850b8d8ecc01e2ebebb912fe91ac9c1da28059d68",
+        "fetchedAt": "2026-12-02T16:32:51.795646Z",
+        "fixedRepositoryCommit": "c36826e0f91311cb591c4545fccf91e254fc55dc",
+        "repositoryPath": "docs/README_img/image.png",
+        "verifiedGitBlobSha1": "173c8c831e271d485c1a2def7bcc735d47124743",
+        "scope": "Fixedrepository may containPlus orlaterrevision text; exact originalV1.0 photo/part qualification required. Externalantenna sourcefile isnot proofinstalledinclosedSKU; no automaticBOM or electricalmating certification."
+      },
+      {
+        "id": "embedcc-stage29-extra-docs-readme_img-image-1-png",
+        "title": "LILYGO fixed original T-Embed CC1101 docs/README_img/image-1.png",
+        "kind": "manufacturer-photo",
+        "status": "fetched",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/docs/README_img/image-1.png",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/docs/README_img/image-1.png",
+        "archiveName": "original-embedcc-docs--README_img--image-1.png",
+        "file": "original-embedcc-docs--README_img--image-1.png",
+        "mediaType": "image/png",
+        "bytes": 543117,
+        "sha256": "fef0d4b1e9cc9c374f0221f65234d38b0a202bc992590b6a33e9b0dac0384bc6",
+        "fetchedAt": "2026-12-02T16:32:51.808409Z",
+        "fixedRepositoryCommit": "c36826e0f91311cb591c4545fccf91e254fc55dc",
+        "repositoryPath": "docs/README_img/image-1.png",
+        "verifiedGitBlobSha1": "3fdf91a66dbf407dd918e1e83fa13fbcf4d08705",
+        "scope": "Fixedrepository may containPlus orlaterrevision text; exact originalV1.0 photo/part qualification required. Externalantenna sourcefile isnot proofinstalledinclosedSKU; no automaticBOM or electricalmating certification."
+      },
+      {
+        "id": "embedcc-stage29-extra-docs-readme_img-image-2-png",
+        "title": "LILYGO fixed original T-Embed CC1101 docs/README_img/image-2.png",
+        "kind": "manufacturer-photo",
+        "status": "fetched",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/docs/README_img/image-2.png",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/docs/README_img/image-2.png",
+        "archiveName": "original-embedcc-docs--README_img--image-2.png",
+        "file": "original-embedcc-docs--README_img--image-2.png",
+        "mediaType": "image/png",
+        "bytes": 209255,
+        "sha256": "0be42fb1e95b866699a56b1c95383b22797b8bbc0efed71f7f15096189af52f4",
+        "fetchedAt": "2026-12-02T16:32:51.984036Z",
+        "fixedRepositoryCommit": "c36826e0f91311cb591c4545fccf91e254fc55dc",
+        "repositoryPath": "docs/README_img/image-2.png",
+        "verifiedGitBlobSha1": "c04d2892fb3bc8a4d204e67c56174a2491128893",
+        "scope": "Fixedrepository may containPlus orlaterrevision text; exact originalV1.0 photo/part qualification required. Externalantenna sourcefile isnot proofinstalledinclosedSKU; no automaticBOM or electricalmating certification."
+      },
+      {
+        "id": "embedcc-stage29-extra-docs-image-sd-png",
+        "title": "LILYGO fixed original T-Embed CC1101 docs/image-sd.png",
+        "kind": "manufacturer-photo",
+        "status": "fetched",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/docs/image-sd.png",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/docs/image-sd.png",
+        "archiveName": "original-embedcc-docs--image-sd.png",
+        "file": "original-embedcc-docs--image-sd.png",
+        "mediaType": "image/png",
+        "bytes": 154643,
+        "sha256": "ea70f7b3cf6d253353e5828c823bd1275747c0d74b6a0f520e473dd3d1ad1438",
+        "fetchedAt": "2026-12-02T16:32:51.981328Z",
+        "fixedRepositoryCommit": "c36826e0f91311cb591c4545fccf91e254fc55dc",
+        "repositoryPath": "docs/image-sd.png",
+        "verifiedGitBlobSha1": "a64eec037dd25a0021133f27b3a76ba2eef5e645",
+        "scope": "Fixedrepository may containPlus orlaterrevision text; exact originalV1.0 photo/part qualification required. Externalantenna sourcefile isnot proofinstalledinclosedSKU; no automaticBOM or electricalmating certification."
+      },
+      {
+        "id": "embedcc-stage29-extra-hardware-cc1101_pin-png",
+        "title": "LILYGO fixed original T-Embed CC1101 hardware/CC1101_pin.png",
+        "kind": "manufacturer-photo",
+        "status": "fetched",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/hardware/CC1101_pin.png",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/hardware/CC1101_pin.png",
+        "archiveName": "original-embedcc-hardware--CC1101_pin.png",
+        "file": "original-embedcc-hardware--CC1101_pin.png",
+        "mediaType": "image/png",
+        "bytes": 165408,
+        "sha256": "a91d7de08f832296c515bd504285569e65367a0b7e398e7cda6d1ceba84a4f37",
+        "fetchedAt": "2026-12-02T16:32:52.261740Z",
+        "fixedRepositoryCommit": "c36826e0f91311cb591c4545fccf91e254fc55dc",
+        "repositoryPath": "hardware/CC1101_pin.png",
+        "verifiedGitBlobSha1": "aa6a332f821b0c8190ea9939c831c46cb48ee2ce",
+        "scope": "Fixedrepository may containPlus orlaterrevision text; exact originalV1.0 photo/part qualification required. Externalantenna sourcefile isnot proofinstalledinclosedSKU; no automaticBOM or electricalmating certification."
+      },
+      {
+        "id": "embedcc-stage29-jst-sh-family-reference",
+        "title": "JST SH connector family officialreference drawing",
+        "kind": "manufacturer-component-reference",
+        "status": "fetched",
+        "url": "https://www.jst-mfg.com/product/pdf/eng/eSH.pdf",
+        "resolvedUrl": "https://www.jst-mfg.com/product/pdf/eng/eSH.pdf",
+        "archiveName": "jst-sh-family-reference.pdf",
+        "file": "jst-sh-family-reference.pdf",
+        "mediaType": "application/pdf",
+        "bytes": 84427,
+        "sha256": "ea3071ca5ee5a6069eba534fa39a10f34c9fb742ee42135a69ab4156bfa0f5de",
+        "fetchedAt": "2026-12-02T17:26:58.554762Z",
+        "scope": "Supplierfamilydimensionsreference only. OriginalCC exactsupplier/partnumber/keying/pin1/polarity/mating not proved; LILYGO marketingGH1.25 vsoldQwiicSH metadata conflict retained."
+      },
+      {
+        "id": "embedcc-stage29-jst-gh-family-reference",
+        "title": "JST GH connector family officialreference drawing",
+        "kind": "manufacturer-component-reference",
+        "status": "fetched",
+        "url": "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf",
+        "resolvedUrl": "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf",
+        "archiveName": "jst-gh-family-reference.pdf",
+        "file": "jst-gh-family-reference.pdf",
+        "mediaType": "application/pdf",
+        "bytes": 146619,
+        "sha256": "b1dcb317b6b9a4fbbedd2dbf42c64c95306a252d23de8933b85fcf161240b722",
+        "fetchedAt": "2026-12-02T17:26:58.572785Z",
+        "scope": "Supplierfamilydimensionsreference only. OriginalCC exactsupplier/partnumber/keying/pin1/polarity/mating not proved; LILYGO marketingGH1.25 vsoldQwiicSH metadata conflict retained."
+      },
+      {
+        "id": "embedcc-stage29-shop-t-embed-cc1101-lilygo_3-jpg",
+        "title": "LILYGO T-Embed CC1101 officialstore gallery T-Embed-CC1101-lilygo_3.jpg",
+        "kind": "manufacturer-product-photo",
+        "status": "fetched",
+        "url": "https://lilygo.cc/cdn/shop/files/T-Embed-CC1101-lilygo_3.jpg?v=1727250195",
+        "resolvedUrl": "https://lilygo.cc/cdn/shop/files/T-Embed-CC1101-lilygo_3.jpg?v=1727250195",
+        "archiveName": "official-shop-T-Embed-CC1101-lilygo_3.jpg",
+        "file": "official-shop-T-Embed-CC1101-lilygo_3.jpg",
+        "mediaType": "image/jpeg",
+        "bytes": 43329,
+        "sha256": "40fa0ad8b0ffc4801b15ddfe24c4c8c991497cc346cb2f957987f062bca65a0e",
+        "fetchedAt": "2026-12-02T16:58:10.191518Z",
+        "discoveredAtOfficialProductPage": "https://lilygo.cc/products/t-embed-cc1101",
+        "scope": "ExactSKUstore photographs, 2024CDNversionquery not a certifiedproductiondate. Qualify physicalvariant before adoption, no Plus/currentBOM transfer."
+      },
+      {
+        "id": "embedcc-stage29-shop-t-embed-cc1101-lilygo_2-jpg",
+        "title": "LILYGO T-Embed CC1101 officialstore gallery T-Embed-CC1101-lilygo_2.jpg",
+        "kind": "manufacturer-product-photo",
+        "status": "fetched",
+        "url": "https://lilygo.cc/cdn/shop/files/T-Embed-CC1101-lilygo_2.jpg?v=1727250195",
+        "resolvedUrl": "https://lilygo.cc/cdn/shop/files/T-Embed-CC1101-lilygo_2.jpg?v=1727250195",
+        "archiveName": "official-shop-T-Embed-CC1101-lilygo_2.jpg",
+        "file": "official-shop-T-Embed-CC1101-lilygo_2.jpg",
+        "mediaType": "image/jpeg",
+        "bytes": 50582,
+        "sha256": "864662c670a0d1ae2c3d1a86b5aa77a308bd68b3974dd7c290f74ae224f03362",
+        "fetchedAt": "2026-12-02T16:58:10.355432Z",
+        "discoveredAtOfficialProductPage": "https://lilygo.cc/products/t-embed-cc1101",
+        "scope": "ExactSKUstore photographs, 2024CDNversionquery not a certifiedproductiondate. Qualify physicalvariant before adoption, no Plus/currentBOM transfer."
+      },
+      {
+        "id": "embedcc-stage29-shop-k230_06-jpg",
+        "title": "LILYGO T-Embed CC1101 officialstore gallery K230_06.jpg",
+        "kind": "manufacturer-product-photo",
+        "status": "fetched",
+        "url": "https://lilygo.cc/cdn/shop/files/K230_06.jpg?v=1727250195",
+        "resolvedUrl": "https://lilygo.cc/cdn/shop/files/K230_06.jpg?v=1727250195",
+        "archiveName": "official-shop-K230_06.jpg",
+        "file": "official-shop-K230_06.jpg",
+        "mediaType": "image/jpeg",
+        "bytes": 33225,
+        "sha256": "b009b4fa29813029e4c9884cfcf0b1ec7e28cf04005f6a317e9130a4c0a1c991",
+        "fetchedAt": "2026-12-02T16:58:10.282117Z",
+        "discoveredAtOfficialProductPage": "https://lilygo.cc/products/t-embed-cc1101",
+        "scope": "ExactSKUstore photographs, 2024CDNversionquery not a certifiedproductiondate. Qualify physicalvariant before adoption, no Plus/currentBOM transfer."
+      },
+      {
+        "id": "embedcc-stage29-shop-t-embed-cc1101-lilygo_4-jpg",
+        "title": "LILYGO T-Embed CC1101 officialstore gallery T-Embed-CC1101-lilygo_4.jpg",
+        "kind": "manufacturer-product-photo",
+        "status": "fetched",
+        "url": "https://lilygo.cc/cdn/shop/files/T-Embed-CC1101-lilygo_4.jpg?v=1727250195",
+        "resolvedUrl": "https://lilygo.cc/cdn/shop/files/T-Embed-CC1101-lilygo_4.jpg?v=1727250195",
+        "archiveName": "official-shop-T-Embed-CC1101-lilygo_4.jpg",
+        "file": "official-shop-T-Embed-CC1101-lilygo_4.jpg",
+        "mediaType": "image/jpeg",
+        "bytes": 44557,
+        "sha256": "7d9f8d35e4a7962fdfcb53230ed1acff1fa3208d42469db31e36a260e30ce3b5",
+        "fetchedAt": "2026-12-02T16:58:10.104231Z",
+        "discoveredAtOfficialProductPage": "https://lilygo.cc/products/t-embed-cc1101",
+        "scope": "ExactSKUstore photographs, 2024CDNversionquery not a certifiedproductiondate. Qualify physicalvariant before adoption, no Plus/currentBOM transfer."
+      },
+      {
+        "id": "embedcc-stage29-shop-t-embed-cc1101-lilygo_6-jpg",
+        "title": "LILYGO T-Embed CC1101 officialstore gallery T-Embed-CC1101-lilygo_6.jpg",
+        "kind": "manufacturer-product-photo",
+        "status": "fetched",
+        "url": "https://lilygo.cc/cdn/shop/files/T-Embed-CC1101-lilygo_6.jpg?v=1727250195",
+        "resolvedUrl": "https://lilygo.cc/cdn/shop/files/T-Embed-CC1101-lilygo_6.jpg?v=1727250195",
+        "archiveName": "official-shop-T-Embed-CC1101-lilygo_6.jpg",
+        "file": "official-shop-T-Embed-CC1101-lilygo_6.jpg",
+        "mediaType": "image/jpeg",
+        "bytes": 38833,
+        "sha256": "a7a63ed7c7547568c6b4887d4e7cefe6ebdfd877e22e2df0cd02498eccd1a303",
+        "fetchedAt": "2026-12-02T16:58:10.567279Z",
+        "discoveredAtOfficialProductPage": "https://lilygo.cc/products/t-embed-cc1101",
+        "scope": "ExactSKUstore photographs, 2024CDNversionquery not a certifiedproductiondate. Qualify physicalvariant before adoption, no Plus/currentBOM transfer."
+      },
+      {
+        "id": "embedcc-stage29-shop-t-embed-lilygo-cc1101-png",
+        "title": "LILYGO T-Embed CC1101 officialstore gallery T-EMBED-LILYGO-CC1101.png",
+        "kind": "manufacturer-product-photo",
+        "status": "fetched",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-EMBED-LILYGO-CC1101.png?v=1727258436",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-EMBED-LILYGO-CC1101.png?v=1727258436",
+        "archiveName": "official-shop-T-EMBED-LILYGO-CC1101.png",
+        "file": "official-shop-T-EMBED-LILYGO-CC1101.png",
+        "mediaType": "image/png",
+        "bytes": 155317,
+        "sha256": "2592df4d3df7843d5574972f112c85fd785cea3a69834f164ca30d3132f25e94",
+        "fetchedAt": "2026-12-02T17:03:36.344780Z",
+        "discoveredAtOfficialProductPage": "https://lilygo.cc/products/t-embed-cc1101",
+        "scope": "ExactSKUstore photographs, CDNversionquery not a certifiedproductiondate; later FPC/assemblypicture not transferred as20240729 BOM. Qualify physicalvariant before adoption, no Plus/currentBOM transfer."
+      },
+      {
+        "id": "embedcc-stage29-shop-t-embed-cc1101_1f39feb5-78f3-422e-ada6-b07d16e12361-jpg",
+        "title": "LILYGO T-Embed CC1101 officialstore gallery T-Embed-CC1101_1f39feb5-78f3-422e-ada6-b07d16e12361.jpg",
+        "kind": "manufacturer-product-photo",
+        "status": "fetched",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Embed-CC1101_1f39feb5-78f3-422e-ada6-b07d16e12361.jpg?v=1793008102",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Embed-CC1101_1f39feb5-78f3-422e-ada6-b07d16e12361.jpg?v=1793008102",
+        "archiveName": "official-shop-T-Embed-CC1101_1f39feb5-78f3-422e-ada6-b07d16e12361.jpg",
+        "file": "official-shop-T-Embed-CC1101_1f39feb5-78f3-422e-ada6-b07d16e12361.jpg",
+        "mediaType": "image/jpeg",
+        "bytes": 185864,
+        "sha256": "884cc6a87757104fe348842dc4a70379f321d7919af72787bccd516c4d63e881",
+        "fetchedAt": "2026-12-02T17:03:36.327351Z",
+        "discoveredAtOfficialProductPage": "https://lilygo.cc/products/t-embed-cc1101",
+        "scope": "ExactSKUstore photographs, CDNversionquery not a certifiedproductiondate; later FPC/assemblypicture not transferred as20240729 BOM. Qualify physicalvariant before adoption, no Plus/currentBOM transfer."
+      },
+      {
+        "id": "embedcc-stage29-shop-t-embed-fpc-jpg",
+        "title": "LILYGO T-Embed CC1101 officialstore gallery T-Embed-FPC.jpg",
+        "kind": "manufacturer-product-photo",
+        "status": "fetched",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Embed-FPC.jpg?v=1782356763",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Embed-FPC.jpg?v=1782356763",
+        "archiveName": "official-shop-T-Embed-FPC.jpg",
+        "file": "official-shop-T-Embed-FPC.jpg",
+        "mediaType": "image/jpeg",
+        "bytes": 54664,
+        "sha256": "07ce3a1116c79b254a96c8880aceb327fb8052f1a7cd6c366454159790af05ea",
+        "fetchedAt": "2026-12-02T17:03:36.243765Z",
+        "discoveredAtOfficialProductPage": "https://lilygo.cc/products/t-embed-cc1101",
+        "scope": "ExactSKUstore photographs, CDNversionquery not a certifiedproductiondate; later FPC/assemblypicture not transferred as20240729 BOM. Qualify physicalvariant before adoption, no Plus/currentBOM transfer."
+      },
+      {
+        "id": "embedcc-stage29-shop-lilygo-t-embed-cc1101-jpg",
+        "title": "LILYGO T-Embed CC1101 officialstore gallery LILYGO-T-EMBED-CC1101.jpg",
+        "kind": "manufacturer-product-photo",
+        "status": "fetched",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-EMBED-CC1101.jpg?v=1733111850",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-EMBED-CC1101.jpg?v=1733111850",
+        "archiveName": "official-shop-LILYGO-T-EMBED-CC1101.jpg",
+        "file": "official-shop-LILYGO-T-EMBED-CC1101.jpg",
+        "mediaType": "image/jpeg",
+        "bytes": 43706,
+        "sha256": "6e496e25847ad327ba4f9edfe0163f4300da3dbd3a7ccd2702ed53ffd431d98f",
+        "fetchedAt": "2026-12-02T17:03:36.113331Z",
+        "discoveredAtOfficialProductPage": "https://lilygo.cc/products/t-embed-cc1101",
+        "scope": "ExactSKUstore photographs, CDNversionquery not a certifiedproductiondate; later FPC/assemblypicture not transferred as20240729 BOM. Qualify physicalvariant before adoption, no Plus/currentBOM transfer."
+      }
+    ],
+    "tessellation": "OCP/OpenCascade8.0.1.1 .05mm/.2rad, sourcecaseproperrigidframe preserved; generatedLCDlayers Manifold3.5.5/trimesh5.2.2. No sourceCAD shape/scale edits.",
+    "license": "Manufacturer repository publishes these CAD files without an explicit root licence. No open redistribution licence verified; source attribution retained, not relicensed under this project MIT. Photographs copyright LILYGO.",
+    "unplacedSourceParts": [
+      {
+        "name": "side-button-1",
+        "sourceFile": "K268-01-key01.stp",
+        "sourceComponents": [
+          0
+        ],
+        "originalAttemptedCaseMatrixRows": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            1.5
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            11.55
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "defaultAssemblyExcluded": true,
+        "assemblyStatus": "unplaced-source-pose-unqualified",
+        "internalActuatorBOMRoleUnresolved": true,
+        "reason": "Originalcandidate commonpose intersectsrealcase35.435/31.508mm3 andadds2.8mm unobservedexternalcaps beyondsource39mm case. SameSKUphotos showintegralU-cut flexure, not thoseprotrudingcaps; do notforcepose/exclude knownrealcomponent merelyforrayclear. Rawparts/originalposes/axis/render/variantuncertainties retained independently."
+      },
+      {
+        "name": "side-button-2",
+        "sourceFile": "K268-01-key02.stp",
+        "sourceComponents": [
+          0
+        ],
+        "originalAttemptedCaseMatrixRows": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            1.5
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            -1.0,
+            11.55
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "defaultAssemblyExcluded": true,
+        "assemblyStatus": "unplaced-source-pose-unqualified",
+        "internalActuatorBOMRoleUnresolved": true,
+        "reason": "Originalcandidate commonpose intersectsrealcase35.435/31.508mm3 andadds2.8mm unobservedexternalcaps beyondsource39mm case. SameSKUphotos showintegralU-cut flexure, not thoseprotrudingcaps; do notforcepose/exclude knownrealcomponent merelyforrayclear. Rawparts/originalposes/axis/render/variantuncertainties retained independently."
+      }
+    ],
+    "standalonePcbSourceTransform": {
+      "sourceId": "embedcc-stage29-extra-3d_files-t_embed-1_pcb_1_1_1-stp",
+      "matrixRows": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -91.2008
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -75.2094
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          8.25
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "method": "ActualencoderXY/endUSBaperture/heldoutcaptureplanes, no4rearcoverholefit or source scaling."
+    },
+    "photoEstimatedOriginalPortStack": {
+      "sourceIds": [
+        "embedcc-stage29-extra-docs-readme_img-image-2-png",
+        "embedcc-stage29-shop-t-embed-cc1101_1f39feb5-78f3-422e-ada6-b07d16e12361-jpg",
+        "embedcc-stage29-jst-sh-family-reference",
+        "embedcc-stage29-extra-3d_files-t_embed-1_pcb_1_1_1-stp",
+        "source-39bea4b028d4"
+      ],
+      "sourceEnvelopeCanonicalBoundsMm": [
+        [
+          6.8376,
+          -15.748,
+          2.95
+        ],
+        [
+          18.837600000000002,
+          -6.8326,
+          8.25
+        ]
+      ],
+      "envelopeSourceFaces": [
+        395,
+        404,
+        409,
+        410,
+        411,
+        412,
+        413,
+        414
+      ],
+      "exactSourceBOMNotAsserted": true,
+      "geometryEstimateMm": 0.6,
+      "supportAndInternalHeaderMountUnknown": true,
+      "supplierFamilyConflict": "Marketing GH1.25 versus close-up two4pin mouths/native12mm window; SH reference used only as compatible visible family estimate, exact manufacturer/pitch unconfirmed."
+    },
+    "visibleInternalEstimateScope": {
+      "sourceIds": [
+        "embedcc-stage29-shop-t-embed-cc1101-lilygo_2-jpg",
+        "photo-de38f89ed013"
+      ],
+      "unlabelledCellEstimateMm": [
+        40,
+        24,
+        7
+      ],
+      "cellExtentUncertaintyMm": 2,
+      "orangeFoilUnpatternedOnly": true,
+      "orangeFoilPositionUncertaintyMm": 1.5,
+      "clearNativeEncoderOpacityEstimate": 0.35,
+      "eightPhotoVisiblePackageLocationsOnlyNotElectricalChainBinding": true,
+      "hiddenBOMStillUnknown": true,
+      "optionalNrf24FpcAddonNotUsed": true
+    },
+    "visualAnchorFrame": {
+      "parentPartsLocalToClosedAssemblyMatrixRows": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "allVerticesBakedCanonicalMm": true,
+      "caseSourceMatrixIn": "sourceTransform.matrixRows",
+      "independentPcbSourceMatrixIn": "provenance.standalonePcbSourceTransform.matrixRows",
+      "noPhysicalConnections": true
+    }
+  },
+  "omittedComponents": [
+    {
+      "name": "side-button-1",
+      "sourceFile": "K268-01-key01.stp",
+      "sourceComponents": [
+        0
+      ],
+      "originalAttemptedCaseMatrixRows": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          1.5
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          11.55
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "defaultAssemblyExcluded": true,
+      "assemblyStatus": "unplaced-source-pose-unqualified",
+      "internalActuatorBOMRoleUnresolved": true,
+      "reason": "Originalcandidate commonpose intersectsrealcase35.435/31.508mm3 andadds2.8mm unobservedexternalcaps beyondsource39mm case. SameSKUphotos showintegralU-cut flexure, not thoseprotrudingcaps; do notforcepose/exclude knownrealcomponent merelyforrayclear. Rawparts/originalposes/axis/render/variantuncertainties retained independently."
+    },
+    {
+      "name": "side-button-2",
+      "sourceFile": "K268-01-key02.stp",
+      "sourceComponents": [
+        0
+      ],
+      "originalAttemptedCaseMatrixRows": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          1.5
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          11.55
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "defaultAssemblyExcluded": true,
+      "assemblyStatus": "unplaced-source-pose-unqualified",
+      "internalActuatorBOMRoleUnresolved": true,
+      "reason": "Originalcandidate commonpose intersectsrealcase35.435/31.508mm3 andadds2.8mm unobservedexternalcaps beyondsource39mm case. SameSKUphotos showintegralU-cut flexure, not thoseprotrudingcaps; do notforcepose/exclude knownrealcomponent merelyforrayclear. Rawparts/originalposes/axis/render/variantuncertainties retained independently."
+    }
+  ],
+  "limitations": [
+    "原版T-Embed CC1101目标，不按Plus/NRF/Pro/SI4732或较新生产版扩展。旧目标日期、固定README/原型PCB文件标记不同，未据此认证当前生产BOM。",
+    "主板只采用独立机械注册的原生截面轮廓与USB中空套/内止壁/后焊脚；其它融合原型封装不整体移植。隐藏走线/芯片/层叠未知，板背UNKNOWN为项目说明而非厂商丝印。",
+    "LCD玻璃前面13.10mm贴原生窗口背台阶，实际像素12.652mm，模块驱动边、玻璃/AA/厚度/透明度均带照片估算范围；不表示制造或光学认证，不含静态屏幕照片冒充实时像素。",
+    "两四针口和TF共用真实-Y窗，照片估算上下层/内腔/深度，SH族参考与资料GH1.25称谓矛盾保留；针1、确切pitch/供应商、插合、隐藏安装与路线未知。UART44/43和I2C8/18仅对应已观测口视面，旧Qwiic1/2厂商序号无证，旧空pins及电气type保持。",
+    "两K268独立CAD原件/原矩阵/轴线/35.435及31.508mm³穿壳负面均留存，装配姿态未确认而不强行默认装入；所有已采用原壳一体舌与完整源三角形保留，不声称完整内部执行件BOM。GPIO6保持原fallback，未把整壳或身份不明舌片硬绑定成用户键。",
+    "灰色电芯、橙色端部薄片、小端板、白色/金色器件、两处银色背面与八个可见灯位置仅按本SKU照片及源支撑作可见估算。未标容量/厂牌/内部电路；八灯几何顺序不绑定电气串接编号，APA102/WS2812资料差异保留。未把选装NRF24软排线当默认件。",
+    "三件原生曲面保留共38枚零面积缝三角形，未修补/删除/移动原件以追求网格Boolean通过；独立原生BRep检查另列。原3controls/GPIO/固件/运行状态不变，五口仅视觉，显示传输/固件执行未在本模型修复中新增认证。"
+  ],
+  "artifacts": {
+    "geometry.bin.gz": "99bde89c862b8375e9b4ec11873735feb0bb4ce15026638010ef886a9ec73dce",
+    "reference-t-embed-cc1101-1.jpg": "d1f36de04671bbbdc49c387f302238824a6e6ace050834a802046cd4570327a7",
+    "reference-t-embed-cc1101-2.jpg": "e3b3b9c4f3484edf5157f3ba2fa1cc8ab640d249f02dce29d43042345d670125",
+    "unknown-label.png": "fa48acff99f5c3a193416f138b28678803569dfcda8be0c77f01af68948e992d"
+  },
+  "binaryCompression": "gzip",
+  "connectorAnchors": [
+    {
+      "id": "usb-c",
+      "type": "USB-C",
+      "parentPart": "usb-c-native-hollow-shell",
+      "positionMm": [
+        47.5069465637207,
+        -0.025402069091796875,
+        6.670000076293945
+      ],
+      "normal": [
+        1,
+        0,
+        0
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          47.5069465637207,
+          -4.325402069091797,
+          6.670000076293945
+        ],
+        [
+          47.5069465637207,
+          4.274597930908203,
+          6.670000076293945
+        ],
+        [
+          47.5069465637207,
+          -0.025402069091796875,
+          5.240000076293946
+        ],
+        [
+          47.5069465637207,
+          -0.025402069091796875,
+          8.100000076293945
+        ]
+      ],
+      "sourceIds": [
+        "source-39bea4b028d4",
+        "embedcc-stage29-extra-3d_files-t_embed-1_pcb_1_1_1-stp",
+        "photo-de38f89ed013"
+      ],
+      "allowConnections": false,
+      "basis": "Readonly originalCC1101 sameSKU source/photo physical position. All geometry is baked canonical mm; this carrier local-to-closedassembly matrix is identity, inspection/rotation applied to parentPart. Observation outwardnormal is not certified pin1/keying/insertionaxis/production tolerance.",
+      "notes": "Actual source hollow front annulus289/interior stop296 in independently qualified properPCBframe, outward +X through real round-end window. Native all lip/backfoot triangles retained, tongue photo reference, exact contact ordinal/mating/currentproductionBOM unproved. Existing USBprotocol/power/pins/runtime preserved."
+    },
+    {
+      "id": "uart-four-pin",
+      "type": "four-pin-family-unconfirmed",
+      "parentPart": "uart-sh4-photo-housing",
+      "positionMm": [
+        9.8376,
+        -15.748,
+        4.4
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          7.0876,
+          -15.748,
+          4.4
+        ],
+        [
+          12.5876,
+          -15.748,
+          4.4
+        ],
+        [
+          9.8376,
+          -15.748,
+          3.2
+        ],
+        [
+          9.8376,
+          -15.748,
+          5.6
+        ]
+      ],
+      "sourceIds": [
+        "embedcc-stage29-extra-docs-readme_img-image-2-png",
+        "embedcc-stage29-shop-t-embed-cc1101_1f39feb5-78f3-422e-ada6-b07d16e12361-jpg",
+        "embedcc-stage29-jst-sh-family-reference",
+        "embedcc-stage29-extra-3d_files-t_embed-1_pcb_1_1_1-stp",
+        "source-39bea4b028d4"
+      ],
+      "allowConnections": false,
+      "basis": "Readonly originalCC1101 sameSKU source/photo physical position. All geometry is baked canonical mm; this carrier local-to-closedassembly matrix is identity, inspection/rotation applied to parentPart. Observation outwardnormal is not certified pin1/keying/insertionaxis/production tolerance.",
+      "notes": "One of two distinct source-visible four-pin mouths: UART44/43. Physical ordinal sourceview lowerX UART / upperX I2C, no manufacturer Qwiic1/2 label proven. Legacy type SH retained electrically with explicit visual typealias; SH/GH marketing disagreement and exact pitch/supplier/pin1/mating remain unknown. Existing pins[]/protocol/runtime unchanged."
+    },
+    {
+      "id": "i2c-four-pin",
+      "type": "four-pin-family-unconfirmed",
+      "parentPart": "i2c-sh4-photo-housing",
+      "positionMm": [
+        15.8376,
+        -15.748,
+        4.4
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          13.0876,
+          -15.748,
+          4.4
+        ],
+        [
+          18.587600000000002,
+          -15.748,
+          4.4
+        ],
+        [
+          15.8376,
+          -15.748,
+          3.2
+        ],
+        [
+          15.8376,
+          -15.748,
+          5.6
+        ]
+      ],
+      "sourceIds": [
+        "embedcc-stage29-extra-docs-readme_img-image-2-png",
+        "embedcc-stage29-shop-t-embed-cc1101_1f39feb5-78f3-422e-ada6-b07d16e12361-jpg",
+        "embedcc-stage29-jst-sh-family-reference",
+        "embedcc-stage29-extra-3d_files-t_embed-1_pcb_1_1_1-stp",
+        "source-39bea4b028d4"
+      ],
+      "allowConnections": false,
+      "basis": "Readonly originalCC1101 sameSKU source/photo physical position. All geometry is baked canonical mm; this carrier local-to-closedassembly matrix is identity, inspection/rotation applied to parentPart. Observation outwardnormal is not certified pin1/keying/insertionaxis/production tolerance.",
+      "notes": "One of two distinct source-visible four-pin mouths: I2C8/18. Physical ordinal sourceview lowerX UART / upperX I2C, no manufacturer Qwiic1/2 label proven. Legacy type SH retained electrically with explicit visual typealias; SH/GH marketing disagreement and exact pitch/supplier/pin1/mating remain unknown. Existing pins[]/protocol/runtime unchanged."
+    },
+    {
+      "id": "micro-sd",
+      "type": "microSD",
+      "parentPart": "tf-photo-hollow-shell",
+      "positionMm": [
+        12.8376,
+        -15.748,
+        7.05
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          6.9876000000000005,
+          -15.748,
+          7.05
+        ],
+        [
+          18.6876,
+          -15.748,
+          7.05
+        ],
+        [
+          12.8376,
+          -15.748,
+          6.0
+        ],
+        [
+          12.8376,
+          -15.748,
+          8.1
+        ]
+      ],
+      "sourceIds": [
+        "embedcc-stage29-extra-docs-readme_img-image-2-png",
+        "embedcc-stage29-shop-t-embed-cc1101_1f39feb5-78f3-422e-ada6-b07d16e12361-jpg",
+        "embedcc-stage29-jst-sh-family-reference",
+        "embedcc-stage29-extra-3d_files-t_embed-1_pcb_1_1_1-stp",
+        "source-39bea4b028d4"
+      ],
+      "allowConnections": false,
+      "basis": "Readonly originalCC1101 sameSKU source/photo physical position. All geometry is baked canonical mm; this carrier local-to-closedassembly matrix is identity, inspection/rotation applied to parentPart. Observation outwardnormal is not certified pin1/keying/insertionaxis/production tolerance.",
+      "notes": "Upper TF in the same -Y native window, photo-estimated truehollow reference shell/backstop, not the speaker grille/U-tab. Exact holder/contactcount/cardmating not certified."
+    },
+    {
+      "id": "lcd-internal-carrier",
+      "type": "internal-LCD-occupied-module-carrier",
+      "parentPart": "lcd-source-cavity-module-body",
+      "positionMm": [
+        -10.075,
+        0.0,
+        11.75
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "tangent": [
+        0,
+        1,
+        0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -10.075,
+          0.0,
+          11.75
+        ]
+      ],
+      "sourceIds": [
+        "source-39bea4b028d4",
+        "photo-de38f89ed013"
+      ],
+      "allowConnections": false,
+      "basis": "Readonly originalCC1101 sameSKU source/photo physical position. All geometry is baked canonical mm; this carrier local-to-closedassembly matrix is identity, inspection/rotation applied to parentPart. Observation outwardnormal is not certified pin1/keying/insertionaxis/production tolerance.",
+      "notes": "Actual physical panel modulebacking carrier under sourcefrontframe, SPI is electrical identity only, not proven FPC/socket pinmap. Closed sourcePCB/cell can block backface; expanded carrier observation allowed, no camera/normal trick to make closedclear. Display transport/optical/calibration/currentmoduleBOM unknown.",
+      "displayOnly": true
+    }
+  ],
+  "representationScope": "Original T-Embed CC1101 visible reconstruction: all adopted native case/encoder geometry and proper frames, independently qualified mainPCB/native hollowUSB, source-window/photo estimated TF+two4pin stack, realLCD stack on native ledge, clear native encoder and photo-visible internal envelopes/packages. Two K268 CAD parts retained unplaced because their assembly pose is not supported, not hidden confirmed installed parts. No complete internal actuator/electrical/BOM/mating/optical or production-revision certificate. Five visual anchors allowConnections=false, existing firmware/runtime/electrical controls preserved; GPIO6 remains original fallback."
+}

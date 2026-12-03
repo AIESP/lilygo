@@ -32,6 +32,36 @@
       "title": "LILYGO Spark 固定提交产品目录",
       "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
       "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "s3add-twr-class",
+      "title": "Xinyuan-LilyGO/T-TWR/lib/LilyGo_TWR_Library/src/TWRClass.cpp",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/lib/LilyGo_TWR_Library/src/TWRClass.cpp",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "s3add-twr-pins",
+      "title": "Xinyuan-LilyGO/T-TWR/lib/LilyGo_TWR_Library/src/utilities.h",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/lib/LilyGo_TWR_Library/src/utilities.h",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "twr-stage33-pcb-3d-package",
+      "title": "Xinyuan-LilyGO/T-TWR fixed dimensions/T-TWR-Plus-PCB-3D.7z",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/dimensions/T-TWR-Plus-PCB-3D.7z",
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "id": "twr-stage33-prefetch-wiki-image-4",
+      "title": "wiki-image-4",
+      "url": "https://wiki.lilygo.cc/products/t-twr-series/t-twr-plus/index/image/t-twr-plus-pinout.jpg",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "twr-stage33-rev2-0-schematic",
+      "title": "Xinyuan-LilyGO/T-TWR fixed schematic/T-TWR-Plus_Rev2.0.pdf",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-TWR/080bf10217f70690d78ed982ae344a5e059f13fc/schematic/T-TWR-Plus_Rev2.0.pdf",
+      "checkedAt": "2026-12-03"
     }
   ],
   "model": {
@@ -40,7 +70,7 @@
     "status": "partial",
     "basis": "manufacturer-cad",
     "mode": "manufacturer-cad",
-    "notes": "采用已审查的官方 CAD 部件；具体版次、遗漏部分及未标定项见模型资料。"
+    "notes": "Rev2.0 原厂整板与显示壳不缩放；独立孔轴/底脚确认装配，真实机内 OLED/排线与照片参考天线、可见螺钉头。14处只读承载观察；电池座原库姿态及照片修正均留据。RF2人口、完整BOM、光学、针1/插合和生产公差未知；无固件复验。"
   },
   "defaultFirmwareId": "lilygo-t-twr-plus-official-factory"
 }

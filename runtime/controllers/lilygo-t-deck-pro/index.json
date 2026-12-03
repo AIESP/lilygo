@@ -31,15 +31,69 @@
       "title": "LILYGO Spark 固定提交产品目录",
       "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
       "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "deck-pro-v1-pins",
+      "title": "Xinyuan-LilyGO/T-Deck-Pro/examples/factory/utilities.h",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/examples/factory/utilities.h",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "deckpro-stage31-fixed-panel-specification-pdf",
+      "title": "LILYGO T-Deck Pro fixed hardware/GDEQ031T10.pdf",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/hardware/GDEQ031T10.pdf",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "deckpro-stage31-lilygo-t-deck-pro-manufacturer-middle-bezel-stl",
+      "title": "lilygo t deck pro manufacturer middle bezel stl",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/middle-bezel.stl",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "deckpro-stage31-lilygo-t-deck-pro-manufacturer-rear-cover-stl",
+      "title": "lilygo t deck pro manufacturer rear cover stl",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/rear-cover.stl",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl",
+      "title": "lilygo t deck pro manufacturer surface covre stl",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/surface-covre.stl",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "deckpro-stage31-module-option-illustration-png",
+      "title": "LILYGO T-Deck Pro docs/README_img/image-1.png",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/docs/README_img/image-1.png",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "deckpro-stage31-v1-main-schematic-pdf",
+      "title": "LILYGO T-Deck Pro fixed hardware/T-Deckpro v1.0 24-05-16/T-DeckPro V1.0 24-05-16.pdf",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/hardware/T-Deckpro%20v1.0%2024-05-16/T-DeckPro%20V1.0%2024-05-16.pdf",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "lilygo-t-deck-pro-official-photo-0",
+      "title": "LILYGO source file: reference-0.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_9.jpg?v=1742883880",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "lilygo-t-deck-pro-official-photo-2",
+      "title": "LILYGO source file: reference-2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_7.jpg?v=1742883880",
+      "checkedAt": "2026-11-22"
     }
   ],
   "model": {
-    "type": "manufacturer-cad",
+    "type": "source-derived",
     "url": "./assets/lilygo-t-deck-pro/model.json",
     "status": "partial",
-    "basis": "manufacturer-cad",
-    "mode": "manufacturer-cad",
-    "notes": "官方 CAD 部分模型；版本、单位、未知内部和显示/键帽估计见来源说明。"
+    "basis": "photo-derived",
+    "mode": "photo-derived",
+    "notes": "精确V1.0原厂四STL原三角形保留，按真实台阶重建盖板/有效区/墨水屏承载，35实体键改实际照片字形；USB和一个SIM/TF组合口为中空参考。内部9组观察位由同型号PCB照片估算，XY±2.5mm/板层叠±.6mm，功能未定者保留未定。原电气/控件/TF运行不变，不作完整BOM、生产、光学或插合认证。"
   },
   "defaultFirmwareId": "lilygo-t-deck-pro-official-factory"
 }

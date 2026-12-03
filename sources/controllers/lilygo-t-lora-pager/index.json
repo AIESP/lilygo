@@ -32,15 +32,39 @@
       "title": "LILYGO Spark 固定提交产品目录",
       "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
       "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "lib-docs-hardware-lilygo-t-lora-pager-md",
+      "title": "Xinyuan-LilyGO/LilyGoLib/docs/hardware/lilygo-t-lora-pager.md",
+      "url": "https://github.com/Xinyuan-LilyGO/LilyGoLib/blob/9116bf41ca551d75a42d16cab391fe254f21ab2c/docs/hardware/lilygo-t-lora-pager.md",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "lilygo-t-lora-pager-reviewed-cad-2",
+      "title": "Xinyuan-LilyGO/LilyGoLib case/t-lora-pager/02.stl",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGoLib/9116bf41ca551d75a42d16cab391fe254f21ab2c/case/t-lora-pager/02.stl",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "pager-stage32-fixed-v1-schematic",
+      "title": "LilyGoLib fixed T-Lora Pager V1.0 schematic 25-06-13",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGoLib/9116bf41ca551d75a42d16cab391fe254f21ab2c/schematic/T-Lora%20Pager%20V1.0%20SCH%2025-06-13.pdf",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "pager-stage32-wiki-image-3",
+      "title": "wiki-image-3",
+      "url": "https://wiki.lilygo.cc/products/t-lora-series/t-lora-pager/index/image/t-lorapager-three-views-en.jpg",
+      "checkedAt": "2026-12-02"
     }
   ],
   "model": {
     "type": "source-derived",
     "url": "./assets/lilygo-t-lora-pager/model.json",
     "status": "partial",
-    "basis": "manufacturer-cad",
-    "mode": "manufacturer-cad",
-    "notes": "采用已审查的官方 CAD 部件；具体版次、遗漏部分及未标定项见模型资料。"
+    "basis": "photo-derived",
+    "mode": "photo-derived",
+    "notes": "七件原厂网格完整保留；同SKU实拍字形、盖板下真实屏面及原壳下沿承载；USB/TF中空参考和十二孔座。未知圆口保留用途未定；PCB、衬面、可见嵌件及隐藏深度估算，不认证完整BOM、插合、生产公差或固件。"
   },
   "defaultFirmwareId": "lilygo-t-lora-pager-official-factory"
 }

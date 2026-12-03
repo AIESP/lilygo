@@ -42,12 +42,50 @@
       "title": "官方原理图",
       "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/hardware/T-Embed-CC1101%20V1.0%2024-07-29.pdf",
       "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "embedcc-stage29-extra-3d_files-t_embed-1_pcb_1_1_1-stp",
+      "title": "LILYGO fixed original T-Embed CC1101 3D_files/t_embed-1_pcb_1_1_1.stp",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/t_embed-1_pcb_1_1_1.stp",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "embedcc-stage29-extra-docs-readme_img-image-2-png",
+      "title": "LILYGO fixed original T-Embed CC1101 docs/README_img/image-2.png",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/docs/README_img/image-2.png",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "embedcc-stage29-jst-sh-family-reference",
+      "title": "JST SH connector family officialreference drawing",
+      "url": "https://www.jst-mfg.com/product/pdf/eng/eSH.pdf",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "embedcc-stage29-shop-t-embed-cc1101_1f39feb5-78f3-422e-ada6-b07d16e12361-jpg",
+      "title": "LILYGO T-Embed CC1101 officialstore gallery T-Embed-CC1101_1f39feb5-78f3-422e-ada6-b07d16e12361.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/T-Embed-CC1101_1f39feb5-78f3-422e-ada6-b07d16e12361.jpg?v=1793008102",
+      "checkedAt": "2026-12-02"
+    },
+    {
+      "id": "photo-de38f89ed013",
+      "title": "LILYGO originalCC source: reference-t-embed-cc1101-1.jpg",
+      "url": "https://wiki.lilygo.cc/products/t-embed-series/t-embed-cc1101/index/image/t-embed-cc1101-1.jpg",
+      "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "source-39bea4b028d4",
+      "title": "LILYGO originalCC source: T-Embed-CC1101.stp",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Embed-CC1101/c36826e0f91311cb591c4545fccf91e254fc55dc/3D_files/T-Embed%20CC1101.stp",
+      "checkedAt": "2026-10-28"
     }
   ],
   "model": {
-    "type": "manufacturer-cad",
+    "type": "source-derived",
     "url": "./assets/lilygo-t-embed-cc1101/model.json",
-    "status": "partial"
+    "status": "partial",
+    "basis": "photo-derived",
+    "notes": "原版T-Embed CC1101同SKU可见几何：原壳/旋钮、独立机械注册的源PCB和原生中空USB、真实LCD承载/透明盖板；TF和双4针口按源窗及同SKU照片估算重建。两K268原件姿态未确认，保留为未定位源件；未声称完整内部执行件BOM。五口仅视觉/禁止连接，原controls/电气/固件不变，GPIO6仍原fallback。SH/GH族、APA102/WS2812旧资料冲突保留，内部走线/插合/公差/光学未知。"
   },
   "defaultFirmwareId": "lilygo-t-embed-cc1101-factory"
 }

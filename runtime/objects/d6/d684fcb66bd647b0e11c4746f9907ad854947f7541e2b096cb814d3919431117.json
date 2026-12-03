@@ -1,0 +1,63 @@
+{
+  "productId": "lilygo-t-embed-cc1101",
+  "modelSha256": "bfdafd1c81af817f12432faf960f8ac71104c90b48541e94d377702a823e9219",
+  "geometrySha256": "49a6d454a35e2184b85eebd0138e308180cd5c1508dc7a644916ff38edcfccbd",
+  "storedGeometrySha256": "99bde89c862b8375e9b4ec11873735feb0bb4ce15026638010ef886a9ec73dce",
+  "storedGeometryBytes": 1323104,
+  "expandedGeometryBytes": 6371280,
+  "binaryCompression": "gzip",
+  "mode": "original-cc1101-native-case-qualified-pcb-source-registered-visible-reconstruction",
+  "partCount": 35,
+  "triangleCount": 88490,
+  "geometryBoundsMm": [
+    [
+      -49.0,
+      -19.5,
+      -14.0
+    ],
+    [
+      49.0,
+      19.5,
+      17.100000381469727
+    ]
+  ],
+  "finiteCoordinates": true,
+  "finiteBounds": true,
+  "partByteRangesCoverBinaryExactly": true,
+  "maxStoredNormalLengthError": 1.0,
+  "exportPassed": true,
+  "runtimeValidation": false,
+  "historicalChecks": [],
+  "historicalCheckAbsent": true,
+  "currentCheckScope": "New finitebytes/ranges/bounds receipt for frozenOriginalCC29. Originalpinnedmanifest/coreGit/assembledtarget no check; no historicalfirmware/build/runtime check invented, oldKB runtime facts unchanged.",
+  "physicalValidation": "Sourcevisible originalCC35, 595mesh pairs including28 nonvolume relations independently resolved/820nativeBRep pairs0;38native degenerate triangles retained. 20cavity/25AA/8edge/4nativeledge checks. Not manufacturing/productionBOM/hiddenactuator/mating/optical/electrical certificate.",
+  "bindingEvidence": {
+    "beforeMainCommit": "cac85d0d933507a289374d257c68dfc54a4d28f5",
+    "beforeLilygoGitlink": "ac4f522bd7bedeeb56da7cf294862cfb3a918ad7",
+    "stage29TarSha256": "508718a8a981271bcb6531134c7d0438effd65e6c2a5f63ddcce07297bcbe69a",
+    "stage29PlanSha256": "8004e7dd84f430e44cc700297f22bf74cf563cebea5835633281caac29ee37e9",
+    "factorySha256AtActualCapture": "52862602a72faccc27a2ef5f8ca8557a5d6031bbf3fd6e2fde9be2523ce32ca2",
+    "checkedAt": "2026-12-02T18:46:39.886533Z",
+    "beforeModelSha256": "5d3acd9d829a709b873f95bc137ce0eb17e8a3636d854d2f9641e44e49a7e24f"
+  },
+  "nativeZeroAreaTrianglesPreserved": 38,
+  "nativeZeroAreaNormalDiagnostics": [
+    {
+      "part": "shell-middle",
+      "nativeZeroAreaTriangles": 12,
+      "sourceTrianglesNotDeleted": true
+    },
+    {
+      "part": "encoder-ring",
+      "nativeZeroAreaTriangles": 24,
+      "sourceTrianglesNotDeleted": true
+    },
+    {
+      "part": "encoder-center",
+      "nativeZeroAreaTriangles": 2,
+      "sourceTrianglesNotDeleted": true
+    }
+  ],
+  "maxNondegenerateStoredNormalLengthError": 5.960464477539063e-08,
+  "storedNormalErrorIncludesKnownZeroAreaTriangles": true
+}

@@ -1,0 +1,2431 @@
+{
+  "schemaVersion": "1",
+  "id": "lilygo-t-deck-pro",
+  "kind": "product",
+  "catalogId": "lilygo-t-deck-pro",
+  "title": "LILYGO T-Deck Pro",
+  "summary": "精确版本的 SPI 墨水屏黑白 RAM/刷新/BUSY、真实 SPI TF 卡和按键已建模；出厂固件启动未验证。含 TCA8418 实体矩阵键盘与 CST328 单点报告，不含触摸固件身份初始化。",
+  "summarySourceIds": [
+    "spark-product-catalog"
+  ],
+  "updatedAt": "2026-12-02T23:06:21.857948Z",
+  "hardwareRevision": "T-Deck Pro V1.0 / HD-V1-250326 only",
+  "identity": {
+    "manufacturer": "LILYGO",
+    "sku": "T-Deck Pro",
+    "family": {
+      "id": "t-deck-series",
+      "name": "T-Deck 系列"
+    },
+    "providers": {
+      "lilygo-spark": {
+        "productId": "t-deck-pro",
+        "groupId": "t-deck-series",
+        "mappingScope": "product",
+        "catalogRevision": "0fd728e800d9ebaa5a15515b49aa6244f3453340"
+      }
+    },
+    "catalogImport": "lilygo-spark-2026-10-28"
+  },
+  "facts": [
+    {
+      "id": "spark-mcu-label",
+      "label": "Spark 目录所列 MCU",
+      "value": "ESP32-S3",
+      "basis": "official",
+      "sourceIds": [
+        "spark-product-catalog"
+      ],
+      "notes": "仅保留目录原文；不由模块名推导容量、架构或引脚。"
+    },
+    {
+      "id": "spark-product-identity",
+      "label": "Spark 商品与系列标识",
+      "value": {
+        "productId": "t-deck-pro",
+        "groupId": "t-deck-series",
+        "mappingScope": "product",
+        "catalogRevision": "0fd728e800d9ebaa5a15515b49aa6244f3453340"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "spark-product-catalog"
+      ],
+      "notes": "商品标识不是硬件兼容性证明。"
+    },
+    {
+      "id": "adaptation-chronology",
+      "label": "排序日期及依据",
+      "value": {
+        "date": "2025-03-26",
+        "basis": "storefront-publication",
+        "sourceUrl": "https://lilygo.cc/products/t-deck-pro",
+        "sourceId": "official-store-shopify-1",
+        "confidence": "low",
+        "hardwareRevision": "unknown; Spark product listing",
+        "notes": "Official Shopify published_at is a provisional listing-order proxy, not a confirmed hardware release. It can reflect republishing and software-preloaded editions; created_at is retained separately."
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-store-shopify-1"
+      ],
+      "notes": "官方硬件版次日期优先；上架时间只是代用排序依据，不宣称零售首发日期。"
+    },
+    {
+      "id": "adapter-hardware",
+      "label": "本次适配核对的硬件",
+      "value": {
+        "display": {
+          "width": 240,
+          "height": 320,
+          "controller": "UC8253",
+          "panel": "GDEQ031T10",
+          "interface": "spi",
+          "pixelFormat": "RGB565",
+          "diagonalInch": 3.1,
+          "physicalTouch": true,
+          "touchImplemented": true,
+          "touchScope": "CST328 single-contact report/ACK only; initialization identity registers are unmodeled",
+          "orientation": "Native portrait controller RAM; storefront width/height are landscape presentation",
+          "controllerRamFormat": "1bpp black/white; 1=white, 0=black; RGB565 publication",
+          "type": "E-paper"
+        },
+        "flashMb": 16,
+        "simulatedFlashMb": 16,
+        "flashMbBasis": "verified-profile",
+        "physicalPsramMb": 8,
+        "controls": [
+          {
+            "id": "boot",
+            "name": "BOOT",
+            "type": "button",
+            "pin": 0,
+            "activeLow": true
+          },
+          {
+            "id": "key-r0-c0",
+            "name": "Q",
+            "type": "matrix-key",
+            "row": 0,
+            "column": 0,
+            "activeLow": true,
+            "defaultKeyCode": "KeyQ"
+          },
+          {
+            "id": "key-r0-c1",
+            "name": "W",
+            "type": "matrix-key",
+            "row": 0,
+            "column": 1,
+            "activeLow": true,
+            "defaultKeyCode": "KeyW"
+          },
+          {
+            "id": "key-r0-c2",
+            "name": "E",
+            "type": "matrix-key",
+            "row": 0,
+            "column": 2,
+            "activeLow": true,
+            "defaultKeyCode": "KeyE"
+          },
+          {
+            "id": "key-r0-c3",
+            "name": "R",
+            "type": "matrix-key",
+            "row": 0,
+            "column": 3,
+            "activeLow": true,
+            "defaultKeyCode": "KeyR"
+          },
+          {
+            "id": "key-r0-c4",
+            "name": "T",
+            "type": "matrix-key",
+            "row": 0,
+            "column": 4,
+            "activeLow": true,
+            "defaultKeyCode": "KeyT"
+          },
+          {
+            "id": "key-r0-c5",
+            "name": "Y",
+            "type": "matrix-key",
+            "row": 0,
+            "column": 5,
+            "activeLow": true,
+            "defaultKeyCode": "KeyY"
+          },
+          {
+            "id": "key-r0-c6",
+            "name": "U",
+            "type": "matrix-key",
+            "row": 0,
+            "column": 6,
+            "activeLow": true,
+            "defaultKeyCode": "KeyU"
+          },
+          {
+            "id": "key-r0-c7",
+            "name": "I",
+            "type": "matrix-key",
+            "row": 0,
+            "column": 7,
+            "activeLow": true,
+            "defaultKeyCode": "KeyI"
+          },
+          {
+            "id": "key-r0-c8",
+            "name": "O",
+            "type": "matrix-key",
+            "row": 0,
+            "column": 8,
+            "activeLow": true,
+            "defaultKeyCode": "KeyO"
+          },
+          {
+            "id": "key-r0-c9",
+            "name": "P",
+            "type": "matrix-key",
+            "row": 0,
+            "column": 9,
+            "activeLow": true,
+            "defaultKeyCode": "KeyP"
+          },
+          {
+            "id": "key-r1-c0",
+            "name": "A",
+            "type": "matrix-key",
+            "row": 1,
+            "column": 0,
+            "activeLow": true,
+            "defaultKeyCode": "KeyA"
+          },
+          {
+            "id": "key-r1-c1",
+            "name": "S",
+            "type": "matrix-key",
+            "row": 1,
+            "column": 1,
+            "activeLow": true,
+            "defaultKeyCode": "KeyS"
+          },
+          {
+            "id": "key-r1-c2",
+            "name": "D",
+            "type": "matrix-key",
+            "row": 1,
+            "column": 2,
+            "activeLow": true,
+            "defaultKeyCode": "KeyD"
+          },
+          {
+            "id": "key-r1-c3",
+            "name": "F",
+            "type": "matrix-key",
+            "row": 1,
+            "column": 3,
+            "activeLow": true,
+            "defaultKeyCode": "KeyF"
+          },
+          {
+            "id": "key-r1-c4",
+            "name": "G",
+            "type": "matrix-key",
+            "row": 1,
+            "column": 4,
+            "activeLow": true,
+            "defaultKeyCode": "KeyG"
+          },
+          {
+            "id": "key-r1-c5",
+            "name": "H",
+            "type": "matrix-key",
+            "row": 1,
+            "column": 5,
+            "activeLow": true,
+            "defaultKeyCode": "KeyH"
+          },
+          {
+            "id": "key-r1-c6",
+            "name": "J",
+            "type": "matrix-key",
+            "row": 1,
+            "column": 6,
+            "activeLow": true,
+            "defaultKeyCode": "KeyJ"
+          },
+          {
+            "id": "key-r1-c7",
+            "name": "K",
+            "type": "matrix-key",
+            "row": 1,
+            "column": 7,
+            "activeLow": true,
+            "defaultKeyCode": "KeyK"
+          },
+          {
+            "id": "key-r1-c8",
+            "name": "L",
+            "type": "matrix-key",
+            "row": 1,
+            "column": 8,
+            "activeLow": true,
+            "defaultKeyCode": "KeyL"
+          },
+          {
+            "id": "key-r1-c9",
+            "name": "Key R2 C10",
+            "type": "matrix-key",
+            "row": 1,
+            "column": 9,
+            "activeLow": true
+          },
+          {
+            "id": "key-r2-c0",
+            "name": "Key R3 C1",
+            "type": "matrix-key",
+            "row": 2,
+            "column": 0,
+            "activeLow": true
+          },
+          {
+            "id": "key-r2-c1",
+            "name": "Z",
+            "type": "matrix-key",
+            "row": 2,
+            "column": 1,
+            "activeLow": true,
+            "defaultKeyCode": "KeyZ"
+          },
+          {
+            "id": "key-r2-c2",
+            "name": "X",
+            "type": "matrix-key",
+            "row": 2,
+            "column": 2,
+            "activeLow": true,
+            "defaultKeyCode": "KeyX"
+          },
+          {
+            "id": "key-r2-c3",
+            "name": "C",
+            "type": "matrix-key",
+            "row": 2,
+            "column": 3,
+            "activeLow": true,
+            "defaultKeyCode": "KeyC"
+          },
+          {
+            "id": "key-r2-c4",
+            "name": "V",
+            "type": "matrix-key",
+            "row": 2,
+            "column": 4,
+            "activeLow": true,
+            "defaultKeyCode": "KeyV"
+          },
+          {
+            "id": "key-r2-c5",
+            "name": "B",
+            "type": "matrix-key",
+            "row": 2,
+            "column": 5,
+            "activeLow": true,
+            "defaultKeyCode": "KeyB"
+          },
+          {
+            "id": "key-r2-c6",
+            "name": "N",
+            "type": "matrix-key",
+            "row": 2,
+            "column": 6,
+            "activeLow": true,
+            "defaultKeyCode": "KeyN"
+          },
+          {
+            "id": "key-r2-c7",
+            "name": "M",
+            "type": "matrix-key",
+            "row": 2,
+            "column": 7,
+            "activeLow": true,
+            "defaultKeyCode": "KeyM"
+          },
+          {
+            "id": "key-r2-c8",
+            "name": "Key R3 C9",
+            "type": "matrix-key",
+            "row": 2,
+            "column": 8,
+            "activeLow": true
+          },
+          {
+            "id": "key-r2-c9",
+            "name": "Key R3 C10",
+            "type": "matrix-key",
+            "row": 2,
+            "column": 9,
+            "activeLow": true
+          },
+          {
+            "id": "key-r3-c5",
+            "name": "Key R4 C6",
+            "type": "matrix-key",
+            "row": 3,
+            "column": 5,
+            "activeLow": true
+          },
+          {
+            "id": "key-r3-c6",
+            "name": "Key R4 C7",
+            "type": "matrix-key",
+            "row": 3,
+            "column": 6,
+            "activeLow": true
+          },
+          {
+            "id": "key-r3-c7",
+            "name": "Key R4 C8",
+            "type": "matrix-key",
+            "row": 3,
+            "column": 7,
+            "activeLow": true
+          },
+          {
+            "id": "key-r3-c8",
+            "name": "Key R4 C9",
+            "type": "matrix-key",
+            "row": 3,
+            "column": 8,
+            "activeLow": true
+          },
+          {
+            "id": "key-r3-c9",
+            "name": "Key R4 C10",
+            "type": "matrix-key",
+            "row": 3,
+            "column": 9,
+            "activeLow": true
+          }
+        ],
+        "pins": {
+          "display": {
+            "sclk": 36,
+            "mosi": 33,
+            "miso": null,
+            "cs": 34,
+            "dc": 35,
+            "busy": 37,
+            "busyActiveLow": true,
+            "reset": null,
+            "enable": null,
+            "enableActiveHigh": null,
+            "backlight": null
+          },
+          "touch": {
+            "address": 26,
+            "sda": 13,
+            "scl": 14,
+            "irq": 12,
+            "reset": 45,
+            "controller": "CST328",
+            "registerAddressBytes": 2
+          },
+          "keyboard": {
+            "address": 52,
+            "sda": 13,
+            "scl": 14,
+            "irq": 15,
+            "controller": "TCA8418",
+            "matrix": [
+              4,
+              10
+            ],
+            "physicalKeyCount": 35
+          }
+        }
+      },
+      "basis": "official",
+      "sourceIds": [
+        "deck-pro-readme",
+        "deck-pro-v1-pins",
+        "deck-pro-keyboard",
+        "deck-pro-cst328",
+        "deck-pro-touch-init",
+        "deck-pro-uc8253-driver",
+        "deck-pro-uc8253-panel",
+        "deck-pro-factory-readme",
+        "official-store-shopify-1"
+      ],
+      "notes": "物理硬件与已实现模拟能力分开记录；出厂固件运行不由引脚或协议单测推导。"
+    },
+    {
+      "id": "factory-firmware",
+      "label": "所列版次的官方出厂固件",
+      "value": {
+        "firmwareId": "lilygo-t-deck-pro-official-factory",
+        "version": "V1.2 · 2025-04-12"
+      },
+      "basis": "official",
+      "sourceIds": [
+        "official-factory-bin"
+      ],
+      "notes": "H693 V1.2 屏幕复位修复版在 0xC90000 处包含完整的 SPIFFS，与厂商单独发布的 spiffs.bin 逐字节相同。v1.6 主程序需要另写文件系统。"
+    },
+    {
+      "id": "derived-model-stage31-binding",
+      "label": "Pro V1.0 当前可见重建精确绑定",
+      "value": {
+        "modelSha256": "c3f3ecc6409eeecc0b743848be517bbe916c39fc12ba42b348390db5c049c60a",
+        "storedGeometrySha256": "142493509effe2c10c731d4691c51b824a8be907ac94566bb5dfef37e7ee8838",
+        "assetTarSha256": "8530c654569df5a2738ce5f5d751e0f7a4df04e5a1220dd35be044ec335d5b4f",
+        "assetPlanSha256": "b93cef56a59ff753caebbedbfe406e8d4499530cbcd7687b114a9bfa520de65b",
+        "sourceToolsCommit": "0730c6d29c0c401ba984c7b5492e1ef4730f756d",
+        "parts": 63,
+        "readonlyObservers": 12,
+        "changedRuntimeAssets": 5,
+        "unchangedOriginalJpegDependencies": 3,
+        "nativeFourStlSixFloatByteExact": true,
+        "sourceCadScale": 1,
+        "target": "V1.0 HD-V1-250326 only",
+        "pcmIllustrationNotClosedUnitOrDefaultBomProof": true
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl",
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf"
+      ],
+      "method": "固定31 tar逐SHA读取；原四STL三角形顺序/顶点/法向真正逐字节保留，原厂框架和同型号照片支撑实际盖板/墨水屏、35键帽、两个中空外口和内部特定载体参考。V1.0/V1.1与PCM/A7682E为两条版本轴，不混MAX或厂家默认BOM。",
+      "uncertainty": "仅V1.0来源可见/参考重建和只读观察，不认证完整BOM、内部生产版板形/层叠/路由/元件深度、PCM与闭壳照片选配配对、针1/插合或光学。内部照片位置约±2.5mm/板层叠约±.6mm，若干FPC/白座/双线角色、SIM各层与第二卡电气身份仍未知。固件/runtime/生产/品牌完整标定未执行或授予。",
+      "notes": "原22来源/5facts、rawassets/unknowns、modelReview历史、factoryFirmware/runtime、硬件版次原样保留；原调查中40件CAD模型属于140d历史状态，当前派生资产以本fact的c3绑定为准。"
+    },
+    {
+      "id": "derived-ports-stage31-observers",
+      "label": "十二处只读载体与实际目录消费",
+      "value": {
+        "modelSha256": "c3f3ecc6409eeecc0b743848be517bbe916c39fc12ba42b348390db5c049c60a",
+        "anchors": [
+          {
+            "id": "usb-c-mouth",
+            "type": "USB-C",
+            "parentPart": "usb-c-photo-hollow-sleeve",
+            "positionMm": [
+              -32.2,
+              39.978,
+              -0.165
+            ],
+            "normal": [
+              -1,
+              0,
+              0
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "sim-sd-combined-mouth",
+            "type": "SIM-microSD-combined-card-mouth",
+            "parentPart": "sim-sd-combined-photo-hollow-shell",
+            "positionMm": [
+              -28.2,
+              18.7223,
+              0.3573
+            ],
+            "normal": [
+              -1,
+              0,
+              0
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "epaper-module-rear-carrier",
+            "type": "internal-GDEQ031T10-module-back-carrier",
+            "parentPart": "epaper-reference-body",
+            "positionMm": [
+              -0.02,
+              18.87,
+              3.373975961446762
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "gps-rf-photo-observer",
+            "type": "RF-coaxial-photo-observer",
+            "parentPart": "gps-rf-photo-observer-carrier",
+            "positionMm": [
+              24.00549999999999,
+              44.948563692307694,
+              0.97
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "wifi-rf-photo-observer",
+            "type": "RF-coaxial-photo-observer",
+            "parentPart": "wifi-rf-photo-observer-carrier",
+            "positionMm": [
+              21.9895,
+              20.095745230769225,
+              0.97
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "lora-rf-photo-observer",
+            "type": "RF-coaxial-photo-observer",
+            "parentPart": "lora-rf-photo-observer-carrier",
+            "positionMm": [
+              22.11549999999999,
+              7.86554246153846,
+              0.97
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "gsm-rf-photo-observer",
+            "type": "RF-coaxial-photo-observer",
+            "parentPart": "gsm-rf-photo-observer-carrier",
+            "positionMm": [
+              17.169999999999995,
+              -49.88455938461539,
+              0.97
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "white-fpc-latch-photo-observer",
+            "type": "internal-FPC-photo-latch-observer",
+            "parentPart": "white-fpc-latch-photo-observer-carrier",
+            "positionMm": [
+              -7.570000000000001,
+              -2.5334000000000003,
+              0.72
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "black-fpc-latch-photo-observer",
+            "type": "internal-FPC-photo-latch-observer",
+            "parentPart": "black-fpc-latch-photo-observer-carrier",
+            "positionMm": [
+              -10.820000000000004,
+              -12.016712307692316,
+              0.72
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "lower-two-wire-plug-photo-observer",
+            "type": "internal-two-wire-plug-photo-observer",
+            "parentPart": "lower-two-wire-plug-photo-observer-carrier",
+            "positionMm": [
+              12.934999999999999,
+              -38.014068461538464,
+              0.72
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "lower-right-white-housing-photo-observer",
+            "type": "internal-white-housing-photo-observer",
+            "parentPart": "lower-right-white-housing-photo-observer-carrier",
+            "positionMm": [
+              -26.985000000000003,
+              -42.919230000000006,
+              0.72
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "six-service-pad-photo-observer",
+            "type": "internal-photo-service-pad-group",
+            "parentPart": "six-service-pad-photo-observer-carrier",
+            "positionMm": [
+              27.587000000000003,
+              -9.564131538461545,
+              1.7
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "allowConnections": false
+          }
+        ],
+        "finiteFrames": 144,
+        "strictCatalogCarrierMappings": 48,
+        "falseClearCount": 0,
+        "catalogSourceAppends": 9,
+        "prospectiveCatalogSchemaNewErrors": 0,
+        "externalOrdinaryButtons": 2,
+        "newHostProfiles": 0,
+        "usbAndCommonCardNormal": [
+          -1,
+          0,
+          0
+        ],
+        "commonCardRecessRelativeUsbEstimateMm": 4.0,
+        "individualCardLayersUnresolved": true,
+        "sourceLocalCarrierToAssembly": "I, baked absolute mm"
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl",
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-v1-main-schematic-pdf",
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-middle-bezel-stl",
+        "lilygo-t-deck-pro-official-photo-0"
+      ],
+      "method": "原壳与V1.0裸板图确认USB及U24 WL-SIM3IN2-238一个SIM/SD共用口，真实中空而非封口块；同图USB外伸差量要求卡口约内退4mm±1mm，旧近壳口草稿保留。内部9组有特定实际参考载体与表面取样，RF接点和服务触区不是按原理图备选焊位计数；4.0mm不是插合深度认证。旧microSD逻辑SPI36/33/47/CS48保留，显式modelAnchorType别名通过实际消费者，未放宽校验。",
+      "uncertainty": "仅V1.0来源可见/参考重建和只读观察，不认证完整BOM、内部生产版板形/层叠/路由/元件深度、PCM与闭壳照片选配配对、针1/插合或光学。内部照片位置约±2.5mm/板层叠约±.6mm，若干FPC/白座/双线角色、SIM各层与第二卡电气身份仍未知。固件/runtime/生产/品牌完整标定未执行或授予。",
+      "notes": "法向是来源可观察视面，非电气IN/OUT或认证插入轴。所有allowConnections=false；实际普通UI原策略已提示USB暂不能自动匹配/TF仅资料展示，内部位不列外接按钮，故未改全局connections或新增host。有限取景可见不等于机外可达或能接线。"
+    },
+    {
+      "id": "derived-display-mechanics-stage31",
+      "label": "原壳台阶下显示、实体键与机械数值",
+      "value": {
+        "modelSha256": "c3f3ecc6409eeecc0b743848be517bbe916c39fc12ba42b348390db5c049c60a",
+        "geometrySha256": "142493509effe2c10c731d4691c51b824a8be907ac94566bb5dfef37e7ee8838",
+        "aaSizeMm": [
+          47.04,
+          62.72
+        ],
+        "moduleFamilySizeMm": [
+          53.24,
+          73.8,
+          0.926
+        ],
+        "aaLongAxisOffsetMm": 2.64,
+        "livePixelZMm": 4.300975961446762,
+        "nativeMaskLedgeZMm": 5.4999759793281555,
+        "coverFrontZMm": 6.4999759793281555,
+        "unknownTouchAdhesiveGapMm": 1.2,
+        "aaClearPoints": 25,
+        "maskPerimeterPoints": 8,
+        "nativeLedgeContacts": 4,
+        "physicalCapHits": 35,
+        "trueCavityRays": 18,
+        "allMechanicalPairs": 1953,
+        "newIntersections": 0,
+        "unresolvedPairs": 0,
+        "originalNativeContacts": [
+          {
+            "a": "external-side-key",
+            "b": "middle-bezel",
+            "strictPositiveAabb": true,
+            "intersectionVolumeMm3": 1.5957547372299483,
+            "bothOriginalNative": true,
+            "error": null
+          },
+          {
+            "a": "external-side-key",
+            "b": "rear-housing",
+            "strictPositiveAabb": true,
+            "intersectionVolumeMm3": 1.8775457029029876,
+            "bothOriginalNative": true,
+            "error": null
+          },
+          {
+            "a": "middle-bezel",
+            "b": "front-housing",
+            "strictPositiveAabb": true,
+            "intersectionVolumeMm3": 0.004170756633925669,
+            "bothOriginalNative": true,
+            "error": null
+          },
+          {
+            "a": "rear-housing",
+            "b": "front-housing",
+            "strictPositiveAabb": true,
+            "intersectionVolumeMm3": 0.030614985099456742,
+            "bothOriginalNative": true,
+            "error": null
+          }
+        ],
+        "originalCatalogControlsRetained": 36,
+        "bootResetSplitPressNotQualified": true
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl",
+        "deckpro-stage31-fixed-panel-specification-pdf",
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-module-option-illustration-png"
+      ],
+      "method": "GDEQ固定厂家PDF的真实有效区与2.64长边偏移结合30键照片配准（最大残差.692px）；盖板按5.5源台阶实际轮廓、6.5口沿齐平，屏模组在4.3源底承面下。旧像素高于盖板、上抬屏体3.5708mm3穿框、参考板/卡座错误接触等负面均保留；新件1953对0新增/0未决，原四件间4处源交叠原量保留。",
+      "uncertainty": "仅V1.0来源可见/参考重建和只读观察，不认证完整BOM、内部生产版板形/层叠/路由/元件深度、PCM与闭壳照片选配配对、针1/插合或光学。内部照片位置约±2.5mm/板层叠约±.6mm，若干FPC/白座/双线角色、SIM各层与第二卡电气身份仍未知。固件/runtime/生产/品牌完整标定未执行或授予。",
+      "notes": "表面照片只映射到保持原几何的后壳及保守PCB参考，未建元件深度不是完整内部BOM；真实原壳、中空口和所有原三角形保留，不以照片掩盖已知错件。PCB边界是原壳净空约束下的参考而非生产钻孔；35实际键帽直接绑定旧matrix控制，源一体BOOT/RST的按压分区仍待核。"
+    },
+    {
+      "id": "derived-replay-stage31-provenance",
+      "label": "新归档与最终独立重放和捕获条件",
+      "value": {
+        "modelSha256": "c3f3ecc6409eeecc0b743848be517bbe916c39fc12ba42b348390db5c049c60a",
+        "factorySha256AtActualCapture": "29c4ee2bb13d484af87dcb2b6cafa6a14d5b32d99a31b7b3fc3a47497bf1ef06",
+        "immutableRuntimeSourceGitCommit": "a05eae41275527755800222abe85b3e5f36e4867",
+        "beforeDataMainCommit": "b9d1e8ea800f5cd037e5d3d99ae305a88ee44356",
+        "sourceIdentityRecords": 25,
+        "distinctManufacturerBodies": 22,
+        "newFetchedSourceRecords": 21,
+        "newHttpByThisKnowledgePacket": 0,
+        "freshRuntimeFilesByteExact": 8,
+        "oldCompiledMeshPngQualifiedNpzOrAfterCopied": false,
+        "publicNumericRecipeMaterialCommit": "ac4f522bd7bedeeb56da7cf294862cfb3a918ad7",
+        "existingBeforeCheckActuallyPresent": true,
+        "runtimeValidation": false
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl",
+        "deckpro-stage31-fixed-panel-specification-pdf",
+        "lilygo-t-deck-pro-official-photo-0",
+        "deckpro-stage31-module-option-illustration-png",
+        "deckpro-stage31-deck-pro-readme"
+      ],
+      "method": "从固定tar复制21新增fetched身份和21不同body到真实archives，精确SHA/bytes/原UTC/+00同瞬时Z，不造抓取时间。旧4重叠身份保留原秒精度和原archiveName，4STL/35数值键帽从公开固定元数据与原始来源重建，不复制旧mesh/PNG/NPZ/after，8文件byteexact。",
+      "uncertainty": "仅V1.0来源可见/参考重建和只读观察，不认证完整BOM、内部生产版板形/层叠/路由/元件深度、PCM与闭壳照片选配配对、针1/插合或光学。内部照片位置约±2.5mm/板层叠约±.6mm，若干FPC/白座/双线角色、SIM各层与第二卡电气身份仍未知。固件/runtime/生产/品牌完整标定未执行或授予。",
+      "notes": "fresh重放先抓到numpy数值相等不代表+0/-0字节相同：旧错误算法9522法向零符号位差异保留负面。修为原坐标法向再properR并用tobytes/SHA验证后，c3新SHA重跑真实WebGL/144视角/48消费/普通UI；旧5ccc收据只作历史，不重签。当前新捕获为a05/29c，不冒充后续组合；原检查ee79真实存在，旧导出精度仅存历史。"
+    }
+  ],
+  "revisions": [],
+  "sources": [
+    {
+      "id": "product-page",
+      "title": "Spark 所列商品页",
+      "url": "https://lilygo.cc/products/t-deck-pro",
+      "kind": "official-linked-entry",
+      "status": "linked",
+      "discoveredFrom": "spark-product-catalog"
+    },
+    {
+      "id": "github-repo",
+      "title": "Spark 所列源码仓库",
+      "url": "https://github.com/Xinyuan-LilyGO/T-Deck-Pro",
+      "kind": "official-linked-entry",
+      "status": "linked",
+      "discoveredFrom": "spark-product-catalog"
+    },
+    {
+      "id": "spark-product-catalog",
+      "title": "LILYGO Spark 固定提交产品目录",
+      "kind": "official-product-inventory",
+      "status": "fetched",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
+      "fetchedAt": "2026-10-28T05:17:33Z",
+      "sha256": "e2a6b0ee0c1531db400120b927b2b4f70b3e70fdb922814245fa173eaba8deb9",
+      "bytes": 436499,
+      "mediaType": "text/plain",
+      "archiveName": "firmware_manifest_v2.json",
+      "revision": {
+        "commit": "0fd728e800d9ebaa5a15515b49aa6244f3453340",
+        "committedAt": "2026-09-05T15:03:40Z"
+      }
+    },
+    {
+      "id": "lilygo-t-deck-pro-official-photo-0",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_9.jpg?v=1742883880",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_9.jpg?v=1742883880",
+      "fetchedAt": "2026-11-22T06:56:57Z",
+      "bytes": 83289,
+      "sha256": "7a442c484119a0809a79ada919c7b9a59d28c9ed01f04812032b73a3574d23bc",
+      "mediaType": "image/jpeg",
+      "status": "fetched",
+      "file": "reference-0.jpg",
+      "kind": "manufacturer-photo",
+      "title": "lilygo t deck pro official photo 0",
+      "archiveName": "lilygo-t-deck-pro-official-photo-0.jpg"
+    },
+    {
+      "id": "lilygo-t-deck-pro-official-photo-1",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_6.jpg?v=1742883880",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_6.jpg?v=1742883880",
+      "fetchedAt": "2026-11-22T06:56:57Z",
+      "bytes": 69519,
+      "sha256": "ceb478d711713d342eb99ab07ff18300a0b73b36fbe3d6f2c108a2044b63b108",
+      "mediaType": "image/jpeg",
+      "status": "fetched",
+      "file": "reference-1.jpg",
+      "kind": "manufacturer-photo",
+      "title": "lilygo t deck pro official photo 1",
+      "archiveName": "lilygo-t-deck-pro-official-photo-1.jpg"
+    },
+    {
+      "id": "lilygo-t-deck-pro-official-photo-2",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_7.jpg?v=1742883880",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_7.jpg?v=1742883880",
+      "fetchedAt": "2026-11-22T06:57:02Z",
+      "bytes": 50985,
+      "sha256": "77e79a794dd80478ae349a7af1eb1e1b0e956a7e9e35033a6295a54694686313",
+      "mediaType": "image/jpeg",
+      "status": "fetched",
+      "file": "reference-2.jpg",
+      "kind": "manufacturer-photo",
+      "title": "lilygo t deck pro official photo 2",
+      "archiveName": "lilygo-t-deck-pro-official-photo-2.jpg"
+    },
+    {
+      "id": "lilygo-t-deck-pro-manufacturer-key-stl",
+      "productId": "lilygo-t-deck-pro",
+      "file": "manufacturer-key.stl.gz",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/key.stl",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/key.stl",
+      "repository": "Xinyuan-LilyGO/T-Deck-Pro",
+      "repositoryPath": "case/key.stl",
+      "blobSha": "97b01630d52fc0dedbf6ffa407d19e0d591a06f7",
+      "fetchedAt": "2026-11-22T07:32:25Z",
+      "bytes": 49484,
+      "sha256": "af9916fa2b28c60d0e3725897fccd3cd909698072b9038894eda64b30d3938d4",
+      "mediaType": "application/octet-stream",
+      "status": "fetched",
+      "revisionType": "pinned-git-revision",
+      "kind": "manufacturer-cad",
+      "sourceFormat": "STL",
+      "sourceUnit": "not-encoded",
+      "storedSha256": "b8484ad92a2ac93a47c6a5ee1f00c865ad5c7f556390bf2968aba953e4e42c4f",
+      "archiveSha256": "b8484ad92a2ac93a47c6a5ee1f00c865ad5c7f556390bf2968aba953e4e42c4f",
+      "compression": "gzip",
+      "revision": "53bcfa593b1df064894a8efc5a7e15e4524b09d2",
+      "hashScope": "sha256/bytes describe original fetched source; storedSha256 describes gzip artifact.",
+      "title": "lilygo t deck pro manufacturer key stl",
+      "archiveName": "lilygo-t-deck-pro-manufacturer-key-stl.gz"
+    },
+    {
+      "id": "lilygo-t-deck-pro-manufacturer-middle-bezel-stl",
+      "productId": "lilygo-t-deck-pro",
+      "file": "manufacturer-middle-bezel.stl.gz",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/middle-bezel.stl",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/middle-bezel.stl",
+      "repository": "Xinyuan-LilyGO/T-Deck-Pro",
+      "repositoryPath": "case/middle-bezel.stl",
+      "blobSha": "29620ccc60aca3c6dcb762079834655e4c9b9ae5",
+      "fetchedAt": "2026-11-22T07:32:25Z",
+      "bytes": 2232984,
+      "sha256": "6f6d105eb2cbd33ddbf94481ba7e1113a8b6b971a4e1b85dd93d53365dc26bc6",
+      "mediaType": "application/octet-stream",
+      "status": "fetched",
+      "revisionType": "pinned-git-revision",
+      "kind": "manufacturer-cad",
+      "sourceFormat": "STL",
+      "sourceUnit": "not-encoded",
+      "storedSha256": "07ec38a2e0cf2284fe114c37936a6796e6d69cd63acaa25a9ae8627767a7677a",
+      "archiveSha256": "07ec38a2e0cf2284fe114c37936a6796e6d69cd63acaa25a9ae8627767a7677a",
+      "compression": "gzip",
+      "revision": "53bcfa593b1df064894a8efc5a7e15e4524b09d2",
+      "hashScope": "sha256/bytes describe original fetched source; storedSha256 describes gzip artifact.",
+      "title": "lilygo t deck pro manufacturer middle bezel stl",
+      "archiveName": "lilygo-t-deck-pro-manufacturer-middle-bezel-stl.gz"
+    },
+    {
+      "id": "lilygo-t-deck-pro-manufacturer-rear-cover-stl",
+      "productId": "lilygo-t-deck-pro",
+      "file": "manufacturer-rear-cover.stl.gz",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/rear-cover.stl",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/rear-cover.stl",
+      "repository": "Xinyuan-LilyGO/T-Deck-Pro",
+      "repositoryPath": "case/rear-cover.stl",
+      "blobSha": "0d6cd094008be85a6f4121e339b377b12910791c",
+      "fetchedAt": "2026-11-22T07:32:25Z",
+      "bytes": 1267584,
+      "sha256": "349fd13d80cc5a9961a009c0c0f81afbca5f8bdd6bfb4574d2c65b08476e82a2",
+      "mediaType": "application/octet-stream",
+      "status": "fetched",
+      "revisionType": "pinned-git-revision",
+      "kind": "manufacturer-cad",
+      "sourceFormat": "STL",
+      "sourceUnit": "not-encoded",
+      "storedSha256": "696fdebc7e1c7d4d78a14023410646980238a7e84b277a5698c1795158f05866",
+      "archiveSha256": "696fdebc7e1c7d4d78a14023410646980238a7e84b277a5698c1795158f05866",
+      "compression": "gzip",
+      "revision": "53bcfa593b1df064894a8efc5a7e15e4524b09d2",
+      "hashScope": "sha256/bytes describe original fetched source; storedSha256 describes gzip artifact.",
+      "title": "lilygo t deck pro manufacturer rear cover stl",
+      "archiveName": "lilygo-t-deck-pro-manufacturer-rear-cover-stl.gz"
+    },
+    {
+      "id": "lilygo-t-deck-pro-manufacturer-surface-covre-stl",
+      "productId": "lilygo-t-deck-pro",
+      "file": "manufacturer-surface-covre.stl.gz",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/surface-covre.stl",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/surface-covre.stl",
+      "repository": "Xinyuan-LilyGO/T-Deck-Pro",
+      "repositoryPath": "case/surface-covre.stl",
+      "blobSha": "d24756a1446b90c3de51ee0f9bbab93ff65569c2",
+      "fetchedAt": "2026-11-22T07:32:25Z",
+      "bytes": 458084,
+      "sha256": "05a6080466951695315f584c1b31100d438873989d2cde2114919366a2938530",
+      "mediaType": "application/octet-stream",
+      "status": "fetched",
+      "revisionType": "pinned-git-revision",
+      "kind": "manufacturer-cad",
+      "sourceFormat": "STL",
+      "sourceUnit": "not-encoded",
+      "storedSha256": "f0c1deff17503fb88cdf9a0dbdf11098f84c334b2d9205ea0a2d418ff5f1f661",
+      "archiveSha256": "f0c1deff17503fb88cdf9a0dbdf11098f84c334b2d9205ea0a2d418ff5f1f661",
+      "compression": "gzip",
+      "revision": "53bcfa593b1df064894a8efc5a7e15e4524b09d2",
+      "hashScope": "sha256/bytes describe original fetched source; storedSha256 describes gzip artifact.",
+      "title": "lilygo t deck pro manufacturer surface covre stl",
+      "archiveName": "lilygo-t-deck-pro-manufacturer-surface-covre-stl.gz"
+    },
+    {
+      "id": "lilygo-t-deck-pro-repository-license",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/LICENSE.txt",
+      "status": "fetched",
+      "fetchedAt": "2026-11-22T07:37:28Z",
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+      "bytes": 35147,
+      "mediaType": "text/plain",
+      "file": "SOURCE-LICENSE.txt",
+      "title": "lilygo t deck pro repository license",
+      "kind": "official-product-document",
+      "archiveName": "lilygo-t-deck-pro-repository-license.txt"
+    },
+    {
+      "id": "official-store-shopify-1",
+      "status": "fetched",
+      "url": "https://lilygo.cc/products.json?limit=250&page=1",
+      "resolvedUrl": "https://lilygo.cc/products.json?limit=250&page=1",
+      "fetchedAt": "2026-11-22T06:40:59Z",
+      "mediaType": "application/json",
+      "bytes": 2507924,
+      "sha256": "104c2d8fd1db5a4292c535622aba59f69185931038e6934e1a32df2e31799ba1",
+      "title": "official-store-shopify-1",
+      "kind": "official-documentation",
+      "archiveName": "official-store-shopify-1.source",
+      "archiveStorage": "Retained in ignored manufacturer audit cache; pinned URL and content hash permit re-fetch."
+    },
+    {
+      "id": "official-wiki-t-deck-pro",
+      "status": "fetched",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t-deck-series/t-deck-pro/index.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t-deck-series/t-deck-pro/index.md",
+      "fetchedAt": "2026-11-22T06:42:45Z",
+      "mediaType": "text/plain",
+      "bytes": 9126,
+      "sha256": "519992103b31c3938280b084ef6b389ebd6677f1dc660963e0fb3a5c33f44eae",
+      "gitBlobSha": "1d4ae3012b9fe05ddc5d7ebfe317bfa1f6df3053",
+      "path": "en/products/t-deck-series/t-deck-pro/index.md",
+      "gitTreeSha": "87ffff2a3c69d63edd2188d683692bc6b6395e52",
+      "revision": "4cee08b29a7fd174915da3dfbed5caac17328b61",
+      "revisionKind": "git-commit",
+      "commit": "4cee08b29a7fd174915da3dfbed5caac17328b61",
+      "gitRevisionEvidence": {
+        "url": "https://api.github.com/repos/Xinyuan-LilyGO/documentation/git/commits/4cee08b29a7fd174915da3dfbed5caac17328b61",
+        "resolvedUrl": "https://api.github.com/repos/Xinyuan-LilyGO/documentation/git/commits/4cee08b29a7fd174915da3dfbed5caac17328b61",
+        "status": "fetched",
+        "fetchedAt": "2026-11-22T07:38:51Z",
+        "mediaType": "application/json",
+        "bytes": 1156,
+        "sha256": "3a7599230d379c76ee1d0565cdd6bbe91130854a7e9da6e9672bd7dc53bf5615",
+        "transport": "GitHub connector GET git/commits; exact returned UTF-8 snapshot",
+        "archiveName": "target/lilygo-audit/git-object-verification/Xinyuan-LilyGO__documentation.raw"
+      },
+      "title": "official wiki t deck pro",
+      "kind": "official-product-document",
+      "archiveName": "en__products__t-deck-series__t-deck-pro__index.md"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/readme.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/readme.md",
+      "fetchedAt": "2026-11-22T06:59:48Z",
+      "bytes": 14484,
+      "sha256": "c44f5bf56231858d8be52d07c9d1d250fa639c14d115273165497ab62679a1a4",
+      "mediaType": "text/plain",
+      "commit": "e3246046972716edd5f264a6047ba3572a851b23",
+      "path": "readme.md",
+      "repository": "Xinyuan-LilyGO/T-Deck-Pro",
+      "id": "deck-pro-readme",
+      "status": "fetched",
+      "title": "Xinyuan-LilyGO/T-Deck-Pro/readme.md",
+      "kind": "official-documentation",
+      "type": "manufacturer-source",
+      "revision": "e3246046972716edd5f264a6047ba3572a851b23",
+      "gitBlobSha": "2350c8a8f2f5794ce3cf090cbc985829174b5e03",
+      "archiveName": "T-Deck-Pro__readme.md",
+      "archiveStorage": "Untracked audit cache under target/lilygo-epaper-sources; fetch the pinned URL and verify SHA-256 to reproduce. Upstream source bodies are not redistributed by this profile.",
+      "revisionKind": "git-commit",
+      "gitTreeSha": "22ba6fd606a2d4200a104358a72c798b41c993bf",
+      "gitRevisionEvidence": {
+        "url": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck-Pro/git/commits/e3246046972716edd5f264a6047ba3572a851b23",
+        "resolvedUrl": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck-Pro/git/commits/e3246046972716edd5f264a6047ba3572a851b23",
+        "status": "fetched",
+        "fetchedAt": "2026-11-22T07:38:51Z",
+        "mediaType": "application/json",
+        "bytes": 1133,
+        "sha256": "28255ba9114917dd947bc48ce16d660f70af16225c655bb2964759d3d491d996",
+        "transport": "GitHub connector GET git/commits; exact returned UTF-8 snapshot",
+        "archiveName": "target/lilygo-audit/git-object-verification/Xinyuan-LilyGO__T-Deck-Pro.raw"
+      }
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/examples/factory/utilities.h",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/examples/factory/utilities.h",
+      "fetchedAt": "2026-11-22T06:59:41Z",
+      "bytes": 3023,
+      "sha256": "d8773ba9b65310f1d0c7618739a9334b9c911a1973f554c658052cfc29558fd4",
+      "mediaType": "text/plain",
+      "commit": "e3246046972716edd5f264a6047ba3572a851b23",
+      "path": "examples/factory/utilities.h",
+      "repository": "Xinyuan-LilyGO/T-Deck-Pro",
+      "id": "deck-pro-v1-pins",
+      "status": "fetched",
+      "title": "Xinyuan-LilyGO/T-Deck-Pro/examples/factory/utilities.h",
+      "kind": "official-documentation",
+      "type": "manufacturer-source",
+      "revision": "e3246046972716edd5f264a6047ba3572a851b23",
+      "gitBlobSha": "61aad691ef9e79dc3d43ee3670a0891762a8e272",
+      "archiveName": "T-Deck-Pro__examples__factory__utilities.h",
+      "archiveStorage": "Untracked audit cache under target/lilygo-epaper-sources; fetch the pinned URL and verify SHA-256 to reproduce. Upstream source bodies are not redistributed by this profile.",
+      "revisionKind": "git-commit",
+      "gitTreeSha": "22ba6fd606a2d4200a104358a72c798b41c993bf",
+      "gitRevisionEvidence": {
+        "url": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck-Pro/git/commits/e3246046972716edd5f264a6047ba3572a851b23",
+        "resolvedUrl": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck-Pro/git/commits/e3246046972716edd5f264a6047ba3572a851b23",
+        "status": "fetched",
+        "fetchedAt": "2026-11-22T07:38:51Z",
+        "mediaType": "application/json",
+        "bytes": 1133,
+        "sha256": "28255ba9114917dd947bc48ce16d660f70af16225c655bb2964759d3d491d996",
+        "transport": "GitHub connector GET git/commits; exact returned UTF-8 snapshot",
+        "archiveName": "target/lilygo-audit/git-object-verification/Xinyuan-LilyGO__T-Deck-Pro.raw"
+      }
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/examples/factory/peri_keypad.cpp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/examples/factory/peri_keypad.cpp",
+      "fetchedAt": "2026-11-22T06:59:41Z",
+      "bytes": 2389,
+      "sha256": "43cb77dbf4eb3b01e8030a60afdf1ee4f574de9633c8e357177e7e1d4423e3c5",
+      "mediaType": "text/plain",
+      "commit": "e3246046972716edd5f264a6047ba3572a851b23",
+      "path": "examples/factory/peri_keypad.cpp",
+      "repository": "Xinyuan-LilyGO/T-Deck-Pro",
+      "id": "deck-pro-keyboard",
+      "status": "fetched",
+      "title": "Xinyuan-LilyGO/T-Deck-Pro/examples/factory/peri_keypad.cpp",
+      "kind": "official-documentation",
+      "type": "manufacturer-source",
+      "revision": "e3246046972716edd5f264a6047ba3572a851b23",
+      "gitBlobSha": "c526eaaba6643cff559ff42512532e50621a3bc6",
+      "archiveName": "T-Deck-Pro__examples__factory__peri_keypad.cpp",
+      "archiveStorage": "Untracked audit cache under target/lilygo-epaper-sources; fetch the pinned URL and verify SHA-256 to reproduce. Upstream source bodies are not redistributed by this profile.",
+      "revisionKind": "git-commit",
+      "gitTreeSha": "22ba6fd606a2d4200a104358a72c798b41c993bf",
+      "gitRevisionEvidence": {
+        "url": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck-Pro/git/commits/e3246046972716edd5f264a6047ba3572a851b23",
+        "resolvedUrl": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck-Pro/git/commits/e3246046972716edd5f264a6047ba3572a851b23",
+        "status": "fetched",
+        "fetchedAt": "2026-11-22T07:38:51Z",
+        "mediaType": "application/json",
+        "bytes": 1133,
+        "sha256": "28255ba9114917dd947bc48ce16d660f70af16225c655bb2964759d3d491d996",
+        "transport": "GitHub connector GET git/commits; exact returned UTF-8 snapshot",
+        "archiveName": "target/lilygo-audit/git-object-verification/Xinyuan-LilyGO__T-Deck-Pro.raw"
+      }
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/examples/factory/hyn_cst3xx.c",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/examples/factory/hyn_cst3xx.c",
+      "fetchedAt": "2026-11-22T06:59:41Z",
+      "bytes": 7133,
+      "sha256": "6aaba7656b931e16ca539b42ea29668b4d1853eecbb1e538b8f0a595210a70b1",
+      "mediaType": "text/plain",
+      "commit": "e3246046972716edd5f264a6047ba3572a851b23",
+      "path": "examples/factory/hyn_cst3xx.c",
+      "repository": "Xinyuan-LilyGO/T-Deck-Pro",
+      "id": "deck-pro-cst328",
+      "status": "fetched",
+      "title": "Xinyuan-LilyGO/T-Deck-Pro/examples/factory/hyn_cst3xx.c",
+      "kind": "official-documentation",
+      "type": "manufacturer-source",
+      "revision": "e3246046972716edd5f264a6047ba3572a851b23",
+      "gitBlobSha": "51dfcb7bfdfa66fa675f1c95383b0c132fa227ed",
+      "archiveName": "T-Deck-Pro__examples__factory__hyn_cst3xx.c",
+      "archiveStorage": "Untracked audit cache under target/lilygo-epaper-sources; fetch the pinned URL and verify SHA-256 to reproduce. Upstream source bodies are not redistributed by this profile.",
+      "revisionKind": "git-commit",
+      "gitTreeSha": "22ba6fd606a2d4200a104358a72c798b41c993bf",
+      "gitRevisionEvidence": {
+        "url": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck-Pro/git/commits/e3246046972716edd5f264a6047ba3572a851b23",
+        "resolvedUrl": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck-Pro/git/commits/e3246046972716edd5f264a6047ba3572a851b23",
+        "status": "fetched",
+        "fetchedAt": "2026-11-22T07:38:51Z",
+        "mediaType": "application/json",
+        "bytes": 1133,
+        "sha256": "28255ba9114917dd947bc48ce16d660f70af16225c655bb2964759d3d491d996",
+        "transport": "GitHub connector GET git/commits; exact returned UTF-8 snapshot",
+        "archiveName": "target/lilygo-audit/git-object-verification/Xinyuan-LilyGO__T-Deck-Pro.raw"
+      }
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/examples/factory/hyn_touch.cpp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/examples/factory/hyn_touch.cpp",
+      "fetchedAt": "2026-11-22T06:59:41Z",
+      "bytes": 7290,
+      "sha256": "3dbc96ba0cda276c7e866f9118e43da5dbd0642e6c5e7fff0d5db2c2bb223b96",
+      "mediaType": "text/plain",
+      "commit": "e3246046972716edd5f264a6047ba3572a851b23",
+      "path": "examples/factory/hyn_touch.cpp",
+      "repository": "Xinyuan-LilyGO/T-Deck-Pro",
+      "id": "deck-pro-touch-init",
+      "status": "fetched",
+      "title": "Xinyuan-LilyGO/T-Deck-Pro/examples/factory/hyn_touch.cpp",
+      "kind": "official-documentation",
+      "type": "manufacturer-source",
+      "revision": "e3246046972716edd5f264a6047ba3572a851b23",
+      "gitBlobSha": "3691bc45ede27edd696bf8384de729ba83e72c07",
+      "archiveName": "T-Deck-Pro__examples__factory__hyn_touch.cpp",
+      "archiveStorage": "Untracked audit cache under target/lilygo-epaper-sources; fetch the pinned URL and verify SHA-256 to reproduce. Upstream source bodies are not redistributed by this profile.",
+      "revisionKind": "git-commit",
+      "gitTreeSha": "22ba6fd606a2d4200a104358a72c798b41c993bf",
+      "gitRevisionEvidence": {
+        "url": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck-Pro/git/commits/e3246046972716edd5f264a6047ba3572a851b23",
+        "resolvedUrl": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck-Pro/git/commits/e3246046972716edd5f264a6047ba3572a851b23",
+        "status": "fetched",
+        "fetchedAt": "2026-11-22T07:38:51Z",
+        "mediaType": "application/json",
+        "bytes": 1133,
+        "sha256": "28255ba9114917dd947bc48ce16d660f70af16225c655bb2964759d3d491d996",
+        "transport": "GitHub connector GET git/commits; exact returned UTF-8 snapshot",
+        "archiveName": "target/lilygo-audit/git-object-verification/Xinyuan-LilyGO__T-Deck-Pro.raw"
+      }
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/lib/GxEPD2/src/gdeq/GxEPD2_310_GDEQ031T10.cpp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/lib/GxEPD2/src/gdeq/GxEPD2_310_GDEQ031T10.cpp",
+      "fetchedAt": "2026-11-22T06:59:41Z",
+      "bytes": 13085,
+      "sha256": "a5332026a4bd5318a58a4d5dcfe45ba24df7a3a6d7e4ec0ec1877841fc64d090",
+      "mediaType": "text/plain",
+      "commit": "e3246046972716edd5f264a6047ba3572a851b23",
+      "path": "lib/GxEPD2/src/gdeq/GxEPD2_310_GDEQ031T10.cpp",
+      "repository": "Xinyuan-LilyGO/T-Deck-Pro",
+      "id": "deck-pro-uc8253-driver",
+      "status": "fetched",
+      "title": "Xinyuan-LilyGO/T-Deck-Pro/lib/GxEPD2/src/gdeq/GxEPD2_310_GDEQ031T10.cpp",
+      "kind": "official-documentation",
+      "type": "manufacturer-source",
+      "revision": "e3246046972716edd5f264a6047ba3572a851b23",
+      "gitBlobSha": "3cb1e9f797bd2c92fde834abb19764226d07ef09",
+      "archiveName": "T-Deck-Pro__lib__GxEPD2__src__gdeq__GxEPD2_310_GDEQ031T10.cpp",
+      "archiveStorage": "Untracked audit cache under target/lilygo-epaper-sources; fetch the pinned URL and verify SHA-256 to reproduce. Upstream source bodies are not redistributed by this profile.",
+      "revisionKind": "git-commit",
+      "gitTreeSha": "22ba6fd606a2d4200a104358a72c798b41c993bf",
+      "gitRevisionEvidence": {
+        "url": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck-Pro/git/commits/e3246046972716edd5f264a6047ba3572a851b23",
+        "resolvedUrl": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck-Pro/git/commits/e3246046972716edd5f264a6047ba3572a851b23",
+        "status": "fetched",
+        "fetchedAt": "2026-11-22T07:38:51Z",
+        "mediaType": "application/json",
+        "bytes": 1133,
+        "sha256": "28255ba9114917dd947bc48ce16d660f70af16225c655bb2964759d3d491d996",
+        "transport": "GitHub connector GET git/commits; exact returned UTF-8 snapshot",
+        "archiveName": "target/lilygo-audit/git-object-verification/Xinyuan-LilyGO__T-Deck-Pro.raw"
+      }
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/lib/GxEPD2/src/gdeq/GxEPD2_310_GDEQ031T10.h",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/lib/GxEPD2/src/gdeq/GxEPD2_310_GDEQ031T10.h",
+      "fetchedAt": "2026-11-22T06:59:41Z",
+      "bytes": 6367,
+      "sha256": "9b488bc6b8ce483b6faa8d79b68fdeeed14652f939fc6be9cb0ef77c48f3b7b4",
+      "mediaType": "text/plain",
+      "commit": "e3246046972716edd5f264a6047ba3572a851b23",
+      "path": "lib/GxEPD2/src/gdeq/GxEPD2_310_GDEQ031T10.h",
+      "repository": "Xinyuan-LilyGO/T-Deck-Pro",
+      "id": "deck-pro-uc8253-panel",
+      "status": "fetched",
+      "title": "Xinyuan-LilyGO/T-Deck-Pro/lib/GxEPD2/src/gdeq/GxEPD2_310_GDEQ031T10.h",
+      "kind": "official-documentation",
+      "type": "manufacturer-source",
+      "revision": "e3246046972716edd5f264a6047ba3572a851b23",
+      "gitBlobSha": "9a4458b1e41899719625e79f73ffa74a45b5b1c4",
+      "archiveName": "T-Deck-Pro__lib__GxEPD2__src__gdeq__GxEPD2_310_GDEQ031T10.h",
+      "archiveStorage": "Untracked audit cache under target/lilygo-epaper-sources; fetch the pinned URL and verify SHA-256 to reproduce. Upstream source bodies are not redistributed by this profile.",
+      "revisionKind": "git-commit",
+      "gitTreeSha": "22ba6fd606a2d4200a104358a72c798b41c993bf",
+      "gitRevisionEvidence": {
+        "url": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck-Pro/git/commits/e3246046972716edd5f264a6047ba3572a851b23",
+        "resolvedUrl": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck-Pro/git/commits/e3246046972716edd5f264a6047ba3572a851b23",
+        "status": "fetched",
+        "fetchedAt": "2026-11-22T07:38:51Z",
+        "mediaType": "application/json",
+        "bytes": 1133,
+        "sha256": "28255ba9114917dd947bc48ce16d660f70af16225c655bb2964759d3d491d996",
+        "transport": "GitHub connector GET git/commits; exact returned UTF-8 snapshot",
+        "archiveName": "target/lilygo-audit/git-object-verification/Xinyuan-LilyGO__T-Deck-Pro.raw"
+      }
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/firmware/README.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/firmware/README.md",
+      "fetchedAt": "2026-11-22T06:59:48Z",
+      "bytes": 2621,
+      "sha256": "88a85a8e6aa44112640a0743b1677628df6d2a27cbfde3038812928b3f8a9588",
+      "mediaType": "text/plain",
+      "commit": "e3246046972716edd5f264a6047ba3572a851b23",
+      "path": "firmware/README.md",
+      "repository": "Xinyuan-LilyGO/T-Deck-Pro",
+      "id": "deck-pro-factory-readme",
+      "status": "fetched",
+      "title": "Xinyuan-LilyGO/T-Deck-Pro/firmware/README.md",
+      "kind": "official-documentation",
+      "type": "manufacturer-source",
+      "revision": "e3246046972716edd5f264a6047ba3572a851b23",
+      "gitBlobSha": "d03f491f5a8d0c478c35cf46c9985410e29c4835",
+      "archiveName": "T-Deck-Pro__firmware__README.md",
+      "archiveStorage": "Untracked audit cache under target/lilygo-epaper-sources; fetch the pinned URL and verify SHA-256 to reproduce. Upstream source bodies are not redistributed by this profile.",
+      "revisionKind": "git-commit",
+      "gitTreeSha": "22ba6fd606a2d4200a104358a72c798b41c993bf",
+      "gitRevisionEvidence": {
+        "url": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck-Pro/git/commits/e3246046972716edd5f264a6047ba3572a851b23",
+        "resolvedUrl": "https://api.github.com/repos/Xinyuan-LilyGO/T-Deck-Pro/git/commits/e3246046972716edd5f264a6047ba3572a851b23",
+        "status": "fetched",
+        "fetchedAt": "2026-11-22T07:38:51Z",
+        "mediaType": "application/json",
+        "bytes": 1133,
+        "sha256": "28255ba9114917dd947bc48ce16d660f70af16225c655bb2964759d3d491d996",
+        "transport": "GitHub connector GET git/commits; exact returned UTF-8 snapshot",
+        "archiveName": "target/lilygo-audit/git-object-verification/Xinyuan-LilyGO__T-Deck-Pro.raw"
+      }
+    },
+    {
+      "id": "official-factory-bin",
+      "title": "H693_factory_v1.2_20250412_fix.bin",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/firmware/H693_factory_v1.2_20250412_fix.bin",
+      "kind": "official-firmware",
+      "status": "fetched",
+      "fetchedAt": "2026-11-23T03:29:38Z",
+      "sha256": "35b60973f03e930888242d4fb2a3bcb74f74e833fb73e484de32996a0044d79d",
+      "bytes": 16711680,
+      "archiveName": "35b60973f03e930888242d4fb2a3bcb74f74e833fb73e484de32996a0044d79d.bin"
+    },
+    {
+      "id": "deckpro-stage31-official-wiki",
+      "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-pro/",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-pro/",
+      "sha256": "5868bc16b15ebc3241bb03e580b3eb522d7b7e63cbb2920708a32045737c66f7",
+      "bytes": 252958,
+      "mediaType": "text/html; charset=utf-8",
+      "title": "official-wiki",
+      "kind": "manufacturer-documentation",
+      "status": "fetched",
+      "archiveName": "official-wiki--index.html",
+      "fetchedAt": "2026-12-02T05:04:23.497915Z"
+    },
+    {
+      "id": "deckpro-stage31-lilygo-t-deck-pro-official-photo-0",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_9.jpg?v=1742883880",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_9.jpg?v=1742883880",
+      "sha256": "7a442c484119a0809a79ada919c7b9a59d28c9ed01f04812032b73a3574d23bc",
+      "bytes": 83289,
+      "mediaType": "image/jpeg",
+      "title": "lilygo t deck pro official photo 0",
+      "kind": "manufacturer-image",
+      "status": "fetched",
+      "archiveName": "lilygo-t-deck-pro-official-photo-0--LILYGO-T-DECK-PRO_9.jpg",
+      "fetchedAt": "2026-12-02T05:04:24.035991Z"
+    },
+    {
+      "id": "deckpro-stage31-lilygo-t-deck-pro-official-photo-1",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_6.jpg?v=1742883880",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_6.jpg?v=1742883880",
+      "sha256": "ceb478d711713d342eb99ab07ff18300a0b73b36fbe3d6f2c108a2044b63b108",
+      "bytes": 69519,
+      "mediaType": "image/jpeg",
+      "title": "lilygo t deck pro official photo 1",
+      "kind": "manufacturer-image",
+      "status": "fetched",
+      "archiveName": "lilygo-t-deck-pro-official-photo-1--LILYGO-T-DECK-PRO_6.jpg",
+      "fetchedAt": "2026-12-02T05:04:24.139343Z"
+    },
+    {
+      "id": "deckpro-stage31-lilygo-t-deck-pro-official-photo-2",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_7.jpg?v=1742883880",
+      "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_7.jpg?v=1742883880",
+      "sha256": "77e79a794dd80478ae349a7af1eb1e1b0e956a7e9e35033a6295a54694686313",
+      "bytes": 50985,
+      "mediaType": "image/jpeg",
+      "title": "lilygo t deck pro official photo 2",
+      "kind": "manufacturer-image",
+      "status": "fetched",
+      "archiveName": "lilygo-t-deck-pro-official-photo-2--LILYGO-T-DECK-PRO_7.jpg",
+      "fetchedAt": "2026-12-02T05:04:24.184896Z"
+    },
+    {
+      "id": "deckpro-stage31-lilygo-t-deck-pro-manufacturer-key-stl",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/key.stl",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/key.stl",
+      "sha256": "af9916fa2b28c60d0e3725897fccd3cd909698072b9038894eda64b30d3938d4",
+      "bytes": 49484,
+      "mediaType": "application/octet-stream",
+      "title": "lilygo t deck pro manufacturer key stl",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "lilygo-t-deck-pro-manufacturer-key-stl--key.stl",
+      "fetchedAt": "2026-12-02T05:04:24.139564Z"
+    },
+    {
+      "id": "deckpro-stage31-lilygo-t-deck-pro-manufacturer-middle-bezel-stl",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/middle-bezel.stl",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/middle-bezel.stl",
+      "sha256": "6f6d105eb2cbd33ddbf94481ba7e1113a8b6b971a4e1b85dd93d53365dc26bc6",
+      "bytes": 2232984,
+      "mediaType": "application/octet-stream",
+      "title": "lilygo t deck pro manufacturer middle bezel stl",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "lilygo-t-deck-pro-manufacturer-middle-bezel-stl--middle-bezel.stl",
+      "fetchedAt": "2026-12-02T05:04:24.696114Z"
+    },
+    {
+      "id": "deckpro-stage31-lilygo-t-deck-pro-manufacturer-rear-cover-stl",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/rear-cover.stl",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/rear-cover.stl",
+      "sha256": "349fd13d80cc5a9961a009c0c0f81afbca5f8bdd6bfb4574d2c65b08476e82a2",
+      "bytes": 1267584,
+      "mediaType": "application/octet-stream",
+      "title": "lilygo t deck pro manufacturer rear cover stl",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "lilygo-t-deck-pro-manufacturer-rear-cover-stl--rear-cover.stl",
+      "fetchedAt": "2026-12-02T05:04:24.951025Z"
+    },
+    {
+      "id": "deckpro-stage31-lilygo-t-deck-pro-manufacturer-surface-covre-stl",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/surface-covre.stl",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/53bcfa593b1df064894a8efc5a7e15e4524b09d2/case/surface-covre.stl",
+      "sha256": "05a6080466951695315f584c1b31100d438873989d2cde2114919366a2938530",
+      "bytes": 458084,
+      "mediaType": "application/octet-stream",
+      "title": "lilygo t deck pro manufacturer surface covre stl",
+      "kind": "manufacturer-cad",
+      "status": "fetched",
+      "archiveName": "lilygo-t-deck-pro-manufacturer-surface-covre-stl--surface-covre.stl",
+      "fetchedAt": "2026-12-02T05:04:24.891474Z"
+    },
+    {
+      "id": "deckpro-stage31-deck-pro-readme",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/readme.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/readme.md",
+      "sha256": "c44f5bf56231858d8be52d07c9d1d250fa639c14d115273165497ab62679a1a4",
+      "bytes": 14484,
+      "mediaType": "text/plain; charset=utf-8",
+      "title": "Xinyuan-LilyGO/T-Deck-Pro/readme.md",
+      "kind": "manufacturer-repository-document",
+      "status": "fetched",
+      "archiveName": "deck-pro-readme--readme.md",
+      "fetchedAt": "2026-12-02T05:04:24.715642Z"
+    },
+    {
+      "id": "deckpro-stage31-wiki-image-0",
+      "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-pro/index/image/t-deck-pro-1.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-pro/index/image/t-deck-pro-1.jpg",
+      "sha256": "c39707918fbfd684ef191b2b3b2a05e6d7ac19f9cf2d23e183a3423b90c24150",
+      "bytes": 250155,
+      "mediaType": "image/jpeg",
+      "title": "wiki-image-0",
+      "kind": "manufacturer-pinmap-or-appearance-image",
+      "status": "fetched",
+      "archiveName": "t-deck-pro-1.jpg",
+      "fetchedAt": "2026-12-02T05:05:53.625392Z"
+    },
+    {
+      "id": "deckpro-stage31-wiki-image-1",
+      "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-pro/index/image/t-deck-pro2.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-pro/index/image/t-deck-pro2.jpg",
+      "sha256": "47c8fedea87ec306a8a581f22292cf793bfb36bcb7f7e851ec475e10bfd4b9de",
+      "bytes": 193076,
+      "mediaType": "image/jpeg",
+      "title": "wiki-image-1",
+      "kind": "manufacturer-pinmap-or-appearance-image",
+      "status": "fetched",
+      "archiveName": "t-deck-pro2.jpg",
+      "fetchedAt": "2026-12-02T05:05:54.028420Z"
+    },
+    {
+      "id": "deckpro-stage31-wiki-image-2",
+      "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-pro/index/image/t-deck-pro3.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-pro/index/image/t-deck-pro3.jpg",
+      "sha256": "6dcaa91d51c77bfa19ca760a286746caadde12c638ffe969008376ec54af6018",
+      "bytes": 1587937,
+      "mediaType": "image/jpeg",
+      "title": "wiki-image-2",
+      "kind": "manufacturer-pinmap-or-appearance-image",
+      "status": "fetched",
+      "archiveName": "t-deck-pro3.jpg",
+      "fetchedAt": "2026-12-02T05:05:55.938587Z"
+    },
+    {
+      "id": "deckpro-stage31-gooddisplay-product",
+      "url": "https://www.good-display.com/product/959.html",
+      "resolvedUrl": "https://www.good-display.com/product/959.html",
+      "sha256": "c3c464bc82af12e8ad9ba6eabd20d0c7870a9d2d153f4b1fd16e4a5ce9286e14",
+      "bytes": 248221,
+      "mediaType": "text/html",
+      "title": "Good Display GDEQ031T10 product",
+      "kind": "manufacturer-documentation",
+      "status": "fetched",
+      "archiveName": "gooddisplay-gdeq031t10-product.html",
+      "fetchedAt": "2026-12-02T21:45:30.614516Z"
+    },
+    {
+      "id": "deckpro-stage31-gooddisplay-specification-index",
+      "url": "https://www.good-display.com/companyfile/831.html",
+      "resolvedUrl": "https://www.good-display.com/companyfile/831.html",
+      "sha256": "a87f52db9d130f757d09b24a877521da266ab71889d8991b2c00cbafe80445ee",
+      "bytes": 93539,
+      "mediaType": "text/html",
+      "title": "Good Display GDEQ031T10 specification-index",
+      "kind": "manufacturer-documentation",
+      "status": "fetched",
+      "archiveName": "gooddisplay-gdeq031t10-specification-index.html",
+      "fetchedAt": "2026-12-02T21:45:31.328745Z"
+    },
+    {
+      "id": "deckpro-stage31-readme-illustration-png",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/docs/README_img/image.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/docs/README_img/image.png",
+      "sha256": "77c439d9e8c7a2dccb91b58bc429cd5e656dbfb025e9771a47eb5fb04861f2e7",
+      "bytes": 376462,
+      "mediaType": "image/png",
+      "title": "LILYGO T-Deck Pro docs/README_img/image.png",
+      "kind": "manufacturer-image",
+      "status": "fetched",
+      "archiveName": "readme-illustration.png",
+      "fetchedAt": "2026-12-02T21:47:27.881877Z"
+    },
+    {
+      "id": "deckpro-stage31-module-option-illustration-png",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/docs/README_img/image-1.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/docs/README_img/image-1.png",
+      "sha256": "448f0f06c64de0a9ebaec97f71c4edc3995a69de8cedf5c2985028b320ee933a",
+      "bytes": 348033,
+      "mediaType": "image/png",
+      "title": "LILYGO T-Deck Pro docs/README_img/image-1.png",
+      "kind": "manufacturer-image",
+      "status": "fetched",
+      "archiveName": "module-option-illustration.png",
+      "fetchedAt": "2026-12-02T21:47:28.154244Z"
+    },
+    {
+      "id": "deckpro-stage31-v1-pins-utilities-h",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/examples/factory/utilities.h",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/examples/factory/utilities.h",
+      "sha256": "d8773ba9b65310f1d0c7618739a9334b9c911a1973f554c658052cfc29558fd4",
+      "bytes": 3023,
+      "mediaType": "text/plain",
+      "title": "LILYGO T-Deck Pro examples/factory/utilities.h",
+      "kind": "manufacturer-documentation",
+      "status": "fetched",
+      "archiveName": "v1-pins-utilities.h",
+      "fetchedAt": "2026-12-02T21:47:28.410961Z"
+    },
+    {
+      "id": "deckpro-stage31-fixed-panel-specification-pdf",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/hardware/GDEQ031T10.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/hardware/GDEQ031T10.pdf",
+      "sha256": "ae78f9aa8854b60a1ea94589f7bbb34ac323e0dbb8fa6b748f8a907489238418",
+      "bytes": 3735663,
+      "mediaType": "application/octet-stream",
+      "title": "LILYGO T-Deck Pro fixed hardware/GDEQ031T10.pdf",
+      "kind": "manufacturer-documentation",
+      "status": "fetched",
+      "archiveName": "fixed-panel-specification.pdf",
+      "fetchedAt": "2026-12-02T21:48:37.743804Z"
+    },
+    {
+      "id": "deckpro-stage31-v1-main-schematic-pdf",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/hardware/T-Deckpro%20v1.0%2024-05-16/T-DeckPro%20V1.0%2024-05-16.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/hardware/T-Deckpro%20v1.0%2024-05-16/T-DeckPro%20V1.0%2024-05-16.pdf",
+      "sha256": "78e7115736b9b469cf467d411403b27144fb8e8b1efd005aa58971bee78dd876",
+      "bytes": 722584,
+      "mediaType": "application/octet-stream",
+      "title": "LILYGO T-Deck Pro fixed hardware/T-Deckpro v1.0 24-05-16/T-DeckPro V1.0 24-05-16.pdf",
+      "kind": "manufacturer-documentation",
+      "status": "fetched",
+      "archiveName": "v1-main-schematic.pdf",
+      "fetchedAt": "2026-12-02T21:48:38.578095Z"
+    },
+    {
+      "id": "deckpro-stage31-pcm-headjack-schematic-pdf",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/hardware/PCM5102A/T-HeadJack%20V1.0.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/hardware/PCM5102A/T-HeadJack%20V1.0.pdf",
+      "sha256": "efa9c40d0f23228c5b3f45ed449e990f556e317fc04c504bff92d851675d08f2",
+      "bytes": 370313,
+      "mediaType": "application/octet-stream",
+      "title": "LILYGO T-Deck Pro fixed hardware/PCM5102A/T-HeadJack V1.0.pdf",
+      "kind": "manufacturer-documentation",
+      "status": "fetched",
+      "archiveName": "pcm-headjack-schematic.pdf",
+      "fetchedAt": "2026-12-02T21:48:39.626491Z"
+    },
+    {
+      "id": "deckpro-stage31-readme-illustration-2-png",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/docs/README_img/image-2.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/docs/README_img/image-2.png",
+      "sha256": "e734fa5ef701e6948f977a622961fc78dc2165a1db6abccd1fe267296dfe2403",
+      "bytes": 201201,
+      "mediaType": "image/png",
+      "title": "LILYGO T-Deck Pro fixed docs/README_img/image-2.png",
+      "kind": "manufacturer-image",
+      "status": "fetched",
+      "archiveName": "readme-illustration-2.png",
+      "fetchedAt": "2026-12-02T21:48:40.078976Z"
+    }
+  ],
+  "assets": [
+    {
+      "sourceId": "lilygo-t-deck-pro-official-photo-0",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_9.jpg?v=1742883880",
+      "kind": "manufacturer-photo",
+      "localAsset": "./assets/lilygo-t-deck-pro/reference-0.jpg"
+    },
+    {
+      "sourceId": "lilygo-t-deck-pro-official-photo-1",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_6.jpg?v=1742883880",
+      "kind": "manufacturer-photo",
+      "localAsset": "./assets/lilygo-t-deck-pro/reference-1.jpg"
+    },
+    {
+      "sourceId": "lilygo-t-deck-pro-official-photo-2",
+      "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T-DECK-PRO_7.jpg?v=1742883880",
+      "kind": "manufacturer-photo",
+      "localAsset": "./assets/lilygo-t-deck-pro/reference-2.jpg"
+    }
+  ],
+  "unknowns": [
+    {
+      "id": "hardware-variant",
+      "label": "具体硬件版次与选配",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "spark-product-catalog"
+      ],
+      "notes": "商品页可能覆盖多个硬件、射频或屏幕选项；需要逐个核对。"
+    },
+    {
+      "id": "inputs-interfaces",
+      "label": "按键、引脚、接口与电气参数",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "spark-product-catalog"
+      ],
+      "notes": "已核实的按键与接线见 adapter-hardware；其余接口与电气细节仍需按具体硬件确认。"
+    },
+    {
+      "id": "mechanical",
+      "label": "尺寸、结构和 CAD",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "spark-product-catalog"
+      ],
+      "notes": "已建立可检查的模型；来源、估算和缺失结构见 modelReview。调试占位的尺寸不代表实物尺寸。"
+    },
+    {
+      "id": "runtime",
+      "label": "模拟执行与实机结果",
+      "value": null,
+      "basis": "unknown",
+      "sourceIds": [
+        "spark-product-catalog"
+      ],
+      "notes": "板级协议和调试程序的实现范围见 runtimeSupport；完整出厂固件、未实现外设与实机结果仍未验证。"
+    }
+  ],
+  "collectionNotes": [
+    "目录来源的 generated_at 为 2026-06-26；抓取时间不代表商品发布日期或桌面端最新目录。",
+    "商品图片未热链；未把预装软件名称、系列关系或 Spark 固件标签当作运行兼容证据。",
+    "2026-11-22 按官方版次日期优先、官方上架日期代用的顺序补充适配；日期不明的项目排在末尾。"
+  ],
+  "factoryFirmwareInvestigation": {
+    "status": "image-pinned",
+    "firmwareId": "lilygo-t-deck-pro-official-factory",
+    "sourceIds": [
+      "official-factory-bin"
+    ],
+    "previousInvestigation": {
+      "status": "reference-only",
+      "sourceIds": [
+        "deck-pro-factory-readme",
+        "deck-pro-readme"
+      ],
+      "candidates": [
+        {
+          "path": "firmware/H693_factory_v1.2_20250412_fix.bin",
+          "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/firmware/H693_factory_v1.2_20250412_fix.bin",
+          "status": "linked",
+          "gitBlobSha": "59a8eeb79b96a0a24a35fc2bb3a86e8b9f3a6b24",
+          "bytesFromTree": 16711680,
+          "layoutVerified": false,
+          "binaryFetched": false,
+          "sha256": null
+        },
+        {
+          "path": "firmware/H693_factory_v1.3_20251015.bin",
+          "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/firmware/H693_factory_v1.3_20251015.bin",
+          "status": "linked",
+          "gitBlobSha": "0f71515d071858dfa2b26b9eb0948e6bedcde73f",
+          "bytesFromTree": 1755152,
+          "layoutVerified": false,
+          "binaryFetched": false,
+          "sha256": null
+        },
+        {
+          "path": "firmware/H693_factory_v1.4_20251209.bin",
+          "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/firmware/H693_factory_v1.4_20251209.bin",
+          "status": "linked",
+          "gitBlobSha": "9eadd10ed4f76529064b2050a702d0febcf4253c",
+          "bytesFromTree": 1755136,
+          "layoutVerified": false,
+          "binaryFetched": false,
+          "sha256": null
+        },
+        {
+          "path": "firmware/H693_factory_v1.5_20251230.bin",
+          "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/firmware/H693_factory_v1.5_20251230.bin",
+          "status": "linked",
+          "gitBlobSha": "738c6ddd919df369fcd32780f34a9e6fcc470757",
+          "bytesFromTree": 1817600,
+          "layoutVerified": false,
+          "binaryFetched": false,
+          "sha256": null
+        },
+        {
+          "path": "firmware/H693_factory_v1.6_20260401.bin",
+          "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/firmware/H693_factory_v1.6_20260401.bin",
+          "status": "linked",
+          "gitBlobSha": "8bbc94760f8d8c918e471a7fe8414d7aedbab2f8",
+          "bytesFromTree": 1820160,
+          "layoutVerified": false,
+          "binaryFetched": false,
+          "sha256": null
+        }
+      ],
+      "simulationVerified": false,
+      "notes": "Official firmware README identifies H693 factory and SPIFFS recovery. Current v1.6 file is linked; no binary inspected, app/merged layout unverified. Do not infer offset or complete-image identity from file size."
+    }
+  },
+  "modelReview": {
+    "model": {
+      "type": "manufacturer-cad",
+      "url": "./assets/lilygo-t-deck-pro/model.json",
+      "status": "partial",
+      "basis": "manufacturer-cad",
+      "mode": "manufacturer-cad",
+      "notes": "官方 CAD 部分模型；版本、单位、未知内部和显示/键帽估计见来源说明。"
+    },
+    "mode": "manufacturer-cad",
+    "sourceIds": [
+      "official-store-shopify-1",
+      "official-wiki-t-deck-pro",
+      "lilygo-t-deck-pro-official-photo-0",
+      "lilygo-t-deck-pro-official-photo-1",
+      "lilygo-t-deck-pro-official-photo-2",
+      "deck-pro-readme",
+      "deck-pro-v1-pins",
+      "deck-pro-keyboard",
+      "deck-pro-cst328",
+      "deck-pro-touch-init",
+      "deck-pro-uc8253-driver",
+      "deck-pro-uc8253-panel",
+      "deck-pro-factory-readme",
+      "lilygo-t-deck-pro-manufacturer-key-stl",
+      "lilygo-t-deck-pro-manufacturer-middle-bezel-stl",
+      "lilygo-t-deck-pro-manufacturer-rear-cover-stl",
+      "lilygo-t-deck-pro-manufacturer-surface-covre-stl",
+      "lilygo-t-deck-pro-repository-license"
+    ],
+    "displayHint": {
+      "width": 240,
+      "height": 320,
+      "sourceIds": [
+        "deck-pro-readme",
+        "deck-pro-v1-pins",
+        "deck-pro-keyboard",
+        "deck-pro-cst328",
+        "deck-pro-touch-init",
+        "deck-pro-uc8253-driver",
+        "deck-pro-uc8253-panel",
+        "deck-pro-factory-readme",
+        "official-store-shopify-1"
+      ],
+      "basis": "exact selected BSP/controller native orientation",
+      "physicalSizeMm": null,
+      "implemented": true
+    }
+  },
+  "runtimeSupport": {
+    "board": "lilygo-t-deck-pro",
+    "status": "diagnostic",
+    "scope": "精确版本的 SPI 墨水屏黑白 RAM/刷新/BUSY、真实 SPI TF 卡和按键已建模；出厂固件启动未验证。含 TCA8418 实体矩阵键盘与 CST328 单点报告，不含触摸固件身份初始化。",
+    "unsupported": [
+      "Monochrome digital RAM and command-triggered refresh only. E-paper LUTs, analog waveform drive, grayscale, temperature dependence and ghosting are unmodeled.",
+      "SPI-only transport is implemented; bit-banged software SPI and nine-bit SPI are not implemented.",
+      "Unknown display commands are ignored and counted. Unsupported panel-setting values cannot publish a frame.",
+      "No official factory image has been executed. Native protocol tests are not proof of a working complete factory firmware or physical device.",
+      "PMIC, battery state, charger, RF/LoRa, GNSS, IMU, RTC, ambient sensors, audio and vibration are unmodeled; their I2C addresses remain absent.",
+      "CST328 unknown firmware information/configuration reads NACK. The manufacturer factory probe requests 0xD1F4; that initialization path is deliberately not claimed as implemented.",
+      "Only 35 physical keys are accepted: rows 0-2 columns 0-9, row 3 columns 5-9. Uppercase factory legend codes for non-letter keys do not establish the printed physical key legend.",
+      "T-Deck Pro V1.1/MAX and preloaded Meshtastic SKU revisions are not independently mapped to this V1.0 profile.",
+      "CST328 IRQ follows a digital pending-report latch inferred from the official read/ACK sequence; scan timing and multiple simultaneous contacts are unmodeled."
+    ],
+    "firmwareCompatibility": "No factory image is claimed working by a board protocol test."
+  },
+  "adapterProfile": {
+    "productId": "lilygo-t-deck-pro",
+    "boardId": "lilygo-t-deck-pro",
+    "name": "LILYGO T-Deck Pro V1.0",
+    "chip": "esp32s3",
+    "flashMB": 16,
+    "psramMB": 8,
+    "hardwareRevision": "T-Deck Pro V1.0 / HD-V1-250326 only",
+    "display": {
+      "width": 240,
+      "height": 320,
+      "controller": "UC8253",
+      "panel": "GDEQ031T10",
+      "interface": "spi",
+      "pixelFormat": "RGB565",
+      "diagonalInch": 3.1,
+      "physicalTouch": true,
+      "touchImplemented": true,
+      "touchScope": "CST328 single-contact report/ACK only; initialization identity registers are unmodeled",
+      "orientation": "Native portrait controller RAM; storefront width/height are landscape presentation",
+      "controllerRamFormat": "1bpp black/white; 1=white, 0=black; RGB565 publication",
+      "type": "E-paper"
+    },
+    "pins": {
+      "display": {
+        "sclk": 36,
+        "mosi": 33,
+        "miso": null,
+        "cs": 34,
+        "dc": 35,
+        "busy": 37,
+        "busyActiveLow": true,
+        "reset": null,
+        "enable": null,
+        "enableActiveHigh": null,
+        "backlight": null
+      },
+      "touch": {
+        "address": 26,
+        "sda": 13,
+        "scl": 14,
+        "irq": 12,
+        "reset": 45,
+        "controller": "CST328",
+        "registerAddressBytes": 2
+      },
+      "keyboard": {
+        "address": 52,
+        "sda": 13,
+        "scl": 14,
+        "irq": 15,
+        "controller": "TCA8418",
+        "matrix": [
+          4,
+          10
+        ],
+        "physicalKeyCount": 35
+      }
+    },
+    "sdCard": {
+      "slot": true,
+      "transport": "spi",
+      "implemented": true,
+      "pins": {
+        "sclk": 36,
+        "mosi": 33,
+        "miso": 47,
+        "cs": 48
+      },
+      "defaultImageMiB": 64,
+      "defaultFilesystem": "FAT32",
+      "defaultImagePreparedBy": "platform existing TF-card storage service; board only attaches supplied image",
+      "supply": "Fixed digital powered socket; PMIC supply sequencing is unmodeled",
+      "sourceIds": [
+        "deck-pro-v1-pins"
+      ],
+      "verification": "both_spi_sockets_route_real_card_storage_and_reject_wrong_read_pins"
+    },
+    "controls": [
+      {
+        "id": "boot",
+        "name": "BOOT",
+        "type": "button",
+        "pin": 0,
+        "activeLow": true
+      },
+      {
+        "id": "key-r0-c0",
+        "name": "Q",
+        "type": "matrix-key",
+        "row": 0,
+        "column": 0,
+        "activeLow": true,
+        "defaultKeyCode": "KeyQ"
+      },
+      {
+        "id": "key-r0-c1",
+        "name": "W",
+        "type": "matrix-key",
+        "row": 0,
+        "column": 1,
+        "activeLow": true,
+        "defaultKeyCode": "KeyW"
+      },
+      {
+        "id": "key-r0-c2",
+        "name": "E",
+        "type": "matrix-key",
+        "row": 0,
+        "column": 2,
+        "activeLow": true,
+        "defaultKeyCode": "KeyE"
+      },
+      {
+        "id": "key-r0-c3",
+        "name": "R",
+        "type": "matrix-key",
+        "row": 0,
+        "column": 3,
+        "activeLow": true,
+        "defaultKeyCode": "KeyR"
+      },
+      {
+        "id": "key-r0-c4",
+        "name": "T",
+        "type": "matrix-key",
+        "row": 0,
+        "column": 4,
+        "activeLow": true,
+        "defaultKeyCode": "KeyT"
+      },
+      {
+        "id": "key-r0-c5",
+        "name": "Y",
+        "type": "matrix-key",
+        "row": 0,
+        "column": 5,
+        "activeLow": true,
+        "defaultKeyCode": "KeyY"
+      },
+      {
+        "id": "key-r0-c6",
+        "name": "U",
+        "type": "matrix-key",
+        "row": 0,
+        "column": 6,
+        "activeLow": true,
+        "defaultKeyCode": "KeyU"
+      },
+      {
+        "id": "key-r0-c7",
+        "name": "I",
+        "type": "matrix-key",
+        "row": 0,
+        "column": 7,
+        "activeLow": true,
+        "defaultKeyCode": "KeyI"
+      },
+      {
+        "id": "key-r0-c8",
+        "name": "O",
+        "type": "matrix-key",
+        "row": 0,
+        "column": 8,
+        "activeLow": true,
+        "defaultKeyCode": "KeyO"
+      },
+      {
+        "id": "key-r0-c9",
+        "name": "P",
+        "type": "matrix-key",
+        "row": 0,
+        "column": 9,
+        "activeLow": true,
+        "defaultKeyCode": "KeyP"
+      },
+      {
+        "id": "key-r1-c0",
+        "name": "A",
+        "type": "matrix-key",
+        "row": 1,
+        "column": 0,
+        "activeLow": true,
+        "defaultKeyCode": "KeyA"
+      },
+      {
+        "id": "key-r1-c1",
+        "name": "S",
+        "type": "matrix-key",
+        "row": 1,
+        "column": 1,
+        "activeLow": true,
+        "defaultKeyCode": "KeyS"
+      },
+      {
+        "id": "key-r1-c2",
+        "name": "D",
+        "type": "matrix-key",
+        "row": 1,
+        "column": 2,
+        "activeLow": true,
+        "defaultKeyCode": "KeyD"
+      },
+      {
+        "id": "key-r1-c3",
+        "name": "F",
+        "type": "matrix-key",
+        "row": 1,
+        "column": 3,
+        "activeLow": true,
+        "defaultKeyCode": "KeyF"
+      },
+      {
+        "id": "key-r1-c4",
+        "name": "G",
+        "type": "matrix-key",
+        "row": 1,
+        "column": 4,
+        "activeLow": true,
+        "defaultKeyCode": "KeyG"
+      },
+      {
+        "id": "key-r1-c5",
+        "name": "H",
+        "type": "matrix-key",
+        "row": 1,
+        "column": 5,
+        "activeLow": true,
+        "defaultKeyCode": "KeyH"
+      },
+      {
+        "id": "key-r1-c6",
+        "name": "J",
+        "type": "matrix-key",
+        "row": 1,
+        "column": 6,
+        "activeLow": true,
+        "defaultKeyCode": "KeyJ"
+      },
+      {
+        "id": "key-r1-c7",
+        "name": "K",
+        "type": "matrix-key",
+        "row": 1,
+        "column": 7,
+        "activeLow": true,
+        "defaultKeyCode": "KeyK"
+      },
+      {
+        "id": "key-r1-c8",
+        "name": "L",
+        "type": "matrix-key",
+        "row": 1,
+        "column": 8,
+        "activeLow": true,
+        "defaultKeyCode": "KeyL"
+      },
+      {
+        "id": "key-r1-c9",
+        "name": "Key R2 C10",
+        "type": "matrix-key",
+        "row": 1,
+        "column": 9,
+        "activeLow": true
+      },
+      {
+        "id": "key-r2-c0",
+        "name": "Key R3 C1",
+        "type": "matrix-key",
+        "row": 2,
+        "column": 0,
+        "activeLow": true
+      },
+      {
+        "id": "key-r2-c1",
+        "name": "Z",
+        "type": "matrix-key",
+        "row": 2,
+        "column": 1,
+        "activeLow": true,
+        "defaultKeyCode": "KeyZ"
+      },
+      {
+        "id": "key-r2-c2",
+        "name": "X",
+        "type": "matrix-key",
+        "row": 2,
+        "column": 2,
+        "activeLow": true,
+        "defaultKeyCode": "KeyX"
+      },
+      {
+        "id": "key-r2-c3",
+        "name": "C",
+        "type": "matrix-key",
+        "row": 2,
+        "column": 3,
+        "activeLow": true,
+        "defaultKeyCode": "KeyC"
+      },
+      {
+        "id": "key-r2-c4",
+        "name": "V",
+        "type": "matrix-key",
+        "row": 2,
+        "column": 4,
+        "activeLow": true,
+        "defaultKeyCode": "KeyV"
+      },
+      {
+        "id": "key-r2-c5",
+        "name": "B",
+        "type": "matrix-key",
+        "row": 2,
+        "column": 5,
+        "activeLow": true,
+        "defaultKeyCode": "KeyB"
+      },
+      {
+        "id": "key-r2-c6",
+        "name": "N",
+        "type": "matrix-key",
+        "row": 2,
+        "column": 6,
+        "activeLow": true,
+        "defaultKeyCode": "KeyN"
+      },
+      {
+        "id": "key-r2-c7",
+        "name": "M",
+        "type": "matrix-key",
+        "row": 2,
+        "column": 7,
+        "activeLow": true,
+        "defaultKeyCode": "KeyM"
+      },
+      {
+        "id": "key-r2-c8",
+        "name": "Key R3 C9",
+        "type": "matrix-key",
+        "row": 2,
+        "column": 8,
+        "activeLow": true
+      },
+      {
+        "id": "key-r2-c9",
+        "name": "Key R3 C10",
+        "type": "matrix-key",
+        "row": 2,
+        "column": 9,
+        "activeLow": true
+      },
+      {
+        "id": "key-r3-c5",
+        "name": "Key R4 C6",
+        "type": "matrix-key",
+        "row": 3,
+        "column": 5,
+        "activeLow": true
+      },
+      {
+        "id": "key-r3-c6",
+        "name": "Key R4 C7",
+        "type": "matrix-key",
+        "row": 3,
+        "column": 6,
+        "activeLow": true
+      },
+      {
+        "id": "key-r3-c7",
+        "name": "Key R4 C8",
+        "type": "matrix-key",
+        "row": 3,
+        "column": 7,
+        "activeLow": true
+      },
+      {
+        "id": "key-r3-c8",
+        "name": "Key R4 C9",
+        "type": "matrix-key",
+        "row": 3,
+        "column": 8,
+        "activeLow": true
+      },
+      {
+        "id": "key-r3-c9",
+        "name": "Key R4 C10",
+        "type": "matrix-key",
+        "row": 3,
+        "column": 9,
+        "activeLow": true
+      }
+    ],
+    "runtimeLevel": "partial",
+    "verification": {
+      "sourcePinsVerified": true,
+      "nativeProtocolTests": true,
+      "factoryBootVerified": false,
+      "wasmFirmwareVerified": false,
+      "trialAvailable": false,
+      "hardwareValidated": false
+    },
+    "chronology": {
+      "date": "2025-03-26",
+      "basis": "storefront-publication",
+      "sourceUrl": "https://lilygo.cc/products/t-deck-pro",
+      "sourceId": "official-store-shopify-1",
+      "confidence": "low",
+      "hardwareRevision": "unknown; Spark product listing",
+      "notes": "Official Shopify published_at is a provisional listing-order proxy, not a confirmed hardware release. It can reflect republishing and software-preloaded editions; created_at is retained separately."
+    },
+    "priorityRank": 19,
+    "scope": "精确版本的 SPI 墨水屏黑白 RAM/刷新/BUSY、真实 SPI TF 卡和按键已建模；出厂固件启动未验证。含 TCA8418 实体矩阵键盘与 CST328 单点报告，不含触摸固件身份初始化。",
+    "scopeEn": "Exact V1.0 SPI display, TCA8418 matrix, CST328 report-only touch and SPI SD; no V1.1/MAX/Meshtastic-edition hardware substitution.",
+    "sourceIds": [
+      "deck-pro-readme",
+      "deck-pro-v1-pins",
+      "deck-pro-keyboard",
+      "deck-pro-cst328",
+      "deck-pro-touch-init",
+      "deck-pro-uc8253-driver",
+      "deck-pro-uc8253-panel",
+      "deck-pro-factory-readme",
+      "official-store-shopify-1"
+    ],
+    "unsupported": [
+      "Monochrome digital RAM and command-triggered refresh only. E-paper LUTs, analog waveform drive, grayscale, temperature dependence and ghosting are unmodeled.",
+      "SPI-only transport is implemented; bit-banged software SPI and nine-bit SPI are not implemented.",
+      "Unknown display commands are ignored and counted. Unsupported panel-setting values cannot publish a frame.",
+      "No official factory image has been executed. Native protocol tests are not proof of a working complete factory firmware or physical device.",
+      "PMIC, battery state, charger, RF/LoRa, GNSS, IMU, RTC, ambient sensors, audio and vibration are unmodeled; their I2C addresses remain absent.",
+      "CST328 unknown firmware information/configuration reads NACK. The manufacturer factory probe requests 0xD1F4; that initialization path is deliberately not claimed as implemented.",
+      "Only 35 physical keys are accepted: rows 0-2 columns 0-9, row 3 columns 5-9. Uppercase factory legend codes for non-letter keys do not establish the printed physical key legend.",
+      "T-Deck Pro V1.1/MAX and preloaded Meshtastic SKU revisions are not independently mapped to this V1.0 profile.",
+      "CST328 IRQ follows a digital pending-report latch inferred from the official read/ACK sequence; scan timing and multiple simultaneous contacts are unmodeled."
+    ],
+    "protocol": {
+      "ramCurrent": 19,
+      "ramPrevious": 16,
+      "refresh": 18,
+      "powerOn": 4,
+      "powerOff": 2,
+      "deepSleep": 7,
+      "deepSleepCheckByte": 165,
+      "partialIn": 145,
+      "partialOut": 146,
+      "partialWindow": 144,
+      "partialWindowBytes": 7,
+      "supportedPanelSettings": [
+        [
+          31,
+          13
+        ]
+      ],
+      "ramVisibleOnlyAfterRefreshBusyCompletion": true,
+      "malformedWindows": "reject without drawing or wrapping writes",
+      "opticalImageRetainedAcrossResetAndPowerLoss": true,
+      "timing": {
+        "powerMs": 50,
+        "fullRefreshMs": 1100,
+        "partialRefreshMs": 700,
+        "basis": "UC8253 timings use official bundled GxEPD2 nominal constants; not measured hardware"
+      }
+    },
+    "keyboardMapping": {
+      "physicalToTca8418": "(row, 9-column)",
+      "factoryKeyCodes": [
+        [
+          "q",
+          "w",
+          "e",
+          "r",
+          "t",
+          "y",
+          "u",
+          "i",
+          "o",
+          "p"
+        ],
+        [
+          "a",
+          "s",
+          "d",
+          "f",
+          "g",
+          "h",
+          "j",
+          "k",
+          "l",
+          "0"
+        ],
+        [
+          "2",
+          "z",
+          "x",
+          "c",
+          "v",
+          "b",
+          "n",
+          "m",
+          "$",
+          "E"
+        ],
+        [
+          " ",
+          " ",
+          " ",
+          " ",
+          " ",
+          "-",
+          "*",
+          "S",
+          "0",
+          "U"
+        ]
+      ],
+      "unpopulated": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "scanDebounceMs": 50,
+      "sourceId": "deck-pro-keyboard",
+      "note": "Non-letter physical legends remain unverified; controls use row/column names instead of inventing arrows or function labels."
+    },
+    "factoryFirmwareInvestigation": {
+      "status": "reference-only",
+      "sourceIds": [
+        "deck-pro-factory-readme",
+        "deck-pro-readme"
+      ],
+      "candidates": [
+        {
+          "path": "firmware/H693_factory_v1.2_20250412_fix.bin",
+          "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/firmware/H693_factory_v1.2_20250412_fix.bin",
+          "status": "linked",
+          "gitBlobSha": "59a8eeb79b96a0a24a35fc2bb3a86e8b9f3a6b24",
+          "bytesFromTree": 16711680,
+          "layoutVerified": false,
+          "binaryFetched": false,
+          "sha256": null
+        },
+        {
+          "path": "firmware/H693_factory_v1.3_20251015.bin",
+          "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/firmware/H693_factory_v1.3_20251015.bin",
+          "status": "linked",
+          "gitBlobSha": "0f71515d071858dfa2b26b9eb0948e6bedcde73f",
+          "bytesFromTree": 1755152,
+          "layoutVerified": false,
+          "binaryFetched": false,
+          "sha256": null
+        },
+        {
+          "path": "firmware/H693_factory_v1.4_20251209.bin",
+          "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/firmware/H693_factory_v1.4_20251209.bin",
+          "status": "linked",
+          "gitBlobSha": "9eadd10ed4f76529064b2050a702d0febcf4253c",
+          "bytesFromTree": 1755136,
+          "layoutVerified": false,
+          "binaryFetched": false,
+          "sha256": null
+        },
+        {
+          "path": "firmware/H693_factory_v1.5_20251230.bin",
+          "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/firmware/H693_factory_v1.5_20251230.bin",
+          "status": "linked",
+          "gitBlobSha": "738c6ddd919df369fcd32780f34a9e6fcc470757",
+          "bytesFromTree": 1817600,
+          "layoutVerified": false,
+          "binaryFetched": false,
+          "sha256": null
+        },
+        {
+          "path": "firmware/H693_factory_v1.6_20260401.bin",
+          "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/T-Deck-Pro/e3246046972716edd5f264a6047ba3572a851b23/firmware/H693_factory_v1.6_20260401.bin",
+          "status": "linked",
+          "gitBlobSha": "8bbc94760f8d8c918e471a7fe8414d7aedbab2f8",
+          "bytesFromTree": 1820160,
+          "layoutVerified": false,
+          "binaryFetched": false,
+          "sha256": null
+        }
+      ],
+      "simulationVerified": false,
+      "notes": "Official firmware README identifies H693 factory and SPIFFS recovery. Current v1.6 file is linked; no binary inspected, app/merged layout unverified. Do not infer offset or complete-image identity from file size."
+    }
+  }
+}
