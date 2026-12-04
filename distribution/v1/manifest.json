@@ -5704,6 +5704,6 @@
           }
         }
       ]
-    }
+    },{"path":"distribution/v1/geometry/gzip-split-indexed-12/45dbd364398dc144c6d12c8bb14f9e54e341376ee793bc6c6bb46eb6670ecf30.bin.gz","wire":{"sha256":"45dbd364398dc144c6d12c8bb14f9e54e341376ee793bc6c6bb46eb6670ecf30","bytes":5013929,"compression":"gzip-split-indexed-12"},"decoded":{"sha256":"d6661a8933810fa2fd18ec841d7b82418ede81af2eb00219af6b802e45cb17f5","bytes":44917344},"sources":[{"logicalPath":"lilygo-t-beam-1w/geometry.bin.gz","logicalSource":{"sha256":"2f987d40acd40f31ee528ad20c21e40436a9892d9248d0f9e06ea7947c017e67","bytes":9731316,"compression":"gzip"},"materialSource":{"brand":"lilygo","commit":"9b6f941d8ea81a220d673a73318477d4552527e0","path":"runtime/objects/2f/2f987d40acd40f31ee528ad20c21e40436a9892d9248d0f9e06ea7947c017e67.bin.gz","sha256":"2f987d40acd40f31ee528ad20c21e40436a9892d9248d0f9e06ea7947c017e67","bytes":9731316}}]}
   ]
 }
