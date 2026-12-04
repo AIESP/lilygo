@@ -1,0 +1,635 @@
+{
+  "schemaVersion": "1",
+  "id": "lilygo-t-beam-1w",
+  "generator": "lilygo-beam1w-replay.py",
+  "mode": "manufacturer-cad",
+  "sourceConstruction": "Fixed manufacturer nativePCB/FAN7z and separate batterycaseZIP; unscaled same-frame native shapes, independent rigid four-axis case placement plus explicit ownSKU visible references. No executable runtime productscript.",
+  "dimensions": {
+    "width": 43.99237060546875,
+    "height": 131.7755584716797,
+    "depth": 26.423721313476562,
+    "basis": "Unscaled source PCB/carrier/four-axis rigid-qualified battery plus explicitly photo estimated visible additions; scope includes SMA, not certification of official133x43x27 envelope."
+  },
+  "presentation": {
+    "bodySizeMm": [
+      43.99237060546875,
+      131.7755584716797,
+      26.423721313476562
+    ],
+    "screen": {
+      "sizeMm": [
+        29.533985846817217,
+        14.766992923408608
+      ],
+      "positionMm": [
+        -0.0021016357399972208,
+        38.794001433510005,
+        10.899
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "sourceIds": [
+        "beam1w-stage34-lilygo-t-beam-1w-entry-image1",
+        "beam1w-stage34-lilygo-t-beam-1w-entry-image2",
+        "beam1w-stage34-lilygo-t-beam-1w-entry-image4",
+        "beam1w-stage34-lora-file16"
+      ],
+      "notes": "Actual native carrier floor/lip-supported photo reference; nominal1.3inch2:1 AA, unknown module die/stack/production tolerances. No detached debugpanel."
+    },
+    "buttons": [],
+    "inspectionGroups": [
+      {
+        "id": "source-pcb-rigid-0",
+        "parts": [
+          "native-source-0001",
+          "native-source-0002",
+          "native-source-0003",
+          "native-source-0004",
+          "native-source-0005",
+          "native-source-0007",
+          "native-source-0024",
+          "native-source-0041",
+          "native-source-0058",
+          "native-source-0075",
+          "native-source-0092",
+          "native-source-0095",
+          "native-source-0097",
+          "native-source-0114",
+          "native-source-0131",
+          "native-source-0148",
+          "native-source-0165",
+          "native-source-0182",
+          "native-source-0199",
+          "native-source-0216",
+          "native-source-0233",
+          "native-source-0250",
+          "native-source-0267",
+          "native-source-0284",
+          "native-source-0285",
+          "native-source-0288",
+          "native-source-0301",
+          "native-source-0302",
+          "native-source-0305",
+          "native-source-0318",
+          "native-source-0319",
+          "native-source-0322",
+          "native-source-0335",
+          "native-source-0352",
+          "native-source-0369",
+          "native-source-0386",
+          "native-source-0405",
+          "native-source-0406",
+          "native-source-0423",
+          "native-source-0424",
+          "native-source-0425",
+          "native-source-0427",
+          "native-source-0444",
+          "native-source-0461",
+          "native-source-0478",
+          "native-source-0479",
+          "native-source-0481",
+          "native-source-0483",
+          "native-source-0484",
+          "native-source-0501",
+          "native-source-0518",
+          "native-source-0535",
+          "native-source-0552",
+          "native-source-0553",
+          "native-source-0570",
+          "native-source-0587",
+          "native-source-0588",
+          "native-source-0589",
+          "native-source-0669",
+          "native-source-0718",
+          "native-source-0719",
+          "native-source-0725",
+          "native-source-0738",
+          "native-source-0739",
+          "native-source-0745",
+          "native-source-0758",
+          "native-source-0759",
+          "native-source-0760",
+          "native-source-0764",
+          "native-source-0767",
+          "native-source-0800",
+          "native-source-0801",
+          "native-source-0802",
+          "native-source-0803",
+          "native-source-0820",
+          "native-source-0837",
+          "native-source-0854",
+          "native-source-0871",
+          "native-source-0888",
+          "native-source-0905",
+          "native-source-0922",
+          "native-source-0939",
+          "native-source-0956",
+          "native-source-0973",
+          "native-source-0990",
+          "native-source-1007",
+          "native-source-1024",
+          "native-source-1041",
+          "native-source-1058",
+          "native-source-1075",
+          "native-source-1092",
+          "native-source-1109",
+          "native-source-1126",
+          "native-source-1143",
+          "native-source-1160",
+          "native-source-1177",
+          "native-source-1178",
+          "native-source-1181",
+          "native-source-1194",
+          "native-source-1195",
+          "native-source-1196",
+          "native-source-1197",
+          "native-source-1199",
+          "native-source-1216",
+          "native-source-1235",
+          "native-source-1250",
+          "native-source-1267",
+          "native-source-1268",
+          "native-source-1269",
+          "native-source-1270",
+          "native-source-1274",
+          "native-source-1308",
+          "native-source-1337",
+          "native-source-1338",
+          "native-source-1339",
+          "native-source-1340",
+          "native-source-1341",
+          "native-source-1342",
+          "native-source-1343",
+          "native-source-1360",
+          "native-source-1361",
+          "native-source-1362",
+          "native-source-1379",
+          "native-source-1396",
+          "native-source-1413",
+          "native-source-1430",
+          "native-source-1447",
+          "native-source-1464"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -14
+        ],
+        "sourceIds": [
+          "beam1w-stage34-lora-file16"
+        ],
+        "notes": "Source PCB assembly is one rigid body; chunks only128 part schema limit, no independent component removal claimed."
+      },
+      {
+        "id": "source-pcb-rigid-1",
+        "parts": [
+          "native-source-1481",
+          "native-source-1498",
+          "native-source-1515",
+          "native-source-1517",
+          "native-source-1518",
+          "native-source-1535",
+          "native-source-1552",
+          "native-source-1569",
+          "native-source-1586",
+          "native-source-1603",
+          "native-source-1620",
+          "native-source-1637",
+          "native-source-1654",
+          "native-source-1671",
+          "native-source-1688",
+          "native-source-1705",
+          "native-source-1722",
+          "native-source-1739",
+          "native-source-1756",
+          "native-source-1773",
+          "native-source-1790",
+          "native-source-1807",
+          "native-source-1824",
+          "native-source-1841",
+          "native-source-1858",
+          "native-source-1875",
+          "native-source-1892",
+          "native-source-1909",
+          "rear-four-pin-photo-high-y",
+          "rear-four-pin-photo-high-y-contact-0",
+          "rear-four-pin-photo-high-y-contact-1",
+          "rear-four-pin-photo-high-y-contact-2",
+          "rear-four-pin-photo-high-y-contact-3",
+          "rear-four-pin-photo-low-y",
+          "rear-four-pin-photo-low-y-contact-0",
+          "rear-four-pin-photo-low-y-contact-1",
+          "rear-four-pin-photo-low-y-contact-2",
+          "rear-four-pin-photo-low-y-contact-3",
+          "fan-power-photo-socket",
+          "sma-photo-dielectric"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -14
+        ],
+        "sourceIds": [
+          "beam1w-stage34-lora-file16"
+        ],
+        "notes": "Source PCB assembly is one rigid body; chunks only128 part schema limit, no independent component removal claimed."
+      },
+      {
+        "id": "display-and-carrier",
+        "parts": [
+          "native-source-0000",
+          "oled-photo-body",
+          "oled-photo-front-glass",
+          "oled-photo-mask-0",
+          "oled-photo-mask-1",
+          "oled-photo-mask-2",
+          "oled-photo-mask-3",
+          "oled-photo-visible-upper-flex",
+          "oled-photo-visible-lower-flex",
+          "live-display"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          18
+        ],
+        "sourceIds": [
+          "beam1w-stage34-lilygo-t-beam-1w-entry-image1",
+          "beam1w-stage34-lilygo-t-beam-1w-entry-image2",
+          "beam1w-stage34-lilygo-t-beam-1w-entry-image4",
+          "beam1w-stage34-lora-file16"
+        ],
+        "notes": "Carrier/OLED photo reference observed together; upper/lower visible flex segments are not asserted as a verified hidden connected route."
+      },
+      {
+        "id": "battery-case",
+        "parts": [
+          "native-photo-qualified-battery-case"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -18
+        ],
+        "sourceIds": [
+          "beam1w-stage34-lora-file15"
+        ],
+        "notes": "Qualified four-axis rigid battery support; observation exploded pose is not a verified service procedure."
+      },
+      {
+        "id": "fan-reference",
+        "parts": [
+          "fan-photo-open-frame",
+          "fan-photo-hub",
+          "fan-photo-blade-0",
+          "fan-photo-blade-1",
+          "fan-photo-blade-2",
+          "fan-photo-blade-3",
+          "fan-photo-blade-4",
+          "fan-photo-blade-5",
+          "fan-photo-blade-6",
+          "fan-photo-support-0",
+          "fan-photo-support-1",
+          "fan-photo-support-2",
+          "fan-photo-support-3",
+          "fan-photo-screw-head-0",
+          "fan-photo-screw-head-1",
+          "fan-photo-screw-head-2",
+          "fan-photo-screw-head-3",
+          "fan-photo-heatsink-visible-base",
+          "fan-photo-visible-heatsink-fin-0",
+          "fan-photo-visible-heatsink-fin-1",
+          "fan-photo-visible-heatsink-fin-2",
+          "fan-photo-visible-heatsink-fin-3",
+          "fan-photo-visible-heatsink-fin-4",
+          "fan-photo-visible-heatsink-fin-5",
+          "fan-photo-visible-heatsink-fin-6",
+          "fan-photo-visible-heatsink-fin-7",
+          "fan-photo-visible-heatsink-fin-8",
+          "fan-power-photo-occupied-plug",
+          "fan-photo-red-wire",
+          "fan-photo-black-wire"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -22
+        ],
+        "sourceIds": [
+          "beam1w-stage34-lilygo-t-beam-1w-entry-image1",
+          "beam1w-stage34-lilygo-t-beam-1w-entry-image2",
+          "beam1w-stage34-lilygo-t-beam-1w-entry-image4",
+          "beam1w-stage34-lora-file16"
+        ],
+        "notes": "Photo-visible fan assembly removed rigidly for inspection, Photo occupied external plug/red-black harness move with fan; hidden electrical terminal/routing remains unknown."
+      },
+      {
+        "id": "gnss-reference",
+        "parts": [
+          "gnss-photo-antenna-base",
+          "gnss-photo-ceramic-patch",
+          "gnss-photo-top-electrode",
+          "gnss-photo-top-trim-mark",
+          "antenna-photo-visible-black-loop"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -22
+        ],
+        "sourceIds": [
+          "beam1w-stage34-lilygo-t-beam-1w-entry-image1",
+          "beam1w-stage34-lilygo-t-beam-1w-entry-image2",
+          "beam1w-stage34-lilygo-t-beam-1w-entry-image4",
+          "beam1w-stage34-lora-file16"
+        ],
+        "notes": "Photo antenna plus adjacent visible black arch as an illustrative observation unit. Exact loop electricalassociation to nativeP1/P4 and hidden endpoints/mount remain unknown; no verified serviceprocedure."
+      },
+      {
+        "id": "pcb-copper-rigid-chunk",
+        "parts": [
+          "gpio-photo-copper-front-low-x",
+          "gpio-photo-copper-back-low-x",
+          "gpio-photo-copper-front-high-x",
+          "gpio-photo-copper-back-high-x"
+        ],
+        "offsetMm": [
+          0,
+          0,
+          -14
+        ],
+        "sourceIds": [
+          "beam1w-stage34-lora-file16",
+          "beam1w-stage34-lilygo-t-beam-1w-entry-image4"
+        ],
+        "notes": "All copper same rigid PCB displacement as native chunks; flat visual artwork only, no separate component/pin header."
+      }
+    ]
+  },
+  "parts": [],
+  "derivedParts": [],
+  "sourceInputs": [
+    {
+      "id": "beam1w-stage34-lilygo-t-beam-1w-entry",
+      "title": "T-Beam 1W | Documentation",
+      "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-1w/",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-1w/",
+      "fetchedAt": "2026-12-03T01:34:03.906816Z",
+      "mediaType": "text/html",
+      "bytes": 249844,
+      "sha256": "13dd0b52f3a3e56324c58ff1c773eab99dc8e2d6b30f59b91349c2276195e0ce",
+      "archiveName": "lilygo-t-beam-1w-entry.html"
+    },
+    {
+      "id": "beam1w-stage34-lilygo-t-beam-1w-entry-image1",
+      "title": "T-Beam 1W 官方正反面实物照片",
+      "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-1w/index/image/t-beam-1w-1.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-1w/index/image/t-beam-1w-1.jpg",
+      "fetchedAt": "2026-12-03T01:35:32.253781Z",
+      "mediaType": "image/jpeg",
+      "bytes": 240207,
+      "sha256": "708e52d5dc886bb738db4e993f72db0d3620a2f1cf5b966820dadb04a93246cc",
+      "archiveName": "lilygo-t-beam-1w-entry-image1.jpg"
+    },
+    {
+      "id": "beam1w-stage34-lilygo-t-beam-1w-entry-image2",
+      "title": "T-Beam 1W 官方前后斜视实物照片",
+      "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-1w/index/image/t-beam-1w-2.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-1w/index/image/t-beam-1w-2.jpg",
+      "fetchedAt": "2026-12-03T01:35:32.344302Z",
+      "mediaType": "image/jpeg",
+      "bytes": 193961,
+      "sha256": "31268c1197e8c23e4c2c004d775cd63b3776c436498be8a332057f62b7b8461b",
+      "archiveName": "lilygo-t-beam-1w-entry-image2.jpg"
+    },
+    {
+      "id": "beam1w-stage34-lilygo-t-beam-1w-entry-image3",
+      "title": "T-Beam 1W 官方规格与功能标注图",
+      "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-1w/index/image/t-beam-1w-info-en.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-1w/index/image/t-beam-1w-info-en.jpg",
+      "fetchedAt": "2026-12-03T01:35:32.559930Z",
+      "mediaType": "image/jpeg",
+      "bytes": 1252306,
+      "sha256": "816557f6282f7afea94b9cc1cb5afb0480053752f73e8332071a71c9c7a27b48",
+      "archiveName": "lilygo-t-beam-1w-entry-image3.jpg"
+    },
+    {
+      "id": "beam1w-stage34-lilygo-t-beam-1w-entry-image4",
+      "title": "T-Beam 1W 官方接口、引脚与背部线束标注图",
+      "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-1w/index/image/t-beam-1w-pin.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-1w/index/image/t-beam-1w-pin.jpg",
+      "fetchedAt": "2026-12-03T01:35:32.546430Z",
+      "mediaType": "image/jpeg",
+      "bytes": 1266016,
+      "sha256": "c6c5cb62d9a3d4c902169cdf49dea78140c9b070d087a7f7f288e737ff72b7ca",
+      "archiveName": "lilygo-t-beam-1w-entry-image4.jpg"
+    },
+    {
+      "id": "beam1w-stage34-lora-file00",
+      "title": "Xinyuan-LilyGO/LilyGo-LoRa-Series — docs/en/t_beam_1w_sx1262/t_beam_1w_sx1262.md",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/docs/en/t_beam_1w_sx1262/t_beam_1w_sx1262.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/docs/en/t_beam_1w_sx1262/t_beam_1w_sx1262.md",
+      "fetchedAt": "2026-12-03T01:35:34.099470Z",
+      "mediaType": "text/plain",
+      "bytes": 11659,
+      "sha256": "e185408cb1eca347ace70080270d786c261f8e13b4cdfb3d59ffa38a6fe4abd8",
+      "archiveName": "lora-file00.bin"
+    },
+    {
+      "id": "beam1w-stage34-lora-file06",
+      "title": "Xinyuan-LilyGO/LilyGo-LoRa-Series — examples/Factory/utilities.h",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/examples/Factory/utilities.h",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/examples/Factory/utilities.h",
+      "fetchedAt": "2026-12-03T01:35:34.596850Z",
+      "mediaType": "text/plain",
+      "bytes": 28783,
+      "sha256": "1f234017d45099f90e3a5cb7fb6ed16b78dfe11fa57f2b82a58f9d1b9411f733",
+      "archiveName": "lora-file06.bin"
+    },
+    {
+      "id": "beam1w-stage34-lora-file08",
+      "title": "Xinyuan-LilyGO/LilyGo-LoRa-Series — schematic/T-Beam_1W_V1.0.pdf",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/schematic/T-Beam_1W_V1.0.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/schematic/T-Beam_1W_V1.0.pdf",
+      "fetchedAt": "2026-12-03T01:35:34.744144Z",
+      "mediaType": "application/octet-stream",
+      "bytes": 495493,
+      "sha256": "4625c61891d87fb7d9ac3cac6c2a609b091c7ee7b62628b5209e089394f25d61",
+      "archiveName": "lora-file08.bin"
+    },
+    {
+      "id": "beam1w-stage34-lora-file15",
+      "title": "Xinyuan-LilyGO/LilyGo-LoRa-Series — dimensions/T-Beam-1W-batteryCase.zip",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/dimensions/T-Beam-1W-batteryCase.zip",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/dimensions/T-Beam-1W-batteryCase.zip",
+      "fetchedAt": "2026-12-03T01:35:35.197171Z",
+      "mediaType": "application/zip",
+      "bytes": 121542,
+      "sha256": "5de43cd6098499a2a89b8a83e97cd20e3272438e9215336e98050bd90ddd8f51",
+      "archiveName": "lora-file15.bin"
+    },
+    {
+      "id": "beam1w-stage34-lora-file16",
+      "title": "Xinyuan-LilyGO/LilyGo-LoRa-Series — dimensions/T-Beam-1W.7z",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/dimensions/T-Beam-1W.7z",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/dimensions/T-Beam-1W.7z",
+      "fetchedAt": "2026-12-03T01:35:36.115209Z",
+      "mediaType": "application/octet-stream",
+      "bytes": 10596632,
+      "sha256": "9c8dd66754174e0c8ab7253c99c92079558c9bd766bf9e1206492523879f7068",
+      "archiveName": "lora-file16.bin"
+    },
+    {
+      "id": "beam1w-stage34-factory-lora-boards",
+      "title": "Xinyuan-LilyGO/LilyGo-LoRa-Series — examples/Factory/LoRaBoards.cpp",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/examples/Factory/LoRaBoards.cpp",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/examples/Factory/LoRaBoards.cpp",
+      "fetchedAt": "2026-12-03T04:53:11.793849Z",
+      "mediaType": "text/plain; charset=utf-8",
+      "bytes": 42023,
+      "sha256": "b5ab071a1b3946f435f8d324f317cc550e7ba48a398b047ddf099a341aac5174",
+      "archiveName": "factory-lora-boards.cpp"
+    },
+    {
+      "id": "beam1w-stage34-molex-library-drawing",
+      "title": "Molex SD-47309-201 revision E supplier drawing (Farnell archive mirror)",
+      "url": "https://www.farnell.com/cad/3048085.pdf",
+      "resolvedUrl": "https://www.farnell.com/cad/3048085.pdf",
+      "fetchedAt": "2026-12-03T05:01:26.262108Z",
+      "mediaType": "application/pdf",
+      "bytes": 271060,
+      "sha256": "69fca0f087ca857c0dab8004ad7afb077d7ec6bcb29bd636c72ca61d20178b24",
+      "archiveName": "molex-sd-47309-201-revE.pdf"
+    },
+    {
+      "id": "beam1w-stage34-jst-xh-family-drawing",
+      "title": "JST XH2.5 family primary drawing, body/assembled height reference",
+      "url": "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf",
+      "resolvedUrl": "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf",
+      "fetchedAt": "2026-12-03T06:15:16.886425Z",
+      "mediaType": "application/pdf",
+      "bytes": 175724,
+      "sha256": "9426b136902f11900825077535e5c65032b7fbc31ffb59c5e9e1f463bb20fb90",
+      "archiveName": "jst-xh-family-reference.pdf"
+    }
+  ],
+  "originalBeforeModelSha256": "1d39b9bc490285aead3d440c2e44a822e2c86015a30a4aa352528f620d2624a1",
+  "originalBeforePlanSha256": "798d31180b0de98e73a046047999020a7badc7ef0cf4c70d597265e5c9b251e9",
+  "sourceCADMemberReceipt": "native-archive-member-receipts.json",
+  "nativeSourceComponents": 1911,
+  "unplacedOriginalLongBatteryCaseIndex": 1910,
+  "nativeRenderMesh": {
+    "linearDeflectionMm": 0.05,
+    "angularDeflectionRadians": 0.35,
+    "sourceScale": 1,
+    "originalFinerAngularDeflectionRadians": 0.2,
+    "retessellationNotFinerTriangleByteExact": true,
+    "exactZeroFloat32AreaFilterMm2": 0,
+    "allNonzeroAreaNormalsRecomputed": true
+  },
+  "code": [
+    {
+      "file": "tools/lilygo-beam1w-native.py",
+      "sha256": "04726635550979f80910b2cd1db125c1dc43aa451f84f2db79f2683e3c2324b2"
+    },
+    {
+      "file": "tools/lilygo-beam1w-native-identities.py",
+      "sha256": "2062d01741d29c042b65b71afef1412e8b6751d59a2db268a5bf053d5e8575d2"
+    },
+    {
+      "file": "tools/lilygo-beam1w-refdes-groups.py",
+      "sha256": "bc6b26df25d1c7d9931babad354485490cee52950fbf13c4cf65b3eeda751c64"
+    },
+    {
+      "file": "tools/lilygo-beam1w-source-features.py",
+      "sha256": "dfc384c7635bacf14c7ad019313ba86dc45460f3556923e89493e087a2cd6ab9"
+    },
+    {
+      "file": "tools/lilygo-beam1w-qualify-assembly.py",
+      "sha256": "560777588bfc8c74a2f04ce2103a76ad3f71fa7fe229f259cc1095bed0c31945"
+    },
+    {
+      "file": "tools/lilygo-beam1w-source-port-roles.py",
+      "sha256": "cefb32be184cf7efaeb0a3fd18a43f2ab0fcbf895c96d13ba02934b9bb5955b6"
+    },
+    {
+      "file": "tools/lilygo-beam1w-native-observer-surfaces.py",
+      "sha256": "6d67c55dd7e196c6ecbf968f0308fb106cb06b1dc50f0bc8eaf10c7b48bd5a3c"
+    },
+    {
+      "file": "tools/lilygo-beam1w-sma-repair.py",
+      "sha256": "c5fbb47c2235fbb5c38c1e7f6565427770d1ebe528a2a8b8bfdf30f223d9a775"
+    },
+    {
+      "file": "tools/lilygo-beam1w-wire-reference.py",
+      "sha256": "2fc4e68c55b6e406f94b36754fd648bf695c0ae805254b2e8ac04abdedfa0937"
+    },
+    {
+      "file": "tools/lilygo-beam1w-visible-reference.py",
+      "sha256": "676b6d86c887c4512e3c4daec792f4896c0095f4178229c34beb8d17ffa50818"
+    },
+    {
+      "file": "tools/lilygo-beam1w-port-reference.py",
+      "sha256": "4f0c9e92f3184ef638f0929fd463525f18f2b516ba1e3a3a3bf4ee7a6d19862a"
+    },
+    {
+      "file": "tools/lilygo-beam1w-build-preview.py",
+      "sha256": "16c1878c1c03b198f22cda5a509749eb55dd89a27396659a959cb52ea0e0cdf3"
+    },
+    {
+      "file": "tools/lilygo-beam1w-add-observers.py",
+      "sha256": "255c5b93fc49ed905527f1faa7fdc5ce2cd593010d0ebf881e9e95c60445f5c8"
+    },
+    {
+      "file": "tools/lilygo-beam1w-finalize.py",
+      "sha256": "73e0a81aa2a582487dc4c52639e4517441bed0d1e46f0111933307f42342053b"
+    },
+    {
+      "file": "tools/lilygo-beam1w-model-plan.py",
+      "sha256": "07cf53d3321d9c389b3928f30b40cc4d63732a750870af2abddf5919c1afed63"
+    },
+    {
+      "file": "tools/lilygo-beam1w-replay.py",
+      "sha256": "2081c918a59c24daa070e870245d03c492fbd9e3d4744ee63de290d4613c020c"
+    },
+    {
+      "file": "tools/lilygo-amoled-lite-native.py",
+      "sha256": "f0fc731a7546d59d923737f6f026fafa205a04f82d1fee57483c635198eecbaf"
+    },
+    {
+      "file": "tools/lilygo-native-step-styles.py",
+      "sha256": "6055b22f480845cb58c6556b99a0971fef51e0fbeb45bfd0598adbd26f1bd6e6"
+    },
+    {
+      "file": "tools/lilygo-deckpro-primitives.py",
+      "sha256": "4fc97926897f39b775281db259f5a9c976ee90543da1ea63ca7536a430966cfa"
+    }
+  ],
+  "runtimeExpectedHashes": {
+    "geometry.bin.gz": "2f987d40acd40f31ee528ad20c21e40436a9892d9248d0f9e06ea7947c017e67",
+    "reference-0.jpg": "1a36bdf1b5e89bb24fc5f894792fea61f8e886a32b9d8b44c44cbc892d67b876",
+    "reference-1.jpg": "30e1b172d0730c483692c6cf0a1aabc6cae08bad89db3425046341cded3785d7",
+    "reference-2.jpg": "a868ebad2b21a4ef73ac2ea96b6dba8c94b3ab80477efe46c788d525698eb573"
+  },
+  "currentModelSha256": "8ca256b33386f4bb81ca56855aa9108cdb6e42cbad3e4d348396ef61f6c89cb2",
+  "byteReproduction": "Run the explicit replay with primary sources/receipts and original before metadata; compare expected closure only after construction. Fresh Boolean/Pipe output identity must be measured, not assumed.",
+  "knownLimits": [
+    "OwnSKU V1.0 schematic/photos selected; unversioned2026CAD dates and library part names do not establish current production revision. Original revision/runtime/firmware fields and electrical pins unchanged.",
+    "1911native solid instances inventoried; source invalid BRep653 retained. Original source part2 fan-placeholder region is replaced by separate native basic-PCB member, source1909 closed SMA end has explicit photo-estimated cavity/dielectric repair; originals retained. Old long case1910 remains unplaced, independently rigid four-axis registered dc.stp case substituted, maximum mounting-axis residual .00011694mm. No unscaled source shape moved to clear a camera.",
+    "Runtime .05mm/.35rad native retessellation is new mesh, not original finer triangles byteexact. Only617 exactly zero Float32-area facets/area0 removed; every nonzero area retained and normals recomputed, source shapes retained. Loader limits unchanged.",
+    "Fan30x30x10, estimated seven visible blades, heatsink strips, supports/screws, top-facing GNSS ceramic and RF shield cover are visible photo references. Width/depth/profile +/-1.5 to2mm, hidden thermal mount/antenna feed/fastenerBOM/complete internal assembly unknown. Native7mm fan region was a placeholder, not accepted full fan thickness. Earlier shallow fan/flat antenna and low RF cover negatives retained.",
+    "OLED35x22 module and nominal1.3inch2:1 AA supported by actual native9.6floor/11.2lip; estimated glass front11.1/recess.1. Body/AA/adhesive/cover thickness/ink/optics are references with unknown actual supplier die/stack/tolerances. Only visible gold flex segments are reconstructed; hidden continuation unknown. No detached debugpanel.",
+    "P1 GNSS RF_IN, P4 radio ANT, P2 switched fan power and P3 external7.4V battery documented by V1.0 schematic. Native P1/P4 rims independently surface-IN, but actual buried cable endpoints/current production population unknown. P3 physical power contacts not located; silver battery retention rails are mechanical observers. One external LoRa SMA only, mounted GNSS patch is occupied assembly.",
+    "Rear four-contact pair visually reconstructed, which is UART vs I2C unresolved. Fan P2 actual native two-bore row is2.5mm vs schematic2.54nominal; no scale correction. Generic JST XH primary body7/assembled9.8 reference does not certify actual supplier, latch, terminals, pin1 or mating. Plug/red-black insulation occupied in closed pose; wire routes/profile are photo estimates, hidden conductor ends/polarity unknown.",
+    "USB/TF retain native shell/tongue/mouth; TF-X entry independently confirmed by opposite+X eight solder tails and generic supplier drawing only. Nominal card keepout is not insertion certification; original J1/contact intersections retained separately. Legacy SD CLK13/MISO12 catalog differs from own pinmap12/13, original implemented SPI pins retained and conflict explicit. USERIO17 retained despite info-imageIO03 contradiction.",
+    "Thirty actual R.45 bores at2.54pitch retained. Four native-coplanar copper visual artwork parts use opt-in rasterbias{-1,-2}; outerR.8 estimated, no geometry offset/laminate stack claim. BOOT/USER native caps retained with original logical bindings; RESET/power source hardware unbound where no existing control route.",
+    "13anchors allowConnections=false. Native/photo normals are observation surface directions, not certified insertion axes. Closed occupied P2 obstruction and actual expanded results must be preserved. NativePCB chunks one rigid body; fan harness/antenna/case/display observation units have exact reset, not verified service procedure. No opaque source hidden or port camera modified for clear counts.",
+    "Historical original source records retained. Newly recovered fixed factory source body has its own actual2026-12-03 fetch receipt, not proof of original November archived body; same bytehash comparison explicit. Source-only primary HTML/CAD/PDF archives are provenance, not runtime dependencies. No factory firmware executed or new peripherals implemented."
+  ],
+  "noOldDetachedDebugPanelRecipe": true,
+  "firmwareRuntimeValidation": false,
+  "fullyCalibrated": false
+}

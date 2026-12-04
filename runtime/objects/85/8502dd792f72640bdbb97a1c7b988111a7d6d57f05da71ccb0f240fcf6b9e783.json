@@ -1,0 +1,90 @@
+{
+  "productId": "lilygo-t-beam-1w",
+  "modelSha256": "8ca256b33386f4bb81ca56855aa9108cdb6e42cbad3e4d348396ef61f6c89cb2",
+  "modelPlanSha256": "0c522ac426b42b2a91c45ea17b057c3f8084a975a36aacbb1098b99bb4c7320d",
+  "geometrySha256": "d6661a8933810fa2fd18ec841d7b82418ede81af2eb00219af6b802e45cb17f5",
+  "storedGeometrySha256": "2f987d40acd40f31ee528ad20c21e40436a9892d9248d0f9e06ea7947c017e67",
+  "storedGeometryBytes": 9731316,
+  "expandedGeometryBytes": 44917344,
+  "binaryCompression": "gzip",
+  "mode": "source-derived",
+  "partCount": 218,
+  "triangleCount": 623852,
+  "geometryBoundsMm": [
+    [
+      -22.423185348510742,
+      -58.93320846557617,
+      -15.223722457885742
+    ],
+    [
+      21.56918716430664,
+      72.84235382080078,
+      11.199999809265137
+    ]
+  ],
+  "finiteCoordinates": true,
+  "finiteBounds": true,
+  "partByteRangesCoverBinaryExactly": true,
+  "maxStoredNormalLengthError": 5.0305142607065534e-08,
+  "normalCheckPrecision": "Float64 norm of storedFloat32 normals",
+  "zeroStoredNormalTriangles": 0,
+  "float32ZeroAreaTriangles": 0,
+  "exactZeroAreaSourceExportTrianglesRemoved": 617,
+  "removedFloat32AreaSumMm2": 0,
+  "sourceNativeComponentsAccounted": 1911,
+  "sourcePlacedOriginalIndices": 1910,
+  "originalLongCaseUnplacedCount": 1,
+  "nativeBRepModifiedByExplicitSmaPhotoCavityOnly": true,
+  "runtimeRetessellationNotFinerByteExact": true,
+  "exportPassed": true,
+  "exportCheckBasis": "Actual current byte/hash/range/finite bounds/unit normals; originalBRep and allsource identities retained. No manufacturingprecision certificate.",
+  "currentMaxFloat32ExportErrorMmNotPairedMeasured": true,
+  "historicalChecks": [
+    {
+      "sourceCheckSha256": "49e388caac38da6641b0d1345a6906764c899cedca4f06fd743fb5e45c17880b",
+      "record": {
+        "productId": "lilygo-t-beam-1w",
+        "modelSha256": "1d39b9bc490285aead3d440c2e44a822e2c86015a30a4aa352528f620d2624a1",
+        "geometrySha256": "2ce525019c84a55c691f2f11c75db8f9021631e25f4381801b29f09d03a508da",
+        "storedGeometrySha256": "2ce525019c84a55c691f2f11c75db8f9021631e25f4381801b29f09d03a508da",
+        "storedGeometryBytes": 53280,
+        "expandedGeometryBytes": 53280,
+        "binaryCompression": "none",
+        "mode": "photo-derived",
+        "partCount": 4,
+        "triangleCount": 740,
+        "maxFloat32ExportErrorMm": 3.6776453669062903e-06,
+        "geometryBoundsMm": [
+          [
+            -10.669456481933594,
+            -40.0,
+            -1.280334711074829
+          ],
+          [
+            65.1694564819336,
+            30.0,
+            1.280334711074829
+          ]
+        ],
+        "exportPassed": true,
+        "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
+        "runtimeValidation": false
+      },
+      "retainedExactlyHistoricalNotCurrentPrecision": true
+    }
+  ],
+  "physicalValidation": "218parts13readonly; nativefloor/glass25AA8edge4bearing2caps150bore;55referencefragments1485pairs11samebodyjoins0separate;156finite52consumer0false;occupiedP2closedblocked/expandedclear;TF15isolatedgrid7nativehits retained, no mating certification. HiddenBOM/routes/optics/currentproduction unknown.",
+  "runtimeValidation": false,
+  "bindingEvidence": {
+    "beforeMainCommit": "b9d1e8ea800f5cd037e5d3d99ae305a88ee44356",
+    "beforeLilygoGitlink": "8386751e405830e47283207f3542d4d3ebfe19c0",
+    "beforeModelSha256": "1d39b9bc490285aead3d440c2e44a822e2c86015a30a4aa352528f620d2624a1",
+    "beforeBuildCheckSha256": "49e388caac38da6641b0d1345a6906764c899cedca4f06fd743fb5e45c17880b",
+    "assetTarSha256": "92c04bdd9f0f5a6991acbe33947c41152597190c1c09637cabaaee24d4b1beea",
+    "assetPlanSha256": "1343d25b244bddd1ad77d655e16315d398a8c95dd656935b7e478ac3bf388f26",
+    "sourceToolsCommit": "cd6a0e0ce3eb8e1018389ced25595c6a8d064d81",
+    "factorySha256AtActualCapture": "29c4ee2bb13d484af87dcb2b6cafa6a14d5b32d99a31b7b3fc3a47497bf1ef06",
+    "immutableRuntimeSourceGitCommitAtCapture": "a05eae41275527755800222abe85b3e5f36e4867",
+    "checkedAt": "2026-12-03T06:40:32.995269Z"
+  }
+}

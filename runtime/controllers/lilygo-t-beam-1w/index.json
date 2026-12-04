@@ -31,15 +31,81 @@
       "title": "LILYGO Spark 固定提交产品目录",
       "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
       "checkedAt": "2026-10-28"
+    },
+    {
+      "id": "beam1w-stage34-jst-xh-family-drawing",
+      "title": "JST XH2.5 family primary drawing, body/assembled height reference",
+      "url": "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf",
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "id": "beam1w-stage34-lilygo-t-beam-1w-entry-image1",
+      "title": "T-Beam 1W 官方正反面实物照片",
+      "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-1w/index/image/t-beam-1w-1.jpg",
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "id": "beam1w-stage34-lilygo-t-beam-1w-entry-image2",
+      "title": "T-Beam 1W 官方前后斜视实物照片",
+      "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-1w/index/image/t-beam-1w-2.jpg",
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "id": "beam1w-stage34-lilygo-t-beam-1w-entry-image4",
+      "title": "T-Beam 1W 官方接口、引脚与背部线束标注图",
+      "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-1w/index/image/t-beam-1w-pin.jpg",
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "id": "beam1w-stage34-lora-file08",
+      "title": "Xinyuan-LilyGO/LilyGo-LoRa-Series — schematic/T-Beam_1W_V1.0.pdf",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/schematic/T-Beam_1W_V1.0.pdf",
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "id": "beam1w-stage34-lora-file15",
+      "title": "Xinyuan-LilyGO/LilyGo-LoRa-Series — dimensions/T-Beam-1W-batteryCase.zip",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/dimensions/T-Beam-1W-batteryCase.zip",
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "id": "beam1w-stage34-lora-file16",
+      "title": "Xinyuan-LilyGO/LilyGo-LoRa-Series — dimensions/T-Beam-1W.7z",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/dimensions/T-Beam-1W.7z",
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "id": "beam1w-stage34-molex-library-drawing",
+      "title": "Molex SD-47309-201 revision E supplier drawing (Farnell archive mirror)",
+      "url": "https://www.farnell.com/cad/3048085.pdf",
+      "checkedAt": "2026-12-03"
+    },
+    {
+      "id": "lora-1w-hardware",
+      "title": "Xinyuan-LilyGO/LilyGo-LoRa-Series/docs/en/t_beam_1w_sx1262/t_beam_1w_sx1262.md",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/docs/en/t_beam_1w_sx1262/t_beam_1w_sx1262.md",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "lora-boards",
+      "title": "Xinyuan-LilyGO/LilyGo-LoRa-Series/examples/Factory/LoRaBoards.cpp",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/examples/Factory/LoRaBoards.cpp",
+      "checkedAt": "2026-11-22"
+    },
+    {
+      "id": "lora-utilities",
+      "title": "Xinyuan-LilyGO/LilyGo-LoRa-Series/examples/Factory/utilities.h",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/examples/Factory/utilities.h",
+      "checkedAt": "2026-11-22"
     }
   ],
   "model": {
     "type": "source-derived",
     "url": "./assets/lilygo-t-beam-1w/model.json",
     "status": "partial",
-    "basis": "photo-derived",
-    "mode": "photo-derived",
-    "notes": "官方多视图照片轮廓粗模；厚度、绝对尺度及实体屏幕位置未标定。"
+    "basis": "manufacturer-cad",
+    "mode": "manufacturer-cad",
+    "notes": "T-Beam 1W 自身照片、原厂 PCB/承载壳与独立四孔刚性定位短电池滑座；真实承载面的 OLED、开孔风扇及可见线束等为明确估算参考。13处只读观察，无自动接线；两四针座 UART/I²C 对应、电池供电触点、隐蔽布线、模组光学/层叠、针1/插合及当前生产版次关联未知。原固件、引脚和 SPI 传输未改未复验。"
   },
   "defaultFirmwareId": "lilygo-t-beam-1w-official-factory"
 }

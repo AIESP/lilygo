@@ -174,13 +174,30 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-beam-1w/model-plan.json",
-      "sha256": "798d31180b0de98e73a046047999020a7badc7ef0cf4c70d597265e5c9b251e9",
-      "bytes": 21814,
+      "sha256": "0c522ac426b42b2a91c45ea17b057c3f8084a975a36aacbb1098b99bb4c7320d",
+      "bytes": 28885,
       "mode": 420,
       "storage": {
         "module": "lilygo-sources",
-        "path": "models/lilygo-t-beam-1w/model-plan.json"
-      }
+        "path": "objects/0c/0c522ac426b42b2a91c45ea17b057c3f8084a975a36aacbb1098b99bb4c7320d.json"
+      },
+      "migrationSource": {
+        "sha256": "798d31180b0de98e73a046047999020a7badc7ef0cf4c70d597265e5c9b251e9",
+        "bytes": 21814,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "fixed20-guarded-source-tranche",
+          "fixedCoreBase": "4d06ac5a34abe6517cc9765301343d1a73c6c901",
+          "orderedRecipeSha256": "db54b2690c3be82b6f2a86403ac9ccb6876c726b3921695f9be47a1f48a69bae",
+          "roles": [
+            "lilygo-t-beam-1w"
+          ],
+          "explicitSameFourCorrectionAfterFirst": true,
+          "newFetchOrRuntimeCertification": false
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-beam-bpf/model-plan.json",
@@ -2314,6 +2331,16 @@
         "module": "lilygo-sources",
         "path": "objects/8e/8e659a98693e95480e8104fb4c3055ea72272c6016bc8b4772734f21c1555b98.bin"
       }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-beam-1w/geometry.bin",
+      "sha256": "2ce525019c84a55c691f2f11c75db8f9021631e25f4381801b29f09d03a508da",
+      "bytes": 53280,
+      "mode": 420,
+      "storage": {
+        "module": "lilygo-sources",
+        "path": "objects/2c/2ce525019c84a55c691f2f11c75db8f9021631e25f4381801b29f09d03a508da.bin"
+      }
     }
   ],
   "dependencies": [
@@ -2412,8 +2439,8 @@
     },
     {
       "path": "controllers/lilygo-t-beam-1w/index.json",
-      "sha256": "6e8ed1bd7f97fe1a8e492a303be145bc3847c8ff3dc08286a9e592b85c02b1a0",
-      "bytes": 1283
+      "sha256": "4aa43baa48fa00fb6d8f2d67c48a2f117d0cb9cfd8a5fbeb7935e8c8664c382e",
+      "bytes": 4839
     },
     {
       "path": "controllers/lilygo-t-beam-bpf/index.json",
@@ -3009,6 +3036,11 @@
       "path": "shared/source-archives-round16-37-role.json",
       "sha256": "268cbc1b5bf1375b774c3a0e4ca3e75ecfc85b5e5295049bd9028ec662d61277",
       "bytes": 402483
+    },
+    {
+      "path": "shared/source-archives-round17-ready20-role.json",
+      "sha256": "8c4ed71132a6e6dc58f6be548ecde236eb6a29a49d5bf6aead144be19ffafef7",
+      "bytes": 51865
     }
   ]
 }
