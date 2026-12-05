@@ -2043,14 +2043,14 @@
     },
     {
       "path": "web/platform/assets/lilygo-t3-tcxo/model-plan.json",
-      "sha256": "1fed413e30917e2a1566df8efc467d7e4e8c0122faacf5a1eb24f24e0e8c63f3",
-      "bytes": 16873,
+      "sha256": "8cb28c752f02877f6a67176dafd50b3e18f4de57c7b53f2a662451b15f8aaa06",
+      "bytes": 25036,
       "mode": 420,
       "storage": {
         "module": "lilygo-sources",
         "path": "models/lilygo-t3-tcxo/model-plan.json"
       }
-    },
+    ,"migrationSource":{"sha256":"1fed413e30917e2a1566df8efc467d7e4e8c0122faacf5a1eb24f24e0e8c63f3","bytes":16873,"mode":420},"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}]},
     {
       "path": "web/platform/assets/lilygo-t3s3-v1-0/model-plan.json",
       "sha256": "fc43ea23734b690f3373b0c5ae0b74c7a15f2889471aec18c936ed0c8b2a7b5a",
@@ -2345,7 +2345,7 @@
   ],
   "dependencies": [
     "lilygo-runtime"
-  ],
+  ,"research-evidence"],
   "metadataFiles": [
     {
       "path": "README.md",
@@ -2924,8 +2924,8 @@
     },
     {
       "path": "controllers/lilygo-t3-tcxo/index.json",
-      "sha256": "4a6c8794c1eeaf59a0f21a58ff4757c32ef879bc07ebfbf208f62d145d5bb662",
-      "bytes": 1236
+      "sha256": "271b2b9eefca07312cac2d1b2cb2fd8f9d577d6e99c8e320cae462c504e33424",
+      "bytes": 2964
     },
     {
       "path": "controllers/lilygo-t3s3-v1-0/index.json",
@@ -3042,5 +3042,5 @@
       "sha256": "8c4ed71132a6e6dc58f6be548ecde236eb6a29a49d5bf6aead144be19ffafef7",
       "bytes": 51865
     }
-  ]
+  ,{"path":"shared/source-archives-round20-three-candidates.json","sha256":"d425ca727cebb3d0d06b388fb0f932be3e303f2be0aca4ed6b08488ece1222ec","bytes":18238}]
 }

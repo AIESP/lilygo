@@ -33,13 +33,13 @@
       "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LILYGO-Spark/0fd728e800d9ebaa5a15515b49aa6244f3453340/firmware_manifest_v2.json",
       "checkedAt": "2026-10-28"
     }
-  ],
+  ,{"id":"classic-lilygo-lora-series-bb68cd55803b","title":"LilyGo-LoRa-Series/examples/Factory/utilities.h","url":"https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/examples/Factory/utilities.h","checkedAt":"2026-11-22"},{"id":"lilygo-t3-tcxo-official-photo-0","title":"LILYGO TCXO source: lilygo-t3-tcxo-official-photo-0","url":"https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T3-V3_5_1588d41a-cd11-4356-9761-c2126f8f24bc.jpg?v=1732688971","checkedAt":"2026-11-22"},{"id":"lilygo-t3-tcxo-official-photo-1","title":"LILYGO TCXO source: lilygo-t3-tcxo-official-photo-1","url":"https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-T3-V3_4_6c5e7b21-5924-411f-8a3d-cfd58bcb0ca9.jpg?v=1732688971","checkedAt":"2026-11-22"},{"id":"tcxo-stage43-lilygo-t3-tcxo-entry-image3","title":"LILYGO TCXO source: lilygo-t3-tcxo-entry-image3.jpg","url":"https://wiki.lilygo.cc/products/t3-series/t3-txco/index/image/t3-txco-3.jpg","checkedAt":"2026-12-03"},{"id":"tcxo-stage43-lilygo-t3-tcxo-entry-image4","title":"LILYGO TCXO source: lilygo-t3-tcxo-entry-image4.jpg","url":"https://wiki.lilygo.cc/products/t3-series/t3-txco/index/image/t3-txco-4.jpg","checkedAt":"2026-12-03"},{"id":"tcxo-stage43-lora-file26","title":"LILYGO TCXO source: lora-file26.bin","url":"https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/dimensions/T3_V3.0_TCXO.dxf","checkedAt":"2026-12-03"}],
   "model": {
     "type": "source-derived",
     "url": "./assets/lilygo-t3-tcxo/model.json",
     "status": "partial",
     "basis": "photo-derived",
     "mode": "photo-derived",
-    "notes": "官方多视图照片轮廓粗模；厚度、绝对尺度及实体屏幕位置未标定。"
+    "notes": "重做本型号PCB、实际开口、PICO/TCXO可见器件及已装OLED，替换原凸包/离体调试屏/BOOT。自身13孔每排，33开放轴；右排线、clearholder、仅LoRa同轴和空SMA各自核对。无其它SKU CAD/背面输入；DXF内部STM32名、PDF版次与USB桥芯片矛盾、所有Z/AA/针1/插合仍未知。"
   }
 }

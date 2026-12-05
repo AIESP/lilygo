@@ -1,28 +1,460 @@
 {
   "productId": "lilygo-t3-tcxo",
-  "modelSha256": "0ff808d1f2ba3cf1e118c59c402d30fbe1d21a9dbc957460a80201a8f6eac49b",
-  "geometrySha256": "1a77bd51a788ed3b0e34289ee5f55717b354ca74b322d7648f3f15efaaba659a",
-  "storedGeometrySha256": "1a77bd51a788ed3b0e34289ee5f55717b354ca74b322d7648f3f15efaaba659a",
-  "storedGeometryBytes": 40896,
-  "expandedGeometryBytes": 40896,
-  "binaryCompression": "none",
-  "mode": "photo-derived",
-  "partCount": 3,
-  "triangleCount": 568,
-  "maxFloat32ExportErrorMm": 3.4645083246687136e-06,
-  "geometryBoundsMm": [
-    [
-      -10.72115421295166,
-      -40.0,
-      -1.2865384817123413
+  "modelSha256": "a0210bac138009f57d6daa208c138545be388f4b65ca3a2e7ac3f31457ad6028",
+  "modelPlanSha256": "8cb28c752f02877f6a67176dafd50b3e18f4de57c7b53f2a662451b15f8aaa06",
+  "storedGeometrySha256": "c1c084c751dee0f472aa8899c65c1ad55997f6876f139218acf7f9acf9a186d5",
+  "partCount": 48,
+  "triangleCount": 13196,
+  "finiteCoordinates": true,
+  "finiteBounds": true,
+  "completeByteRanges": true,
+  "maximumStoredUnitNormalError": 3.8987822081892887e-08,
+  "zeroAreaTriangles": 0,
+  "zeroStoredNormals": 0,
+  "partialIndependentCadPositionPairing": {
+    "modelSha256": "a0210bac138009f57d6daa208c138545be388f4b65ca3a2e7ac3f31457ad6028",
+    "geometrySha256": "c1c084c751dee0f472aa8899c65c1ad55997f6876f139218acf7f9acf9a186d5",
+    "method": "Read original in-memory OCP triangulation doubles immediately after unmodified construction utility returns Float32; no remesh/serialization between the pair. Observe only, return original arrays. Fresh full source-only13file closure byteexact then match all34 physical mesh position multisets to actual accepted stored geometry.",
+    "physicalBrepSubsetCount": 31,
+    "matchedPhysicalBrepSubsetCount": 31,
+    "actualMeshPartsPaired": 34,
+    "pairedVertexOccurrences": 26892,
+    "maximumMatchedSubsetCadToStoredFloat32PositionErrorMm": 1.8648020228023467e-06,
+    "rmsMatchedSubsetErrorMm": 5.684938592348191e-07,
+    "cadArrayCallsObserved": 83,
+    "actualPhysicalMeshPositionMultisetValuesExact": true,
+    "observerHookSha256": "11768ae90254bf18c4820b202c938601e4ad8196100df380163ff99e2205af21",
+    "sourceDoubleObservationSha256": "74a63bb27fc6d64465c40b2ddc165ec70bc98d7cd099e305aa0fcdff6ade1ded",
+    "observedFreshSourceReplaySha256": "37ad3cdd825465059feb7a2bdbc3c28196334e1cfd597fbd4d39f758711cb96c",
+    "all13FilesObservedFreshSourceByteExact": true,
+    "unmodifiedConstructionToolsCodeHashesInMaterialPlan": true,
+    "observerHookNotPartOfConstructionOrModelInputs": true,
+    "allUnpairedMeshParts": [
+      "tcxo-JP1-front-foil",
+      "tcxo-JP2-front-foil",
+      "tcxo-H4-front-foil",
+      "tcxo-H5-front-foil",
+      "tcxo-U54-front-foil",
+      "tcxo-JP1-back-foil",
+      "tcxo-JP2-back-foil",
+      "tcxo-H4-back-foil",
+      "tcxo-H5-back-foil",
+      "tcxo-U54-back-foil",
+      "tcxo-oled-inactive-left",
+      "tcxo-oled-inactive-right",
+      "tcxo-oled-inactive-bottom",
+      "tcxo-oled-inactive-top"
     ],
-    [
-      65.22115325927734,
-      30.0,
-      1.2865384817123413
-    ]
+    "all48PartsFullCadToFloat32ErrorNotClaimed": true,
+    "sourceDimensionUncertaintyNotReducedByExportPrecision": true,
+    "storedModelGeometryAndCanonicalCacheFilesNotWritten": true,
+    "oldCheckPrecisionNeverResigned": true,
+    "gpuFirmwareOrManufacturingValidation": false,
+    "allOwnSourceReferenceContactIntersectionsRetained": true
+  },
+  "historicalChecks": [
+    {
+      "sourceCheckSha256": "a8a589abce18068708184e0ddd048a85f6cb8b212064326e29fd3c3f6dcaf80a",
+      "record": {
+        "productId": "lilygo-t3-tcxo",
+        "modelSha256": "0ff808d1f2ba3cf1e118c59c402d30fbe1d21a9dbc957460a80201a8f6eac49b",
+        "geometrySha256": "1a77bd51a788ed3b0e34289ee5f55717b354ca74b322d7648f3f15efaaba659a",
+        "storedGeometrySha256": "1a77bd51a788ed3b0e34289ee5f55717b354ca74b322d7648f3f15efaaba659a",
+        "storedGeometryBytes": 40896,
+        "expandedGeometryBytes": 40896,
+        "binaryCompression": "none",
+        "mode": "photo-derived",
+        "partCount": 3,
+        "triangleCount": 568,
+        "maxFloat32ExportErrorMm": 3.4645083246687136e-06,
+        "geometryBoundsMm": [
+          [
+            -10.72115421295166,
+            -40.0,
+            -1.2865384817123413
+          ],
+          [
+            65.22115325927734,
+            30.0,
+            1.2865384817123413
+          ]
+        ],
+        "exportPassed": true,
+        "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
+        "runtimeValidation": false
+      },
+      "retainedHistoricalNotCurrentPrecision": true
+    }
   ],
-  "exportPassed": true,
-  "physicalValidation": "Not implied by export; see per-plan evidence and limitations.",
-  "runtimeValidation": false
+  "physicalPairSummary": {
+    "physicalShapes": 31,
+    "pairs": 465,
+    "positivePairs": [
+      {
+        "a": "tcxo-uart-fourpin-source-body",
+        "b": "tcxo-uart-fourpin-visible-contacts",
+        "bboxOverlapMm": [
+          3.2399999999999984,
+          3.3452657197938116,
+          0.5
+        ],
+        "commonVolumeMm3": 0.04799999999999979,
+        "classification": "Anonymous referencecontactback extends.1mm into ownphotographic housingbackwall; actual commonbounds/volume retained, exactsupplierterminal/key/pin1/seat/solderfit unknown. Sourcebody/axes not moved to suppress overlap.",
+        "commonBoundsMm": [
+          [
+            8.063380185158174,
+            -28.77727102349297,
+            -2.9
+          ],
+          [
+            11.303380185158172,
+            -28.677271023492967,
+            -2.4
+          ]
+        ],
+        "commonSolidComponents": [
+          {
+            "boundsMm": [
+              [
+                8.063380185158174,
+                -28.77727102349297,
+                -2.9
+              ],
+              [
+                8.303380185158172,
+                -28.677271023492967,
+                -2.4
+              ]
+            ],
+            "volumeMm3": 0.011999999999999945
+          },
+          {
+            "boundsMm": [
+              [
+                9.063380185158174,
+                -28.77727102349297,
+                -2.9
+              ],
+              [
+                9.303380185158172,
+                -28.677271023492967,
+                -2.4
+              ]
+            ],
+            "volumeMm3": 0.011999999999999945
+          },
+          {
+            "boundsMm": [
+              [
+                10.063380185158174,
+                -28.77727102349297,
+                -2.9
+              ],
+              [
+                10.303380185158172,
+                -28.677271023492967,
+                -2.4
+              ]
+            ],
+            "volumeMm3": 0.011999999999999948
+          },
+          {
+            "boundsMm": [
+              [
+                11.063380185158174,
+                -28.77727102349297,
+                -2.9
+              ],
+              [
+                11.303380185158172,
+                -28.677271023492967,
+                -2.4
+              ]
+            ],
+            "volumeMm3": 0.011999999999999948
+          }
+        ]
+      },
+      {
+        "a": "tcxo-i2c-fourpin-source-body",
+        "b": "tcxo-i2c-fourpin-visible-contacts",
+        "bboxOverlapMm": [
+          3.2399999999999998,
+          3.3404052426355797,
+          0.5
+        ],
+        "commonVolumeMm3": 0.04800000000000201,
+        "classification": "Anonymous referencecontactback extends.1mm into ownphotographic housingbackwall; actual commonbounds/volume retained, exactsupplierterminal/key/pin1/seat/solderfit unknown. Sourcebody/axes not moved to suppress overlap.",
+        "commonBoundsMm": [
+          [
+            1.9487364040394932,
+            -28.828261081546074,
+            -2.9
+          ],
+          [
+            5.188736404039493,
+            -28.72826108154607,
+            -2.4
+          ]
+        ],
+        "commonSolidComponents": [
+          {
+            "boundsMm": [
+              [
+                1.9487364040394932,
+                -28.828261081546074,
+                -2.9
+              ],
+              [
+                2.1887364040394934,
+                -28.72826108154607,
+                -2.4
+              ]
+            ],
+            "volumeMm3": 0.0120000000000005
+          },
+          {
+            "boundsMm": [
+              [
+                2.948736404039493,
+                -28.828261081546074,
+                -2.9
+              ],
+              [
+                3.1887364040394934,
+                -28.72826108154607,
+                -2.4
+              ]
+            ],
+            "volumeMm3": 0.012000000000000498
+          },
+          {
+            "boundsMm": [
+              [
+                3.9487364040394928,
+                -28.828261081546074,
+                -2.9
+              ],
+              [
+                4.188736404039493,
+                -28.72826108154607,
+                -2.4
+              ]
+            ],
+            "volumeMm3": 0.012000000000000498
+          },
+          {
+            "boundsMm": [
+              [
+                4.948736404039493,
+                -28.828261081546074,
+                -2.9
+              ],
+              [
+                5.188736404039493,
+                -28.72826108154607,
+                -2.4
+              ]
+            ],
+            "volumeMm3": 0.0120000000000005
+          }
+        ]
+      },
+      {
+        "a": "tcxo-solar-open-top-source-body",
+        "b": "tcxo-solar-source-two-contacts",
+        "bboxOverlapMm": [
+          0.3200000000000003,
+          2.3599999999999994,
+          4.3999999999999995
+        ],
+        "commonVolumeMm3": 0.18431999999999982,
+        "classification": "Referencecontacts cross ownsolarhousingfloor at fixedsourceJ3 axes; occupiedreferencevolume retained, exactsupplierfloor/terminal/polarity/mating unknown. Not a manufacturingcontact certificate.",
+        "commonBoundsMm": [
+          [
+            -10.852900000000002,
+            -14.176100000000002,
+            -2.0
+          ],
+          [
+            -10.532900000000001,
+            -11.816100000000002,
+            -1.2000000000000002
+          ]
+        ],
+        "commonSolidComponents": [
+          {
+            "boundsMm": [
+              [
+                -10.852900000000002,
+                -14.176100000000002,
+                -2.0
+              ],
+              [
+                -10.532900000000001,
+                -13.816100000000002,
+                -1.2000000000000002
+              ]
+            ],
+            "volumeMm3": 0.09215999999999992
+          },
+          {
+            "boundsMm": [
+              [
+                -10.852900000000002,
+                -12.176100000000002,
+                -2.0
+              ],
+              [
+                -10.532900000000001,
+                -11.816100000000002,
+                -1.2000000000000002
+              ]
+            ],
+            "volumeMm3": 0.09215999999999992
+          }
+        ]
+      }
+    ],
+    "booleanFailures": []
+  },
+  "sourceGeometryChecks": {
+    "modelSha256": "a0210bac138009f57d6daa208c138545be388f4b65ca3a2e7ac3f31457ad6028",
+    "geometrySha256": "c1c084c751dee0f472aa8899c65c1ad55997f6876f139218acf7f9acf9a186d5",
+    "rawBytes": 950112,
+    "storedBytes": 120799,
+    "meshParts": 48,
+    "derivedUnknownLabels": 1,
+    "triangles": 13196,
+    "allFinite": true,
+    "completeRanges": true,
+    "zeroAreaTriangles": 0,
+    "zeroStoredNormals": 0,
+    "maximumStoredUnitNormalError": 3.8987822081892887e-08,
+    "actualStoredBoundsMm": [
+      [
+        -15.450679779052734,
+        -33.905731201171875,
+        -7.199999809265137
+      ],
+      [
+        13.563599586486816,
+        32.232601165771484,
+        5.699999809265137
+      ]
+    ],
+    "oldModelSourcePrefixExact": true,
+    "originalReferencePhotosUnchanged": true,
+    "properDxfFrameDeterminant": 1.0,
+    "currentCadToFloat32PairedErrorNotMeasured": true,
+    "ownTcxoStm32PhotoAndDxfJobSchematicVersionAaDepthUnknownRetained": true,
+    "connectorFramesStillPending": false,
+    "hardwareFirmwareOpticsManufacturingNotCertified": true
+  },
+  "producer": {
+    "status": "actual-current-source-renderer-observed-limited",
+    "actualRendererObservation": true,
+    "actualRendererAcceptanceScope": "Source reference and actual visual/readonly transform probes only; allnegative and unknown qualifications retained",
+    "receiptBinding": {
+      "actualSourceHead": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+      "modelSha256": "a0210bac138009f57d6daa208c138545be388f4b65ca3a2e7ac3f31457ad6028",
+      "geometrySha256": "c1c084c751dee0f472aa8899c65c1ad55997f6876f139218acf7f9acf9a186d5",
+      "modelPlanSha256": "8cb28c752f02877f6a67176dafd50b3e18f4de57c7b53f2a662451b15f8aaa06",
+      "proofBodies": [
+        {
+          "path": "producer-browser-run.json",
+          "sha256": "bdfda25c26d8d89f1e017fa575d84bf21751e9d0bc3889fe514c49df9850de26",
+          "bytes": 2052
+        },
+        {
+          "path": "actual-ports-check.json",
+          "sha256": "abb0e66966b2fb9089324ea48c0adca6bc8850e57d940335546f16bae1477353",
+          "bytes": 392490
+        },
+        {
+          "path": "actual-surfaces-check.json",
+          "sha256": "c11c7022e453a3aa1f3acf6c00440bc6de1e128b5f2cf6a7441fc7a6bf563e44",
+          "bytes": 70880
+        },
+        {
+          "path": "actual-final-captures.json",
+          "sha256": "056c8c546838c097672387207c0d8e6df26635d3d2670ddc3c4940ace664d5f7",
+          "bytes": 4550
+        },
+        {
+          "path": "actual-closeups-check.json",
+          "sha256": "2e7940528fea1c6258f3f3c21db5aa75588bcefb999b9f22213320e6485f71cf",
+          "bytes": 7191
+        },
+        {
+          "path": "ordinary-ui-check.json",
+          "sha256": "324b960d6c09de8ed4d55826119e85cf7fe0a1218777afc25050a89138ddf138",
+          "bytes": 3312
+        },
+        {
+          "path": "producer-http-modules.json",
+          "sha256": "af2afecf25b8b4f0e9e4cb77780258ee5239fc9efc502b313aa36ca001f8141d",
+          "bytes": 35579
+        },
+        {
+          "path": "actual-gpu-independent-postcheck.json",
+          "sha256": "21ee0e79e40b7d1bf8823c5d7f3eb0cf17bec764b623f32f4d5357e496efd39a",
+          "bytes": 50525
+        },
+        {
+          "path": "task-browser-cleanup.json",
+          "sha256": "06249e5009529c286be34cbf2c3e1111a4bf765c0ad588e4ccd050c18d60467b",
+          "bytes": 806
+        }
+      ],
+      "cpuCheckpointIndexSha256": "665deee8e8b6968523a7188784d8fa3653eb2a52bc84837002b9ba6081b2999a",
+      "actualRenderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+      "actualElapsedSeconds": 16.967390458099544,
+      "finiteClearBlocked": [
+        96,
+        36
+      ],
+      "finiteFalseClear": 0,
+      "consumerMappings": 44,
+      "httpModulesGitByteExact": 161,
+      "sampleCounts": [
+        25,
+        8,
+        8,
+        165,
+        30
+      ],
+      "directlyObservedSevenLetterWord": "UNKNOWN",
+      "unknownObservationImage": {
+        "path": "browser/final-expanded-UNKNOWN-whole-assembly.png",
+        "sha256": "e6aad5981c5670e8c0799e3d039bcb41a46df7fb5ed29da577794cb83a4072ea",
+        "bytes": 149786,
+        "width": 1000,
+        "height": 800
+      },
+      "goldPurpleOnlyOwnHolderNonShellAndFactoryResetPassed": true,
+      "physicalElectricalFirmwareManufacturingCertification": false
+    },
+    "oldGpuNotResigned": true
+  },
+  "runtimeValidation": false,
+  "fullyCalibrated": false,
+  "checkedAt": "2026-12-05T04:50:41.684115Z",
+  "priorCpuOnlyProducer": {
+    "sha256": "8bc3f53a67f4b462ccc0f9b2bd8819a2d2865a5571988b0110da8515540b6299",
+    "producer": {
+      "status": "not-run-current-model",
+      "actualRendererAcceptance": false,
+      "cpuModelSha256": "a0210bac138009f57d6daa208c138545be388f4b65ca3a2e7ac3f31457ad6028",
+      "independentCpuSurfaceCounts": [
+        25,
+        8,
+        8,
+        165,
+        30
+      ],
+      "oldGpuNotResigned": true
+    },
+    "recordPreservedInCpuCheckpointArchive": true
+  }
 }

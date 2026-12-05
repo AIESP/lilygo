@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "scope": "Selected R20 source references; historical3af GPU only; no new product/runtime acceptance",
+  "baseCore": "fdd33b486ec517310d72022de4dbc09abfc39f49",
+  "aliases": [
+    {
+      "brand": "lilygo",
+      "productId": "lilygo-t3-tcxo",
+      "sourceRecord": {
+        "id": "tcxo-stage43-lilygo-t3-tcxo-entry",
+        "url": "https://wiki.lilygo.cc/products/t3-series/t3-txco/",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t3-series/t3-txco/",
+        "fetchedAt": "2026-12-03T01:34:04.307684Z",
+        "mediaType": "text/html",
+        "bytes": 244117,
+        "sha256": "6ceed678251112972ec296684753d7ca3ff548fcdaf05d1fed6017be2aafd361",
+        "archiveName": "lilygo-t3-tcxo-entry.html",
+        "title": "LILYGO TCXO own source: lilygo-t3-tcxo-entry",
+        "kind": "manufacturer-documentation",
+        "status": "fetched"
+      },
+      "rawBytes": 244117,
+      "storedSha256": "6ceed678251112972ec296684753d7ca3ff548fcdaf05d1fed6017be2aafd361",
+      "storedBytes": 244117,
+      "encoding": "identity",
+      "storage": {
+        "module": "research-evidence",
+        "path": "objects/6c/6ceed678251112972ec296684753d7ca3ff548fcdaf05d1fed6017be2aafd361.html"
+      },
+      "newLogicalArchivePath": "docs/platform/evidence/round20-three-candidates-20261205/source-bodies/lilygo-t3-tcxo/lilygo-t3-tcxo-entry.html",
+      "originalOwnerKind": "ignored frozen source packet, not Git body",
+      "originalRef": {
+        "packetFreezeSha256": "ddee55fb01de5c8dfc89696e98cdc3c760b1ab31f89f2af5eabfa1e124f3f56a",
+        "originalRowId": "lilygo-t3-tcxo-entry",
+        "originalFetchedAt": "2026-12-03T01:34:04.307684+00:00",
+        "rejectedAsGeometry": false
+      }
+    },
+    {
+      "brand": "lilygo",
+      "productId": "lilygo-t3-tcxo",
+      "sourceRecord": {
+        "id": "tcxo-stage43-lilygo-t3-tcxo-entry-image1",
+        "url": "https://wiki.lilygo.cc/products/t3-series/t3-txco/index/image/t3-txco-1.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t3-series/t3-txco/index/image/t3-txco-1.jpg",
+        "fetchedAt": "2026-12-03T01:35:33.746313Z",
+        "mediaType": "image/jpeg",
+        "bytes": 537586,
+        "sha256": "ed8e5309a65ffe90e69e6f86ae771a265f5e1186fd1d8dd5b7a7a48a5c1cb3ca",
+        "archiveName": "lilygo-t3-tcxo-entry-image1.jpg",
+        "title": "LILYGO TCXO own source: lilygo-t3-tcxo-entry-image1",
+        "kind": "manufacturer-documentation",
+        "status": "fetched"
+      },
+      "rawBytes": 537586,
+      "storedSha256": "ed8e5309a65ffe90e69e6f86ae771a265f5e1186fd1d8dd5b7a7a48a5c1cb3ca",
+      "storedBytes": 537586,
+      "encoding": "identity",
+      "storage": {
+        "module": "research-evidence",
+        "path": "objects/ed/ed8e5309a65ffe90e69e6f86ae771a265f5e1186fd1d8dd5b7a7a48a5c1cb3ca.jpg"
+      },
+      "newLogicalArchivePath": "docs/platform/evidence/round20-three-candidates-20261205/source-bodies/lilygo-t3-tcxo/lilygo-t3-tcxo-entry-image1.jpg",
+      "originalOwnerKind": "ignored frozen source packet, not Git body",
+      "originalRef": {
+        "packetFreezeSha256": "ddee55fb01de5c8dfc89696e98cdc3c760b1ab31f89f2af5eabfa1e124f3f56a",
+        "originalRowId": "lilygo-t3-tcxo-entry-image1",
+        "originalFetchedAt": "2026-12-03T01:35:33.746313+00:00",
+        "rejectedAsGeometry": true
+      }
+    },
+    {
+      "brand": "lilygo",
+      "productId": "lilygo-t3-tcxo",
+      "sourceRecord": {
+        "id": "tcxo-stage43-lilygo-t3-tcxo-entry-image2",
+        "url": "https://wiki.lilygo.cc/products/t3-series/t3-txco/index/image/t3-txco-2.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t3-series/t3-txco/index/image/t3-txco-2.jpg",
+        "fetchedAt": "2026-12-03T01:35:33.759865Z",
+        "mediaType": "image/jpeg",
+        "bytes": 471388,
+        "sha256": "71abd456c3c5ef9b7132d4ae70c38a301abaa9c722b042de3c64ca638fd9bda7",
+        "archiveName": "lilygo-t3-tcxo-entry-image2.jpg",
+        "title": "LILYGO TCXO own source: lilygo-t3-tcxo-entry-image2",
+        "kind": "manufacturer-documentation",
+        "status": "fetched"
+      },
+      "rawBytes": 471388,
+      "storedSha256": "71abd456c3c5ef9b7132d4ae70c38a301abaa9c722b042de3c64ca638fd9bda7",
+      "storedBytes": 471388,
+      "encoding": "identity",
+      "storage": {
+        "module": "research-evidence",
+        "path": "objects/71/71abd456c3c5ef9b7132d4ae70c38a301abaa9c722b042de3c64ca638fd9bda7.jpg"
+      },
+      "newLogicalArchivePath": "docs/platform/evidence/round20-three-candidates-20261205/source-bodies/lilygo-t3-tcxo/lilygo-t3-tcxo-entry-image2.jpg",
+      "originalOwnerKind": "ignored frozen source packet, not Git body",
+      "originalRef": {
+        "packetFreezeSha256": "ddee55fb01de5c8dfc89696e98cdc3c760b1ab31f89f2af5eabfa1e124f3f56a",
+        "originalRowId": "lilygo-t3-tcxo-entry-image2",
+        "originalFetchedAt": "2026-12-03T01:35:33.759865+00:00",
+        "rejectedAsGeometry": true
+      }
+    },
+    {
+      "brand": "lilygo",
+      "productId": "lilygo-t3-tcxo",
+      "sourceRecord": {
+        "id": "tcxo-stage43-lilygo-t3-tcxo-entry-image3",
+        "url": "https://wiki.lilygo.cc/products/t3-series/t3-txco/index/image/t3-txco-3.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t3-series/t3-txco/index/image/t3-txco-3.jpg",
+        "fetchedAt": "2026-12-03T01:35:33.997090Z",
+        "mediaType": "image/jpeg",
+        "bytes": 1535437,
+        "sha256": "a36fd6c3f35a1b2e634934d42c2aa3d3e80df83ac331d0ae75c1f4c7799ffe11",
+        "archiveName": "lilygo-t3-tcxo-entry-image3.jpg",
+        "title": "LILYGO TCXO own source: lilygo-t3-tcxo-entry-image3",
+        "kind": "manufacturer-documentation",
+        "status": "fetched"
+      },
+      "rawBytes": 1535437,
+      "storedSha256": "a36fd6c3f35a1b2e634934d42c2aa3d3e80df83ac331d0ae75c1f4c7799ffe11",
+      "storedBytes": 1535437,
+      "encoding": "identity",
+      "storage": {
+        "module": "research-evidence",
+        "path": "objects/a3/a36fd6c3f35a1b2e634934d42c2aa3d3e80df83ac331d0ae75c1f4c7799ffe11.jpg"
+      },
+      "newLogicalArchivePath": "docs/platform/evidence/round20-three-candidates-20261205/source-bodies/lilygo-t3-tcxo/lilygo-t3-tcxo-entry-image3.jpg",
+      "originalOwnerKind": "ignored frozen source packet, not Git body",
+      "originalRef": {
+        "packetFreezeSha256": "ddee55fb01de5c8dfc89696e98cdc3c760b1ab31f89f2af5eabfa1e124f3f56a",
+        "originalRowId": "lilygo-t3-tcxo-entry-image3",
+        "originalFetchedAt": "2026-12-03T01:35:33.997090+00:00",
+        "rejectedAsGeometry": false
+      }
+    },
+    {
+      "brand": "lilygo",
+      "productId": "lilygo-t3-tcxo",
+      "sourceRecord": {
+        "id": "tcxo-stage43-lilygo-t3-tcxo-entry-image4",
+        "url": "https://wiki.lilygo.cc/products/t3-series/t3-txco/index/image/t3-txco-4.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t3-series/t3-txco/index/image/t3-txco-4.jpg",
+        "fetchedAt": "2026-12-03T01:35:33.906166Z",
+        "mediaType": "image/jpeg",
+        "bytes": 517166,
+        "sha256": "c315e4ecaa1539fa4387f0374015b77f6c13b644a8594069ffb87de9187a2bc3",
+        "archiveName": "lilygo-t3-tcxo-entry-image4.jpg",
+        "title": "LILYGO TCXO own source: lilygo-t3-tcxo-entry-image4",
+        "kind": "manufacturer-documentation",
+        "status": "fetched"
+      },
+      "rawBytes": 517166,
+      "storedSha256": "c315e4ecaa1539fa4387f0374015b77f6c13b644a8594069ffb87de9187a2bc3",
+      "storedBytes": 517166,
+      "encoding": "identity",
+      "storage": {
+        "module": "research-evidence",
+        "path": "objects/c3/c315e4ecaa1539fa4387f0374015b77f6c13b644a8594069ffb87de9187a2bc3.jpg"
+      },
+      "newLogicalArchivePath": "docs/platform/evidence/round20-three-candidates-20261205/source-bodies/lilygo-t3-tcxo/lilygo-t3-tcxo-entry-image4.jpg",
+      "originalOwnerKind": "ignored frozen source packet, not Git body",
+      "originalRef": {
+        "packetFreezeSha256": "ddee55fb01de5c8dfc89696e98cdc3c760b1ab31f89f2af5eabfa1e124f3f56a",
+        "originalRowId": "lilygo-t3-tcxo-entry-image4",
+        "originalFetchedAt": "2026-12-03T01:35:33.906166+00:00",
+        "rejectedAsGeometry": false
+      }
+    },
+    {
+      "brand": "lilygo",
+      "productId": "lilygo-t3-tcxo",
+      "sourceRecord": {
+        "id": "tcxo-stage43-lora-file03",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/docs/en/t3_tcxo_sx1276/t3_tcxo_sx1276_hw.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/docs/en/t3_tcxo_sx1276/t3_tcxo_sx1276_hw.md",
+        "fetchedAt": "2026-12-03T01:35:34.407330Z",
+        "mediaType": "text/plain",
+        "bytes": 7760,
+        "sha256": "c24e781385051b44fd202ba84c4513d4390d9d963c67842bc2df44d0d62c8b2f",
+        "archiveName": "lora-file03.bin",
+        "title": "LILYGO TCXO own source: lora-file03",
+        "kind": "manufacturer-documentation",
+        "status": "fetched"
+      },
+      "rawBytes": 7760,
+      "storedSha256": "c24e781385051b44fd202ba84c4513d4390d9d963c67842bc2df44d0d62c8b2f",
+      "storedBytes": 7760,
+      "encoding": "identity",
+      "storage": {
+        "module": "research-evidence",
+        "path": "objects/c2/c24e781385051b44fd202ba84c4513d4390d9d963c67842bc2df44d0d62c8b2f.bin"
+      },
+      "newLogicalArchivePath": "docs/platform/evidence/round20-three-candidates-20261205/source-bodies/lilygo-t3-tcxo/lora-file03.bin",
+      "originalOwnerKind": "ignored frozen source packet, not Git body",
+      "originalRef": {
+        "packetFreezeSha256": "ddee55fb01de5c8dfc89696e98cdc3c760b1ab31f89f2af5eabfa1e124f3f56a",
+        "originalRowId": "lora-file03",
+        "originalFetchedAt": "2026-12-03T01:35:34.407330+00:00",
+        "rejectedAsGeometry": false
+      }
+    },
+    {
+      "brand": "lilygo",
+      "productId": "lilygo-t3-tcxo",
+      "sourceRecord": {
+        "id": "tcxo-stage43-lora-file06",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/examples/Factory/utilities.h",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/examples/Factory/utilities.h",
+        "fetchedAt": "2026-12-03T01:35:34.596850Z",
+        "mediaType": "text/plain",
+        "bytes": 28783,
+        "sha256": "1f234017d45099f90e3a5cb7fb6ed16b78dfe11fa57f2b82a58f9d1b9411f733",
+        "archiveName": "lora-file06.bin",
+        "title": "LILYGO TCXO own source: lora-file06",
+        "kind": "manufacturer-documentation",
+        "status": "fetched"
+      },
+      "rawBytes": 28783,
+      "storedSha256": "1f234017d45099f90e3a5cb7fb6ed16b78dfe11fa57f2b82a58f9d1b9411f733",
+      "storedBytes": 28783,
+      "encoding": "identity",
+      "storage": {
+        "module": "research-evidence",
+        "path": "objects/1f/1f234017d45099f90e3a5cb7fb6ed16b78dfe11fa57f2b82a58f9d1b9411f733.bin"
+      },
+      "newLogicalArchivePath": "docs/platform/evidence/round20-three-candidates-20261205/source-bodies/lilygo-t3-tcxo/lora-file06.bin",
+      "originalOwnerKind": "ignored frozen source packet, not Git body",
+      "originalRef": {
+        "packetFreezeSha256": "ddee55fb01de5c8dfc89696e98cdc3c760b1ab31f89f2af5eabfa1e124f3f56a",
+        "originalRowId": "lora-file06",
+        "originalFetchedAt": "2026-12-03T01:35:34.596850+00:00",
+        "rejectedAsGeometry": false
+      }
+    },
+    {
+      "brand": "lilygo",
+      "productId": "lilygo-t3-tcxo",
+      "sourceRecord": {
+        "id": "tcxo-stage43-lora-file13",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/schematic/T3_V3.0.pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/schematic/T3_V3.0.pdf",
+        "fetchedAt": "2026-12-03T01:35:35.080718Z",
+        "mediaType": "application/octet-stream",
+        "bytes": 661301,
+        "sha256": "2371a4f5228d549055ff912ced1430755dd2520d04e295ed3e863bfac0c6ceb7",
+        "archiveName": "lora-file13.bin",
+        "title": "LILYGO TCXO own source: lora-file13",
+        "kind": "manufacturer-documentation",
+        "status": "fetched"
+      },
+      "rawBytes": 661301,
+      "storedSha256": "2371a4f5228d549055ff912ced1430755dd2520d04e295ed3e863bfac0c6ceb7",
+      "storedBytes": 661301,
+      "encoding": "identity",
+      "storage": {
+        "module": "research-evidence",
+        "path": "objects/23/2371a4f5228d549055ff912ced1430755dd2520d04e295ed3e863bfac0c6ceb7.bin"
+      },
+      "newLogicalArchivePath": "docs/platform/evidence/round20-three-candidates-20261205/source-bodies/lilygo-t3-tcxo/lora-file13.bin",
+      "originalOwnerKind": "ignored frozen source packet, not Git body",
+      "originalRef": {
+        "packetFreezeSha256": "ddee55fb01de5c8dfc89696e98cdc3c760b1ab31f89f2af5eabfa1e124f3f56a",
+        "originalRowId": "lora-file13",
+        "originalFetchedAt": "2026-12-03T01:35:35.080718+00:00",
+        "rejectedAsGeometry": false
+      }
+    },
+    {
+      "brand": "lilygo",
+      "productId": "lilygo-t3-tcxo",
+      "sourceRecord": {
+        "id": "tcxo-stage43-lora-file26",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/dimensions/T3_V3.0_TCXO.dxf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/dimensions/T3_V3.0_TCXO.dxf",
+        "fetchedAt": "2026-12-03T01:35:35.993144Z",
+        "mediaType": "application/octet-stream",
+        "bytes": 360751,
+        "sha256": "52bdeee62786c4caac33370c2bb9f2c9e0df41abd0b0662154fc0f58fbd6abef",
+        "archiveName": "lora-file26.bin",
+        "title": "LILYGO TCXO own source: lora-file26",
+        "kind": "manufacturer-documentation",
+        "status": "fetched"
+      },
+      "rawBytes": 360751,
+      "storedSha256": "52bdeee62786c4caac33370c2bb9f2c9e0df41abd0b0662154fc0f58fbd6abef",
+      "storedBytes": 360751,
+      "encoding": "identity",
+      "storage": {
+        "module": "research-evidence",
+        "path": "objects/52/52bdeee62786c4caac33370c2bb9f2c9e0df41abd0b0662154fc0f58fbd6abef.bin"
+      },
+      "newLogicalArchivePath": "docs/platform/evidence/round20-three-candidates-20261205/source-bodies/lilygo-t3-tcxo/lora-file26.bin",
+      "originalOwnerKind": "ignored frozen source packet, not Git body",
+      "originalRef": {
+        "packetFreezeSha256": "ddee55fb01de5c8dfc89696e98cdc3c760b1ab31f89f2af5eabfa1e124f3f56a",
+        "originalRowId": "lora-file26",
+        "originalFetchedAt": "2026-12-03T01:35:35.993144+00:00",
+        "rejectedAsGeometry": false
+      }
+    },
+    {
+      "brand": "lilygo",
+      "productId": "lilygo-t3-tcxo",
+      "sourceRecord": {
+        "id": "tcxo-stage43-lora-file27",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/dimensions/images/T3%20TCXO.png",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/dimensions/images/T3%20TCXO.png",
+        "fetchedAt": "2026-12-03T01:35:36.138292Z",
+        "mediaType": "image/png",
+        "bytes": 201191,
+        "sha256": "b18726edcec32175b5ebd279d104e112b68febba5a624f338c0e9e9326412b02",
+        "archiveName": "lora-file27.png",
+        "title": "LILYGO TCXO own source: lora-file27",
+        "kind": "manufacturer-documentation",
+        "status": "fetched"
+      },
+      "rawBytes": 201191,
+      "storedSha256": "b18726edcec32175b5ebd279d104e112b68febba5a624f338c0e9e9326412b02",
+      "storedBytes": 201191,
+      "encoding": "identity",
+      "storage": {
+        "module": "research-evidence",
+        "path": "objects/b1/b18726edcec32175b5ebd279d104e112b68febba5a624f338c0e9e9326412b02.png"
+      },
+      "newLogicalArchivePath": "docs/platform/evidence/round20-three-candidates-20261205/source-bodies/lilygo-t3-tcxo/lora-file27.png",
+      "originalOwnerKind": "ignored frozen source packet, not Git body",
+      "originalRef": {
+        "packetFreezeSha256": "ddee55fb01de5c8dfc89696e98cdc3c760b1ab31f89f2af5eabfa1e124f3f56a",
+        "originalRowId": "lora-file27",
+        "originalFetchedAt": "2026-12-03T01:35:36.138292+00:00",
+        "rejectedAsGeometry": false
+      }
+    },
+    {
+      "brand": "lilygo",
+      "productId": "lilygo-t3-tcxo",
+      "sourceRecord": {
+        "id": "tcxo-stage43-lora-tree",
+        "url": "https://api.github.com/repos/Xinyuan-LilyGO/LilyGo-LoRa-Series/git/trees/5f537f1783933eae79723478c80b69d8c1530b99?recursive=1",
+        "resolvedUrl": "https://api.github.com/repos/Xinyuan-LilyGO/LilyGo-LoRa-Series/git/trees/5f537f1783933eae79723478c80b69d8c1530b99?recursive=1",
+        "fetchedAt": "2026-12-03T01:34:06.032348Z",
+        "mediaType": "application/json",
+        "bytes": 1491000,
+        "sha256": "1bf7593df16aebb4b4bd712144edc1172fa82866f920c5b906e24e2438b1a6c4",
+        "archiveName": "lora-tree.json",
+        "title": "LILYGO TCXO own source: lora-tree",
+        "kind": "manufacturer-documentation",
+        "status": "fetched"
+      },
+      "rawBytes": 1491000,
+      "storedSha256": "1bf7593df16aebb4b4bd712144edc1172fa82866f920c5b906e24e2438b1a6c4",
+      "storedBytes": 1491000,
+      "encoding": "identity",
+      "storage": {
+        "module": "research-evidence",
+        "path": "objects/1b/1bf7593df16aebb4b4bd712144edc1172fa82866f920c5b906e24e2438b1a6c4.json"
+      },
+      "newLogicalArchivePath": "docs/platform/evidence/round20-three-candidates-20261205/source-bodies/lilygo-t3-tcxo/lora-tree.json",
+      "originalOwnerKind": "ignored frozen source packet, not Git body",
+      "originalRef": {
+        "packetFreezeSha256": "ddee55fb01de5c8dfc89696e98cdc3c760b1ab31f89f2af5eabfa1e124f3f56a",
+        "originalRowId": "lora-tree",
+        "originalFetchedAt": "2026-12-03T01:34:06.032348+00:00",
+        "rejectedAsGeometry": false
+      }
+    }
+  ],
+  "unlocatedInheritedRecords": [],
+  "linkedOrNoRawHashRecords": []
+}

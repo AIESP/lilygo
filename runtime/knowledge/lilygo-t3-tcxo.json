@@ -8,7 +8,7 @@
   "summarySourceIds": [
     "spark-product-catalog"
   ],
-  "updatedAt": "2026-11-22T09:33:51Z",
+  "updatedAt": "2026-12-05T04:50:41.684115Z",
   "hardwareRevision": "T3_V3_0_SX1276_TCXO / ESP32-PICO-D4",
   "identity": {
     "manufacturer": "LILYGO",
@@ -121,6 +121,688 @@
         "official-store-shopify-1"
       ],
       "notes": "物理硬件与已实现模拟能力分开记录；出厂固件运行不由引脚或协议单测推导。"
+    },
+    {
+      "id": "derived-stage43-own-tcxo-geometry",
+      "label": "自身TCXO来源与可见模型重建",
+      "value": {
+        "modelSha256": "a0210bac138009f57d6daa208c138545be388f4b65ca3a2e7ac3f31457ad6028",
+        "geometrySha256": "c1c084c751dee0f472aa8899c65c1ad55997f6876f139218acf7f9acf9a186d5",
+        "modelPlanSha256": "8cb28c752f02877f6a67176dafd50b3e18f4de57c7b53f2a662451b15f8aaa06",
+        "meshParts": 48,
+        "readonlyFrames": 11,
+        "beforeModelSha256": "0ff808d1f2ba3cf1e118c59c402d30fbe1d21a9dbc957460a80201a8f6eac49b",
+        "wrongWikiPhoto1And2Rejected": true,
+        "ownPcbReferenceMm": [
+          27.1272,
+          64.4652,
+          1.2
+        ],
+        "gpioEachRow": 13,
+        "openAxes": 33,
+        "occupiedReferenceAxes": 5,
+        "unqualifiedUsbFootprintAxes": 2,
+        "sourcePhotoIndependentResidualMaxPx": 2.922651920738516,
+        "noSiblingNativeGeometry": true
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "tcxo-stage43-lilygo-t3-tcxo-entry",
+        "tcxo-stage43-lilygo-t3-tcxo-entry-image1",
+        "tcxo-stage43-lilygo-t3-tcxo-entry-image2",
+        "tcxo-stage43-lilygo-t3-tcxo-entry-image3",
+        "tcxo-stage43-lilygo-t3-tcxo-entry-image4",
+        "tcxo-stage43-lora-file03",
+        "tcxo-stage43-lora-file06",
+        "tcxo-stage43-lora-file13",
+        "tcxo-stage43-lora-file26",
+        "tcxo-stage43-lora-file27",
+        "tcxo-stage43-lora-tree"
+      ],
+      "method": "原3件凸包/离体调试屏/BOOT以自身原Shopify三图、wiki3/4与单独核对的DXF板框/轴替换。26GPIO拟合以外的2mount/5SMA逐点对照，孔与屏不为像素或相机挪位；几何高度均为明示参考，不填隐藏BOM。",
+      "uncertainty": "自身T3V3.0/24-08-06、PICO-D4/LORA32TCXO；wiki1/2实为STM32而拒用。DXF内部STM32名、PDF V1.6.1/2021与CP2104/guideCH9102、LoRa CS7/18冲突保留。AA/window/像素位置、所有Z、孔径、完整隐藏BOM、针1/极性/键槽/插合、USB精确供应商和RF选路未知。CPU/目录通过不代表GPU、制造或客体执行。",
+      "notes": "DXF INSUNITS0，以实际13PIN2.54及自身孔排核对mm参考；不把名为TCXO但内部STM32的整份布局当生产CAD。TypeC由自身多触点图与DXF/PDF交叉核对，初始MicroB猜测负例保留。"
+    },
+    {
+      "id": "derived-stage43-physical-ports",
+      "label": "11只读架与端口分母",
+      "value": {
+        "modelSha256": "a0210bac138009f57d6daa208c138545be388f4b65ca3a2e7ac3f31457ad6028",
+        "externalGroups": 9,
+        "internalOccupiedFlex": 1,
+        "nonCableVacantSmaFootprint": 1,
+        "actualBrepInWitnesses": 94,
+        "readonlyHostRows": 7,
+        "automaticPickerChoices": 0,
+        "frames": [
+          {
+            "id": "usb-c-source-mouth",
+            "parentPart": "tcxo-usb-c-source-open-shell",
+            "positionMm": [
+              -6.685697361009921,
+              -33.905733002310235,
+              1.300000000000002
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "tf-source-open-entry",
+            "parentPart": "tcxo-tf-source-hollow-sleeve",
+            "positionMm": [
+              5.885591553077383,
+              -32.99492171902902,
+              0.975
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "uart-fourpin-source-mouth",
+            "parentPart": "tcxo-uart-fourpin-source-body",
+            "positionMm": [
+              9.683380185158175,
+              -32.47253674328678,
+              -2.6499999999999995
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "i2c-fourpin-source-mouth",
+            "parentPart": "tcxo-i2c-fourpin-source-body",
+            "positionMm": [
+              3.5687364040394933,
+              -32.51866632418165,
+              -2.6499999999999995
+            ],
+            "normal": [
+              0,
+              -1,
+              0
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "battery-inward-source-mouth",
+            "parentPart": "tcxo-battery-inward-source-body",
+            "positionMm": [
+              -4.996449925630746,
+              -21.60821101966729,
+              -3.7
+            ],
+            "normal": [
+              0,
+              1,
+              0
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "solar-open-top-source-mouth",
+            "parentPart": "tcxo-solar-open-top-source-body",
+            "positionMm": [
+              -11.040372231659461,
+              -13.048718356098654,
+              -7.2
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "lora-coax-source-rim",
+            "parentPart": "tcxo-only-lora-coax-source-rim",
+            "positionMm": [
+              11.868084812142854,
+              -10.957747106599214,
+              -2.5
+            ],
+            "normal": [
+              0,
+              0,
+              -1
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "gpio-front-left-13hole-source",
+            "parentPart": "tcxo-pcb-front",
+            "positionMm": [
+              -11.557000000000004,
+              10.566400051276922,
+              0.0
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "gpio-front-right-13hole-source",
+            "parentPart": "tcxo-pcb-front",
+            "positionMm": [
+              11.302999999999997,
+              10.566400051276922,
+              0.0
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "oled-occupied-right-flex-source",
+            "parentPart": "tcxo-own-right-visible-oled-flex",
+            "positionMm": [
+              8.75157388957961,
+              8.881030232738246,
+              5.700000000000001
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "allowConnections": false
+          },
+          {
+            "id": "vacant-sma-footprint-source",
+            "parentPart": "tcxo-pcb-front",
+            "positionMm": [
+              8.644399999999997,
+              -17.7292,
+              0.0
+            ],
+            "normal": [
+              0,
+              0,
+              1
+            ],
+            "allowConnections": false
+          }
+        ]
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "tcxo-stage43-lilygo-t3-tcxo-entry",
+        "tcxo-stage43-lilygo-t3-tcxo-entry-image1",
+        "tcxo-stage43-lilygo-t3-tcxo-entry-image2",
+        "tcxo-stage43-lilygo-t3-tcxo-entry-image3",
+        "tcxo-stage43-lilygo-t3-tcxo-entry-image4",
+        "tcxo-stage43-lora-file03",
+        "tcxo-stage43-lora-file06",
+        "tcxo-stage43-lora-file13",
+        "tcxo-stage43-lora-file26",
+        "tcxo-stage43-lora-file27",
+        "tcxo-stage43-lora-tree"
+      ],
+      "method": "逐口核对自身USB/TF/两4pin短边−Y、PH2.0电池向内+Y、独立solar−Z、唯一LoRa同轴−Z和两列空GPIO观察+Z；已占用右FPC和空SMA足迹不列自由口。每架右手单位毫米，94实际BRep IN载体点。",
+      "uncertainty": "自身T3V3.0/24-08-06、PICO-D4/LORA32TCXO；wiki1/2实为STM32而拒用。DXF内部STM32名、PDF V1.6.1/2021与CP2104/guideCH9102、LoRa CS7/18冲突保留。AA/window/像素位置、所有Z、孔径、完整隐藏BOM、针1/极性/键槽/插合、USB精确供应商和RF选路未知。CPU/目录通过不代表GPU、制造或客体执行。",
+      "notes": "WiFi是自身固定天线包，不借第二coax；照片带线天线仅配件示例。四针UART/I2C21/22角色按自身pinmap，不继承GPIO10/其他SKU。host direction unknown、协议/针脚空；原GPIO14/15/2/13和未实现TF传输、GPIO0 BOOT保持。"
+    },
+    {
+      "id": "derived-stage43-screen-mechanics",
+      "label": "已装OLED、未知支撑与接触参考",
+      "value": {
+        "modelSha256": "a0210bac138009f57d6daa208c138545be388f4b65ca3a2e7ac3f31457ad6028",
+        "fullFramebufferPx": [
+          128,
+          64
+        ],
+        "screen": {
+          "sizeMm": [
+            23.338032300124006,
+            11.669016150062003
+          ],
+          "positionMm": [
+            -2.6233614858812753,
+            8.523145030769722,
+            5.595
+          ],
+          "rotation": [
+            0,
+            0,
+            1.5707963267948966
+          ],
+          "sourceIds": [
+            "lilygo-t3-tcxo-official-photo-0",
+            "lilygo-t3-tcxo-official-photo-1",
+            "tcxo-stage43-lilygo-t3-tcxo-entry-image3",
+            "tcxo-stage43-lilygo-t3-tcxo-entry-image4",
+            "tcxo-stage43-lora-file26"
+          ],
+          "notes": "Own rightFPC/upwardportrait source; fullUV128x64 +Z90. ConditionalAA/window/position/depth±1.2mm unlocated. Correctownsourceasymmetryretained; no staticdemoimage or pixelcamera fit."
+        },
+        "sourceClearHolderOnlyRecolorableShell": true,
+        "noLocatedNativeSeatOrSupportFloor": true,
+        "referenceGlassBottomZMm": 4.4,
+        "unlocatedSupportTopHypothesisZMm": 4.2,
+        "hypotheticalGapNotMeasuredMm": 0.2,
+        "physicalBrepParts": 31,
+        "physicalPairs": 465,
+        "booleanFailures": 0,
+        "positivePairs": [
+          {
+            "a": "tcxo-uart-fourpin-source-body",
+            "b": "tcxo-uart-fourpin-visible-contacts",
+            "bboxOverlapMm": [
+              3.2399999999999984,
+              3.3452657197938116,
+              0.5
+            ],
+            "commonVolumeMm3": 0.04799999999999979,
+            "classification": "Anonymous referencecontactback extends.1mm into ownphotographic housingbackwall; actual commonbounds/volume retained, exactsupplierterminal/key/pin1/seat/solderfit unknown. Sourcebody/axes not moved to suppress overlap.",
+            "commonBoundsMm": [
+              [
+                8.063380185158174,
+                -28.77727102349297,
+                -2.9
+              ],
+              [
+                11.303380185158172,
+                -28.677271023492967,
+                -2.4
+              ]
+            ],
+            "commonSolidComponents": [
+              {
+                "boundsMm": [
+                  [
+                    8.063380185158174,
+                    -28.77727102349297,
+                    -2.9
+                  ],
+                  [
+                    8.303380185158172,
+                    -28.677271023492967,
+                    -2.4
+                  ]
+                ],
+                "volumeMm3": 0.011999999999999945
+              },
+              {
+                "boundsMm": [
+                  [
+                    9.063380185158174,
+                    -28.77727102349297,
+                    -2.9
+                  ],
+                  [
+                    9.303380185158172,
+                    -28.677271023492967,
+                    -2.4
+                  ]
+                ],
+                "volumeMm3": 0.011999999999999945
+              },
+              {
+                "boundsMm": [
+                  [
+                    10.063380185158174,
+                    -28.77727102349297,
+                    -2.9
+                  ],
+                  [
+                    10.303380185158172,
+                    -28.677271023492967,
+                    -2.4
+                  ]
+                ],
+                "volumeMm3": 0.011999999999999948
+              },
+              {
+                "boundsMm": [
+                  [
+                    11.063380185158174,
+                    -28.77727102349297,
+                    -2.9
+                  ],
+                  [
+                    11.303380185158172,
+                    -28.677271023492967,
+                    -2.4
+                  ]
+                ],
+                "volumeMm3": 0.011999999999999948
+              }
+            ]
+          },
+          {
+            "a": "tcxo-i2c-fourpin-source-body",
+            "b": "tcxo-i2c-fourpin-visible-contacts",
+            "bboxOverlapMm": [
+              3.2399999999999998,
+              3.3404052426355797,
+              0.5
+            ],
+            "commonVolumeMm3": 0.04800000000000201,
+            "classification": "Anonymous referencecontactback extends.1mm into ownphotographic housingbackwall; actual commonbounds/volume retained, exactsupplierterminal/key/pin1/seat/solderfit unknown. Sourcebody/axes not moved to suppress overlap.",
+            "commonBoundsMm": [
+              [
+                1.9487364040394932,
+                -28.828261081546074,
+                -2.9
+              ],
+              [
+                5.188736404039493,
+                -28.72826108154607,
+                -2.4
+              ]
+            ],
+            "commonSolidComponents": [
+              {
+                "boundsMm": [
+                  [
+                    1.9487364040394932,
+                    -28.828261081546074,
+                    -2.9
+                  ],
+                  [
+                    2.1887364040394934,
+                    -28.72826108154607,
+                    -2.4
+                  ]
+                ],
+                "volumeMm3": 0.0120000000000005
+              },
+              {
+                "boundsMm": [
+                  [
+                    2.948736404039493,
+                    -28.828261081546074,
+                    -2.9
+                  ],
+                  [
+                    3.1887364040394934,
+                    -28.72826108154607,
+                    -2.4
+                  ]
+                ],
+                "volumeMm3": 0.012000000000000498
+              },
+              {
+                "boundsMm": [
+                  [
+                    3.9487364040394928,
+                    -28.828261081546074,
+                    -2.9
+                  ],
+                  [
+                    4.188736404039493,
+                    -28.72826108154607,
+                    -2.4
+                  ]
+                ],
+                "volumeMm3": 0.012000000000000498
+              },
+              {
+                "boundsMm": [
+                  [
+                    4.948736404039493,
+                    -28.828261081546074,
+                    -2.9
+                  ],
+                  [
+                    5.188736404039493,
+                    -28.72826108154607,
+                    -2.4
+                  ]
+                ],
+                "volumeMm3": 0.0120000000000005
+              }
+            ]
+          },
+          {
+            "a": "tcxo-solar-open-top-source-body",
+            "b": "tcxo-solar-source-two-contacts",
+            "bboxOverlapMm": [
+              0.3200000000000003,
+              2.3599999999999994,
+              4.3999999999999995
+            ],
+            "commonVolumeMm3": 0.18431999999999982,
+            "classification": "Referencecontacts cross ownsolarhousingfloor at fixedsourceJ3 axes; occupiedreferencevolume retained, exactsupplierfloor/terminal/polarity/mating unknown. Not a manufacturingcontact certificate.",
+            "commonBoundsMm": [
+              [
+                -10.852900000000002,
+                -14.176100000000002,
+                -2.0
+              ],
+              [
+                -10.532900000000001,
+                -11.816100000000002,
+                -1.2000000000000002
+              ]
+            ],
+            "commonSolidComponents": [
+              {
+                "boundsMm": [
+                  [
+                    -10.852900000000002,
+                    -14.176100000000002,
+                    -2.0
+                  ],
+                  [
+                    -10.532900000000001,
+                    -13.816100000000002,
+                    -1.2000000000000002
+                  ]
+                ],
+                "volumeMm3": 0.09215999999999992
+              },
+              {
+                "boundsMm": [
+                  [
+                    -10.852900000000002,
+                    -12.176100000000002,
+                    -2.0
+                  ],
+                  [
+                    -10.532900000000001,
+                    -11.816100000000002,
+                    -1.2000000000000002
+                  ]
+                ],
+                "volumeMm3": 0.09215999999999992
+              }
+            ]
+          }
+        ]
+      },
+      "basis": "image-measurement",
+      "sourceIds": [
+        "tcxo-stage43-lilygo-t3-tcxo-entry",
+        "tcxo-stage43-lilygo-t3-tcxo-entry-image1",
+        "tcxo-stage43-lilygo-t3-tcxo-entry-image2",
+        "tcxo-stage43-lilygo-t3-tcxo-entry-image3",
+        "tcxo-stage43-lilygo-t3-tcxo-entry-image4",
+        "tcxo-stage43-lora-file03",
+        "tcxo-stage43-lora-file06",
+        "tcxo-stage43-lora-file13",
+        "tcxo-stage43-lora-file26",
+        "tcxo-stage43-lora-file27",
+        "tcxo-stage43-lora-tree"
+      ],
+      "method": "自身source grid修正粗ROI后、在任何GPU之前，以自身长方玻璃、clearholder右缺口与可见右FPC生成实体；完整128×64 UV刚性+Z90，保留来源左右不对称。不存在已定位native座面，不把4.2mm假设当实测0.2mm间隙。",
+      "uncertainty": "自身T3V3.0/24-08-06、PICO-D4/LORA32TCXO；wiki1/2实为STM32而拒用。DXF内部STM32名、PDF V1.6.1/2021与CP2104/guideCH9102、LoRa CS7/18冲突保留。AA/window/像素位置、所有Z、孔径、完整隐藏BOM、针1/极性/键槽/插合、USB精确供应商和RF选路未知。CPU/目录通过不代表GPU、制造或客体执行。",
+      "notes": "465对实际布尔检查、3处正交叠0.048/0.048/0.18432立方毫米保留，均为匿名端子/参考壳体交叠，未把它改成制造绿色。无已知隐藏紧固件/底板就不补造。初始整power footprint误含slider的负例保留后按自身body/tab分别核对，孔轴不变。"
+    },
+    {
+      "id": "derived-stage43-current-precision",
+      "label": "当前来源重建、存储精度与实际renderer边界",
+      "value": {
+        "modelSha256": "a0210bac138009f57d6daa208c138545be388f4b65ca3a2e7ac3f31457ad6028",
+        "modelPlanSha256": "8cb28c752f02877f6a67176dafd50b3e18f4de57c7b53f2a662451b15f8aaa06",
+        "runtimeAndPlanFiles": 13,
+        "independentSourceReplays": 3,
+        "currentCadSubsetPairing": {
+          "modelSha256": "a0210bac138009f57d6daa208c138545be388f4b65ca3a2e7ac3f31457ad6028",
+          "geometrySha256": "c1c084c751dee0f472aa8899c65c1ad55997f6876f139218acf7f9acf9a186d5",
+          "method": "Read original in-memory OCP triangulation doubles immediately after unmodified construction utility returns Float32; no remesh/serialization between the pair. Observe only, return original arrays. Fresh full source-only13file closure byteexact then match all34 physical mesh position multisets to actual accepted stored geometry.",
+          "physicalBrepSubsetCount": 31,
+          "matchedPhysicalBrepSubsetCount": 31,
+          "actualMeshPartsPaired": 34,
+          "pairedVertexOccurrences": 26892,
+          "maximumMatchedSubsetCadToStoredFloat32PositionErrorMm": 1.8648020228023467e-06,
+          "rmsMatchedSubsetErrorMm": 5.684938592348191e-07,
+          "cadArrayCallsObserved": 83,
+          "actualPhysicalMeshPositionMultisetValuesExact": true,
+          "observerHookSha256": "11768ae90254bf18c4820b202c938601e4ad8196100df380163ff99e2205af21",
+          "sourceDoubleObservationSha256": "74a63bb27fc6d64465c40b2ddc165ec70bc98d7cd099e305aa0fcdff6ade1ded",
+          "observedFreshSourceReplaySha256": "37ad3cdd825465059feb7a2bdbc3c28196334e1cfd597fbd4d39f758711cb96c",
+          "all13FilesObservedFreshSourceByteExact": true,
+          "unmodifiedConstructionToolsCodeHashesInMaterialPlan": true,
+          "observerHookNotPartOfConstructionOrModelInputs": true,
+          "allUnpairedMeshParts": [
+            "tcxo-JP1-front-foil",
+            "tcxo-JP2-front-foil",
+            "tcxo-H4-front-foil",
+            "tcxo-H5-front-foil",
+            "tcxo-U54-front-foil",
+            "tcxo-JP1-back-foil",
+            "tcxo-JP2-back-foil",
+            "tcxo-H4-back-foil",
+            "tcxo-H5-back-foil",
+            "tcxo-U54-back-foil",
+            "tcxo-oled-inactive-left",
+            "tcxo-oled-inactive-right",
+            "tcxo-oled-inactive-bottom",
+            "tcxo-oled-inactive-top"
+          ],
+          "all48PartsFullCadToFloat32ErrorNotClaimed": true,
+          "sourceDimensionUncertaintyNotReducedByExportPrecision": true,
+          "storedModelGeometryAndCanonicalCacheFilesNotWritten": true,
+          "oldCheckPrecisionNeverResigned": true,
+          "gpuFirmwareOrManufacturingValidation": false,
+          "allOwnSourceReferenceContactIntersectionsRetained": true
+        },
+        "triangles": 13196,
+        "maximumStoredUnitNormalError": 3.8987822081892887e-08,
+        "currentProducer": {
+          "status": "actual-current-source-renderer-observed-limited",
+          "actualRendererObservation": true,
+          "actualRendererAcceptanceScope": "Source reference and actual visual/readonly transform probes only; allnegative and unknown qualifications retained",
+          "receiptBinding": {
+            "actualSourceHead": "3af8985fcbb8fa678c4bb44949c0d03793e96c0f",
+            "modelSha256": "a0210bac138009f57d6daa208c138545be388f4b65ca3a2e7ac3f31457ad6028",
+            "geometrySha256": "c1c084c751dee0f472aa8899c65c1ad55997f6876f139218acf7f9acf9a186d5",
+            "modelPlanSha256": "8cb28c752f02877f6a67176dafd50b3e18f4de57c7b53f2a662451b15f8aaa06",
+            "proofBodies": [
+              {
+                "path": "producer-browser-run.json",
+                "sha256": "bdfda25c26d8d89f1e017fa575d84bf21751e9d0bc3889fe514c49df9850de26",
+                "bytes": 2052
+              },
+              {
+                "path": "actual-ports-check.json",
+                "sha256": "abb0e66966b2fb9089324ea48c0adca6bc8850e57d940335546f16bae1477353",
+                "bytes": 392490
+              },
+              {
+                "path": "actual-surfaces-check.json",
+                "sha256": "c11c7022e453a3aa1f3acf6c00440bc6de1e128b5f2cf6a7441fc7a6bf563e44",
+                "bytes": 70880
+              },
+              {
+                "path": "actual-final-captures.json",
+                "sha256": "056c8c546838c097672387207c0d8e6df26635d3d2670ddc3c4940ace664d5f7",
+                "bytes": 4550
+              },
+              {
+                "path": "actual-closeups-check.json",
+                "sha256": "2e7940528fea1c6258f3f3c21db5aa75588bcefb999b9f22213320e6485f71cf",
+                "bytes": 7191
+              },
+              {
+                "path": "ordinary-ui-check.json",
+                "sha256": "324b960d6c09de8ed4d55826119e85cf7fe0a1218777afc25050a89138ddf138",
+                "bytes": 3312
+              },
+              {
+                "path": "producer-http-modules.json",
+                "sha256": "af2afecf25b8b4f0e9e4cb77780258ee5239fc9efc502b313aa36ca001f8141d",
+                "bytes": 35579
+              },
+              {
+                "path": "actual-gpu-independent-postcheck.json",
+                "sha256": "21ee0e79e40b7d1bf8823c5d7f3eb0cf17bec764b623f32f4d5357e496efd39a",
+                "bytes": 50525
+              },
+              {
+                "path": "task-browser-cleanup.json",
+                "sha256": "06249e5009529c286be34cbf2c3e1111a4bf765c0ad588e4ccd050c18d60467b",
+                "bytes": 806
+              }
+            ],
+            "cpuCheckpointIndexSha256": "665deee8e8b6968523a7188784d8fa3653eb2a52bc84837002b9ba6081b2999a",
+            "actualRenderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Max, Unspecified Version)",
+            "actualElapsedSeconds": 16.967390458099544,
+            "finiteClearBlocked": [
+              96,
+              36
+            ],
+            "finiteFalseClear": 0,
+            "consumerMappings": 44,
+            "httpModulesGitByteExact": 161,
+            "sampleCounts": [
+              25,
+              8,
+              8,
+              165,
+              30
+            ],
+            "directlyObservedSevenLetterWord": "UNKNOWN",
+            "unknownObservationImage": {
+              "path": "browser/final-expanded-UNKNOWN-whole-assembly.png",
+              "sha256": "e6aad5981c5670e8c0799e3d039bcb41a46df7fb5ed29da577794cb83a4072ea",
+              "bytes": 149786,
+              "width": 1000,
+              "height": 800
+            },
+            "goldPurpleOnlyOwnHolderNonShellAndFactoryResetPassed": true,
+            "physicalElectricalFirmwareManufacturingCertification": false
+          },
+          "oldGpuNotResigned": true
+        },
+        "runtimeValidation": false
+      },
+      "basis": "cad-measurement",
+      "sourceIds": [
+        "tcxo-stage43-lilygo-t3-tcxo-entry",
+        "tcxo-stage43-lilygo-t3-tcxo-entry-image1",
+        "tcxo-stage43-lilygo-t3-tcxo-entry-image2",
+        "tcxo-stage43-lilygo-t3-tcxo-entry-image3",
+        "tcxo-stage43-lilygo-t3-tcxo-entry-image4",
+        "tcxo-stage43-lora-file03",
+        "tcxo-stage43-lora-file06",
+        "tcxo-stage43-lora-file13",
+        "tcxo-stage43-lora-file26",
+        "tcxo-stage43-lora-file27",
+        "tcxo-stage43-lora-tree"
+      ],
+      "method": "三次独立仅原11body、固定3af/9be BEFORE Git对象与自身原RGB照片重建13文件字节一致；预期AFTER只在生成后比较。原构造OCP Double独立捕获并与34物理网格/26892顶点配对，最大1.8648020228023467e−6毫米；14解析面未配对，不声明全48件CAD误差。",
+      "uncertainty": "自身T3V3.0/24-08-06、PICO-D4/LORA32TCXO；wiki1/2实为STM32而拒用。DXF内部STM32名、PDF V1.6.1/2021与CP2104/guideCH9102、LoRa CS7/18冲突保留。AA/window/像素位置、所有Z、孔径、完整隐藏BOM、针1/极性/键槽/插合、USB精确供应商和RF选路未知。CPU/目录通过不代表GPU、制造或客体执行。",
+      "notes": "CPU25window/8edge/8未知支撑区/165限定PCB孔/30入口射线无失败；共享相机数学预测不证明UNKNOWN光栅可读或真实factory/GPU已执行。原build-check全文保留历史，量化精度不减小照片/孔径/Z/版次不确定性，不移签任何旧GPU。 本后继另绑定当前3af真实renderer收据：132样本96clear/36blocked、44mapping、161实际HTTP与Git逐字节同；展开整装UNKNOWN七字已直接读图。CPU候选和所有旧GPU证明不移签，制造/电气/固件与原AA/Z/seat等未知项保持。"
     }
   ],
   "revisions": [],
@@ -286,6 +968,149 @@
       "sourceCachePath": "target/lilygo-classic-sources/esp32-pico-d4-datasheet.pdf",
       "kind": "chip-manufacturer-datasheet",
       "title": "classic esp32 pico d4 datasheet"
+    },
+    {
+      "id": "tcxo-stage43-lilygo-t3-tcxo-entry",
+      "url": "https://wiki.lilygo.cc/products/t3-series/t3-txco/",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t3-series/t3-txco/",
+      "fetchedAt": "2026-12-03T01:34:04.307684Z",
+      "mediaType": "text/html",
+      "bytes": 244117,
+      "sha256": "6ceed678251112972ec296684753d7ca3ff548fcdaf05d1fed6017be2aafd361",
+      "archiveName": "lilygo-t3-tcxo-entry.html",
+      "title": "LILYGO TCXO own source: lilygo-t3-tcxo-entry",
+      "kind": "manufacturer-documentation",
+      "status": "fetched"
+    },
+    {
+      "id": "tcxo-stage43-lilygo-t3-tcxo-entry-image1",
+      "url": "https://wiki.lilygo.cc/products/t3-series/t3-txco/index/image/t3-txco-1.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t3-series/t3-txco/index/image/t3-txco-1.jpg",
+      "fetchedAt": "2026-12-03T01:35:33.746313Z",
+      "mediaType": "image/jpeg",
+      "bytes": 537586,
+      "sha256": "ed8e5309a65ffe90e69e6f86ae771a265f5e1186fd1d8dd5b7a7a48a5c1cb3ca",
+      "archiveName": "lilygo-t3-tcxo-entry-image1.jpg",
+      "title": "LILYGO TCXO own source: lilygo-t3-tcxo-entry-image1",
+      "kind": "manufacturer-documentation",
+      "status": "fetched"
+    },
+    {
+      "id": "tcxo-stage43-lilygo-t3-tcxo-entry-image2",
+      "url": "https://wiki.lilygo.cc/products/t3-series/t3-txco/index/image/t3-txco-2.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t3-series/t3-txco/index/image/t3-txco-2.jpg",
+      "fetchedAt": "2026-12-03T01:35:33.759865Z",
+      "mediaType": "image/jpeg",
+      "bytes": 471388,
+      "sha256": "71abd456c3c5ef9b7132d4ae70c38a301abaa9c722b042de3c64ca638fd9bda7",
+      "archiveName": "lilygo-t3-tcxo-entry-image2.jpg",
+      "title": "LILYGO TCXO own source: lilygo-t3-tcxo-entry-image2",
+      "kind": "manufacturer-documentation",
+      "status": "fetched"
+    },
+    {
+      "id": "tcxo-stage43-lilygo-t3-tcxo-entry-image3",
+      "url": "https://wiki.lilygo.cc/products/t3-series/t3-txco/index/image/t3-txco-3.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t3-series/t3-txco/index/image/t3-txco-3.jpg",
+      "fetchedAt": "2026-12-03T01:35:33.997090Z",
+      "mediaType": "image/jpeg",
+      "bytes": 1535437,
+      "sha256": "a36fd6c3f35a1b2e634934d42c2aa3d3e80df83ac331d0ae75c1f4c7799ffe11",
+      "archiveName": "lilygo-t3-tcxo-entry-image3.jpg",
+      "title": "LILYGO TCXO own source: lilygo-t3-tcxo-entry-image3",
+      "kind": "manufacturer-documentation",
+      "status": "fetched"
+    },
+    {
+      "id": "tcxo-stage43-lilygo-t3-tcxo-entry-image4",
+      "url": "https://wiki.lilygo.cc/products/t3-series/t3-txco/index/image/t3-txco-4.jpg",
+      "resolvedUrl": "https://wiki.lilygo.cc/products/t3-series/t3-txco/index/image/t3-txco-4.jpg",
+      "fetchedAt": "2026-12-03T01:35:33.906166Z",
+      "mediaType": "image/jpeg",
+      "bytes": 517166,
+      "sha256": "c315e4ecaa1539fa4387f0374015b77f6c13b644a8594069ffb87de9187a2bc3",
+      "archiveName": "lilygo-t3-tcxo-entry-image4.jpg",
+      "title": "LILYGO TCXO own source: lilygo-t3-tcxo-entry-image4",
+      "kind": "manufacturer-documentation",
+      "status": "fetched"
+    },
+    {
+      "id": "tcxo-stage43-lora-file03",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/docs/en/t3_tcxo_sx1276/t3_tcxo_sx1276_hw.md",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/docs/en/t3_tcxo_sx1276/t3_tcxo_sx1276_hw.md",
+      "fetchedAt": "2026-12-03T01:35:34.407330Z",
+      "mediaType": "text/plain",
+      "bytes": 7760,
+      "sha256": "c24e781385051b44fd202ba84c4513d4390d9d963c67842bc2df44d0d62c8b2f",
+      "archiveName": "lora-file03.bin",
+      "title": "LILYGO TCXO own source: lora-file03",
+      "kind": "manufacturer-documentation",
+      "status": "fetched"
+    },
+    {
+      "id": "tcxo-stage43-lora-file06",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/examples/Factory/utilities.h",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/examples/Factory/utilities.h",
+      "fetchedAt": "2026-12-03T01:35:34.596850Z",
+      "mediaType": "text/plain",
+      "bytes": 28783,
+      "sha256": "1f234017d45099f90e3a5cb7fb6ed16b78dfe11fa57f2b82a58f9d1b9411f733",
+      "archiveName": "lora-file06.bin",
+      "title": "LILYGO TCXO own source: lora-file06",
+      "kind": "manufacturer-documentation",
+      "status": "fetched"
+    },
+    {
+      "id": "tcxo-stage43-lora-file13",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/schematic/T3_V3.0.pdf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/schematic/T3_V3.0.pdf",
+      "fetchedAt": "2026-12-03T01:35:35.080718Z",
+      "mediaType": "application/octet-stream",
+      "bytes": 661301,
+      "sha256": "2371a4f5228d549055ff912ced1430755dd2520d04e295ed3e863bfac0c6ceb7",
+      "archiveName": "lora-file13.bin",
+      "title": "LILYGO TCXO own source: lora-file13",
+      "kind": "manufacturer-documentation",
+      "status": "fetched"
+    },
+    {
+      "id": "tcxo-stage43-lora-file26",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/dimensions/T3_V3.0_TCXO.dxf",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/dimensions/T3_V3.0_TCXO.dxf",
+      "fetchedAt": "2026-12-03T01:35:35.993144Z",
+      "mediaType": "application/octet-stream",
+      "bytes": 360751,
+      "sha256": "52bdeee62786c4caac33370c2bb9f2c9e0df41abd0b0662154fc0f58fbd6abef",
+      "archiveName": "lora-file26.bin",
+      "title": "LILYGO TCXO own source: lora-file26",
+      "kind": "manufacturer-documentation",
+      "status": "fetched"
+    },
+    {
+      "id": "tcxo-stage43-lora-file27",
+      "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/dimensions/images/T3%20TCXO.png",
+      "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/dimensions/images/T3%20TCXO.png",
+      "fetchedAt": "2026-12-03T01:35:36.138292Z",
+      "mediaType": "image/png",
+      "bytes": 201191,
+      "sha256": "b18726edcec32175b5ebd279d104e112b68febba5a624f338c0e9e9326412b02",
+      "archiveName": "lora-file27.png",
+      "title": "LILYGO TCXO own source: lora-file27",
+      "kind": "manufacturer-documentation",
+      "status": "fetched"
+    },
+    {
+      "id": "tcxo-stage43-lora-tree",
+      "url": "https://api.github.com/repos/Xinyuan-LilyGO/LilyGo-LoRa-Series/git/trees/5f537f1783933eae79723478c80b69d8c1530b99?recursive=1",
+      "resolvedUrl": "https://api.github.com/repos/Xinyuan-LilyGO/LilyGo-LoRa-Series/git/trees/5f537f1783933eae79723478c80b69d8c1530b99?recursive=1",
+      "fetchedAt": "2026-12-03T01:34:06.032348Z",
+      "mediaType": "application/json",
+      "bytes": 1491000,
+      "sha256": "1bf7593df16aebb4b4bd712144edc1172fa82866f920c5b906e24e2438b1a6c4",
+      "archiveName": "lora-tree.json",
+      "title": "LILYGO TCXO own source: lora-tree",
+      "kind": "manufacturer-documentation",
+      "status": "fetched"
     }
   ],
   "assets": [
