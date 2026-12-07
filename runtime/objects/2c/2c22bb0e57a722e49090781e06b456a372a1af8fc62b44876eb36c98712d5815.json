@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 1,
+  "id": "lilygo-t-lora-c6",
+  "hardwareRevision": "Photo silk T-LoRaC6 V1.0 / 24-03-31; schematic T3-C6 V1.0; wiki V1/V1.1 dates conflict",
+  "modelSha256": "d2985d9c8d902a124768fba312fa36c6803de393b15b3f487635d32c9884748c",
+  "geometrySha256": "b41f3f7713d5bca69e0549595dd6bea809748797a152b7da81bc56585490be67",
+  "coordinateConvention": {
+    "origin": "Midpointofconditional20-holegrid, XYfromownbarephoto, +Xphotoright,+YawayfromUSB,+Ztowardbarelabelledface",
+    "rightHandedModelConventionNotPhysicalPortFrame": true,
+    "USBMountMouthNormalAndPin1NotAssigned": true
+  },
+  "unit": "mm",
+  "quality": "conditional-photo-reference-not-calibrated-physical-mating",
+  "minimumConfirmedExteriorGroups": 4,
+  "completeExteriorDenominatorCertified": false,
+  "sourceTargetsSha256": "09fe1fd267810edd004b4d2392f53568b6c03aa2c11ffc16fc20c7c4be3ab620",
+  "sourceMetricResidualFullFitReferenceMm": 0.05721975010724414,
+  "sourceMetricHoldoutReferenceMm": 0.060911962011616735,
+  "records": [
+    {
+      "id": "gpio-left-10bare-source",
+      "modelAnchorId": "gpio-left-10bare-source",
+      "parentPart": "pcb-main",
+      "rigidAssemblyId": "c6-reference-pcb-visible-assembly",
+      "geometryParts": [
+        "pcb-main",
+        "c6-left-bare-contact-0",
+        "c6-left-bare-contact-1",
+        "c6-left-bare-contact-2",
+        "c6-left-bare-contact-3",
+        "c6-left-bare-contact-4",
+        "c6-left-bare-contact-5",
+        "c6-left-bare-contact-6",
+        "c6-left-bare-contact-7",
+        "c6-left-bare-contact-8",
+        "c6-left-bare-contact-9"
+      ],
+      "externalGroup": true,
+      "installedState": "C6-10P-bare-solder-castellated",
+      "mechanicalStatus": "draft-source-observer",
+      "electricalStatus": "not-calibrated",
+      "protocolStatus": "not-validated",
+      "runtimeStatus": "not-validated",
+      "pin1": null,
+      "matingTransform": null,
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "unknowns": [
+        "exact supplier",
+        "pin1",
+        "mating/key/insertion depth",
+        "source metric gauge and all Z"
+      ],
+      "photoOrdinalsNotPinNumbers": [
+        {
+          "photoOrdinalZeroBased": 0,
+          "visibleLabel": "GND"
+        },
+        {
+          "photoOrdinalZeroBased": 1,
+          "visibleLabel": "3V3"
+        },
+        {
+          "photoOrdinalZeroBased": 2,
+          "visibleLabel": "TXD"
+        },
+        {
+          "photoOrdinalZeroBased": 3,
+          "visibleLabel": "RXD"
+        },
+        {
+          "photoOrdinalZeroBased": 4,
+          "visibleLabel": "IO19"
+        },
+        {
+          "photoOrdinalZeroBased": 5,
+          "visibleLabel": "IO9"
+        },
+        {
+          "photoOrdinalZeroBased": 6,
+          "visibleLabel": "IO8"
+        },
+        {
+          "photoOrdinalZeroBased": 7,
+          "visibleLabel": "IO7"
+        },
+        {
+          "photoOrdinalZeroBased": 8,
+          "visibleLabel": "DP"
+        },
+        {
+          "photoOrdinalZeroBased": 9,
+          "visibleLabel": "DM"
+        }
+      ]
+    },
+    {
+      "id": "gpio-right-10bare-source",
+      "modelAnchorId": "gpio-right-10bare-source",
+      "parentPart": "pcb-main",
+      "rigidAssemblyId": "c6-reference-pcb-visible-assembly",
+      "geometryParts": [
+        "pcb-main",
+        "c6-right-bare-contact-0",
+        "c6-right-bare-contact-1",
+        "c6-right-bare-contact-2",
+        "c6-right-bare-contact-3",
+        "c6-right-bare-contact-4",
+        "c6-right-bare-contact-5",
+        "c6-right-bare-contact-6",
+        "c6-right-bare-contact-7",
+        "c6-right-bare-contact-8",
+        "c6-right-bare-contact-9"
+      ],
+      "externalGroup": true,
+      "installedState": "C6-10P-bare-solder-castellated",
+      "mechanicalStatus": "draft-source-observer",
+      "electricalStatus": "not-calibrated",
+      "protocolStatus": "not-validated",
+      "runtimeStatus": "not-validated",
+      "pin1": null,
+      "matingTransform": null,
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "unknowns": [
+        "exact supplier",
+        "pin1",
+        "mating/key/insertion depth",
+        "source metric gauge and all Z"
+      ],
+      "photoOrdinalsNotPinNumbers": [
+        {
+          "photoOrdinalZeroBased": 0,
+          "visibleLabel": "IO2"
+        },
+        {
+          "photoOrdinalZeroBased": 1,
+          "visibleLabel": "IO3"
+        },
+        {
+          "photoOrdinalZeroBased": 2,
+          "visibleLabel": "RST/EN"
+        },
+        {
+          "photoOrdinalZeroBased": 3,
+          "visibleLabel": "IO4"
+        },
+        {
+          "photoOrdinalZeroBased": 4,
+          "visibleLabel": "IO5"
+        },
+        {
+          "photoOrdinalZeroBased": 5,
+          "visibleLabel": "IO6"
+        },
+        {
+          "photoOrdinalZeroBased": 6,
+          "visibleLabel": "IO1"
+        },
+        {
+          "photoOrdinalZeroBased": 7,
+          "visibleLabel": "IO0"
+        },
+        {
+          "photoOrdinalZeroBased": 8,
+          "visibleLabel": "GND"
+        },
+        {
+          "photoOrdinalZeroBased": 9,
+          "visibleLabel": "5VIN"
+        }
+      ]
+    },
+    {
+      "id": "power-extra-2hole-source",
+      "modelAnchorId": "power-extra-2hole-source",
+      "parentPart": "pcb-main",
+      "rigidAssemblyId": "c6-reference-pcb-visible-assembly",
+      "geometryParts": [
+        "pcb-main"
+      ],
+      "externalGroup": true,
+      "installedState": "C6-extra-2P-bare-power-apertures",
+      "mechanicalStatus": "draft-source-observer",
+      "electricalStatus": "not-calibrated",
+      "protocolStatus": "not-validated",
+      "runtimeStatus": "not-validated",
+      "pin1": null,
+      "matingTransform": null,
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "unknowns": [
+        "exact supplier",
+        "pin1",
+        "mating/key/insertion depth",
+        "source metric gauge and all Z"
+      ],
+      "photoOrdinalsNotPinNumbers": [
+        {
+          "photoOrdinalZeroBased": 0,
+          "visibleLabel": "GND"
+        },
+        {
+          "photoOrdinalZeroBased": 1,
+          "visibleLabel": "5VIN"
+        }
+      ],
+      "schematicJ11PhysicalAlias": "unproven; electrical VBUS/GND pair alone does not assign physical refdes"
+    },
+    {
+      "id": "usb-c-visible-source",
+      "modelAnchorId": "usb-c-visible-source",
+      "parentPart": "pcb-main",
+      "rigidAssemblyId": "c6-reference-pcb-visible-assembly",
+      "geometryParts": [
+        "c6-own-visible-usb-reference-metal"
+      ],
+      "externalGroup": true,
+      "installedState": "USB-C-visible-reference-observer",
+      "mechanicalStatus": "draft-source-observer",
+      "electricalStatus": "not-calibrated",
+      "protocolStatus": "not-validated",
+      "runtimeStatus": "not-validated",
+      "pin1": null,
+      "matingTransform": null,
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "unknowns": [
+        "exact supplier",
+        "pin1",
+        "mating/key/insertion depth",
+        "source metric gauge and all Z"
+      ],
+      "centreZReferenceMm": -1.675,
+      "outOfPlaneTiltAndMouthPlaneUnknown": true,
+      "notSecondJ12Port": true
+    }
+  ],
+  "unknowns": [
+    "RF/J12 exterior exposure and identity",
+    "USB full Z, hidden shell/retention/tongue and mouth tilt",
+    "black ribbed assembly material/function/geometry",
+    "physical BOOT/RESET 3D geometry and actuation axis",
+    "source 33x29x6 dimensional scope",
+    "no GPU whole-view, UNKNOWN raster, mating or firmware acceptance"
+  ],
+  "sourceConflict": [
+    "Official pinmap calls GPIO14/15 LoRa UART TX/RX; schematic/guide use LoRa TX_EN/RX_EN. Do not reroute UART.",
+    "Wiki ESP32-C6-MINI-1 vs guide/schematic MINI-1U",
+    "Wiki/guide DIO0 vs image/schematic DIO1=23"
+  ],
+  "noCatalogInterfacesOrConnectionPermissionsAdded": true,
+  "preservedPositivePcbUsbReferenceVolumeMm3": 1.04810041285996
+}

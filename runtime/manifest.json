@@ -5608,13 +5608,26 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-lora-c6/build-check.json",
-      "sha256": "012209d10042323bd8e2544bfa76368ebcf352af269495a9d77e0daa7235ff81",
-      "bytes": 864,
+      "sha256": "d79aa79bb00d9f5cab15dd0abd37ef0e1d1b3d68fded2ce3f8202f4e2398d8ba",
+      "bytes": 1171,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "models/lilygo-t-lora-c6/build-check.json"
-      }
+        "path": "objects/d7/d79aa79bb00d9f5cab15dd0abd37ef0e1d1b3d68fded2ce3f8202f4e2398d8ba.json"
+      },
+      "migrationSource": {
+        "sha256": "012209d10042323bd8e2544bfa76368ebcf352af269495a9d77e0daa7235ff81",
+        "bytes": 864,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "lilygo-public-closure-bce25f38",
+          "sourceBodySha256": "d79aa79bb00d9f5cab15dd0abd37ef0e1d1b3d68fded2ce3f8202f4e2398d8ba",
+          "unknownsAndNegativesRetained": true
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-lora-c6/geometry.bin",
@@ -5628,13 +5641,26 @@
     },
     {
       "path": "web/platform/assets/lilygo-t-lora-c6/model.json",
-      "sha256": "f8b424264f702159aea0dbe4413fbd5f090a3af3aeae3ccdcba7e44e87badbaf",
-      "bytes": 19620,
+      "sha256": "d2985d9c8d902a124768fba312fa36c6803de393b15b3f487635d32c9884748c",
+      "bytes": 55984,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "models/lilygo-t-lora-c6/model.json"
-      }
+        "path": "objects/d2/d2985d9c8d902a124768fba312fa36c6803de393b15b3f487635d32c9884748c.json"
+      },
+      "migrationSource": {
+        "sha256": "f8b424264f702159aea0dbe4413fbd5f090a3af3aeae3ccdcba7e44e87badbaf",
+        "bytes": 19620,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "lilygo-public-closure-bce25f38",
+          "sourceBodySha256": "d2985d9c8d902a124768fba312fa36c6803de393b15b3f487635d32c9884748c",
+          "unknownsAndNegativesRetained": true
+        }
+      ]
     },
     {
       "path": "web/platform/assets/lilygo-t-lora-c6/reference-0.jpg",
@@ -8702,8 +8728,20 @@
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t3-tcxo/build-check.json"
-      }
-    ,"migrationSource":{"sha256":"a8a589abce18068708184e0ddd048a85f6cb8b212064326e29fd3c3f6dcaf80a","bytes":846,"mode":420},"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}]},
+      },
+      "migrationSource": {
+        "sha256": "a8a589abce18068708184e0ddd048a85f6cb8b212064326e29fd3c3f6dcaf80a",
+        "bytes": 846,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round20-selected-three-source-composition",
+          "receipt": "docs/platform/round20-three-candidates/source-composition.json",
+          "proofScope": "Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"
+        }
+      ]
+    },
     {
       "path": "web/platform/assets/lilygo-t3-tcxo/geometry.bin",
       "sha256": "1a77bd51a788ed3b0e34289ee5f55717b354ca74b322d7648f3f15efaaba659a",
@@ -8722,8 +8760,20 @@
       "storage": {
         "module": "lilygo-runtime",
         "path": "models/lilygo-t3-tcxo/model.json"
-      }
-    ,"migrationSource":{"sha256":"0ff808d1f2ba3cf1e118c59c402d30fbe1d21a9dbc957460a80201a8f6eac49b","bytes":16250,"mode":420},"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}]},
+      },
+      "migrationSource": {
+        "sha256": "0ff808d1f2ba3cf1e118c59c402d30fbe1d21a9dbc957460a80201a8f6eac49b",
+        "bytes": 16250,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round20-selected-three-source-composition",
+          "receipt": "docs/platform/round20-three-candidates/source-composition.json",
+          "proofScope": "Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"
+        }
+      ]
+    },
     {
       "path": "web/platform/assets/lilygo-t3-tcxo/reference-0.jpg",
       "sha256": "50161b300a0bd09dd7769581e659cd61493d8ecf16fadcaefa947fa973c893d9",
@@ -10733,13 +10783,26 @@
     },
     {
       "path": "web/platform/knowledge/lilygo-t-lora-c6.json",
-      "sha256": "cf37631010d44ab102df5b50722f69f2f07ae0ab284f0e3da673fb854e17e5d4",
-      "bytes": 32488,
+      "sha256": "def45762caf7209adbd529817afdb5edab7e85e864fff90cc09471ddc05c446a",
+      "bytes": 34796,
       "mode": 420,
       "storage": {
         "module": "lilygo-runtime",
-        "path": "knowledge/lilygo-t-lora-c6.json"
-      }
+        "path": "objects/de/def45762caf7209adbd529817afdb5edab7e85e864fff90cc09471ddc05c446a.json"
+      },
+      "migrationSource": {
+        "sha256": "cf37631010d44ab102df5b50722f69f2f07ae0ab284f0e3da673fb854e17e5d4",
+        "bytes": 32488,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "lilygo-public-closure-bce25f38",
+          "sourceBodySha256": "def45762caf7209adbd529817afdb5edab7e85e864fff90cc09471ddc05c446a",
+          "unknownsAndNegativesRetained": true
+        }
+      ]
     },
     {
       "path": "web/platform/knowledge/lilygo-t-lora-dual.json",
@@ -11217,8 +11280,20 @@
       "storage": {
         "module": "lilygo-runtime",
         "path": "knowledge/lilygo-t3-tcxo.json"
-      }
-    ,"migrationSource":{"sha256":"332fc06ad81fbce8ed1090bdf65b17b4e9dcb645ff6c97fc0eab670df673825f","bytes":25682,"mode":420},"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}]},
+      },
+      "migrationSource": {
+        "sha256": "332fc06ad81fbce8ed1090bdf65b17b4e9dcb645ff6c97fc0eab670df673825f",
+        "bytes": 25682,
+        "mode": 420
+      },
+      "updateProvenance": [
+        {
+          "kind": "round20-selected-three-source-composition",
+          "receipt": "docs/platform/round20-three-candidates/source-composition.json",
+          "proofScope": "Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"
+        }
+      ]
+    },
     {
       "path": "web/platform/knowledge/lilygo-t3s3-v1-0.json",
       "sha256": "f9e31735474070e8c547ba87d60eedd912673b3c2cc45bc46687f45e78c007c1",
@@ -11684,8 +11759,285 @@
         "module": "lilygo-runtime",
         "path": "objects/2f/2f987d40acd40f31ee528ad20c21e40436a9892d9248d0f9e06ea7947c017e67.bin.gz"
       }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t3-tcxo/geometry.bin.gz",
+      "addedAfterImport": true,
+      "sha256": "c1c084c751dee0f472aa8899c65c1ad55997f6876f139218acf7f9acf9a186d5",
+      "bytes": 120799,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round20-selected-three-source-composition",
+          "receipt": "docs/platform/round20-three-candidates/source-composition.json",
+          "proofScope": "Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/c1/c1c084c751dee0f472aa8899c65c1ad55997f6876f139218acf7f9acf9a186d5.bin.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t3-tcxo/own-tcxo-board-back.png",
+      "addedAfterImport": true,
+      "sha256": "e1119ad8de98cd0e1dc6255c4b41ddfe68959ab18fa797ea3f7050e605aef262",
+      "bytes": 323944,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round20-selected-three-source-composition",
+          "receipt": "docs/platform/round20-three-candidates/source-composition.json",
+          "proofScope": "Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/e1/e1119ad8de98cd0e1dc6255c4b41ddfe68959ab18fa797ea3f7050e605aef262.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t3-tcxo/own-tcxo-board-front.png",
+      "addedAfterImport": true,
+      "sha256": "c304188a4fbac46886cc3c1b85801973f325cdae1f8ecd41977dccb00e96844d",
+      "bytes": 317048,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round20-selected-three-source-composition",
+          "receipt": "docs/platform/round20-three-candidates/source-composition.json",
+          "proofScope": "Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/c3/c304188a4fbac46886cc3c1b85801973f325cdae1f8ecd41977dccb00e96844d.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t3-tcxo/own-tcxo-pico-face.png",
+      "addedAfterImport": true,
+      "sha256": "00f3a7b97813988e81907457552af12a5ea0ed1285d358c519e33ade0f108a59",
+      "bytes": 24479,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round20-selected-three-source-composition",
+          "receipt": "docs/platform/round20-three-candidates/source-composition.json",
+          "proofScope": "Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/00/00f3a7b97813988e81907457552af12a5ea0ed1285d358c519e33ade0f108a59.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t3-tcxo/own-tcxo-radio-face.png",
+      "addedAfterImport": true,
+      "sha256": "10319a84e52865d950b24a37e6078411c166406190f00e3ee38265947fa725ab",
+      "bytes": 35999,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round20-selected-three-source-composition",
+          "receipt": "docs/platform/round20-three-candidates/source-composition.json",
+          "proofScope": "Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/10/10319a84e52865d950b24a37e6078411c166406190f00e3ee38265947fa725ab.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t3-tcxo/own-tcxo-visible-right-flex.png",
+      "addedAfterImport": true,
+      "sha256": "9b073602cc43cd14c540a36b10aa67df3a36d4f461562da92242c80f22a440ca",
+      "bytes": 5780,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round20-selected-three-source-composition",
+          "receipt": "docs/platform/round20-three-candidates/source-composition.json",
+          "proofScope": "Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/9b/9b073602cc43cd14c540a36b10aa67df3a36d4f461562da92242c80f22a440ca.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t3-tcxo/own-tcxo-wifi-antenna-face.png",
+      "addedAfterImport": true,
+      "sha256": "1423c29223bec9e4d16a8cf3d23705a7e7bd752ff2e6aaf2bdb7ed6281eae555",
+      "bytes": 13018,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round20-selected-three-source-composition",
+          "receipt": "docs/platform/round20-three-candidates/source-composition.json",
+          "proofScope": "Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/14/1423c29223bec9e4d16a8cf3d23705a7e7bd752ff2e6aaf2bdb7ed6281eae555.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t3-tcxo/project-unknown-layout.png",
+      "addedAfterImport": true,
+      "sha256": "57132b1ae4a8c55b0157b723b9f889e56715f618a98e10595e580633e3a5238f",
+      "bytes": 7353,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "round20-selected-three-source-composition",
+          "receipt": "docs/platform/round20-three-candidates/source-composition.json",
+          "proofScope": "Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/57/57132b1ae4a8c55b0157b723b9f889e56715f618a98e10595e580633e3a5238f.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-c6/port-calibration.json",
+      "addedAfterImport": true,
+      "sha256": "2c22bb0e57a722e49090781e06b456a372a1af8fc62b44876eb36c98712d5815",
+      "bytes": 8382,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "lilygo-public-closure-bce25f38",
+          "sourceBodySha256": "2c22bb0e57a722e49090781e06b456a372a1af8fc62b44876eb36c98712d5815",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/2c/2c22bb0e57a722e49090781e06b456a372a1af8fc62b44876eb36c98712d5815.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-c6/geometry.bin.gz",
+      "addedAfterImport": true,
+      "sha256": "b41f3f7713d5bca69e0549595dd6bea809748797a152b7da81bc56585490be67",
+      "bytes": 169863,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "lilygo-public-closure-bce25f38",
+          "sourceBodySha256": "b41f3f7713d5bca69e0549595dd6bea809748797a152b7da81bc56585490be67",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/b4/b41f3f7713d5bca69e0549595dd6bea809748797a152b7da81bc56585490be67.bin.gz"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-c6/own-c6-bare-face.png",
+      "addedAfterImport": true,
+      "sha256": "3d795a2a223994591eb617eb91eb9571895a06a1a821558b7e85afc27aa1b856",
+      "bytes": 278271,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "lilygo-public-closure-bce25f38",
+          "sourceBodySha256": "3d795a2a223994591eb617eb91eb9571895a06a1a821558b7e85afc27aa1b856",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/3d/3d795a2a223994591eb617eb91eb9571895a06a1a821558b7e85afc27aa1b856.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-c6/project-c6-unknown.png",
+      "addedAfterImport": true,
+      "sha256": "d10beae2f444fa7e4383b96cefc939010966911127f9fedb2e5bf63e8f93049a",
+      "bytes": 8388,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "lilygo-public-closure-bce25f38",
+          "sourceBodySha256": "d10beae2f444fa7e4383b96cefc939010966911127f9fedb2e5bf63e8f93049a",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/d1/d10beae2f444fa7e4383b96cefc939010966911127f9fedb2e5bf63e8f93049a.png"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-c6/source-artifacts/conditional-photo-datum.json",
+      "addedAfterImport": true,
+      "sha256": "31f70d8d192f69098d8dcae2d887f63f8c8e025be6d5d09dd1dbe40a34fc9fce",
+      "bytes": 35332,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "lilygo-public-closure-bce25f38",
+          "sourceBodySha256": "31f70d8d192f69098d8dcae2d887f63f8c8e025be6d5d09dd1dbe40a34fc9fce",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/31/31f70d8d192f69098d8dcae2d887f63f8c8e025be6d5d09dd1dbe40a34fc9fce.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-c6/source-artifacts/artifacts.json",
+      "addedAfterImport": true,
+      "sha256": "8370590b040557bbd402a16fb398eb9d1fe6a7d4475778a12b21c9695d22e846",
+      "bytes": 5303,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "lilygo-public-closure-bce25f38",
+          "sourceBodySha256": "8370590b040557bbd402a16fb398eb9d1fe6a7d4475778a12b21c9695d22e846",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/83/8370590b040557bbd402a16fb398eb9d1fe6a7d4475778a12b21c9695d22e846.json"
+      }
+    },
+    {
+      "path": "web/platform/assets/lilygo-t-lora-c6/source-artifacts/REVIEW.md",
+      "addedAfterImport": true,
+      "sha256": "813aafd3b3b0e4efba8a30e83c00e3e1b0ef243269b92799e0a5fb93861c18d4",
+      "bytes": 3282,
+      "mode": 420,
+      "updateProvenance": [
+        {
+          "kind": "requested-three-selected-source-adoption",
+          "sourcePacket": "lilygo-public-closure-bce25f38",
+          "sourceBodySha256": "813aafd3b3b0e4efba8a30e83c00e3e1b0ef243269b92799e0a5fb93861c18d4",
+          "unknownsAndNegativesRetained": true
+        }
+      ],
+      "storage": {
+        "module": "lilygo-runtime",
+        "path": "objects/81/813aafd3b3b0e4efba8a30e83c00e3e1b0ef243269b92799e0a5fb93861c18d4.md"
+      }
     }
-  ,{"path":"web/platform/assets/lilygo-t3-tcxo/geometry.bin.gz","addedAfterImport":true,"sha256":"c1c084c751dee0f472aa8899c65c1ad55997f6876f139218acf7f9acf9a186d5","bytes":120799,"mode":420,"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}],"storage":{"module":"lilygo-runtime","path":"objects/c1/c1c084c751dee0f472aa8899c65c1ad55997f6876f139218acf7f9acf9a186d5.bin.gz"}},{"path":"web/platform/assets/lilygo-t3-tcxo/own-tcxo-board-back.png","addedAfterImport":true,"sha256":"e1119ad8de98cd0e1dc6255c4b41ddfe68959ab18fa797ea3f7050e605aef262","bytes":323944,"mode":420,"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}],"storage":{"module":"lilygo-runtime","path":"objects/e1/e1119ad8de98cd0e1dc6255c4b41ddfe68959ab18fa797ea3f7050e605aef262.png"}},{"path":"web/platform/assets/lilygo-t3-tcxo/own-tcxo-board-front.png","addedAfterImport":true,"sha256":"c304188a4fbac46886cc3c1b85801973f325cdae1f8ecd41977dccb00e96844d","bytes":317048,"mode":420,"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}],"storage":{"module":"lilygo-runtime","path":"objects/c3/c304188a4fbac46886cc3c1b85801973f325cdae1f8ecd41977dccb00e96844d.png"}},{"path":"web/platform/assets/lilygo-t3-tcxo/own-tcxo-pico-face.png","addedAfterImport":true,"sha256":"00f3a7b97813988e81907457552af12a5ea0ed1285d358c519e33ade0f108a59","bytes":24479,"mode":420,"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}],"storage":{"module":"lilygo-runtime","path":"objects/00/00f3a7b97813988e81907457552af12a5ea0ed1285d358c519e33ade0f108a59.png"}},{"path":"web/platform/assets/lilygo-t3-tcxo/own-tcxo-radio-face.png","addedAfterImport":true,"sha256":"10319a84e52865d950b24a37e6078411c166406190f00e3ee38265947fa725ab","bytes":35999,"mode":420,"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}],"storage":{"module":"lilygo-runtime","path":"objects/10/10319a84e52865d950b24a37e6078411c166406190f00e3ee38265947fa725ab.png"}},{"path":"web/platform/assets/lilygo-t3-tcxo/own-tcxo-visible-right-flex.png","addedAfterImport":true,"sha256":"9b073602cc43cd14c540a36b10aa67df3a36d4f461562da92242c80f22a440ca","bytes":5780,"mode":420,"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}],"storage":{"module":"lilygo-runtime","path":"objects/9b/9b073602cc43cd14c540a36b10aa67df3a36d4f461562da92242c80f22a440ca.png"}},{"path":"web/platform/assets/lilygo-t3-tcxo/own-tcxo-wifi-antenna-face.png","addedAfterImport":true,"sha256":"1423c29223bec9e4d16a8cf3d23705a7e7bd752ff2e6aaf2bdb7ed6281eae555","bytes":13018,"mode":420,"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}],"storage":{"module":"lilygo-runtime","path":"objects/14/1423c29223bec9e4d16a8cf3d23705a7e7bd752ff2e6aaf2bdb7ed6281eae555.png"}},{"path":"web/platform/assets/lilygo-t3-tcxo/project-unknown-layout.png","addedAfterImport":true,"sha256":"57132b1ae4a8c55b0157b723b9f889e56715f618a98e10595e580633e3a5238f","bytes":7353,"mode":420,"updateProvenance":[{"kind":"round20-selected-three-source-composition","receipt":"docs/platform/round20-three-candidates/source-composition.json","proofScope":"Frozen source after; historical GPU only3af; not new runtime/electrical/fit approval"}],"storage":{"module":"lilygo-runtime","path":"objects/57/57132b1ae4a8c55b0157b723b9f889e56715f618a98e10595e580633e3a5238f.png"}}],
+  ],
   "dependencies": [],
   "metadataFiles": [
     {

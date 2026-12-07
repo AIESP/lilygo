@@ -1,0 +1,1762 @@
+{
+  "id": "lilygo-t-lora-c6",
+  "dimensions": {
+    "width": 28.73284149169922,
+    "height": 33.34878158569336,
+    "depth": 3.510999917984009,
+    "basis": "Conditional2.54mm photo referencePCB+visibleUSB only; thickness/allZ reference, ribbedassembly omitted, not fullproduct envelope."
+  },
+  "presentation": {
+    "bodySizeMm": [
+      28.73284149169922,
+      39.5241584777832,
+      3.6500000953674316
+    ],
+    "bodySizeScope": "Allrenderablesincludingnonphysicaldebugcontrol; notproductdimensions",
+    "inspectionGroups": []
+  },
+  "derivedParts": [
+    {
+      "id": "debug-control-label:boot",
+      "kind": "printed-marking",
+      "lines": [
+        "BOOT (DEBUG)"
+      ],
+      "color": "#dcf1e9",
+      "geometry": {
+        "sizeMm": [
+          10.12,
+          3.2
+        ],
+        "centerMm": [
+          0,
+          -21.838931340462285,
+          0.67
+        ]
+      },
+      "basis": "NonphysicalUIlabel; existingbootsemantics only",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ]
+    }
+  ],
+  "referencePhotos": [
+    {
+      "sourceId": "lilygo-t-lora-c6-official-photo-0",
+      "file": "reference-0.jpg",
+      "view": "official gallery view 0",
+      "notes": "Original manufacturer image; no generated imagery."
+    },
+    {
+      "sourceId": "lilygo-t-lora-c6-official-photo-1",
+      "file": "reference-1.jpg",
+      "view": "official gallery view 1",
+      "notes": "Original manufacturer image; no generated imagery."
+    },
+    {
+      "sourceId": "lilygo-t-lora-c6-official-photo-2",
+      "file": "reference-2.jpg",
+      "view": "official gallery view 2",
+      "notes": "Original manufacturer image; no generated imagery."
+    }
+  ],
+  "provenance": {
+    "kind": "source-derived",
+    "sources": [
+      {
+        "id": "official-store-shopify-1",
+        "status": "fetched",
+        "url": "https://lilygo.cc/products.json?limit=250&page=1",
+        "resolvedUrl": "https://lilygo.cc/products.json?limit=250&page=1",
+        "fetchedAt": "2026-11-22T06:40:59Z",
+        "mediaType": "application/json",
+        "bytes": 2507924,
+        "sha256": "104c2d8fd1db5a4292c535622aba59f69185931038e6934e1a32df2e31799ba1",
+        "title": "official-store-shopify-1",
+        "kind": "official-documentation",
+        "archiveName": "official-store-shopify-1.source",
+        "archiveStorage": "Retained in ignored manufacturer audit cache; pinned URL and content hash permit re-fetch."
+      },
+      {
+        "id": "official-wiki-t-lora-c6",
+        "status": "fetched",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t-lora-series/t-lora-c6/index.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/documentation/4cee08b29a7fd174915da3dfbed5caac17328b61/en/products/t-lora-series/t-lora-c6/index.md",
+        "fetchedAt": "2026-11-22T06:43:28Z",
+        "mediaType": "text/plain",
+        "bytes": 6150,
+        "sha256": "04c4cd95a175a1cf1c743b9724311eaeeba2cd417e7385995ac011fdf5abe95c",
+        "gitBlobSha": "1a8678b27b6013427e0606bcdd2c2ae27c0cbdc3",
+        "path": "en/products/t-lora-series/t-lora-c6/index.md",
+        "gitTreeSha": "87ffff2a3c69d63edd2188d683692bc6b6395e52",
+        "revision": "4cee08b29a7fd174915da3dfbed5caac17328b61",
+        "revisionKind": "git-commit",
+        "commit": "4cee08b29a7fd174915da3dfbed5caac17328b61",
+        "gitRevisionEvidence": {
+          "url": "https://api.github.com/repos/Xinyuan-LilyGO/documentation/git/commits/4cee08b29a7fd174915da3dfbed5caac17328b61",
+          "resolvedUrl": "https://api.github.com/repos/Xinyuan-LilyGO/documentation/git/commits/4cee08b29a7fd174915da3dfbed5caac17328b61",
+          "status": "fetched",
+          "fetchedAt": "2026-11-22T07:38:51Z",
+          "mediaType": "application/json",
+          "bytes": 1156,
+          "sha256": "3a7599230d379c76ee1d0565cdd6bbe91130854a7e9da6e9672bd7dc53bf5615",
+          "transport": "GitHub connector GET git/commits; exact returned UTF-8 snapshot",
+          "archiveName": "target/lilygo-audit/git-object-verification/Xinyuan-LilyGO__documentation.raw"
+        }
+      },
+      {
+        "id": "lilygo-t-lora-c6-official-photo-0",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-LORA_4.jpg?v=1722930955",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-LORA_4.jpg?v=1722930955",
+        "fetchedAt": "2026-11-22T06:57:41.995902+00:00",
+        "bytes": 62423,
+        "sha256": "c3dacb4468ab19625de6a4ea8c2b3e9458651e1e49b9d6429aa52d661556ee20",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "file": "reference-0.jpg",
+        "kind": "manufacturer-photo"
+      },
+      {
+        "id": "lilygo-t-lora-c6-official-photo-1",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-LORA_1.jpg?v=1722930955",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-LORA_1.jpg?v=1722930955",
+        "fetchedAt": "2026-11-22T06:57:42.095337+00:00",
+        "bytes": 58917,
+        "sha256": "802536b20143b6a7542696236e93f1de7e754fc2d6eada3e339ca59238e25f16",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "file": "reference-1.jpg",
+        "kind": "manufacturer-photo"
+      },
+      {
+        "id": "lilygo-t-lora-c6-official-photo-2",
+        "url": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-LORA_2.jpg?v=1722930955",
+        "resolvedUrl": "https://cdn.shopify.com/s/files/1/0617/7190/7253/files/LILYGO-LORA_2.jpg?v=1722930955",
+        "fetchedAt": "2026-11-22T06:57:42.128700+00:00",
+        "bytes": 43273,
+        "sha256": "55f2ad34a884f1b3bb5b80f5fb1916e011c2d2194aa2dc2799ee60828e6992e5",
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "file": "reference-2.jpg",
+        "kind": "manufacturer-photo"
+      },
+      {
+        "repository": "Xinyuan-LilyGO/LilyGo-LoRa-Series",
+        "pinnedGitRevision": "5f537f1783933eae79723478c80b69d8c1530b99",
+        "path": "docs/en/t3_c6_sx1262/t3_c6_sx1262_hw.md",
+        "id": "LilyGo-LoRa-Series-docs-en-t3_c6_sx1262-t3_c6_sx1262_hw.md",
+        "gitBlobSha": "a0d28a339daebe1c7094993628156d69a25463b1",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/docs/en/t3_c6_sx1262/t3_c6_sx1262_hw.md",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/docs/en/t3_c6_sx1262/t3_c6_sx1262_hw.md",
+        "status": "fetched",
+        "fetchedAt": "2026-11-22T07:53:06Z",
+        "sha256": "d1ffe5fd809734e422a23f154eb8823e55a4d97e1d8b1903fcdcfd3a1d8b04ea",
+        "bytes": 6235,
+        "archiveName": "target/lilygo-riscv-additional-sources/LilyGo-LoRa-Series-docs-en-t3_c6_sx1262-t3_c6_sx1262_hw.md.raw",
+        "title": "Xinyuan-LilyGO/LilyGo-LoRa-Series / docs/en/t3_c6_sx1262/t3_c6_sx1262_hw.md",
+        "kind": "manufacturer-source",
+        "mediaType": "text/plain"
+      },
+      {
+        "repository": "Xinyuan-LilyGO/LilyGo-LoRa-Series",
+        "pinnedGitRevision": "5f537f1783933eae79723478c80b69d8c1530b99",
+        "path": "schematic/T3-C6_V1.0.pdf",
+        "id": "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "gitBlobSha": "fde161872163f0a282e9a1bbfbc44b01fff43fa6",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/schematic/T3-C6_V1.0.pdf",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/schematic/T3-C6_V1.0.pdf",
+        "status": "fetched",
+        "fetchedAt": "2026-11-22T07:53:06Z",
+        "sha256": "feca2692a010696b75c4347f48fff44f28a03d43f1d257ebf6b0da13230c6aa6",
+        "bytes": 360606,
+        "archiveName": "target/lilygo-riscv-additional-sources/LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf.raw",
+        "title": "Xinyuan-LilyGO/LilyGo-LoRa-Series / schematic/T3-C6_V1.0.pdf",
+        "kind": "manufacturer-schematic",
+        "mediaType": "application/pdf"
+      },
+      {
+        "repository": "Xinyuan-LilyGO/LilyGo-LoRa-Series",
+        "pinnedGitRevision": "5f537f1783933eae79723478c80b69d8c1530b99",
+        "path": "examples/LoRa/T3C6/SX1262_PingPong/SX1262_PingPong.ino",
+        "id": "LilyGo-LoRa-Series-examples-LoRa-T3C6-SX1262_PingPong-SX1262_PingPong.ino",
+        "gitBlobSha": "2237fa8efc3444b91b769a3f194a4f2192a074a7",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/examples/LoRa/T3C6/SX1262_PingPong/SX1262_PingPong.ino",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/examples/LoRa/T3C6/SX1262_PingPong/SX1262_PingPong.ino",
+        "status": "fetched",
+        "fetchedAt": "2026-11-22T07:53:06Z",
+        "sha256": "27896858ea964ea0a82cb587479e0280e942e211b354d2072310570ed08dd8a6",
+        "bytes": 4923,
+        "archiveName": "target/lilygo-riscv-additional-sources/LilyGo-LoRa-Series-examples-LoRa-T3C6-SX1262_PingPong-SX1262_PingPong.ino.raw",
+        "title": "Xinyuan-LilyGO/LilyGo-LoRa-Series / examples/LoRa/T3C6/SX1262_PingPong/SX1262_PingPong.ino",
+        "kind": "manufacturer-source",
+        "mediaType": "text/plain"
+      },
+      {
+        "repository": "Xinyuan-LilyGO/LilyGo-LoRa-Series",
+        "pinnedGitRevision": "5f537f1783933eae79723478c80b69d8c1530b99",
+        "path": "lib/RadioLib/src/Module.cpp",
+        "id": "LilyGo-LoRa-Series-lib-RadioLib-src-Module.cpp",
+        "gitBlobSha": "5adb48c6a416a185405a8f1ca137ee908876d10f",
+        "url": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/lib/RadioLib/src/Module.cpp",
+        "resolvedUrl": "https://raw.githubusercontent.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/5f537f1783933eae79723478c80b69d8c1530b99/lib/RadioLib/src/Module.cpp",
+        "status": "fetched",
+        "fetchedAt": "2026-11-22T07:57:54Z",
+        "sha256": "6899ee39319d95fe48289b3756ed00455501456d504425ab5ca7b561272ddc05",
+        "bytes": 19351,
+        "archiveName": "target/lilygo-riscv-additional-sources/LilyGo-LoRa-Series-lib-RadioLib-src-Module.cpp.raw",
+        "title": "Xinyuan-LilyGO/LilyGo-LoRa-Series / lib/RadioLib/src/Module.cpp",
+        "kind": "manufacturer-source",
+        "mediaType": "text/plain"
+      },
+      {
+        "url": "https://api.github.com/repos/Xinyuan-LilyGO/LilyGo-LoRa-Series/git/trees/HEAD?recursive=1",
+        "status": "fetched",
+        "fetchedAt": "2026-11-22T06:45:14Z",
+        "mediaType": "application/json",
+        "transport": "GitHub connector; exact UTF-8 content snapshot",
+        "id": "LilyGo-LoRa-Series-tree",
+        "title": "Official LilyGo-LoRa-Series complete tree snapshot",
+        "kind": "manufacturer-repository-tree",
+        "resolvedUrl": "https://api.github.com/repos/Xinyuan-LilyGO/LilyGo-LoRa-Series/git/trees/HEAD?recursive=1",
+        "sha256": "0656e4ddddf254b8d992f74bc8e5eb78161f2a1e29f043e756d4c5578fbd9134",
+        "bytes": 1491001,
+        "pinnedGitRevision": "5f537f1783933eae79723478c80b69d8c1530b99",
+        "truncated": false,
+        "entryCount": 5348,
+        "archiveName": "target/lilygo-model-audit/Xinyuan-LilyGO__LilyGo-LoRa-Series.tree.json",
+        "archiveOwner": "model source audit cache",
+        "notes": "GitHub connector normalized snapshot. The top-level sha is a pinned revision; its object type is not inferred from the trees endpoint."
+      },
+      {
+        "url": "https://docs.espressif.com/projects/esp-faq/en/latest/software-framework/storage/psram.html",
+        "resolvedUrl": "https://docs.espressif.com/projects/esp-faq/en/latest/software-framework/storage/psram.html",
+        "fetchedAt": "2026-11-22T07:07:06Z",
+        "bytes": 38300,
+        "sha256": "9f01971adeba15437d287ef9ad696fcd6d6dbcfd11b29d51734eb6803d474fd8",
+        "mediaType": "text/html",
+        "id": "espressif-c6-psram",
+        "status": "fetched",
+        "title": "Espressif FAQ: ESP32-C6 does not support external PSRAM",
+        "kind": "manufacturer-documentation",
+        "archiveName": "target/lilygo-c6-sources/espressif-psram-faq.html"
+      },
+      {
+        "id": "stage44-official-c6-pinmap-followup",
+        "url": "https://wiki.lilygo.cc/products/t-lora-series/t-lora-c6/index/image/t-lora-c6-3.jpg",
+        "resolvedUrl": "https://wiki.lilygo.cc/products/t-lora-series/t-lora-c6/index/image/t-lora-c6-3.jpg",
+        "fetchedAt": "2026-12-05T09:06:39.111342Z",
+        "sha256": "bf7226c778826438bd81e1ceda68280f7fd3291339fde58ff2c79d6a9bdb5e0b",
+        "bytes": 2061072,
+        "mediaType": "image/jpeg",
+        "status": "fetched",
+        "kind": "manufacturer-photo",
+        "archiveName": "official-t-lora-c6-pinmap-original.jpg",
+        "archiveStorage": "Retainedinimmutableownstage44pinmapfollowup; notrecopiedtoruntime."
+      }
+    ],
+    "license": "Generated debug geometry follows repository code license. Source documents and manufacturer photographs retain their original rights.",
+    "sourcePolicy": "Official CAD candidates are recorded independently in the model source audit; an uncalibrated model is not silently substituted for another SKU.",
+    "physicalPortMinimum": 4,
+    "completePhysicalDenominatorCertified": false,
+    "conditionalMetricDatum": "SameSKUJ5/J6 2.54mm-10P; isotropicimagegauge+planarhomography withsourceuncertainty, noexactCAD.",
+    "allZReferenceNotMeasured": true,
+    "sourceClockPreserved": true,
+    "noSiblingGeometry": true,
+    "estimation": {
+      "status": "estimated-mm",
+      "method": "Same-SKU conditional 2.54mm photo PCB and USB reference; source observer frames only.",
+      "bodySizeMm": [
+        28.73284149169922,
+        33.34878158569336,
+        3.510999917984009
+      ],
+      "bodyEstimatedUncertaintyMm": [
+        1.2,
+        1.5,
+        3.0
+      ],
+      "uncertaintyMeaning": "Review scenarios only, not measured tolerance or confidence bounds. XY includes pixel/aspect gauge; all Z and missing ribbed assembly remain unmeasured. Size covers visible reference PCB/USB, not full product.",
+      "leadLengthMm": null,
+      "electricalPermissions": "none",
+      "warningZh": "照片估算参考模型：2.54 mm 条件尺度，板厚、USB 高度及隐藏结构未测量；端口仅供观察，未完成插合校准。"
+    },
+    "round21PortSourceTargetsSha256": "09fe1fd267810edd004b4d2392f53568b6c03aa2c11ffc16fc20c7c4be3ab620"
+  },
+  "limitations": [
+    "依据官方多角度图片建立外轮廓粗模；这是照片投影的凸包，不是摄影测量或制造用 CAD。",
+    "侧壁厚度和绝对尺度尚未标定；画面以最长边 60 mm 归一化，不能当作实物尺寸。",
+    "未猜测内部元件、丝印、插针线序或连接器精确结构；背面 UNKNOWN 占位可替换。",
+    "有屏幕时，真实固件画面放在独立 LIVE DEBUG 面板；实体屏幕窗口尚未逐款校准。",
+    "原始照片仅作为来源，不将照片里的演示画面贴到实时屏幕。",
+    "标记 DEBUG INPUT 的按键是独立调试控件，不表示已核实的实物按键位置。",
+    "Conditional2.54mm pitch only; no independent cross-rowmetric/aspect orfull33x29x6 scope certification. Holecentres retainactualsource residuals, no idealgrid snap.",
+    "PCBthickness1±.3mm/allZ andUSBhiddenwall/depthreference estimates; no manufacturerPCB/connectorCAD.20sourcecontactholes+2powerholesactuallycut;4mountbores referenceonly, no hiddenfastenerlength.",
+    "Two20contactrows arebare solderablecontactfeatures; no installedheader orpin1/mating/portnormal guessed.",
+    "BlackribbedassemblyandphysicalBOOT/RESET/RF/J12 omittedfromthisminimalpartialreference; no completeproduct/modelacceptance.",
+    "LegacybootdebugUI remainsnonphysical. AlloriginalGPIO9/LoRadigital runtime facts untouched; no firmware/GPU/mating proof.",
+    "Round21 adds four source-bound read-only observer frames, not a completed physical connector calibration. USB reference overlap with PCB remains 1.04810041285996 mm3; no unsourced Z translation or clipping was used to remove it.",
+    "Source-target pin labels are photo ordinal observations; neither pin1 nor a new electrical net map is assigned."
+  ],
+  "reviewViews": {
+    "front": {
+      "position": [
+        0,
+        0,
+        200
+      ],
+      "span": 96.0
+    },
+    "back": {
+      "position": [
+        0,
+        0,
+        -200
+      ],
+      "span": 96.0
+    },
+    "side": {
+      "position": [
+        200,
+        0,
+        0
+      ],
+      "span": 96.0
+    }
+  },
+  "debugPreview": {
+    "mode": "source-derived",
+    "isPhysicalReplica": false,
+    "physicalDimensionsVerified": false,
+    "displayPlacement": "no-display",
+    "controlPlacement": "legacyseparatedebugboot retained, sourcephysicalBOOTunlocated",
+    "reason": "Own22holes/visiblePCBcontacts/USB reference under conditionalpitch, no fullassembly/metric/mating orfirmware claim."
+  },
+  "schemaVersion": "1",
+  "unit": "mm",
+  "strideFloats": 6,
+  "binary": "geometry.bin.gz",
+  "parts": [
+    {
+      "id": "pcb-main",
+      "name": "pcb-main",
+      "role": "pcb",
+      "color": "#24282a",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "basis": "OwnsourcePCBoutline and22requiredactualcut holes+4unqualifiedmountbores;1mm thicknessreference±.3, notCAD; originalpcb-mainidentitymigratedfromderivedplaceholder.",
+      "texture": {
+        "file": "own-c6-bare-face.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -14.367432774115962,
+          -15.838931340462285,
+          14.36540915657481,
+          15.685226367118965
+        ],
+        "zPlanesMm": [
+          0.5
+        ],
+        "zToleranceMm": 1e-05,
+        "mode": "decal"
+      },
+      "byteOffset": 0,
+      "vertexCount": 25764,
+      "boundsMm": [
+        [
+          -14.367432594299316,
+          -15.8389310836792,
+          -0.5
+        ],
+        [
+          14.365408897399902,
+          15.685226440429688,
+          0.5
+        ]
+      ]
+    },
+    {
+      "id": "c6-left-bare-contact-0",
+      "name": "c6-left-bare-contact-0",
+      "role": "component",
+      "color": "#c4a260",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "basis": "Ownnativegoldmaskextent,cutPCBcontact/rim andcastellation reference±.15mm; fullsourcehole staysopen. No installedheader,pin1,platingthicknessor matingclaim.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.45
+      },
+      "texture": {
+        "file": "own-c6-bare-face.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -14.367432774115962,
+          -15.838931340462285,
+          14.36540915657481,
+          15.685226367118965
+        ],
+        "zPlanesMm": [
+          0.511
+        ],
+        "zToleranceMm": 1e-05,
+        "mode": "decal"
+      },
+      "byteOffset": 618336,
+      "vertexCount": 1116,
+      "boundsMm": [
+        [
+          -14.364989280700684,
+          10.493340492248535,
+          0.5009999871253967
+        ],
+        [
+          -10.743317604064941,
+          12.42720890045166,
+          0.5109999775886536
+        ]
+      ]
+    },
+    {
+      "id": "c6-left-bare-contact-1",
+      "name": "c6-left-bare-contact-1",
+      "role": "component",
+      "color": "#c4a260",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "basis": "Ownnativegoldmaskextent,cutPCBcontact/rim andcastellation reference±.15mm; fullsourcehole staysopen. No installedheader,pin1,platingthicknessor matingclaim.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.45
+      },
+      "texture": {
+        "file": "own-c6-bare-face.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -14.367432774115962,
+          -15.838931340462285,
+          14.36540915657481,
+          15.685226367118965
+        ],
+        "zPlanesMm": [
+          0.511
+        ],
+        "zToleranceMm": 1e-05,
+        "mode": "decal"
+      },
+      "byteOffset": 645120,
+      "vertexCount": 1116,
+      "boundsMm": [
+        [
+          -14.362871170043945,
+          7.97236442565918,
+          0.5009999871253967
+        ],
+        [
+          -10.728407859802246,
+          9.602054595947266,
+          0.5109999775886536
+        ]
+      ]
+    },
+    {
+      "id": "c6-left-bare-contact-2",
+      "name": "c6-left-bare-contact-2",
+      "role": "component",
+      "color": "#c4a260",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "basis": "Ownnativegoldmaskextent,cutPCBcontact/rim andcastellation reference±.15mm; fullsourcehole staysopen. No installedheader,pin1,platingthicknessor matingclaim.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.45
+      },
+      "texture": {
+        "file": "own-c6-bare-face.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -14.367432774115962,
+          -15.838931340462285,
+          14.36540915657481,
+          15.685226367118965
+        ],
+        "zPlanesMm": [
+          0.511
+        ],
+        "zToleranceMm": 1e-05,
+        "mode": "decal"
+      },
+      "byteOffset": 671904,
+      "vertexCount": 1116,
+      "boundsMm": [
+        [
+          -14.360980033874512,
+          5.450324535369873,
+          0.5009999871253967
+        ],
+        [
+          -10.713491439819336,
+          7.081193923950195,
+          0.5109999775886536
+        ]
+      ]
+    },
+    {
+      "id": "c6-left-bare-contact-3",
+      "name": "c6-left-bare-contact-3",
+      "role": "component",
+      "color": "#c4a260",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "basis": "Ownnativegoldmaskextent,cutPCBcontact/rim andcastellation reference±.15mm; fullsourcehole staysopen. No installedheader,pin1,platingthicknessor matingclaim.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.45
+      },
+      "texture": {
+        "file": "own-c6-bare-face.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -14.367432774115962,
+          -15.838931340462285,
+          14.36540915657481,
+          15.685226367118965
+        ],
+        "zPlanesMm": [
+          0.511
+        ],
+        "zToleranceMm": 1e-05,
+        "mode": "decal"
+      },
+      "byteOffset": 698688,
+      "vertexCount": 1116,
+      "boundsMm": [
+        [
+          -14.359088897705078,
+          2.7742695808410645,
+          0.5009999871253967
+        ],
+        [
+          -10.697664260864258,
+          4.559269428253174,
+          0.5109999775886536
+        ]
+      ]
+    },
+    {
+      "id": "c6-left-bare-contact-4",
+      "name": "c6-left-bare-contact-4",
+      "role": "component",
+      "color": "#c4a260",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "basis": "Ownnativegoldmaskextent,cutPCBcontact/rim andcastellation reference±.15mm; fullsourcehole staysopen. No installedheader,pin1,platingthicknessor matingclaim.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.45
+      },
+      "texture": {
+        "file": "own-c6-bare-face.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -14.367432774115962,
+          -15.838931340462285,
+          14.36540915657481,
+          15.685226367118965
+        ],
+        "zPlanesMm": [
+          0.511
+        ],
+        "zToleranceMm": 1e-05,
+        "mode": "decal"
+      },
+      "byteOffset": 725472,
+      "vertexCount": 1116,
+      "boundsMm": [
+        [
+          -14.357195854187012,
+          0.32654163241386414,
+          0.5009999871253967
+        ],
+        [
+          -10.91280746459961,
+          2.03460431098938,
+          0.5109999775886536
+        ]
+      ]
+    },
+    {
+      "id": "c6-left-bare-contact-5",
+      "name": "c6-left-bare-contact-5",
+      "role": "component",
+      "color": "#c4a260",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "basis": "Ownnativegoldmaskextent,cutPCBcontact/rim andcastellation reference±.15mm; fullsourcehole staysopen. No installedheader,pin1,platingthicknessor matingclaim.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.45
+      },
+      "texture": {
+        "file": "own-c6-bare-face.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -14.367432774115962,
+          -15.838931340462285,
+          14.36540915657481,
+          15.685226367118965
+        ],
+        "zPlanesMm": [
+          0.511
+        ],
+        "zToleranceMm": 1e-05,
+        "mode": "decal"
+      },
+      "byteOffset": 752256,
+      "vertexCount": 1116,
+      "boundsMm": [
+        [
+          -14.353053092956543,
+          -2.198728084564209,
+          0.5009999871253967
+        ],
+        [
+          -10.897920608520508,
+          -0.48948198556900024,
+          0.5109999775886536
+        ]
+      ]
+    },
+    {
+      "id": "c6-left-bare-contact-6",
+      "name": "c6-left-bare-contact-6",
+      "role": "component",
+      "color": "#c4a260",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "basis": "Ownnativegoldmaskextent,cutPCBcontact/rim andcastellation reference±.15mm; fullsourcehole staysopen. No installedheader,pin1,platingthicknessor matingclaim.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.45
+      },
+      "texture": {
+        "file": "own-c6-bare-face.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -14.367432774115962,
+          -15.838931340462285,
+          14.36540915657481,
+          15.685226367118965
+        ],
+        "zPlanesMm": [
+          0.511
+        ],
+        "zToleranceMm": 1e-05,
+        "mode": "decal"
+      },
+      "byteOffset": 779040,
+      "vertexCount": 1116,
+      "boundsMm": [
+        [
+          -14.353464126586914,
+          -4.725651741027832,
+          0.5009999871253967
+        ],
+        [
+          -11.342475891113281,
+          -2.941575050354004,
+          0.5109999775886536
+        ]
+      ]
+    },
+    {
+      "id": "c6-left-bare-contact-7",
+      "name": "c6-left-bare-contact-7",
+      "role": "component",
+      "color": "#c4a260",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "basis": "Ownnativegoldmaskextent,cutPCBcontact/rim andcastellation reference±.15mm; fullsourcehole staysopen. No installedheader,pin1,platingthicknessor matingclaim.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.45
+      },
+      "texture": {
+        "file": "own-c6-bare-face.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -14.367432774115962,
+          -15.838931340462285,
+          14.36540915657481,
+          15.685226367118965
+        ],
+        "zPlanesMm": [
+          0.511
+        ],
+        "zToleranceMm": 1e-05,
+        "mode": "decal"
+      },
+      "byteOffset": 805824,
+      "vertexCount": 1116,
+      "boundsMm": [
+        [
+          -14.35151195526123,
+          -7.482884883880615,
+          0.5009999871253967
+        ],
+        [
+          -11.402921676635742,
+          -5.544985294342041,
+          0.5109999775886536
+        ]
+      ]
+    },
+    {
+      "id": "c6-left-bare-contact-8",
+      "name": "c6-left-bare-contact-8",
+      "role": "component",
+      "color": "#c4a260",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "basis": "Ownnativegoldmaskextent,cutPCBcontact/rim andcastellation reference±.15mm; fullsourcehole staysopen. No installedheader,pin1,platingthicknessor matingclaim.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.45
+      },
+      "texture": {
+        "file": "own-c6-bare-face.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -14.367432774115962,
+          -15.838931340462285,
+          14.36540915657481,
+          15.685226367118965
+        ],
+        "zPlanesMm": [
+          0.511
+        ],
+        "zToleranceMm": 1e-05,
+        "mode": "decal"
+      },
+      "byteOffset": 832608,
+      "vertexCount": 1116,
+      "boundsMm": [
+        [
+          -14.349735260009766,
+          -10.011465072631836,
+          0.5009999871253967
+        ],
+        [
+          -10.775259971618652,
+          -7.914342403411865,
+          0.5109999775886536
+        ]
+      ]
+    },
+    {
+      "id": "c6-left-bare-contact-9",
+      "name": "c6-left-bare-contact-9",
+      "role": "component",
+      "color": "#c4a260",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "basis": "Ownnativegoldmaskextent,cutPCBcontact/rim andcastellation reference±.15mm; fullsourcehole staysopen. No installedheader,pin1,platingthicknessor matingclaim.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.45
+      },
+      "texture": {
+        "file": "own-c6-bare-face.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -14.367432774115962,
+          -15.838931340462285,
+          14.36540915657481,
+          15.685226367118965
+        ],
+        "zPlanesMm": [
+          0.511
+        ],
+        "zToleranceMm": 1e-05,
+        "mode": "decal"
+      },
+      "byteOffset": 859392,
+      "vertexCount": 1116,
+      "boundsMm": [
+        [
+          -14.347892761230469,
+          -12.311102867126465,
+          0.5009999871253967
+        ],
+        [
+          -11.374673843383789,
+          -10.37087345123291,
+          0.5109999775886536
+        ]
+      ]
+    },
+    {
+      "id": "c6-right-bare-contact-0",
+      "name": "c6-right-bare-contact-0",
+      "role": "component",
+      "color": "#c4a260",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "basis": "Ownnativegoldmaskextent,cutPCBcontact/rim andcastellation reference±.15mm; fullsourcehole staysopen. No installedheader,pin1,platingthicknessor matingclaim.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.45
+      },
+      "texture": {
+        "file": "own-c6-bare-face.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -14.367432774115962,
+          -15.838931340462285,
+          14.36540915657481,
+          15.685226367118965
+        ],
+        "zPlanesMm": [
+          0.511
+        ],
+        "zToleranceMm": 1e-05,
+        "mode": "decal"
+      },
+      "byteOffset": 886176,
+      "vertexCount": 1104,
+      "boundsMm": [
+        [
+          10.478699684143066,
+          10.358695030212402,
+          0.5009999871253967
+        ],
+        [
+          14.283310890197754,
+          12.444609642028809,
+          0.5109999775886536
+        ]
+      ]
+    },
+    {
+      "id": "c6-right-bare-contact-1",
+      "name": "c6-right-bare-contact-1",
+      "role": "component",
+      "color": "#c4a260",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "basis": "Ownnativegoldmaskextent,cutPCBcontact/rim andcastellation reference±.15mm; fullsourcehole staysopen. No installedheader,pin1,platingthicknessor matingclaim.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.45
+      },
+      "texture": {
+        "file": "own-c6-bare-face.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -14.367432774115962,
+          -15.838931340462285,
+          14.36540915657481,
+          15.685226367118965
+        ],
+        "zPlanesMm": [
+          0.511
+        ],
+        "zToleranceMm": 1e-05,
+        "mode": "decal"
+      },
+      "byteOffset": 912672,
+      "vertexCount": 1104,
+      "boundsMm": [
+        [
+          10.574366569519043,
+          7.91784143447876,
+          0.5009999871253967
+        ],
+        [
+          14.290984153747559,
+          9.928322792053223,
+          0.5109999775886536
+        ]
+      ]
+    },
+    {
+      "id": "c6-right-bare-contact-2",
+      "name": "c6-right-bare-contact-2",
+      "role": "component",
+      "color": "#c4a260",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "basis": "Ownnativegoldmaskextent,cutPCBcontact/rim andcastellation reference±.15mm; fullsourcehole staysopen. No installedheader,pin1,platingthicknessor matingclaim.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.45
+      },
+      "texture": {
+        "file": "own-c6-bare-face.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -14.367432774115962,
+          -15.838931340462285,
+          14.36540915657481,
+          15.685226367118965
+        ],
+        "zPlanesMm": [
+          0.511
+        ],
+        "zToleranceMm": 1e-05,
+        "mode": "decal"
+      },
+      "byteOffset": 939168,
+      "vertexCount": 1104,
+      "boundsMm": [
+        [
+          10.672426223754883,
+          5.246986389160156,
+          0.5009999871253967
+        ],
+        [
+          14.299381256103516,
+          7.105771064758301,
+          0.5109999775886536
+        ]
+      ]
+    },
+    {
+      "id": "c6-right-bare-contact-3",
+      "name": "c6-right-bare-contact-3",
+      "role": "component",
+      "color": "#c4a260",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "basis": "Ownnativegoldmaskextent,cutPCBcontact/rim andcastellation reference±.15mm; fullsourcehole staysopen. No installedheader,pin1,platingthicknessor matingclaim.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.45
+      },
+      "texture": {
+        "file": "own-c6-bare-face.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -14.367432774115962,
+          -15.838931340462285,
+          14.36540915657481,
+          15.685226367118965
+        ],
+        "zPlanesMm": [
+          0.511
+        ],
+        "zToleranceMm": 1e-05,
+        "mode": "decal"
+      },
+      "byteOffset": 965664,
+      "vertexCount": 1104,
+      "boundsMm": [
+        [
+          10.53740119934082,
+          2.726044178009033,
+          0.5009999871253967
+        ],
+        [
+          14.307307243347168,
+          4.815689563751221,
+          0.5109999775886536
+        ]
+      ]
+    },
+    {
+      "id": "c6-right-bare-contact-4",
+      "name": "c6-right-bare-contact-4",
+      "role": "component",
+      "color": "#c4a260",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "basis": "Ownnativegoldmaskextent,cutPCBcontact/rim andcastellation reference±.15mm; fullsourcehole staysopen. No installedheader,pin1,platingthicknessor matingclaim.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.45
+      },
+      "texture": {
+        "file": "own-c6-bare-face.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -14.367432774115962,
+          -15.838931340462285,
+          14.36540915657481,
+          15.685226367118965
+        ],
+        "zPlanesMm": [
+          0.511
+        ],
+        "zToleranceMm": 1e-05,
+        "mode": "decal"
+      },
+      "byteOffset": 992160,
+      "vertexCount": 1104,
+      "boundsMm": [
+        [
+          10.709493637084961,
+          0.20625923573970795,
+          0.5009999871253967
+        ],
+        [
+          14.315228462219238,
+          2.2961761951446533,
+          0.5109999775886536
+        ]
+      ]
+    },
+    {
+      "id": "c6-right-bare-contact-5",
+      "name": "c6-right-bare-contact-5",
+      "role": "component",
+      "color": "#c4a260",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "basis": "Ownnativegoldmaskextent,cutPCBcontact/rim andcastellation reference±.15mm; fullsourcehole staysopen. No installedheader,pin1,platingthicknessor matingclaim.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.45
+      },
+      "texture": {
+        "file": "own-c6-bare-face.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -14.367432774115962,
+          -15.838931340462285,
+          14.36540915657481,
+          15.685226367118965
+        ],
+        "zPlanesMm": [
+          0.511
+        ],
+        "zToleranceMm": 1e-05,
+        "mode": "decal"
+      },
+      "byteOffset": 1018656,
+      "vertexCount": 1104,
+      "boundsMm": [
+        [
+          10.576772689819336,
+          -2.39329195022583,
+          0.5009999871253967
+        ],
+        [
+          14.32340145111084,
+          -0.30079707503318787,
+          0.5109999775886536
+        ]
+      ]
+    },
+    {
+      "id": "c6-right-bare-contact-6",
+      "name": "c6-right-bare-contact-6",
+      "role": "component",
+      "color": "#c4a260",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "basis": "Ownnativegoldmaskextent,cutPCBcontact/rim andcastellation reference±.15mm; fullsourcehole staysopen. No installedheader,pin1,platingthicknessor matingclaim.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.45
+      },
+      "texture": {
+        "file": "own-c6-bare-face.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -14.367432774115962,
+          -15.838931340462285,
+          14.36540915657481,
+          15.685226367118965
+        ],
+        "zPlanesMm": [
+          0.511
+        ],
+        "zToleranceMm": 1e-05,
+        "mode": "decal"
+      },
+      "byteOffset": 1045152,
+      "vertexCount": 1104,
+      "boundsMm": [
+        [
+          10.595589637756348,
+          -4.839895725250244,
+          0.5009999871253967
+        ],
+        [
+          14.331092834472656,
+          -2.7460384368896484,
+          0.5109999775886536
+        ]
+      ]
+    },
+    {
+      "id": "c6-right-bare-contact-7",
+      "name": "c6-right-bare-contact-7",
+      "role": "component",
+      "color": "#c4a260",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "basis": "Ownnativegoldmaskextent,cutPCBcontact/rim andcastellation reference±.15mm; fullsourcehole staysopen. No installedheader,pin1,platingthicknessor matingclaim.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.45
+      },
+      "texture": {
+        "file": "own-c6-bare-face.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -14.367432774115962,
+          -15.838931340462285,
+          14.36540915657481,
+          15.685226367118965
+        ],
+        "zPlanesMm": [
+          0.511
+        ],
+        "zToleranceMm": 1e-05,
+        "mode": "decal"
+      },
+      "byteOffset": 1071648,
+      "vertexCount": 1104,
+      "boundsMm": [
+        [
+          10.768391609191895,
+          -7.439314842224121,
+          0.5009999871253967
+        ],
+        [
+          14.339265823364258,
+          -5.345792293548584,
+          0.5109999775886536
+        ]
+      ]
+    },
+    {
+      "id": "c6-right-bare-contact-8",
+      "name": "c6-right-bare-contact-8",
+      "role": "component",
+      "color": "#c4a260",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "basis": "Ownnativegoldmaskextent,cutPCBcontact/rim andcastellation reference±.15mm; fullsourcehole staysopen. No installedheader,pin1,platingthicknessor matingclaim.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.45
+      },
+      "texture": {
+        "file": "own-c6-bare-face.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -14.367432774115962,
+          -15.838931340462285,
+          14.36540915657481,
+          15.685226367118965
+        ],
+        "zPlanesMm": [
+          0.511
+        ],
+        "zToleranceMm": 1e-05,
+        "mode": "decal"
+      },
+      "byteOffset": 1098144,
+      "vertexCount": 1104,
+      "boundsMm": [
+        [
+          11.017091751098633,
+          -9.962677001953125,
+          0.5009999871253967
+        ],
+        [
+          14.347198486328125,
+          -7.869602680206299,
+          0.5109999775886536
+        ]
+      ]
+    },
+    {
+      "id": "c6-right-bare-contact-9",
+      "name": "c6-right-bare-contact-9",
+      "role": "component",
+      "color": "#c4a260",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "basis": "Ownnativegoldmaskextent,cutPCBcontact/rim andcastellation reference±.15mm; fullsourcehole staysopen. No installedheader,pin1,platingthicknessor matingclaim.",
+      "material": {
+        "metalness": 0.65,
+        "roughness": 0.45
+      },
+      "texture": {
+        "file": "own-c6-bare-face.png",
+        "projection": "xy",
+        "side": "front",
+        "boundsMm": [
+          -14.367432774115962,
+          -15.838931340462285,
+          14.36540915657481,
+          15.685226367118965
+        ],
+        "zPlanesMm": [
+          0.511
+        ],
+        "zToleranceMm": 1e-05,
+        "mode": "decal"
+      },
+      "byteOffset": 1124640,
+      "vertexCount": 1104,
+      "boundsMm": [
+        [
+          10.807896614074707,
+          -12.567322731018066,
+          0.5009999871253967
+        ],
+        [
+          14.355387687683105,
+          -10.471006393432617,
+          0.5109999775886536
+        ]
+      ]
+    },
+    {
+      "id": "c6-own-visible-usb-reference-metal",
+      "name": "c6-own-visible-usb-reference-metal",
+      "role": "component",
+      "color": "#aeb7b8",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "basis": "OwnvisibleouterXY footprint; hollowreference shell, allwall/depth/Z estimated. No exactsupplier/tongue/terminals/USBmouthframe or mating certification.",
+      "material": {
+        "metalness": 0.8,
+        "roughness": 0.32
+      },
+      "byteOffset": 1151136,
+      "vertexCount": 84,
+      "boundsMm": [
+        [
+          -4.386596202850342,
+          -17.663555145263672,
+          -3.0
+        ],
+        [
+          4.263588905334473,
+          -14.918917655944824,
+          -0.3499999940395355
+        ]
+      ]
+    },
+    {
+      "id": "c6-UNKNOWN-rear-layout",
+      "name": "c6-UNKNOWN-rear-layout",
+      "role": "component",
+      "color": "#24282a",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "basis": "ProjectUNKNOWN onsourceunmeasuredrearPCB; planeoffsetreference only. ReadabilitynotGPUtested.",
+      "texture": {
+        "file": "project-c6-unknown.png",
+        "projection": "xy",
+        "side": "back",
+        "boundsMm": [
+          -8.0,
+          -1.5,
+          8.0,
+          1.5
+        ],
+        "zPlanesMm": [
+          -0.515
+        ],
+        "zToleranceMm": 1e-05,
+        "mode": "decal"
+      },
+      "byteOffset": 1153152,
+      "vertexCount": 6,
+      "boundsMm": [
+        [
+          -8.0,
+          -1.5,
+          -0.5149999856948853
+        ],
+        [
+          8.0,
+          1.5,
+          -0.5149999856948853
+        ]
+      ]
+    },
+    {
+      "id": "debug-control:boot",
+      "name": "debug-control:boot",
+      "role": "component",
+      "color": "#24434c",
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "basis": "Legacydebugcontrolshape reused; refloweddebuglayout only, NOTsourceBOOTposition/axis/geometry.",
+      "controlId": "boot",
+      "nonPhysicalDebugLayout": true,
+      "byteOffset": 1153296,
+      "vertexCount": 528,
+      "boundsMm": [
+        [
+          -5.5,
+          -23.838932037353516,
+          -0.6499999761581421
+        ],
+        [
+          5.5,
+          -19.838932037353516,
+          0.6499999761581421
+        ]
+      ]
+    }
+  ],
+  "artifacts": {
+    "geometry.bin.gz": "b41f3f7713d5bca69e0549595dd6bea809748797a152b7da81bc56585490be67",
+    "own-c6-bare-face.png": "3d795a2a223994591eb617eb91eb9571895a06a1a821558b7e85afc27aa1b856",
+    "project-c6-unknown.png": "d10beae2f444fa7e4383b96cefc939010966911127f9fedb2e5bf63e8f93049a",
+    "reference-0.jpg": "c3dacb4468ab19625de6a4ea8c2b3e9458651e1e49b9d6429aa52d661556ee20",
+    "reference-1.jpg": "802536b20143b6a7542696236e93f1de7e754fc2d6eada3e339ca59238e25f16",
+    "reference-2.jpg": "55f2ad34a884f1b3bb5b80f5fb1916e011c2d2194aa2dc2799ee60828e6992e5"
+  },
+  "historicalPhotoEnvelopeDerivation": {
+    "method": "largest connected studio-photo foreground, convex projected envelope; not photogrammetry",
+    "chosenSourceId": "lilygo-t-lora-c6-official-photo-0",
+    "chosenView": 0,
+    "analysis": {
+      "imageSize": [
+        1000,
+        1000
+      ],
+      "analysisScale": 0.8,
+      "cropXYXY": null,
+      "background": "white",
+      "hull": [
+        [
+          75.0,
+          225.0
+        ],
+        [
+          375.0,
+          228.0
+        ],
+        [
+          372.0,
+          557.0
+        ],
+        [
+          247.0,
+          574.0
+        ],
+        [
+          195.0,
+          574.0
+        ],
+        [
+          72.0,
+          554.0
+        ]
+      ],
+      "bounds": [
+        72,
+        224,
+        304,
+        351
+      ],
+      "occupancy": 0.8844279502174239,
+      "color": [
+        69,
+        69,
+        73
+      ],
+      "screen": null,
+      "score": 0.8844279502174239
+    },
+    "manualViewSelection": null,
+    "modelMillimetresPerAnalysisPixel": 0.17094017094017094,
+    "scaleBasis": "debug layout only",
+    "thicknessBasis": "debug spacing only; not recovered from side views",
+    "algorithm": "tools/derive-lilygo-photo-envelopes.py",
+    "independentViews": [
+      {
+        "view": 0,
+        "bounds": [
+          72,
+          224,
+          304,
+          351
+        ],
+        "occupancy": 0.8844279502174239
+      },
+      {
+        "view": 1,
+        "bounds": [
+          88,
+          133,
+          624,
+          534
+        ],
+        "occupancy": 0.562022832036877
+      },
+      {
+        "view": 2,
+        "bounds": [
+          87,
+          135,
+          626,
+          530
+        ],
+        "occupancy": 0.5767210199529809
+      }
+    ],
+    "multiViewStatus": "Additional manufacturer views retained for comparison; perspective, depth and hidden topology remain uncalibrated."
+  },
+  "binaryCompression": "gzip",
+  "connectorAnchors": [
+    {
+      "id": "gpio-left-10bare-source",
+      "type": "C6-10P-bare-solder-castellated",
+      "parentPart": "pcb-main",
+      "positionMm": [
+        -12.203997111773557,
+        -1.0700500857474538e-05,
+        0.5
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tangent": [
+        0.0006684403136806578,
+        0.9999997765937485,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -12.19753292441274,
+          11.409348893816654,
+          0.5
+        ],
+        [
+          -12.207167855323421,
+          8.877728627037934,
+          0.5
+        ],
+        [
+          -12.2183678148187,
+          6.353402412240261,
+          0.5
+        ],
+        [
+          -12.240789098618972,
+          3.8538498007068487,
+          0.5
+        ],
+        [
+          -12.184145235050156,
+          1.297861885166886,
+          0.5
+        ],
+        [
+          -12.190094545825703,
+          -1.298599172460291,
+          0.5
+        ],
+        [
+          -12.209031353169811,
+          -3.7997792864542705,
+          0.5
+        ],
+        [
+          -12.182454237799584,
+          -6.369436477563494,
+          0.5
+        ],
+        [
+          -12.19760345745505,
+          -8.917034837019955,
+          0.5
+        ],
+        [
+          -12.212784595261445,
+          -11.407448850479147,
+          0.5
+        ]
+      ],
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "allowConnections": false,
+      "basis": "Bare labelled PCB face is +Z by authored source convention; tangent follows photographed row away from USB. This is a surface observation normal, not installed-header mating direction.",
+      "notes": "Source observation only. Bare apertures are not installed headers. Z is a reference, not measured. No pin1, mating transform, cable or electrical permission."
+    },
+    {
+      "id": "gpio-right-10bare-source",
+      "type": "C6-10P-bare-solder-castellated",
+      "parentPart": "pcb-main",
+      "positionMm": [
+        12.203997120549175,
+        1.0695981323927129e-05,
+        0.5
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tangent": [
+        -0.00023537321488796778,
+        0.9999999722997244,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          12.212749458796132,
+          11.409323791581738,
+          0.5
+        ],
+        [
+          12.226134984131022,
+          8.903343779690024,
+          0.5
+        ],
+        [
+          12.227546416610327,
+          6.364567170359978,
+          0.5
+        ],
+        [
+          12.180322779953427,
+          3.7871445232567025,
+          0.5
+        ],
+        [
+          12.179937202009882,
+          1.2706318129998375,
+          0.5
+        ],
+        [
+          12.208113527809628,
+          -1.2746180284539452,
+          0.5
+        ],
+        [
+          12.17044845459998,
+          -3.7728291009380834,
+          0.5
+        ],
+        [
+          12.220988670644113,
+          -6.333137201081534,
+          0.5
+        ],
+        [
+          12.195599065481384,
+          -8.901286393777967,
+          0.5
+        ],
+        [
+          12.218130645455838,
+          -11.453033393823507,
+          0.5
+        ]
+      ],
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "allowConnections": false,
+      "basis": "Bare labelled PCB face is +Z by authored source convention; tangent follows photographed row away from USB. This is a surface observation normal, not installed-header mating direction.",
+      "notes": "Source observation only. Bare apertures are not installed headers. Z is a reference, not measured. No pin1, mating transform, cable or electrical permission."
+    },
+    {
+      "id": "power-extra-2hole-source",
+      "type": "C6-extra-2P-bare-power-apertures",
+      "parentPart": "pcb-main",
+      "positionMm": [
+        9.501750599438202,
+        -9.630542586397452,
+        0.5
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "tangent": [
+        0.052829984390709905,
+        0.9986035212982565,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          9.568593712442055,
+          -8.367059948838248,
+          0.5
+        ],
+        [
+          9.434907486434348,
+          -10.894025223956655,
+          0.5
+        ]
+      ],
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "allowConnections": false,
+      "basis": "Two separate GND/5VIN apertures are visible on the bare PCB face, independent of the right 10-hole row. +Z is the bare-face observer; not an inferred plug insertion axis.",
+      "notes": "Source observation only. Bare apertures are not installed headers. Z is a reference, not measured. No pin1, mating transform, cable or electrical permission."
+    },
+    {
+      "id": "usb-c-visible-source",
+      "type": "USB-C-visible-reference-observer",
+      "parentPart": "pcb-main",
+      "positionMm": [
+        0.0337591471891141,
+        -17.636989821112213,
+        -1.675
+      ],
+      "normal": [
+        0.008360096411006698,
+        -0.9999650537833803,
+        0.0
+      ],
+      "tangent": [
+        0.9999650537833803,
+        0.008360096411006698,
+        0.0
+      ],
+      "mouthViewSamplesMm": [
+        [
+          -3.1437615181602623,
+          -17.66355512857949,
+          -1.675
+        ],
+        [
+          3.2112798125384905,
+          -17.610424513644936,
+          -1.675
+        ]
+      ],
+      "sourceIds": [
+        "lilygo-t-lora-c6-official-photo-0",
+        "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf",
+        "stage44-official-c6-pinmap-followup"
+      ],
+      "allowConnections": false,
+      "basis": "Same-SKU front and oblique photos establish the single USB beyond this PCB edge. In-plane outward normal is perpendicular to the source mouth-width edge, under parallel-to-PCB reference mount assumption. Out-of-plane tilt, centre Z, exact mouth plane and hidden depth remain unmeasured.",
+      "notes": "Source observation only. Bare apertures are not installed headers. Z is a reference, not measured. No pin1, mating transform, cable or electrical permission."
+    }
+  ],
+  "omittedComponents": [
+    {
+      "name": "black-ribbed-assembly",
+      "sourceVisible": true,
+      "reason": "Visibleexteriorretainedingallery; geometry/material/function/assemblyZnotreconstructed inthisminimalcandidate, nohiddenBOMinvented."
+    },
+    {
+      "name": "physicalBOOT/RESET",
+      "reason": "Only2Dsourceassociation; inputbootsemanticsretainedasseparatedebugUI, no3Dpressaxisguessed."
+    },
+    {
+      "name": "RF/J12/hiddencomponents",
+      "reason": "Exactroles/carriers/connectoridentity/sourcegeometryunresolved."
+    }
+  ]
+}

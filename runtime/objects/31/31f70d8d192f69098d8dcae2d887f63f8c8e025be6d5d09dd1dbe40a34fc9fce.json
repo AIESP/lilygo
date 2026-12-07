@@ -1,0 +1,1470 @@
+{
+  "id": "lilygo-t-lora-c6",
+  "method": "Conditional manufacturer schematicJ5/J6 2.54mm-10P pitch; actualownphoto20whiteholefeatures; twoindependentrowfits and full planarhomography; notcalibratedmanufacturerCAD",
+  "sourcePhotoSha256": "c3dacb4468ab19625de6a4ea8c2b3e9458651e1e49b9d6429aa52d661556ee20",
+  "sourcePhotoSizePx": [
+    1000,
+    1000
+  ],
+  "sourceIds": [
+    "lilygo-t-lora-c6-official-photo-0",
+    "LilyGo-LoRa-Series-schematic-T3-C6_V1.0.pdf"
+  ],
+  "conditionalPitchMm": 2.54,
+  "rowFits": [
+    {
+      "row": "left",
+      "count": 10,
+      "pixelVectorPerOrdinal": [
+        -0.1763088673455248,
+        33.19906578033562
+      ],
+      "pixelPitch": 33.199533935038254,
+      "residualPx": [
+        0.23803206664043064,
+        0.12896640678245802,
+        0.15221678262109445,
+        0.7025915658546816,
+        0.40771373598010613,
+        0.46477199143279907,
+        0.12655325961849773,
+        0.36336547550968845,
+        0.3296369137670914,
+        0.4179322878357374
+      ],
+      "maxResidualPx": 0.7025915658546816
+    },
+    {
+      "row": "right",
+      "count": 10,
+      "pixelVectorPerOrdinal": [
+        -0.2763206261133589,
+        33.243071648499836
+      ],
+      "pixelPitch": 33.244220034702415,
+      "residualPx": [
+        0.1933897578519178,
+        0.3091995643763181,
+        0.32098643638284213,
+        0.478833861558142,
+        0.32680661521397575,
+        0.1323803786387456,
+        0.6082150031671241,
+        0.3342891293616808,
+        0.12928638257803088,
+        0.33350671850029023
+      ],
+      "maxResidualPx": 0.6082150031671241
+    }
+  ],
+  "isotropicImageScaleGaugeMmPerPx": 0.07645564400701226,
+  "conditionalRowSeparationMm": 24.408058273943503,
+  "horizontalScaleGaugeAssumption": "Noindependentcross-rowmetricexists. Setcentralhorizontal/verticalscaleisotropicbeforeprojectivefit. Nonfrontalcamera/aspectgaugeuncertaintyremains; homographyresidualdoesnotprovephysicalmetricaccuracy.",
+  "sourcePixelToReferenceXYRows": [
+    [
+      0.07630293903536862,
+      0.0005195381631596782,
+      -21.58973313772639
+    ],
+    [
+      0.0005656221660670357,
+      -0.07630224064780097,
+      37.127603117830326
+    ],
+    [
+      4.099276431814677e-06,
+      -6.382654162106371e-06,
+      1.0
+    ]
+  ],
+  "points": [
+    {
+      "row": "left",
+      "ordinal": 0,
+      "sourcePx": [
+        121.05389221556887,
+        338.20359281437123
+      ],
+      "roiPx": [
+        107,
+        326,
+        132,
+        350
+      ],
+      "whitePixels": 167,
+      "equivalentSourceRadiusPx": 7.2909362219603215,
+      "sourcePositionUncertaintyPx": 3,
+      "referenceXYmm": [
+        -12.19753292441274,
+        11.409348893816654
+      ],
+      "idealConditionalPitchGridXYmm": [
+        -12.204029136971752,
+        11.43
+      ],
+      "conditionalGridResidualMm": 0.02164876357226123,
+      "referenceHoleRadiusMm": 0.5574332242640292,
+      "edgeNotch": {
+        "sourceBaselinePx": [
+          92.72716702517296,
+          338.20359281437123
+        ],
+        "sourceIndentAtRowPx": [
+          99.0,
+          338.20359281437123
+        ],
+        "nativeForegroundThreshold": 245,
+        "centreReferenceXY": [
+          -14.364215168594235,
+          11.394625327027619
+        ],
+        "referenceRadiusMm": 0.4798571116949028,
+        "boundaryUncertaintyPx": 3,
+        "referenceSemicircleNotCadProfile": true
+      },
+      "visibleGoldSourceBboxPx": [
+        92.0,
+        325.0,
+        140.0,
+        350.0
+      ],
+      "visibleGoldReferenceBoundsXY": [
+        -14.425496216429645,
+        10.49334011735046,
+        -10.743317547851186,
+        12.427208588436832
+      ],
+      "goldBoundsImageReferenceNotFootprintCad": true
+    },
+    {
+      "row": "left",
+      "ordinal": 1,
+      "sourcePx": [
+        120.7361963190184,
+        371.3496932515337
+      ],
+      "roiPx": [
+        107,
+        359,
+        132,
+        383
+      ],
+      "whitePixels": 163,
+      "equivalentSourceRadiusPx": 7.203090409536582,
+      "sourcePositionUncertaintyPx": 3,
+      "referenceXYmm": [
+        -12.207167855323421,
+        8.877728627037934
+      ],
+      "idealConditionalPitchGridXYmm": [
+        -12.204029136971752,
+        8.89
+      ],
+      "conditionalGridResidualMm": 0.012666418091364628,
+      "referenceHoleRadiusMm": 0.550716916101853,
+      "edgeNotch": {
+        "sourceBaselinePx": [
+          92.56626362499256,
+          371.3496932515337
+        ],
+        "sourceIndentAtRowPx": [
+          100.0,
+          371.3496932515337
+        ],
+        "nativeForegroundThreshold": 245,
+        "centreReferenceXY": [
+          -14.362316496220773,
+          8.862790518389676
+        ],
+        "referenceRadiusMm": 0.568782197498623,
+        "boundaryUncertaintyPx": 3,
+        "referenceSemicircleNotCadProfile": true
+      },
+      "visibleGoldSourceBboxPx": [
+        92.0,
+        362.0,
+        140.0,
+        383.0
+      ],
+      "visibleGoldReferenceBoundsXY": [
+        -14.409649365569603,
+        7.972364439503106,
+        -10.72840773636635,
+        9.602054246244991
+      ],
+      "goldBoundsImageReferenceNotFootprintCad": true
+    },
+    {
+      "row": "left",
+      "ordinal": 2,
+      "sourcePx": [
+        120.39873417721519,
+        404.38607594936707
+      ],
+      "roiPx": [
+        107,
+        393,
+        132,
+        417
+      ],
+      "whitePixels": 158,
+      "equivalentSourceRadiusPx": 7.091753098990329,
+      "sourcePositionUncertaintyPx": 3,
+      "referenceXYmm": [
+        -12.2183678148187,
+        6.353402412240261
+      ],
+      "idealConditionalPitchGridXYmm": [
+        -12.204029136971752,
+        6.35
+      ],
+      "conditionalGridResidualMm": 0.014736827726863624,
+      "referenceHoleRadiusMm": 0.5422045503220305,
+      "edgeNotch": {
+        "sourceBaselinePx": [
+          92.40589283519725,
+          404.38607594936707
+        ],
+        "sourceIndentAtRowPx": [
+          99.0,
+          404.38607594936707
+        ],
+        "nativeForegroundThreshold": 245,
+        "centreReferenceXY": [
+          -14.360423305046163,
+          6.338264759085471
+        ],
+        "referenceRadiusMm": 0.5046482329794135,
+        "boundaryUncertaintyPx": 3,
+        "referenceSemicircleNotCadProfile": true
+      },
+      "visibleGoldSourceBboxPx": [
+        92.0,
+        395.0,
+        140.0,
+        416.0
+      ],
+      "visibleGoldReferenceBoundsXY": [
+        -14.395509359481133,
+        5.450324362851725,
+        -10.713491630946796,
+        7.0811940180801995
+      ],
+      "goldBoundsImageReferenceNotFootprintCad": true
+    },
+    {
+      "row": "left",
+      "ordinal": 3,
+      "sourcePx": [
+        119.91666666666667,
+        437.0833333333333
+      ],
+      "roiPx": [
+        107,
+        426,
+        132,
+        450
+      ],
+      "whitePixels": 168,
+      "equivalentSourceRadiusPx": 7.312732791431452,
+      "sourcePositionUncertaintyPx": 3,
+      "referenceXYmm": [
+        -12.240789098618972,
+        3.8538498007068487
+      ],
+      "idealConditionalPitchGridXYmm": [
+        -12.204029136971752,
+        3.81
+      ],
+      "conditionalGridResidualMm": 0.05721975010724414,
+      "referenceHoleRadiusMm": 0.5590996950200882,
+      "edgeNotch": {
+        "sourceBaselinePx": [
+          92.24716828478964,
+          437.0833333333333
+        ],
+        "sourceIndentAtRowPx": [
+          99.0,
+          437.0833333333333
+        ],
+        "nativeForegroundThreshold": 245,
+        "centreReferenceXY": [
+          -14.35854875736952,
+          3.838599664406762
+        ],
+        "referenceRadiusMm": 0.5169040052786537,
+        "boundaryUncertaintyPx": 3,
+        "referenceSemicircleNotCadProfile": true
+      },
+      "visibleGoldSourceBboxPx": [
+        92.0,
+        428.0,
+        140.0,
+        451.0
+      ],
+      "visibleGoldReferenceBoundsXY": [
+        -14.38136338278328,
+        2.774269503631979,
+        -10.697664637024552,
+        4.559269568039392
+      ],
+      "goldBoundsImageReferenceNotFootprintCad": true
+    },
+    {
+      "row": "left",
+      "ordinal": 4,
+      "sourcePx": [
+        120.46341463414635,
+        470.5121951219512
+      ],
+      "roiPx": [
+        107,
+        459,
+        132,
+        483
+      ],
+      "whitePixels": 164,
+      "equivalentSourceRadiusPx": 7.225151993843567,
+      "sourcePositionUncertaintyPx": 3,
+      "referenceXYmm": [
+        -12.184145235050156,
+        1.297861885166886
+      ],
+      "idealConditionalPitchGridXYmm": [
+        -12.204029136971752,
+        1.27
+      ],
+      "conditionalGridResidualMm": 0.034229434711668234,
+      "referenceHoleRadiusMm": 0.5524036487378585,
+      "edgeNotch": {
+        "sourceBaselinePx": [
+          92.08489225668956,
+          470.5121951219512
+        ],
+        "sourceIndentAtRowPx": [
+          98.0,
+          470.5121951219512
+        ],
+        "nativeForegroundThreshold": 245,
+        "centreReferenceXY": [
+          -14.35663145296879,
+          1.2819194870488553
+        ],
+        "referenceRadiusMm": 0.45287849448980294,
+        "boundaryUncertaintyPx": 3,
+        "referenceSemicircleNotCadProfile": true
+      },
+      "visibleGoldSourceBboxPx": [
+        92.0,
+        461.0,
+        137.0,
+        483.0
+      ],
+      "visibleGoldReferenceBoundsXY": [
+        -14.367211431693612,
+        0.32654164420144016,
+        -10.912807156619738,
+        2.0346044076073864
+      ],
+      "goldBoundsImageReferenceNotFootprintCad": true
+    },
+    {
+      "row": "left",
+      "ordinal": 5,
+      "sourcePx": [
+        120.18934911242603,
+        504.44970414201185
+      ],
+      "roiPx": [
+        107,
+        492,
+        132,
+        516
+      ],
+      "whitePixels": 169,
+      "equivalentSourceRadiusPx": 7.334464586120832,
+      "sourcePositionUncertaintyPx": 3,
+      "referenceXYmm": [
+        -12.190094545825703,
+        -1.298599172460291
+      ],
+      "idealConditionalPitchGridXYmm": [
+        -12.204029136971752,
+        -1.27
+      ],
+      "conditionalGridResidualMm": 0.03181329118184722,
+      "referenceHoleRadiusMm": 0.5607612133784928,
+      "edgeNotch": {
+        "sourceBaselinePx": [
+          91.92014706727178,
+          504.44970414201185
+        ],
+        "sourceIndentAtRowPx": [
+          96.0,
+          504.44970414201185
+        ],
+        "nativeForegroundThreshold": 245,
+        "centreReferenceXY": [
+          -14.354684133285204,
+          -1.3147853617495646
+        ],
+        "referenceRadiusMm": 0.3124365612310039,
+        "boundaryUncertaintyPx": 3,
+        "referenceSemicircleNotCadProfile": true
+      },
+      "visibleGoldSourceBboxPx": [
+        92.0,
+        494.0,
+        137.0,
+        516.0
+      ],
+      "visibleGoldReferenceBoundsXY": [
+        -14.353053502426507,
+        -2.198728003066678,
+        -10.897920266747684,
+        -0.4894819838690945
+      ],
+      "goldBoundsImageReferenceNotFootprintCad": true
+    },
+    {
+      "row": "left",
+      "ordinal": 6,
+      "sourcePx": [
+        119.75301204819277,
+        537.1265060240964
+      ],
+      "roiPx": [
+        107,
+        526,
+        132,
+        550
+      ],
+      "whitePixels": 166,
+      "equivalentSourceRadiusPx": 7.269074295019226,
+      "sourcePositionUncertaintyPx": 3,
+      "referenceXYmm": [
+        -12.209031353169811,
+        -3.7997792864542705
+      ],
+      "idealConditionalPitchGridXYmm": [
+        -12.204029136971752,
+        -3.81
+      ],
+      "conditionalGridResidualMm": 0.011379154286500768,
+      "referenceHoleRadiusMm": 0.5557617565605135,
+      "edgeNotch": {
+        "sourceBaselinePx": [
+          91.76152181541701,
+          537.1265060240964
+        ],
+        "sourceIndentAtRowPx": [
+          98.0,
+          537.1265060240964
+        ],
+        "nativeForegroundThreshold": 245,
+        "centreReferenceXY": [
+          -14.35280835030471,
+          -3.8160977049660603
+        ],
+        "referenceRadiusMm": 0.47784128671360754,
+        "boundaryUncertaintyPx": 3,
+        "referenceSemicircleNotCadProfile": true
+      },
+      "visibleGoldSourceBboxPx": [
+        91.0,
+        526.0,
+        131.0,
+        549.0
+      ],
+      "visibleGoldReferenceBoundsXY": [
+        -14.41590917235434,
+        -4.725651598963759,
+        -11.342475613441913,
+        -2.9415749974551537
+      ],
+      "goldBoundsImageReferenceNotFootprintCad": true
+    },
+    {
+      "row": "left",
+      "ordinal": 7,
+      "sourcePx": [
+        119.90588235294118,
+        570.6882352941177
+      ],
+      "roiPx": [
+        107,
+        559,
+        132,
+        583
+      ],
+      "whitePixels": 170,
+      "equivalentSourceRadiusPx": 7.356132180109627,
+      "sourcePositionUncertaintyPx": 3,
+      "referenceXYmm": [
+        -12.182454237799584,
+        -6.369436477563494
+      ],
+      "idealConditionalPitchGridXYmm": [
+        -12.204029136971752,
+        -6.35
+      ],
+      "conditionalGridResidualMm": 0.029038817716384335,
+      "referenceHoleRadiusMm": 0.5624178232309887,
+      "edgeNotch": {
+        "sourceBaselinePx": [
+          91.59860079954312,
+          570.6882352941177
+        ],
+        "sourceIndentAtRowPx": [
+          98.0,
+          570.6882352941177
+        ],
+        "nativeForegroundThreshold": 245,
+        "centreReferenceXY": [
+          -14.350880949115224,
+          -6.386241711878014
+        ],
+        "referenceRadiusMm": 0.49042619721789227,
+        "boundaryUncertaintyPx": 3,
+        "referenceSemicircleNotCadProfile": true
+      },
+      "visibleGoldSourceBboxPx": [
+        91.0,
+        560.0,
+        130.0,
+        585.0
+      ],
+      "visibleGoldReferenceBoundsXY": [
+        -14.401326592221636,
+        -7.482884661445722,
+        -11.402921381802779,
+        -5.544985172541864
+      ],
+      "goldBoundsImageReferenceNotFootprintCad": true
+    },
+    {
+      "row": "left",
+      "ordinal": 8,
+      "sourcePx": [
+        119.51572327044025,
+        603.9433962264151
+      ],
+      "roiPx": [
+        107,
+        592,
+        132,
+        616
+      ],
+      "whitePixels": 159,
+      "equivalentSourceRadiusPx": 7.1141599576634995,
+      "sourcePositionUncertaintyPx": 3,
+      "referenceXYmm": [
+        -12.19760345745505,
+        -8.917034837019955
+      ],
+      "idealConditionalPitchGridXYmm": [
+        -12.204029136971752,
+        -8.89
+      ],
+      "conditionalGridResidualMm": 0.027787978874809098,
+      "referenceHoleRadiusMm": 0.5439176811320618,
+      "edgeNotch": {
+        "sourceBaselinePx": [
+          91.43716797948342,
+          603.9433962264151
+        ],
+        "sourceIndentAtRowPx": [
+          97.0,
+          603.9433962264151
+        ],
+        "nativeForegroundThreshold": 245,
+        "centreReferenceXY": [
+          -14.348970333837404,
+          -8.934002101675256
+        ],
+        "referenceRadiusMm": 0.4262745386851766,
+        "boundaryUncertaintyPx": 3,
+        "referenceSemicircleNotCadProfile": true
+      },
+      "visibleGoldSourceBboxPx": [
+        91.0,
+        591.0,
+        138.0,
+        618.0
+      ],
+      "visibleGoldReferenceBoundsXY": [
+        -14.388025175426115,
+        -10.011465394606486,
+        -10.775260201017337,
+        -7.914342176403768
+      ],
+      "goldBoundsImageReferenceNotFootprintCad": true
+    },
+    {
+      "row": "left",
+      "ordinal": 9,
+      "sourcePx": [
+        119.12962962962963,
+        636.4382716049382
+      ],
+      "roiPx": [
+        107,
+        626,
+        132,
+        650
+      ],
+      "whitePixels": 162,
+      "equivalentSourceRadiusPx": 7.1809610472257885,
+      "sourcePositionUncertaintyPx": 3,
+      "referenceXYmm": [
+        -12.212784595261445,
+        -11.407448850479147
+      ],
+      "idealConditionalPitchGridXYmm": [
+        -12.204029136971752,
+        -11.43
+      ],
+      "conditionalGridResidualMm": 0.02419116356388022,
+      "referenceHoleRadiusMm": 0.5490250014549168,
+      "edgeNotch": {
+        "sourceBaselinePx": [
+          91.27942586599545,
+          636.4382716049382
+        ],
+        "sourceIndentAtRowPx": [
+          97.0,
+          636.4382716049382
+        ],
+        "nativeForegroundThreshold": 245,
+        "centreReferenceXY": [
+          -14.347102610565395,
+          -11.424567013799997
+        ],
+        "referenceRadiusMm": 0.4384538416734019,
+        "boundaryUncertaintyPx": 3,
+        "referenceSemicircleNotCadProfile": true
+      },
+      "visibleGoldSourceBboxPx": [
+        91.0,
+        623.0,
+        130.0,
+        648.0
+      ],
+      "visibleGoldReferenceBoundsXY": [
+        -14.374289139571916,
+        -12.311102971111934,
+        -11.374673897240498,
+        -10.370873899907565
+      ],
+      "goldBoundsImageReferenceNotFootprintCad": true
+    },
+    {
+      "row": "right",
+      "ordinal": 0,
+      "sourcePx": [
+        440.62745098039215,
+        340.37908496732024
+      ],
+      "roiPx": [
+        428,
+        326,
+        454,
+        350
+      ],
+      "whitePixels": 153,
+      "equivalentSourceRadiusPx": 6.978639737521917,
+      "sourcePositionUncertaintyPx": 3,
+      "referenceXYmm": [
+        12.212749458796132,
+        11.409323791581738
+      ],
+      "idealConditionalPitchGridXYmm": [
+        12.204029136971752,
+        11.43
+      ],
+      "conditionalGridResidualMm": 0.02243991103538926,
+      "referenceHoleRadiusMm": 0.5335563954251651,
+      "edgeNotch": {
+        "sourceBaselinePx": [
+          467.7305154016189,
+          340.37908496732024
+        ],
+        "sourceIndentAtRowPx": [
+          462.0,
+          340.37908496732024
+        ],
+        "nativeForegroundThreshold": 245,
+        "centreReferenceXY": [
+          14.279963539780704,
+          11.423389865193299
+        ],
+        "referenceRadiusMm": 0.4370516187889314,
+        "boundaryUncertaintyPx": 3,
+        "referenceSemicircleNotCadProfile": true
+      },
+      "visibleGoldSourceBboxPx": [
+        418.0,
+        327.0,
+        470.0,
+        354.0
+      ],
+      "visibleGoldReferenceBoundsXY": [
+        10.47869951871072,
+        10.358695448266927,
+        14.461377460018857,
+        12.44460980554855
+      ],
+      "goldBoundsImageReferenceNotFootprintCad": true
+    },
+    {
+      "row": "right",
+      "ordinal": 1,
+      "sourcePx": [
+        440.54545454545456,
+        373.23376623376623
+      ],
+      "roiPx": [
+        428,
+        359,
+        454,
+        383
+      ],
+      "whitePixels": 154,
+      "equivalentSourceRadiusPx": 7.001408606295148,
+      "sourcePositionUncertaintyPx": 3,
+      "referenceXYmm": [
+        12.226134984131022,
+        8.903343779690024
+      ],
+      "idealConditionalPitchGridXYmm": [
+        12.204029136971752,
+        8.89
+      ],
+      "conditionalGridResidualMm": 0.025821017312354574,
+      "referenceHoleRadiusMm": 0.5352972039505337,
+      "edgeNotch": {
+        "sourceBaselinePx": [
+          467.570638607135,
+          373.23376623376623
+        ],
+        "sourceIndentAtRowPx": [
+          462.0,
+          373.23376623376623
+        ],
+        "nativeForegroundThreshold": 245,
+        "centreReferenceXY": [
+          14.287841266597628,
+          8.917650137376663
+        ],
+        "referenceRadiusMm": 0.42494757806442124,
+        "boundaryUncertaintyPx": 3,
+        "referenceSemicircleNotCadProfile": true
+      },
+      "visibleGoldSourceBboxPx": [
+        419.0,
+        360.0,
+        470.0,
+        386.0
+      ],
+      "visibleGoldReferenceBoundsXY": [
+        10.574366867484727,
+        7.917841477709787,
+        14.480966864696766,
+        9.92832325950628
+      ],
+      "goldBoundsImageReferenceNotFootprintCad": true
+    },
+    {
+      "row": "right",
+      "ordinal": 2,
+      "sourcePx": [
+        440.3032258064516,
+        406.5032258064516
+      ],
+      "roiPx": [
+        428,
+        393,
+        454,
+        417
+      ],
+      "whitePixels": 155,
+      "equivalentSourceRadiusPx": 7.024103669400641,
+      "sourcePositionUncertaintyPx": 3,
+      "referenceXYmm": [
+        12.227546416610327,
+        6.364567170359978
+      ],
+      "idealConditionalPitchGridXYmm": [
+        12.204029136971752,
+        6.35
+      ],
+      "conditionalGridResidualMm": 0.027663421586918327,
+      "referenceHoleRadiusMm": 0.537032369616044,
+      "edgeNotch": {
+        "sourceBaselinePx": [
+          467.4087434267326,
+          406.5032258064516
+        ],
+        "sourceIndentAtRowPx": [
+          461.0,
+          406.5032258064516
+        ],
+        "nativeForegroundThreshold": 245,
+        "centreReferenceXY": [
+          14.295821826392045,
+          6.3792013955239515
+        ],
+        "referenceRadiusMm": 0.4889872613202822,
+        "boundaryUncertaintyPx": 3,
+        "referenceSemicircleNotCadProfile": true
+      },
+      "visibleGoldSourceBboxPx": [
+        420.0,
+        397.0,
+        470.0,
+        421.0
+      ],
+      "visibleGoldReferenceBoundsXY": [
+        10.672426240340542,
+        5.24698656250744,
+        14.502401945566278,
+        7.105771005003209
+      ],
+      "goldBoundsImageReferenceNotFootprintCad": true
+    },
+    {
+      "row": "right",
+      "ordinal": 3,
+      "sourcePx": [
+        439.42,
+        440.26
+      ],
+      "roiPx": [
+        428,
+        426,
+        454,
+        450
+      ],
+      "whitePixels": 150,
+      "equivalentSourceRadiusPx": 6.90988298942671,
+      "sourcePositionUncertaintyPx": 3,
+      "referenceXYmm": [
+        12.180322779953427,
+        3.7871445232567025
+      ],
+      "idealConditionalPitchGridXYmm": [
+        12.204029136971752,
+        3.81
+      ],
+      "conditionalGridResidualMm": 0.032929685395455856,
+      "referenceHoleRadiusMm": 0.5282995539697182,
+      "edgeNotch": {
+        "sourceBaselinePx": [
+          467.24447688564476,
+          440.26
+        ],
+        "sourceIndentAtRowPx": [
+          461.0,
+          440.26
+        ],
+        "nativeForegroundThreshold": 245,
+        "centreReferenceXY": [
+          14.303922759559025,
+          3.8024644077307013
+        ],
+        "referenceRadiusMm": 0.47655673507214713,
+        "boundaryUncertaintyPx": 3,
+        "referenceSemicircleNotCadProfile": true
+      },
+      "visibleGoldSourceBboxPx": [
+        418.0,
+        427.0,
+        469.0,
+        454.0
+      ],
+      "visibleGoldReferenceBoundsXY": [
+        10.537400926242826,
+        2.7260441854747857,
+        14.446303115623605,
+        4.815689349894934
+      ],
+      "goldBoundsImageReferenceNotFootprintCad": true
+    },
+    {
+      "row": "right",
+      "ordinal": 4,
+      "sourcePx": [
+        439.156862745098,
+        473.2091503267974
+      ],
+      "roiPx": [
+        428,
+        459,
+        454,
+        483
+      ],
+      "whitePixels": 153,
+      "equivalentSourceRadiusPx": 6.978639737521917,
+      "sourcePositionUncertaintyPx": 3,
+      "referenceXYmm": [
+        12.179937202009882,
+        1.2706318129998375
+      ],
+      "idealConditionalPitchGridXYmm": [
+        12.204029136971752,
+        1.27
+      ],
+      "conditionalGridResidualMm": 0.0241002182121602,
+      "referenceHoleRadiusMm": 0.5335563954251651,
+      "edgeNotch": {
+        "sourceBaselinePx": [
+          467.08414038770417,
+          473.2091503267974
+        ],
+        "sourceIndentAtRowPx": [
+          461.0,
+          473.2091503267974
+        ],
+        "nativeForegroundThreshold": 245,
+        "centreReferenceXY": [
+          14.311833260370763,
+          1.2862999593383495
+        ],
+        "referenceRadiusMm": 0.4644184302490239,
+        "boundaryUncertaintyPx": 3,
+        "referenceSemicircleNotCadProfile": true
+      },
+      "visibleGoldSourceBboxPx": [
+        420.0,
+        460.0,
+        469.0,
+        487.0
+      ],
+      "visibleGoldReferenceBoundsXY": [
+        10.709493616016697,
+        0.20625924281410726,
+        14.466514631631819,
+        2.296176299174967
+      ],
+      "goldBoundsImageReferenceNotFootprintCad": true
+    },
+    {
+      "row": "right",
+      "ordinal": 5,
+      "sourcePx": [
+        439.26490066225165,
+        506.52317880794703
+      ],
+      "roiPx": [
+        428,
+        492,
+        454,
+        516
+      ],
+      "whitePixels": 151,
+      "equivalentSourceRadiusPx": 6.93287767191607,
+      "sourcePositionUncertaintyPx": 3,
+      "referenceXYmm": [
+        12.208113527809628,
+        -1.2746180284539452
+      ],
+      "idealConditionalPitchGridXYmm": [
+        12.204029136971752,
+        -1.27
+      ],
+      "conditionalGridResidualMm": 0.0061650981596384135,
+      "referenceHoleRadiusMm": 0.530057627228179,
+      "edgeNotch": {
+        "sourceBaselinePx": [
+          466.92202832696864,
+          506.52317880794703
+        ],
+        "sourceIndentAtRowPx": [
+          461.0,
+          506.52317880794703
+        ],
+        "nativeForegroundThreshold": 245,
+        "centreReferenceXY": [
+          14.319834759621662,
+          -1.2588091845856209
+        ],
+        "referenceRadiusMm": 0.4521405031575677,
+        "boundaryUncertaintyPx": 3,
+        "referenceSemicircleNotCadProfile": true
+      },
+      "visibleGoldSourceBboxPx": [
+        418.0,
+        494.0,
+        469.0,
+        521.0
+      ],
+      "visibleGoldReferenceBoundsXY": [
+        10.576772851638266,
+        -2.393291858285204,
+        14.48734753545602,
+        -0.3007970882443587
+      ],
+      "goldBoundsImageReferenceNotFootprintCad": true
+    },
+    {
+      "row": "right",
+      "ordinal": 6,
+      "sourcePx": [
+        438.5157232704403,
+        539.2012578616352
+      ],
+      "roiPx": [
+        428,
+        526,
+        454,
+        550
+      ],
+      "whitePixels": 159,
+      "equivalentSourceRadiusPx": 7.1141599576634995,
+      "sourcePositionUncertaintyPx": 3,
+      "referenceXYmm": [
+        12.17044845459998,
+        -3.7728291009380834
+      ],
+      "idealConditionalPitchGridXYmm": [
+        12.204029136971752,
+        -3.81
+      ],
+      "conditionalGridResidualMm": 0.05009329262111887,
+      "referenceHoleRadiusMm": 0.5439176811320618,
+      "edgeNotch": {
+        "sourceBaselinePx": [
+          466.763010910649,
+          539.2012578616352
+        ],
+        "sourceIndentAtRowPx": [
+          461.0,
+          539.2012578616352
+        ],
+        "nativeForegroundThreshold": 245,
+        "centreReferenceXY": [
+          14.327686835285565,
+          -3.7563898184557334
+        ],
+        "referenceRadiusMm": 0.4400918693935016,
+        "boundaryUncertaintyPx": 3,
+        "referenceSemicircleNotCadProfile": true
+      },
+      "visibleGoldSourceBboxPx": [
+        418.0,
+        526.0,
+        469.0,
+        553.0
+      ],
+      "visibleGoldReferenceBoundsXY": [
+        10.595589255124064,
+        -4.839895678912231,
+        14.506963247379636,
+        -2.7460384507992868
+      ],
+      "goldBoundsImageReferenceNotFootprintCad": true
+    },
+    {
+      "row": "right",
+      "ordinal": 7,
+      "sourcePx": [
+        438.91503267973854,
+        572.6862745098039
+      ],
+      "roiPx": [
+        428,
+        559,
+        454,
+        583
+      ],
+      "whitePixels": 153,
+      "equivalentSourceRadiusPx": 6.978639737521917,
+      "sourcePositionUncertaintyPx": 3,
+      "referenceXYmm": [
+        12.220988670644113,
+        -6.333137201081534
+      ],
+      "idealConditionalPitchGridXYmm": [
+        12.204029136971752,
+        -6.35
+      ],
+      "conditionalGridResidualMm": 0.023916098547809878,
+      "referenceHoleRadiusMm": 0.5335563954251651,
+      "edgeNotch": {
+        "sourceBaselinePx": [
+          466.60006679070653,
+          572.6862745098039
+        ],
+        "sourceIndentAtRowPx": [
+          461.0,
+          572.6862745098039
+        ],
+        "nativeForegroundThreshold": 245,
+        "centreReferenceXY": [
+          14.335736220879662,
+          -6.316730604113616
+        ],
+        "referenceRadiusMm": 0.42774048239697765,
+        "boundaryUncertaintyPx": 3,
+        "referenceSemicircleNotCadProfile": true
+      },
+      "visibleGoldSourceBboxPx": [
+        420.0,
+        560.0,
+        468.0,
+        587.0
+      ],
+      "visibleGoldReferenceBoundsXY": [
+        10.768392046389533,
+        -7.439314864209179,
+        14.451430711368635,
+        -5.345792167324164
+      ],
+      "goldBoundsImageReferenceNotFootprintCad": true
+    },
+    {
+      "row": "right",
+      "ordinal": 8,
+      "sourcePx": [
+        438.31972789115645,
+        606.251700680272
+      ],
+      "roiPx": [
+        428,
+        592,
+        454,
+        616
+      ],
+      "whitePixels": 147,
+      "equivalentSourceRadiusPx": 6.840435166640879,
+      "sourcePositionUncertaintyPx": 3,
+      "referenceXYmm": [
+        12.195599065481384,
+        -8.901286393777967
+      ],
+      "idealConditionalPitchGridXYmm": [
+        12.204029136971752,
+        -8.89
+      ],
+      "conditionalGridResidualMm": 0.014087185305945377,
+      "referenceHoleRadiusMm": 0.5229898759537426,
+      "edgeNotch": {
+        "sourceBaselinePx": [
+          466.436731383551,
+          606.251700680272
+        ],
+        "sourceIndentAtRowPx": [
+          460.0,
+          606.251700680272
+        ],
+        "nativeForegroundThreshold": 245,
+        "centreReferenceXY": [
+          14.343808406603777,
+          -8.884323633082056
+        ],
+        "referenceRadiusMm": 0.49175390193235485,
+        "boundaryUncertaintyPx": 3,
+        "referenceSemicircleNotCadProfile": true
+      },
+      "visibleGoldSourceBboxPx": [
+        423.0,
+        593.0,
+        468.0,
+        620.0
+      ],
+      "visibleGoldReferenceBoundsXY": [
+        11.017091377898955,
+        -9.962677446630046,
+        14.471660585084505,
+        -7.869602652519135
+      ],
+      "goldBoundsImageReferenceNotFootprintCad": true
+    },
+    {
+      "row": "right",
+      "ordinal": 9,
+      "sourcePx": [
+        438.35333333333335,
+        639.5933333333334
+      ],
+      "roiPx": [
+        428,
+        626,
+        454,
+        650
+      ],
+      "whitePixels": 150,
+      "equivalentSourceRadiusPx": 6.90988298942671,
+      "sourcePositionUncertaintyPx": 3,
+      "referenceXYmm": [
+        12.218130645455838,
+        -11.453033393823514
+      ],
+      "idealConditionalPitchGridXYmm": [
+        12.204029136971752,
+        -11.43
+      ],
+      "conditionalGridResidualMm": 0.027007217045743062,
+      "referenceHoleRadiusMm": 0.5282995539697182,
+      "edgeNotch": {
+        "sourceBaselinePx": [
+          466.2744849959449,
+          639.5933333333334
+        ],
+        "sourceIndentAtRowPx": [
+          460.0,
+          639.5933333333334
+        ],
+        "nativeForegroundThreshold": 245,
+        "centreReferenceXY": [
+          14.351830214356905,
+          -11.435892485752035
+        ],
+        "referenceRadiusMm": 0.47946114291651826,
+        "boundaryUncertaintyPx": 3,
+        "referenceSemicircleNotCadProfile": true
+      },
+      "visibleGoldSourceBboxPx": [
+        420.0,
+        627.0,
+        468.0,
+        654.0
+      ],
+      "visibleGoldReferenceBoundsXY": [
+        10.807896153489702,
+        -12.567323066432554,
+        14.492512418641024,
+        -10.47100654713161
+      ],
+      "goldBoundsImageReferenceNotFootprintCad": true
+    }
+  ],
+  "maxFullFitResidualMm": 0.05721975010724414,
+  "holdout": {
+    "trainOrdinals": [
+      0,
+      2,
+      4,
+      6,
+      8
+    ],
+    "withheldOrdinals": [
+      1,
+      3,
+      5,
+      7,
+      9
+    ],
+    "trainedUsingOnly10SourceCentresAndPitch": true,
+    "trainingConditionalWidthMm": 24.404389428479057,
+    "sourcePixelToReferenceRows": [
+      [
+        0.0762781388102537,
+        0.0005812236582140635,
+        -21.61578162275515
+      ],
+      [
+        0.0005450009902104743,
+        -0.07628549436559588,
+        37.12290804444338
+      ],
+      [
+        1.0602948018657938e-06,
+        -5.7533439707531365e-06,
+        1.0
+      ]
+    ],
+    "residualMm": [
+      0.01754683971845952,
+      0.060911962011616735,
+      0.030579293868673654,
+      0.031001741160062525,
+      0.026511036283122066,
+      0.028220318778399894,
+      0.031447080975520916,
+      0.016890854135277373,
+      0.029832129254561628,
+      0.047358712904686295
+    ],
+    "maximumResidualMm": 0.060911962011616735
+  },
+  "positionUncertaintyReferenceMm": {
+    "sourcePixelPick": 0.22936693202103675,
+    "additionalIsotropicMetricGaugeFraction": 0.03,
+    "schematicPitchToleranceNotGiven": true,
+    "holeRadiusImageBoundaryUncertaintyMm": 0.15,
+    "notManufacturingTolerance": true
+  },
+  "independentWithheldTargets": {
+    "usedForHoleFit": false,
+    "boardOutlineSourcePx": [
+      [
+        93,
+        282
+      ],
+      [
+        468,
+        285
+      ],
+      [
+        466,
+        696
+      ],
+      [
+        91,
+        694
+      ]
+    ],
+    "boardOutlineReferenceXY": [
+      [
+        -14.367432774115962,
+        15.685226367118965
+      ],
+      [
+        14.266692527699105,
+        15.644620554454487
+      ],
+      [
+        14.36540915657481,
+        -15.755069294987393
+      ],
+      [
+        -14.343792192537792,
+        -15.838931340462285
+      ]
+    ],
+    "powerHolesSourcePx": [
+      [
+        404,
+        599
+      ],
+      [
+        402,
+        632
+      ]
+    ],
+    "powerHolesReferenceXY": [
+      [
+        9.568593712442055,
+        -8.367059948838248
+      ],
+      [
+        9.434907486434348,
+        -10.894025223956655
+      ]
+    ],
+    "powerHoleReferenceRadiiMm": [
+      0.57,
+      0.57
+    ],
+    "powerHoleDiameterNotSourceCad": true,
+    "fourMountSourcePx": [
+      [
+        112,
+        302
+      ],
+      [
+        450,
+        303
+      ],
+      [
+        449,
+        675
+      ],
+      [
+        111,
+        674
+      ]
+    ],
+    "fourMountReferenceXY": [
+      [
+        -12.905854947641448,
+        14.168481726890754
+      ],
+      [
+        12.905161533032722,
+        14.263827505545107
+      ],
+      [
+        13.05318631176289,
+        -14.15738136964622
+      ],
+      [
+        -12.819252426817059,
+        -14.292303928283753
+      ]
+    ],
+    "usbVisibleOuterSourcePx": [
+      [
+        221,
+        684
+      ],
+      [
+        334,
+        684
+      ],
+      [
+        320,
+        719
+      ],
+      [
+        237,
+        719
+      ]
+    ],
+    "usbVisibleOuterReferenceXY": [
+      [
+        -4.38659623258042,
+        -14.989989281860346
+      ],
+      [
+        4.263588776258239,
+        -14.91891736821986
+      ],
+      [
+        3.2112798125384905,
+        -17.610424513644936
+      ],
+      [
+        -3.1437615181602623,
+        -17.66355512857949
+      ]
+    ],
+    "uncertaintyPx": 3
+  },
+  "canonicalConvention": {
+    "origin": "Midpointofconditional20-holegrid, XYfromownbarephoto, +Xphotoright,+YawayfromUSB,+Ztowardbarelabelledface",
+    "rightHandedModelConventionNotPhysicalPortFrame": true,
+    "USBMountMouthNormalAndPin1NotAssigned": true
+  },
+  "explicitReferenceZNotMeasured": {
+    "pcbThicknessMm": 1.0,
+    "pcbThicknessUncertaintyMm": 0.3,
+    "pcbBottomTopMm": [
+      -0.5,
+      0.5
+    ],
+    "copperFoilZMm": 0.505,
+    "copperThicknessOrPlatingNotMeasured": true,
+    "usbBodyZMm": [
+      -3.0,
+      -0.35
+    ],
+    "usbInnerZMm": [
+      -2.75,
+      -0.6
+    ],
+    "usbWallReferenceMm": 0.2,
+    "usbAllDepthsAndWallsUnlocatedNotSupplierCAD": true,
+    "unknownMarkBackZMm": -0.515,
+    "physicalBootResetZAndRfUnknown": true
+  },
+  "source33x29x6": {
+    "nominalOnly": true,
+    "scopeUnresolved": true,
+    "notUsedForScaleOrPassCriterion": true
+  },
+  "newNetworkBytes": 0,
+  "noCandidateReadAsExpectedTarget": true,
+  "createdAtUtc": "2026-12-05T14:20:55.280552Z"
+}

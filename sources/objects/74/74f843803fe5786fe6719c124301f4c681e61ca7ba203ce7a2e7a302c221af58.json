@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "id": "lilygo-t-lora-c6",
+  "reviewContract": "Portable read-only installed artifact/source review; no cold native CAD/geometry reconstruction provided or claimed.",
+  "beforeCoreCommit": "2a6a889b25ea503b9aab6d6790f2cc9a694b2948",
+  "beforeMaterialCommit": "6b887154d353fe1d1a2097f1d1e62400a3507fe3",
+  "beforeExistingSourceModelPlanSha256": "505ddd216f0d56981b3bdabc99c23a24bbc6e84bdc4b34bc384d29b9a4c1fbe3",
+  "files": [
+    {
+      "file": "build-check.json",
+      "sha256": "d79aa79bb00d9f5cab15dd0abd37ef0e1d1b3d68fded2ce3f8202f4e2398d8ba",
+      "bytes": 1171,
+      "mode": 420,
+      "inputContract": "installed local asset; no historical Git/run resolution required for review"
+    },
+    {
+      "file": "model.json",
+      "sha256": "d2985d9c8d902a124768fba312fa36c6803de393b15b3f487635d32c9884748c",
+      "bytes": 55984,
+      "mode": 420,
+      "inputContract": "installed local asset; no historical Git/run resolution required for review"
+    },
+    {
+      "file": "port-calibration.json",
+      "sha256": "2c22bb0e57a722e49090781e06b456a372a1af8fc62b44876eb36c98712d5815",
+      "bytes": 8382,
+      "mode": 420,
+      "inputContract": "installed local asset; no historical Git/run resolution required for review"
+    },
+    {
+      "file": "geometry.bin.gz",
+      "sha256": "b41f3f7713d5bca69e0549595dd6bea809748797a152b7da81bc56585490be67",
+      "bytes": 169863,
+      "mode": 420,
+      "inputContract": "installed local asset; no historical Git/run resolution required for review"
+    },
+    {
+      "file": "own-c6-bare-face.png",
+      "sha256": "3d795a2a223994591eb617eb91eb9571895a06a1a821558b7e85afc27aa1b856",
+      "bytes": 278271,
+      "mode": 420,
+      "inputContract": "installed local asset; no historical Git/run resolution required for review"
+    },
+    {
+      "file": "project-c6-unknown.png",
+      "sha256": "d10beae2f444fa7e4383b96cefc939010966911127f9fedb2e5bf63e8f93049a",
+      "bytes": 8388,
+      "mode": 420,
+      "inputContract": "installed local asset; no historical Git/run resolution required for review"
+    }
+  ],
+  "portableReview": {
+    "standardLibraryChecker": "tools/check-lilygo-c6-retained-artifacts.py",
+    "standardLibraryCheckerSha256": "6283c212c88af4588ade420d2c92f07a6114dc29da7241d0e0526eaf0d134135",
+    "currentInspectionCpuChecker": "tools/check-lilygo-c6-inspection-cpu.mjs",
+    "currentInspectionCpuCheckerSha256": "dc9527c4e40c07e3fdda04f9494369856251481a9daed7e0205b9f34c988d0a0",
+    "sourceArtifactManifest": "source-artifacts/artifacts.json",
+    "sourceArtifactManifestSha256": "8370590b040557bbd402a16fb398eb9d1fe6a7d4475778a12b21c9695d22e846",
+    "instructions": "source-artifacts/REVIEW.md",
+    "instructionsSha256": "813aafd3b3b0e4efba8a30e83c00e3e1b0ef243269b92799e0a5fb93861c18d4",
+    "sourceArtifacts": [
+      {
+        "file": "conditional-photo-datum.json",
+        "sha256": "31f70d8d192f69098d8dcae2d887f63f8c8e025be6d5d09dd1dbe40a34fc9fce",
+        "bytes": 35332,
+        "identity": "project-derived-conditional-photo-datum"
+      },
+      {
+        "file": "official-t-lora-c6-pinmap-original.jpg",
+        "sha256": "bf7226c778826438bd81e1ceda68280f7fd3291339fde58ff2c79d6a9bdb5e0b",
+        "bytes": 2061072,
+        "identity": "manufacturer-original-photo"
+      },
+      {
+        "file": "official-T3-C6_V1.0.pdf",
+        "sha256": "feca2692a010696b75c4347f48fff44f28a03d43f1d257ebf6b0da13230c6aa6",
+        "bytes": 360606,
+        "identity": "manufacturer-original-schematic"
+      },
+      {
+        "file": "c6-visible-contact-set.brep",
+        "sha256": "2af9f3df1bbebf47c943f6b7f55f1c40e013de1dd7920c2b871d53b2ec38df9d",
+        "bytes": 1045615,
+        "identity": "project-estimated-reference-brep"
+      },
+      {
+        "file": "pcb-main.brep",
+        "sha256": "2e4e084f81b0fafc025648cb88ebaf6d3b319770c1a00aa52b98d277898c3bf8",
+        "bytes": 87569,
+        "identity": "project-estimated-reference-brep"
+      },
+      {
+        "file": "c6-own-usb-reference-metal.brep",
+        "sha256": "f0c895442d2b43962d9569d4c67693682a081ddd0dc032d4eadb41b5a0d38a1a",
+        "bytes": 8367,
+        "identity": "project-estimated-reference-brep"
+      },
+      {
+        "file": "volume-helper-source.py",
+        "sha256": "f0fc731a7546d59d923737f6f026fafa205a04f82d1fee57483c635198eecbaf",
+        "bytes": 11296,
+        "identity": "project-exact-historical-volume-helper"
+      }
+    ],
+    "defaultNeedsOnlyInstalledDeclaredFilesAndPythonStandardLibrary": true,
+    "optionalOcpScope": "Existing estimated reference BRep mass/common recheck using exact pinned volume function only, not original geometry regeneration",
+    "noPrivateRunOldGitOrPrivateVenvRequired": true
+  },
+  "sourceMetricDatum": "Same-SKU schematic J5/J6 2.54mm-10P and retained photo datum; metric/aspect gauge and all Z remain estimates.",
+  "modelSha256": "d2985d9c8d902a124768fba312fa36c6803de393b15b3f487635d32c9884748c",
+  "portCalibrationSha256": "2c22bb0e57a722e49090781e06b456a372a1af8fc62b44876eb36c98712d5815",
+  "inspectionGroups": [],
+  "staticRigidAssemblyNoExplodeController": true,
+  "sourceAcquisitionClocksUnchanged": true,
+  "positivePcbUsbReferenceOverlapMm3": 1.04810041285996,
+  "fullyCalibrated": false,
+  "gpuAcceptancePendingRoot": true,
+  "historicalGenerationRecord": {
+    "sourcePlanSha256": "86fd11da10b26d8662c618c76ee2dd73462d0d60b20fea1d8549c8dce58dd8c5",
+    "privateSelectedCommit": "bad4cf802aae686c20da8367b7ec6bf01737249f",
+    "role": "Historical body/producer audit only, never a fresh review dependency"
+  },
+  "oldPlainGeometryRetainedNotRemoved": true
+}
